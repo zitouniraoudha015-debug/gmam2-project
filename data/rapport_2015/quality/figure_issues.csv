@@ -1,0 +1,18 @@
+﻿report,page,indicator_id,source_image,severity,code,affected_observations,detail
+Rapport_Annuel_steg_2015_fr,20,peak_load_daily,Rapport_Annuel_steg_2015_fr_p020_fig001_Evolution de la puissance maximale de pointe.png,medium,complex_period,6,Daily peak curve; preserve event labels rather than fabricate time-series years
+Rapport_Annuel_steg_2015_fr,24,electricity_transmission_network,Rapport_Annuel_steg_2015_fr_p024_fig001_Evolution de la longueur du reseau de transport electricite.png,medium,model_uncertainty,0,Model reported uncertainties; examine source JSON
+Rapport_Annuel_steg_2015_fr,24,electricity_transmission_network,Rapport_Annuel_steg_2015_fr_p024_fig001_Evolution de la longueur du reseau de transport electricite.png,medium,unit_review,8,missing source unit
+Rapport_Annuel_steg_2015_fr,28,electricity_network_fault_rate,Rapport_Annuel_steg_2015_fr_p028_fig001_Dd 100 km an.png,medium,model_uncertainty,0,Model reported uncertainties; examine source JSON
+Rapport_Annuel_steg_2015_fr,28,electricity_network_fault_rate,Rapport_Annuel_steg_2015_fr_p028_fig001_Dd 100 km an.png,medium,unit_review,5,unresolved unit
+Rapport_Annuel_steg_2015_fr,29,gas_network_fault_rate,Rapport_Annuel_steg_2015_fr_p029_fig001_Drr 100 km an.png,medium,model_uncertainty,0,Model reported uncertainties; examine source JSON
+Rapport_Annuel_steg_2015_fr,29,gas_network_fault_rate,Rapport_Annuel_steg_2015_fr_p029_fig001_Drr 100 km an.png,medium,unit_review,5,unresolved unit
+Rapport_Annuel_steg_2015_fr,47,remuneration,Rapport_Annuel_steg_2015_fr_p047_fig001_La remuneration.png,medium,model_uncertainty,0,Model reported uncertainties; examine source JSON
+Rapport_Annuel_steg_2015_fr,47,remuneration,Rapport_Annuel_steg_2015_fr_p047_fig001_La remuneration.png,medium,unit_review,3,unresolved unit
+Rapport_Annuel_steg_2015_fr,50,workplace_accident_frequency,Rapport_Annuel_steg_2015_fr_p050_fig001_Evolution du taux de frequence.png,medium,unit_review,5,unresolved unit
+Rapport_Annuel_steg_2015_fr,50,workplace_accident_severity,Rapport_Annuel_steg_2015_fr_p050_fig002_Evolution du taux de gravite.png,medium,unit_review,5,unresolved unit
+Rapport_Annuel_steg_2015_fr,69,price_index_bt_households,Rapport_Annuel_steg_2015_fr_p069_fig001_Evolution comparee des indices de prix bt et de consommation familiale (base 100 = 2000).png,medium,model_uncertainty,0,Model reported uncertainties; examine source JSON
+Rapport_Annuel_steg_2015_fr,69,price_index_bt_households,Rapport_Annuel_steg_2015_fr_p069_fig001_Evolution comparee des indices de prix bt et de consommation familiale (base 100 = 2000).png,medium,missing_value,1,Value None is not numerical
+Rapport_Annuel_steg_2015_fr,29,table_le_programme_d_assainissement_du_reseau,Rapport_Annuel_steg_2015_fr_p029_table001_Le programme d'assainissement du reseau.png,low,report_year_inferred,4,Table has no explicit year; using year in report name
+Rapport_Annuel_steg_2015_fr,29,network_service_quality,Rapport_Annuel_steg_2015_fr_p029_table002_Energie non distribuee.png,low,report_year_inferred,15,Table has no explicit year; using year in report name
+Rapport_Annuel_steg_2015_fr,29,network_service_quality,Rapport_Annuel_steg_2015_fr_p029_table002_Energie non distribuee.png,medium,ambiguous_year,3,ambiguous_share_year
+Rapport_Annuel_steg_2015_fr,39,gpl_production,Rapport_Annuel_steg_2015_fr_p039_table001_Production de l’usine g.p.l.png,medium,ambiguous_year,4,ambiguous_share_year

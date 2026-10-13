@@ -1,0 +1,58 @@
+﻿indicator_id,indicator_name,domain,expected_unit,observed_units,year_min,year_max,observation_count,categories,validation_status
+active_workforce,Effectif en activité,human_resources,,employees,2011,2015,5,1,pending_review
+balance_sheet,Bilan comptable,finance,,DT,2014,2015,74,37,pending_review
+cash_flow_statement,Flux de trésorerie,finance,,DT,2014,2015,54,27,pending_review
+electricity_bt_customers,Clients électricité basse tension,electricity,,customers,2011,2015,5,1,pending_review
+electricity_customer_count,Nombre de clients électricité,electricity,,% | other,2013,2015,15,4,pending_review
+electricity_distribution_network,Réseau de distribution,infrastructure,,% | km,2013,2015,16,4,pending_review
+electricity_network_fault_rate,Défauts réseau électrique / 100 km / an,infrastructure,,,2011,2015,5,1,pending_review
+electricity_sales_bt,Ventes électricité basse tension,electricity,,GWh,2011,2015,8,2,pending_review
+electricity_sales_by_voltage,Ventes électricité par tension,electricity,,% | DT | GWh | ktep | unit,2013,2015,167,41,pending_review
+electricity_sales_ht,Ventes électricité haute tension,electricity,,GWh,2011,2015,8,2,pending_review
+electricity_sales_mt,Ventes électricité moyenne tension,electricity,,GWh,2011,2015,8,2,pending_review
+electricity_sales_share_sector,Répartition des ventes HT/MT par secteur,electricity,,%,2015,2015,13,13,pending_review
+electricity_sales_share_voltage,Répartition des ventes par tension,electricity,,%,2015,2015,4,4,pending_review
+electricity_sales_total,Ventes totales d’électricité (y compris extérieur),electricity,,GWh,2011,2015,5,1,pending_review
+electricity_transmission_network,Longueur du réseau de transport électrique,infrastructure,,,2014,2015,8,4,pending_review
+electrification_rate,Taux global d’électrification,electricity,,%,2011,2015,5,1,pending_review
+gas_customer_count_by_pressure,Clients gaz par pression,gas,,% | nombre,2013,2015,16,4,pending_review
+gas_low_pressure_customers,Clients gaz basse pression,gas,,customers,2011,2015,5,1,pending_review
+gas_network_fault_rate,Défauts réseau gaz / 100 km / an,infrastructure,,,2011,2015,5,1,pending_review
+gas_network_length,Longueur des réseaux gaz,gas,,km,2011,2015,10,2,pending_review
+gas_utilization,Utilisation du gaz par destinataire,gas,,ktep,2015,2015,4,4,pending_review
+gas_withdrawals_by_source,Prélèvements de gaz,gas,,% | ktep,2014,2015,40,10,pending_review
+generation_mix_national,Répartition de la production nationale par équipement,electricity,,%,2015,2015,4,4,pending_review
+gpl_production,Production GPL,gas,,% | kTM,2014,2015,16,4,pending_review
+income_statement,Compte de résultat,finance,,DT,2014,2015,32,17,pending_review
+investment_by_activity,Investissements par domaine d’activité,finance,,MDT,2010,2015,55,5,pending_review
+network_service_quality,Qualité de service,infrastructure,,% | GWh | mn,2015,2015,18,3,pending_review
+peak_load_daily,Courbe journalière de charge de pointe,electricity,,MW,,,6,3,pending_review
+price_index_bt_households,Indices de prix BT et consommation familiale,prices,,index,2000,2015,47,3,pending_review
+price_index_ht_mt_industry,Indices de prix HT/MT et industrie,prices,,index,2000,2015,48,3,pending_review
+remuneration,Rémunération,human_resources,,,2013,2015,3,1,pending_review
+table_bilan_energie_emise_et_distribuee,Bilan energie emise et distribuee,unmapped,,% | GWh,2013,2015,28,6,pending_review
+table_bilan_national_electricite_2015,Bilan national electricite 2015,unmapped,,GWh,2015,2015,14,14,pending_review
+table_bilan_national_gaz_2015,Bilan national gaz 2015,unmapped,,ktep,2015,2015,20,19,pending_review
+table_chiffre_d_affaires_hors_taxes_electricite,Chiffre d’affaires hors taxes electricite,unmapped,,% | MDT,2013,2015,20,4,pending_review
+table_chiffre_d_affaires_hors_taxes_gaz_et_produits_gpl,Chiffre d’affaires hors taxes gaz et produits gpl,unmapped,,% | MDT,2013,2015,15,3,pending_review
+table_consommation_de_combustible_pour_la_production_d_electricite,Consommation de combustible pour la production d’electricite,unmapped,,% | ktep,2014,2015,24,6,pending_review
+table_consommation_du_gaz_facturee_hors_steg,Consommation du gaz facturée hors - steg,unmapped,,% | ktep,2014,2015,12,4,pending_review
+table_consommation_nationale_propane_et_butane,Consommation nationale (propane et butane),unmapped,,% | kTM,2014,2015,30,6,pending_review
+table_evolution_de_la_production_gaz_el_borma,Evolution de la production gaz el borma,unmapped,,% | ktep,2013,2015,30,6,pending_review
+table_evolution_de_la_puissance_maximale_de_pointe,Evolution de la puissance maximale de pointe,unmapped,,MW,2013,2015,3,1,pending_review
+table_evolution_des_effectifs,Evolution des effectifs,unmapped,,% | employees,2014,2015,24,6,pending_review
+table_evolution_des_puissances_installees_brutes,Evolution des puissances installees brutes,unmapped,,% | MW,2013,2015,54,9,pending_review
+table_evolution_par_source_des_quantites_totales_de_gaz_mises_a_la_disp,Evolution par source des quantites totales de gaz mises a la disposition de la steg,unmapped,,% | ktep,2014,2015,68,17,pending_review
+table_indicateurs_d_exploitation_technique,Indicateurs d’exploitation technique,unmapped,,other,2013,2015,6,2,pending_review
+table_le_programme_d_assainissement_du_reseau,Le programme d'assainissement du reseau,unmapped,,km | unit,2015,2015,4,1,pending_review
+table_pertes_sur_le_reseau_de_transport,Pertes sur le reseau de transport,unmapped,,%,2013,2015,3,1,pending_review
+table_production_steg_par_type_de_combustible,Production steg par type de combustible,unmapped,,% | GWh,2013,2015,35,7,pending_review
+table_utilisations_du_gaz_par_type_de_centrale_electrique,Utilisations du gaz par type de centrale electrique,unmapped,,% | ktep,2014,2015,20,5,pending_review
+training_indicators,Indicateurs de formation,human_resources,,other,2013,2015,15,5,pending_review
+turnover_structure,Structure du chiffre d’affaires,finance,,%,2015,2015,4,4,pending_review
+turnover_total,Chiffre d’affaires hors taxes,finance,,MDT,2011,2015,5,1,pending_review
+workforce_headcount,Effectifs STEG par statut,human_resources,,employees,2014,2015,4,2,pending_review
+workforce_movements,Mouvements des effectifs,human_resources,,employees,2015,2015,8,8,pending_review
+workforce_structure,Structure des effectifs,human_resources,,%,2015,2015,3,3,pending_review
+workplace_accident_frequency,Taux de fréquence des accidents,human_resources,,,2011,2015,5,1,pending_review
+workplace_accident_severity,Taux de gravité des accidents,human_resources,,,2011,2015,5,1,pending_review
