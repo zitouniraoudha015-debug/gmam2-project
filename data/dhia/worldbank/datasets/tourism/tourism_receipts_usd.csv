@@ -1,0 +1,27 @@
+﻿observation_id,report,indicator_id,domain,year,period_label,period_type,category,value,unit,index_base_year,value_kind,validation_status,source_count,source_type,source_code,collection_date
+ST.INT.RCPT.CD_TUN_1995,worldbank_tunisia,tourism_receipts_usd,tourism,1995,,year,"International tourism, receipts (current US$)",1838000000.0,USD,,reported,pending_review,1,api,ST.INT.RCPT.CD,2026-10-11
+ST.INT.RCPT.CD_TUN_1996,worldbank_tunisia,tourism_receipts_usd,tourism,1996,,year,"International tourism, receipts (current US$)",1895000000.0,USD,,reported,pending_review,1,api,ST.INT.RCPT.CD,2026-10-11
+ST.INT.RCPT.CD_TUN_1997,worldbank_tunisia,tourism_receipts_usd,tourism,1997,,year,"International tourism, receipts (current US$)",1858000000.0,USD,,reported,pending_review,1,api,ST.INT.RCPT.CD,2026-10-11
+ST.INT.RCPT.CD_TUN_1998,worldbank_tunisia,tourism_receipts_usd,tourism,1998,,year,"International tourism, receipts (current US$)",1980000000.0,USD,,reported,pending_review,1,api,ST.INT.RCPT.CD,2026-10-11
+ST.INT.RCPT.CD_TUN_1999,worldbank_tunisia,tourism_receipts_usd,tourism,1999,,year,"International tourism, receipts (current US$)",2118000000.0,USD,,reported,pending_review,1,api,ST.INT.RCPT.CD,2026-10-11
+ST.INT.RCPT.CD_TUN_2000,worldbank_tunisia,tourism_receipts_usd,tourism,2000,,year,"International tourism, receipts (current US$)",1977000000.0,USD,,reported,pending_review,1,api,ST.INT.RCPT.CD,2026-10-11
+ST.INT.RCPT.CD_TUN_2001,worldbank_tunisia,tourism_receipts_usd,tourism,2001,,year,"International tourism, receipts (current US$)",2061000000.0,USD,,reported,pending_review,1,api,ST.INT.RCPT.CD,2026-10-11
+ST.INT.RCPT.CD_TUN_2002,worldbank_tunisia,tourism_receipts_usd,tourism,2002,,year,"International tourism, receipts (current US$)",1831000000.0,USD,,reported,pending_review,1,api,ST.INT.RCPT.CD,2026-10-11
+ST.INT.RCPT.CD_TUN_2003,worldbank_tunisia,tourism_receipts_usd,tourism,2003,,year,"International tourism, receipts (current US$)",1935000000.0,USD,,reported,pending_review,1,api,ST.INT.RCPT.CD,2026-10-11
+ST.INT.RCPT.CD_TUN_2004,worldbank_tunisia,tourism_receipts_usd,tourism,2004,,year,"International tourism, receipts (current US$)",2432000000.0,USD,,reported,pending_review,1,api,ST.INT.RCPT.CD,2026-10-11
+ST.INT.RCPT.CD_TUN_2005,worldbank_tunisia,tourism_receipts_usd,tourism,2005,,year,"International tourism, receipts (current US$)",2800000000.0,USD,,reported,pending_review,1,api,ST.INT.RCPT.CD,2026-10-11
+ST.INT.RCPT.CD_TUN_2006,worldbank_tunisia,tourism_receipts_usd,tourism,2006,,year,"International tourism, receipts (current US$)",2999000000.0,USD,,reported,pending_review,1,api,ST.INT.RCPT.CD,2026-10-11
+ST.INT.RCPT.CD_TUN_2007,worldbank_tunisia,tourism_receipts_usd,tourism,2007,,year,"International tourism, receipts (current US$)",3373000000.0,USD,,reported,pending_review,1,api,ST.INT.RCPT.CD,2026-10-11
+ST.INT.RCPT.CD_TUN_2008,worldbank_tunisia,tourism_receipts_usd,tourism,2008,,year,"International tourism, receipts (current US$)",3909000000.0,USD,,reported,pending_review,1,api,ST.INT.RCPT.CD,2026-10-11
+ST.INT.RCPT.CD_TUN_2009,worldbank_tunisia,tourism_receipts_usd,tourism,2009,,year,"International tourism, receipts (current US$)",3524000000.0,USD,,reported,pending_review,1,api,ST.INT.RCPT.CD,2026-10-11
+ST.INT.RCPT.CD_TUN_2010,worldbank_tunisia,tourism_receipts_usd,tourism,2010,,year,"International tourism, receipts (current US$)",3477000000.0,USD,,reported,pending_review,1,api,ST.INT.RCPT.CD,2026-10-11
+ST.INT.RCPT.CD_TUN_2011,worldbank_tunisia,tourism_receipts_usd,tourism,2011,,year,"International tourism, receipts (current US$)",2529000000.0,USD,,reported,pending_review,1,api,ST.INT.RCPT.CD,2026-10-11
+ST.INT.RCPT.CD_TUN_2012,worldbank_tunisia,tourism_receipts_usd,tourism,2012,,year,"International tourism, receipts (current US$)",2931000000.0,USD,,reported,pending_review,1,api,ST.INT.RCPT.CD,2026-10-11
+ST.INT.RCPT.CD_TUN_2013,worldbank_tunisia,tourism_receipts_usd,tourism,2013,,year,"International tourism, receipts (current US$)",2863000000.0,USD,,reported,pending_review,1,api,ST.INT.RCPT.CD,2026-10-11
+ST.INT.RCPT.CD_TUN_2014,worldbank_tunisia,tourism_receipts_usd,tourism,2014,,year,"International tourism, receipts (current US$)",3042000000.0,USD,,reported,pending_review,1,api,ST.INT.RCPT.CD,2026-10-11
+ST.INT.RCPT.CD_TUN_2015,worldbank_tunisia,tourism_receipts_usd,tourism,2015,,year,"International tourism, receipts (current US$)",1869000000.0,USD,,reported,pending_review,1,api,ST.INT.RCPT.CD,2026-10-11
+ST.INT.RCPT.CD_TUN_2016,worldbank_tunisia,tourism_receipts_usd,tourism,2016,,year,"International tourism, receipts (current US$)",1706000000.0,USD,,reported,pending_review,1,api,ST.INT.RCPT.CD,2026-10-11
+ST.INT.RCPT.CD_TUN_2017,worldbank_tunisia,tourism_receipts_usd,tourism,2017,,year,"International tourism, receipts (current US$)",1782000000.0,USD,,reported,pending_review,1,api,ST.INT.RCPT.CD,2026-10-11
+ST.INT.RCPT.CD_TUN_2018,worldbank_tunisia,tourism_receipts_usd,tourism,2018,,year,"International tourism, receipts (current US$)",2320000000.0,USD,,reported,pending_review,1,api,ST.INT.RCPT.CD,2026-10-11
+ST.INT.RCPT.CD_TUN_2019,worldbank_tunisia,tourism_receipts_usd,tourism,2019,,year,"International tourism, receipts (current US$)",2683000000.0,USD,,reported,pending_review,1,api,ST.INT.RCPT.CD,2026-10-11
+ST.INT.RCPT.CD_TUN_2020,worldbank_tunisia,tourism_receipts_usd,tourism,2020,,year,"International tourism, receipts (current US$)",1007000000.0,USD,,reported,pending_review,1,api,ST.INT.RCPT.CD,2026-10-11

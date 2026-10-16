@@ -1,0 +1,7 @@
+﻿report,indicator_id,domain,source_code,title,source_type,source_url,data_points
+ember_tunisia,ember_capacity_gw,electricity,Capacity (GW),Ember - Capacity (GW),file,https://ember-energy.org/data/,338
+ember_tunisia,ember_generation_twh,electricity,Generation (TWh),Ember - Generation (TWh),file,https://ember-energy.org/data/,442
+ember_tunisia,ember_share_of_generation_pct,electricity,Share of generation (%),Ember - Share of generation (%),file,https://ember-energy.org/data/,442
+ember_tunisia,ember_emissions_intensity_gco2_per_kwh,emissions,Emissions intensity (gCO2e/kWh),Ember - Emissions intensity (gCO2e/kWh),file,https://ember-energy.org/data/,295
+ember_tunisia,ember_emissions_mtco2e,emissions,Emissions (MtCO2e),Ember - Emissions (MtCO2e),file,https://ember-energy.org/data/,416
+ember_tunisia,ember_share_of_emissions_pct,emissions,Share of emissions (%),Ember - Share of emissions (%),file,https://ember-energy.org/data/,416

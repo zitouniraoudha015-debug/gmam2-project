@@ -1,0 +1,7 @@
+﻿indicator_id,indicator_name,domain,expected_unit,observed_units,year_min,year_max,observation_count,categories,validation_status
+ember_capacity_gw,Ember - Capacity (GW),electricity,GW,GW,2000,2025,338,13,pending_review
+ember_generation_twh,Ember - Generation (TWh),electricity,TWh,TWh,2000,2025,442,17,pending_review
+ember_share_of_generation_pct,Ember - Share of generation (%),electricity,%,%,2000,2025,442,17,pending_review
+ember_emissions_intensity_gco2_per_kwh,Ember - Emissions intensity (gCO2e/kWh),emissions,gCO2e/kWh,gCO2e/kWh,2000,2025,295,12,pending_review
+ember_emissions_mtco2e,Ember - Emissions (MtCO2e),emissions,MtCO2e,MtCO2e,2000,2025,416,16,pending_review
+ember_share_of_emissions_pct,Ember - Share of emissions (%),emissions,%,%,2000,2025,416,16,pending_review

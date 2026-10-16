@@ -1,0 +1,27 @@
+﻿report,indicator_id,domain,source_code,title,source_type,source_url,collection_date,data_points
+worldbank_tunisia,pop_15_64_pct,demography,SP.POP.1564.TO.ZS,Population ages 15-64 (% of total population),api,https://api.worldbank.org/v2/country/TUN/indicator/SP.POP.1564.TO.ZS?format=json,2026-10-11,36
+worldbank_tunisia,pop_65_plus_pct,demography,SP.POP.65UP.TO.ZS,Population ages 65 and above (% of total population),api,https://api.worldbank.org/v2/country/TUN/indicator/SP.POP.65UP.TO.ZS?format=json,2026-10-11,36
+worldbank_tunisia,population,demography,SP.POP.TOTL,"Population, total",api,https://api.worldbank.org/v2/country/TUN/indicator/SP.POP.TOTL?format=json,2026-10-11,36
+worldbank_tunisia,population_growth_pct,demography,SP.POP.GROW,Population growth (annual %),api,https://api.worldbank.org/v2/country/TUN/indicator/SP.POP.GROW?format=json,2026-10-11,36
+worldbank_tunisia,urban_population_pct,demography,SP.URB.TOTL.IN.ZS,Urban population (% of total population),api,https://api.worldbank.org/v2/country/TUN/indicator/SP.URB.TOTL.IN.ZS?format=json,2026-10-11,36
+worldbank_tunisia,gdp_constant_2015_usd,economy,NY.GDP.MKTP.KD,GDP (constant 2015 US$),api,https://api.worldbank.org/v2/country/TUN/indicator/NY.GDP.MKTP.KD?format=json,2026-10-11,36
+worldbank_tunisia,gdp_current_usd,economy,NY.GDP.MKTP.CD,GDP (current US$),api,https://api.worldbank.org/v2/country/TUN/indicator/NY.GDP.MKTP.CD?format=json,2026-10-11,36
+worldbank_tunisia,gdp_growth_pct,economy,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),api,https://api.worldbank.org/v2/country/TUN/indicator/NY.GDP.MKTP.KD.ZG?format=json,2026-10-11,36
+worldbank_tunisia,gdp_per_capita_constant_usd,economy,NY.GDP.PCAP.KD,GDP per capita (constant 2015 US$),api,https://api.worldbank.org/v2/country/TUN/indicator/NY.GDP.PCAP.KD?format=json,2026-10-11,36
+worldbank_tunisia,industry_value_added_pct_gdp,economy,NV.IND.TOTL.ZS,"Industry (including construction), value added (% of GDP)",api,https://api.worldbank.org/v2/country/TUN/indicator/NV.IND.TOTL.ZS?format=json,2026-10-11,36
+worldbank_tunisia,inflation_pct,economy,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",api,https://api.worldbank.org/v2/country/TUN/indicator/FP.CPI.TOTL.ZG?format=json,2026-10-11,36
+worldbank_tunisia,manufacturing_pct_gdp,economy,NV.IND.MANF.ZS,"Manufacturing, value added (% of GDP)",api,https://api.worldbank.org/v2/country/TUN/indicator/NV.IND.MANF.ZS?format=json,2026-10-11,35
+worldbank_tunisia,services_pct_gdp,economy,NV.SRV.TOTL.ZS,"Services, value added (% of GDP)",api,https://api.worldbank.org/v2/country/TUN/indicator/NV.SRV.TOTL.ZS?format=json,2026-10-11,36
+worldbank_tunisia,unemployment_pct,economy,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",api,https://api.worldbank.org/v2/country/TUN/indicator/SL.UEM.TOTL.ZS?format=json,2026-10-11,35
+worldbank_tunisia,electric_consumption_kwh_per_capita,electricity,EG.USE.ELEC.KH.PC,Electric power consumption (kWh per capita),api,https://api.worldbank.org/v2/country/TUN/indicator/EG.USE.ELEC.KH.PC?format=json,2026-10-11,35
+worldbank_tunisia,electricity_access_pct,electricity,EG.ELC.ACCS.ZS,Access to electricity (% of population),api,https://api.worldbank.org/v2/country/TUN/indicator/EG.ELC.ACCS.ZS?format=json,2026-10-11,31
+worldbank_tunisia,electricity_from_fossil_pct,electricity,EG.ELC.FOSL.ZS,"Electricity production from oil, gas and coal sources (% of total)",api,https://api.worldbank.org/v2/country/TUN/indicator/EG.ELC.FOSL.ZS?format=json,2026-10-11,35
+worldbank_tunisia,electricity_from_gas_pct,electricity,EG.ELC.NGAS.ZS,Electricity production from natural gas sources (% of total),api,https://api.worldbank.org/v2/country/TUN/indicator/EG.ELC.NGAS.ZS?format=json,2026-10-11,35
+worldbank_tunisia,electricity_from_renewables_pct,electricity,EG.ELC.RNEW.ZS,Renewable electricity output (% of total electricity output),api,https://api.worldbank.org/v2/country/TUN/indicator/EG.ELC.RNEW.ZS?format=json,2026-10-11,32
+worldbank_tunisia,grid_losses_pct_of_output,electricity,EG.ELC.LOSS.ZS,Electric power transmission and distribution losses (% of output),api,https://api.worldbank.org/v2/country/TUN/indicator/EG.ELC.LOSS.ZS?format=json,2026-10-11,35
+worldbank_tunisia,energy_imports_net_pct_of_use,energy,EG.IMP.CONS.ZS,"Energy imports, net (% of energy use)",api,https://api.worldbank.org/v2/country/TUN/indicator/EG.IMP.CONS.ZS?format=json,2026-10-11,35
+worldbank_tunisia,energy_use_kg_oil_eq_per_capita,energy,EG.USE.PCAP.KG.OE,Energy use (kg of oil equivalent per capita),api,https://api.worldbank.org/v2/country/TUN/indicator/EG.USE.PCAP.KG.OE?format=json,2026-10-11,35
+worldbank_tunisia,gdp_per_unit_energy_use,energy,EG.GDP.PUSE.KO.PP.KD,GDP per unit of energy use (constant 2021 PPP $ per kg of oil equivalent),api,https://api.worldbank.org/v2/country/TUN/indicator/EG.GDP.PUSE.KO.PP.KD?format=json,2026-10-11,35
+worldbank_tunisia,renewable_share_final_energy_pct,energy,EG.FEC.RNEW.ZS,Renewable energy consumption (% of total final energy consumption),api,https://api.worldbank.org/v2/country/TUN/indicator/EG.FEC.RNEW.ZS?format=json,2026-10-11,32
+worldbank_tunisia,tourism_receipts_usd,tourism,ST.INT.RCPT.CD,"International tourism, receipts (current US$)",api,https://api.worldbank.org/v2/country/TUN/indicator/ST.INT.RCPT.CD?format=json,2026-10-11,26
+worldbank_tunisia,tourist_arrivals,tourism,ST.INT.ARVL,"International tourism, number of arrivals",api,https://api.worldbank.org/v2/country/TUN/indicator/ST.INT.ARVL?format=json,2026-10-11,26
