@@ -1,0 +1,748 @@
+{
+  "created_at": "2026-10-17T18:42:24Z",
+  "schema_version": "1.0.0",
+  "checks": [
+    {
+      "dataset": "electricity_mix",
+      "check": "columns exactly as contract",
+      "level": "error",
+      "status": "PASS",
+      "detail": "['country', 'period', 'frequency', 'indicator', 'technology', 'technology_class', 'value', 'unit', 'source_id', 'source_url', 'source_page', 'retrieved_at', 'quality_flag']"
+    },
+    {
+      "dataset": "electricity_mix",
+      "check": "no empty value in required columns",
+      "level": "error",
+      "status": "PASS",
+      "detail": "{}"
+    },
+    {
+      "dataset": "electricity_mix",
+      "check": "primary key is unique",
+      "level": "error",
+      "status": "PASS",
+      "detail": "0 duplicate keys"
+    },
+    {
+      "dataset": "electricity_mix",
+      "check": "country is TUN",
+      "level": "error",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "dataset": "electricity_mix",
+      "check": "frequency in {annual, monthly}",
+      "level": "error",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "dataset": "electricity_mix",
+      "check": "period format matches frequency",
+      "level": "error",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "dataset": "electricity_mix",
+      "check": "every (indicator, unit) is declared in the data dictionary",
+      "level": "error",
+      "status": "PASS",
+      "detail": "[]"
+    },
+    {
+      "dataset": "electricity_mix",
+      "check": "values are finite numbers",
+      "level": "error",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "dataset": "electricity_mix",
+      "check": "source_id declared in source catalog",
+      "level": "error",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "dataset": "electricity_mix",
+      "check": "quality_flag in {observed, provisional}",
+      "level": "error",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "dataset": "energy_tunisia",
+      "check": "columns exactly as contract",
+      "level": "error",
+      "status": "PASS",
+      "detail": "['country', 'period', 'frequency', 'indicator', 'carrier', 'sector', 'value', 'unit', 'source_id', 'source_url', 'source_page', 'retrieved_at', 'quality_flag']"
+    },
+    {
+      "dataset": "energy_tunisia",
+      "check": "no empty value in required columns",
+      "level": "error",
+      "status": "PASS",
+      "detail": "{}"
+    },
+    {
+      "dataset": "energy_tunisia",
+      "check": "primary key is unique",
+      "level": "error",
+      "status": "PASS",
+      "detail": "0 duplicate keys"
+    },
+    {
+      "dataset": "energy_tunisia",
+      "check": "country is TUN",
+      "level": "error",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "dataset": "energy_tunisia",
+      "check": "frequency in {annual, monthly}",
+      "level": "error",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "dataset": "energy_tunisia",
+      "check": "period format matches frequency",
+      "level": "error",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "dataset": "energy_tunisia",
+      "check": "every (indicator, unit) is declared in the data dictionary",
+      "level": "error",
+      "status": "PASS",
+      "detail": "[]"
+    },
+    {
+      "dataset": "energy_tunisia",
+      "check": "values are finite numbers",
+      "level": "error",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "dataset": "energy_tunisia",
+      "check": "source_id declared in source catalog",
+      "level": "error",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "dataset": "energy_tunisia",
+      "check": "quality_flag in {observed, provisional}",
+      "level": "error",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "dataset": "macro_tunisia",
+      "check": "columns exactly as contract",
+      "level": "error",
+      "status": "PASS",
+      "detail": "['country', 'period', 'frequency', 'indicator', 'value', 'unit', 'currency', 'price_basis', 'base_year', 'source_id', 'source_url', 'source_page', 'retrieved_at', 'quality_flag']"
+    },
+    {
+      "dataset": "macro_tunisia",
+      "check": "no empty value in required columns",
+      "level": "error",
+      "status": "PASS",
+      "detail": "{}"
+    },
+    {
+      "dataset": "macro_tunisia",
+      "check": "primary key is unique",
+      "level": "error",
+      "status": "PASS",
+      "detail": "0 duplicate keys"
+    },
+    {
+      "dataset": "macro_tunisia",
+      "check": "country is TUN",
+      "level": "error",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "dataset": "macro_tunisia",
+      "check": "frequency in {annual, monthly}",
+      "level": "error",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "dataset": "macro_tunisia",
+      "check": "period format matches frequency",
+      "level": "error",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "dataset": "macro_tunisia",
+      "check": "every (indicator, unit) is declared in the data dictionary",
+      "level": "error",
+      "status": "PASS",
+      "detail": "[]"
+    },
+    {
+      "dataset": "macro_tunisia",
+      "check": "values are finite numbers",
+      "level": "error",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "dataset": "macro_tunisia",
+      "check": "source_id declared in source catalog",
+      "level": "error",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "dataset": "macro_tunisia",
+      "check": "quality_flag in {observed, provisional}",
+      "level": "error",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "dataset": "electricity_mix",
+      "check": "generation >= 0",
+      "level": "error",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "dataset": "electricity_mix",
+      "check": "capacity >= 0",
+      "level": "error",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "dataset": "electricity_mix",
+      "check": "all technologies classified",
+      "level": "error",
+      "status": "PASS",
+      "detail": "[]"
+    },
+    {
+      "dataset": "electricity_mix",
+      "check": "annual rows exist for electricity_generation",
+      "level": "error",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "dataset": "electricity_mix",
+      "check": "annual rows exist for installed_capacity",
+      "level": "error",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "dataset": "electricity_mix",
+      "check": "annual rows exist for power_sector_emissions",
+      "level": "error",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "dataset": "electricity_mix",
+      "check": "monthly generation rows exist",
+      "level": "warn",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "dataset": "energy_tunisia",
+      "check": "rows exist for electricity_generation",
+      "level": "error",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "dataset": "energy_tunisia",
+      "check": "rows exist for electricity_demand",
+      "level": "error",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "dataset": "energy_tunisia",
+      "check": "rows exist for electricity_net_imports",
+      "level": "error",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "dataset": "energy_tunisia",
+      "check": "rows exist for power_sector_emissions",
+      "level": "error",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "dataset": "energy_tunisia",
+      "check": "rows exist for power_co2_intensity",
+      "level": "error",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "dataset": "energy_tunisia",
+      "check": "rows exist for primary_energy_consumption",
+      "level": "error",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "dataset": "energy_tunisia",
+      "check": "rows exist for co2_emissions",
+      "level": "error",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "dataset": "energy_tunisia",
+      "check": "rows exist for electricity_access",
+      "level": "error",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "dataset": "energy_tunisia",
+      "check": "electricity demand > 0",
+      "level": "error",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "dataset": "energy_tunisia",
+      "check": "CO2 intensity within 0-1500 g/kWh",
+      "level": "error",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "dataset": "cross-check",
+      "check": "sum of technologies = total generation (annual)",
+      "level": "warn",
+      "status": "PASS",
+      "detail": "max rel diff 0.0000"
+    },
+    {
+      "dataset": "cross-check",
+      "check": "sum of technologies = total generation (monthly)",
+      "level": "warn",
+      "status": "PASS",
+      "detail": "max rel diff 0.0000"
+    },
+    {
+      "dataset": "cross-check",
+      "check": "sum of 12 months = annual generation",
+      "level": "warn",
+      "status": "WARN",
+      "detail": "max rel diff 0.1296 over 6 years"
+    },
+    {
+      "dataset": "cross-check",
+      "check": "demand = generation + net imports (annual)",
+      "level": "warn",
+      "status": "PASS",
+      "detail": "max rel diff 0.0000"
+    },
+    {
+      "dataset": "macro_tunisia",
+      "check": "gdp_current_usd: present and in range",
+      "level": "error",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "dataset": "macro_tunisia",
+      "check": "gdp_constant_usd: present and in range",
+      "level": "error",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "dataset": "macro_tunisia",
+      "check": "population: present and in range",
+      "level": "error",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "dataset": "macro_tunisia",
+      "check": "industry_value_added_share_gdp: present and in range",
+      "level": "error",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "dataset": "macro_tunisia",
+      "check": "constant GDP has a base_year",
+      "level": "error",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "dataset": "weather_tunisia",
+      "check": "columns exactly as contract",
+      "level": "error",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "dataset": "weather_tunisia",
+      "check": "all governorates mapped to a location_id",
+      "level": "error",
+      "status": "PASS",
+      "detail": "[]"
+    },
+    {
+      "dataset": "weather_tunisia",
+      "check": "no empty value",
+      "level": "error",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "dataset": "weather_tunisia",
+      "check": "primary key is unique",
+      "level": "error",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "dataset": "weather_tunisia",
+      "check": "every (parameter, unit) is declared in the data dictionary",
+      "level": "error",
+      "status": "PASS",
+      "detail": "{('precipitation_total', 'mm'), ('temperature_mean', 'degC'), ('temperature_min', 'degC'), ('temperature_max', 'degC')}"
+    },
+    {
+      "dataset": "weather_tunisia",
+      "check": "location_ids exist in weather_locations",
+      "level": "error",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "dataset": "weather_tunisia",
+      "check": "temperatures within -20..55 degC",
+      "level": "error",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "dataset": "weather_tunisia",
+      "check": "precipitation >= 0",
+      "level": "error",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "dataset": "weather_tunisia",
+      "check": "tmin <= tmean <= tmax on every row",
+      "level": "error",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "dataset": "weather_tunisia",
+      "check": "no missing day in any location",
+      "level": "error",
+      "status": "PASS",
+      "detail": "[]"
+    },
+    {
+      "dataset": "weather_tunisia",
+      "check": "all locations cover the same date range",
+      "level": "error",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "dataset": "weather_tunisia",
+      "check": "cdd_18 / cdd_24 are exactly recomputable (safe to drop)",
+      "level": "error",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "dataset": "solar_wind_tunisia",
+      "check": "columns exactly as contract",
+      "level": "error",
+      "status": "PASS",
+      "detail": "['location_id', 'period', 'parameter', 'value', 'unit', 'source_id']"
+    },
+    {
+      "dataset": "solar_wind_tunisia",
+      "check": "no empty value",
+      "level": "error",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "dataset": "solar_wind_tunisia",
+      "check": "primary key is unique",
+      "level": "error",
+      "status": "PASS",
+      "detail": "0 duplicates"
+    },
+    {
+      "dataset": "solar_wind_tunisia",
+      "check": "all 24 location_ids present",
+      "level": "error",
+      "status": "PASS",
+      "detail": "[]"
+    },
+    {
+      "dataset": "solar_wind_tunisia",
+      "check": "period format YYYY-MM",
+      "level": "error",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "dataset": "solar_wind_tunisia",
+      "check": "every (parameter, unit) is declared in the data dictionary",
+      "level": "error",
+      "status": "PASS",
+      "detail": "{('temperature_2m', 'degC'), ('solar_irradiance_all_sky', 'kWh_per_m2_per_day'), ('wind_speed_50m', 'm_per_s'), ('wind_speed_10m', 'm_per_s')}"
+    },
+    {
+      "dataset": "solar_wind_tunisia",
+      "check": "all 4 parameters present",
+      "level": "error",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "dataset": "solar_wind_tunisia",
+      "check": "irradiance within 0-12 kWh/m2/day",
+      "level": "error",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "dataset": "solar_wind_tunisia",
+      "check": "temperature within -10..50 degC",
+      "level": "error",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "dataset": "solar_wind_tunisia",
+      "check": "wind speeds within 0-30 m/s",
+      "level": "error",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "dataset": "solar_wind_tunisia",
+      "check": "wind at 50 m >= wind at 10 m (monthly means)",
+      "level": "warn",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "dataset": "solar_wind_tunisia",
+      "check": "complete grid: 50,688 expected rows",
+      "level": "warn",
+      "status": "WARN",
+      "detail": "49,824 rows"
+    },
+    {
+      "dataset": "solar_wind_tunisia",
+      "check": "solar irradiance: June > December (seasonality sanity)",
+      "level": "error",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "dataset": "solar_wind_tunisia",
+      "check": "distinct solar series across locations (coarse grid)",
+      "level": "warn",
+      "status": "PASS",
+      "detail": "13 distinct series for 24 governorates"
+    },
+    {
+      "dataset": "solar_wind_tunisia",
+      "check": "weather_tunisia monthly mean temperature agrees with NASA T2M (corr > 0.97, mean abs diff < 3 degC)",
+      "level": "warn",
+      "status": "PASS",
+      "detail": "corr=0.994, MAE=0.67 degC, bias=+0.19 degC over 4,608 location-months"
+    },
+    {
+      "dataset": "countries_energy",
+      "check": "columns exactly as contract",
+      "level": "error",
+      "status": "PASS",
+      "detail": "['country', 'year', 'indicator', 'value', 'unit', 'source_id', 'source_url', 'retrieved_at', 'quality_flag']"
+    },
+    {
+      "dataset": "countries_energy",
+      "check": "no empty value",
+      "level": "error",
+      "status": "PASS",
+      "detail": "{}"
+    },
+    {
+      "dataset": "countries_energy",
+      "check": "primary key is unique",
+      "level": "error",
+      "status": "PASS",
+      "detail": "0 duplicate keys"
+    },
+    {
+      "dataset": "countries_energy",
+      "check": "country codes are the 13 declared ISO3 codes",
+      "level": "error",
+      "status": "PASS",
+      "detail": "[]"
+    },
+    {
+      "dataset": "countries_energy",
+      "check": "every declared country has at least one row",
+      "level": "error",
+      "status": "PASS",
+      "detail": "[]"
+    },
+    {
+      "dataset": "countries_energy",
+      "check": "years are integers within range",
+      "level": "error",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "dataset": "countries_energy",
+      "check": "every (indicator, unit) is declared in the data dictionary",
+      "level": "error",
+      "status": "PASS",
+      "detail": "[]"
+    },
+    {
+      "dataset": "countries_energy",
+      "check": "one source per indicator",
+      "level": "error",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "dataset": "countries_energy",
+      "check": "values are finite",
+      "level": "error",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "dataset": "countries_energy",
+      "check": "quality_flag in {observed, provisional}",
+      "level": "error",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "dataset": "countries_energy",
+      "check": "gas_share_electricity within 0-100",
+      "level": "error",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "dataset": "countries_energy",
+      "check": "renewables_share_electricity within 0-100",
+      "level": "error",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "dataset": "countries_energy",
+      "check": "solar_share_electricity within 0-100",
+      "level": "error",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "dataset": "countries_energy",
+      "check": "wind_share_electricity within 0-100",
+      "level": "error",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "dataset": "countries_energy",
+      "check": "industry_value_added_share_gdp within 0-100",
+      "level": "error",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "dataset": "countries_energy",
+      "check": "power_co2_intensity within 0-1500",
+      "level": "error",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "dataset": "countries_energy",
+      "check": "electricity_demand_per_capita > 0",
+      "level": "error",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "dataset": "countries_energy",
+      "check": "gdp_per_capita_constant_usd > 0",
+      "level": "error",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "dataset": "countries_energy",
+      "check": "primary_energy_per_capita > 0",
+      "level": "error",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "dataset": "countries_energy",
+      "check": "net imports share within -100..100",
+      "level": "warn",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "dataset": "countries_energy",
+      "check": "all 10 indicators present",
+      "level": "error",
+      "status": "PASS",
+      "detail": "[]"
+    },
+    {
+      "dataset": "countries_energy",
+      "check": "every country x indicator has >= 3 of 5 years in 2018-2022",
+      "level": "warn",
+      "status": "PASS",
+      "detail": "[]"
+    },
+    {
+      "dataset": "countries_energy",
+      "check": "Tunisia CO2 intensity matches energy_tunisia.csv",
+      "level": "warn",
+      "status": "PASS",
+      "detail": "26 common years"
+    }
+  ]
+}

@@ -1,0 +1,378 @@
+{
+  "ember_yearly": {
+    "name": "Ember yearly electricity data (long format)",
+    "publisher": "Ember",
+    "landing_page": "https://ember-energy.org/data/electricity-data-explorer/",
+    "url": "https://files.ember-energy.org/public-downloads/yearly_full_release_long_format.csv",
+    "licence": "CC BY 4.0",
+    "notes": "Generation, capacity, demand, net imports, power-sector emissions.",
+    "files": {
+      "ember_yearly_20261017.csv": {
+        "source_id": "ember_yearly",
+        "url": "https://files.ember-energy.org/public-downloads/yearly_full_release_long_format.csv",
+        "retrieved_at": "2026-10-17T18:20:09Z",
+        "sha256": "259e1095ee8ffeaf0aff37ad557916ae1823a2da13312da50ba4cec6b4574c3b",
+        "bytes": 49079981
+      }
+    }
+  },
+  "ember_monthly": {
+    "name": "Ember monthly electricity data (long format)",
+    "publisher": "Ember",
+    "landing_page": "https://ember-energy.org/data/electricity-data-explorer/",
+    "url": "https://files.ember-energy.org/public-downloads/monthly_full_release_long_format.csv",
+    "licence": "CC BY 4.0",
+    "notes": "Monthly series 2020-2025; no capacity.",
+    "files": {
+      "ember_monthly_20261017.csv": {
+        "source_id": "ember_monthly",
+        "url": "https://files.ember-energy.org/public-downloads/monthly_full_release_long_format.csv",
+        "retrieved_at": "2026-10-17T18:20:09Z",
+        "sha256": "2615fea2b9b644a9703bb19e1c24be370b04131a1a9cceae71e471a298ba2246",
+        "bytes": 70337486
+      }
+    }
+  },
+  "owid_energy": {
+    "name": "Our World in Data - Energy dataset",
+    "publisher": "Our World in Data",
+    "landing_page": "https://github.com/owid/energy-data",
+    "url": "https://raw.githubusercontent.com/owid/energy-data/master/owid-energy-data.csv",
+    "licence": "CC BY 4.0",
+    "notes": "Primary energy and fuel production. Do not use for electricity (derived from Ember).",
+    "files": {
+      "owid_energy_20261017.csv": {
+        "source_id": "owid_energy",
+        "url": "https://raw.githubusercontent.com/owid/energy-data/master/owid-energy-data.csv",
+        "retrieved_at": "2026-10-17T18:20:09Z",
+        "sha256": "266f2e2baad7975351bc9bb4aa061d22b1da9fe4c47d51d2ac6071e01e171f76",
+        "bytes": 9229369
+      }
+    }
+  },
+  "owid_co2": {
+    "name": "Our World in Data - CO2 and greenhouse gas emissions",
+    "publisher": "Our World in Data",
+    "landing_page": "https://github.com/owid/co2-data",
+    "url": "https://raw.githubusercontent.com/owid/co2-data/master/owid-co2-data.csv",
+    "licence": "CC BY 4.0",
+    "notes": "Long-run CO2 and GHG series.",
+    "files": {
+      "owid_co2_20261017.csv": {
+        "source_id": "owid_co2",
+        "url": "https://raw.githubusercontent.com/owid/co2-data/master/owid-co2-data.csv",
+        "retrieved_at": "2026-10-17T18:20:09Z",
+        "sha256": "7f78e2b218ce4bb8c538bbec04fdc9a7982e8d40bff972e650df603899edd5f6",
+        "bytes": 14377942
+      }
+    }
+  },
+  "worldbank_wdi": {
+    "name": "World Bank - World Development Indicators (API v2)",
+    "publisher": "World Bank",
+    "landing_page": "https://data.worldbank.org/country/tunisia",
+    "url": "https://api.worldbank.org/v2/country/TUN/indicator/{code}?format=json&per_page=20000&date=1960:2026",
+    "licence": "To verify (World Bank open data terms)",
+    "notes": "One API call per indicator.",
+    "files": {
+      "worldbank_NY.GDP.MKTP.CD_20261017.json": {
+        "source_id": "worldbank_wdi",
+        "url": "https://api.worldbank.org/v2/country/TUN/indicator/NY.GDP.MKTP.CD?format=json&per_page=20000&date=1960:2026",
+        "retrieved_at": "2026-10-17T18:20:09Z",
+        "sha256": "6b121a0ca99ddecceff6697f35693813517f39f9a9a9e41523dab4b871acd03b",
+        "bytes": 13726
+      },
+      "worldbank_NY.GDP.MKTP.KD_20261017.json": {
+        "source_id": "worldbank_wdi",
+        "url": "https://api.worldbank.org/v2/country/TUN/indicator/NY.GDP.MKTP.KD?format=json&per_page=20000&date=1960:2026",
+        "retrieved_at": "2026-10-17T18:20:09Z",
+        "sha256": "ba2bfdb333d1937e1d17e4d15ae5659a6be6356c403346b3fee51ed8d2b96d66",
+        "bytes": 14133
+      },
+      "worldbank_SP.POP.TOTL_20261017.json": {
+        "source_id": "worldbank_wdi",
+        "url": "https://api.worldbank.org/v2/country/TUN/indicator/SP.POP.TOTL?format=json&per_page=20000&date=1960:2026",
+        "retrieved_at": "2026-10-17T18:20:09Z",
+        "sha256": "e24031cb1d545c28b1250857ad41abd09d39915008df4c9a2f5497df97add87a",
+        "bytes": 12987
+      },
+      "worldbank_NV.IND.TOTL.ZS_20261017.json": {
+        "source_id": "worldbank_wdi",
+        "url": "https://api.worldbank.org/v2/country/TUN/indicator/NV.IND.TOTL.ZS?format=json&per_page=20000&date=1960:2026",
+        "retrieved_at": "2026-10-17T18:20:09Z",
+        "sha256": "bf525138aecbcb6dfc682c7c8794408eb852fcd37d460be2e822c394047656ad",
+        "bytes": 16327
+      },
+      "worldbank_EG.ELC.ACCS.ZS_20261017.json": {
+        "source_id": "worldbank_wdi",
+        "url": "https://api.worldbank.org/v2/country/TUN/indicator/EG.ELC.ACCS.ZS?format=json&per_page=20000&date=1960:2026",
+        "retrieved_at": "2026-10-17T18:20:09Z",
+        "sha256": "be0db69c5eac0710c5eeea41b55a8c6932e0df34a3f9214a02746d8936f55887",
+        "bytes": 14406
+      },
+      "worldbank_EG.USE.PCAP.KG.OE_20261017.json": {
+        "source_id": "worldbank_wdi",
+        "url": "https://api.worldbank.org/v2/country/TUN/indicator/EG.USE.PCAP.KG.OE?format=json&per_page=20000&date=1960:2026",
+        "retrieved_at": "2026-10-17T18:20:09Z",
+        "sha256": "3d22fdedfeb6011829704a676185095f9eb0ca4b6be2a68792d386452c1bd91c",
+        "bytes": 15358
+      },
+      "worldbank_EG.IMP.CONS.ZS_20261017.json": {
+        "source_id": "worldbank_wdi",
+        "url": "https://api.worldbank.org/v2/country/TUN/indicator/EG.IMP.CONS.ZS?format=json&per_page=20000&date=1960:2026",
+        "retrieved_at": "2026-10-17T18:20:09Z",
+        "sha256": "50f970fcd5eb665aa3cdb44d0c040a60a715be7e5d31e07045d1a7cbe3539995",
+        "bytes": 14713
+      },
+      "worldbank_EG.USE.ELEC.KH.PC_20261017.json": {
+        "source_id": "worldbank_wdi",
+        "url": "https://api.worldbank.org/v2/country/TUN/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=20000&date=1960:2026",
+        "retrieved_at": "2026-10-17T18:20:09Z",
+        "sha256": "648352a571a7ccc10f08d404dd39873b41e8b67232281f0d38be851787819259",
+        "bytes": 15296
+      },
+      "worldbank_multi_NY.GDP.PCAP.KD_20261017.json": {
+        "source_id": "worldbank_wdi",
+        "url": "https://api.worldbank.org/v2/country/TUN;DZA;EGY;LBY;MAR;JOR;TUR;AZE;MDA;ITA;ESP;THA;MEX/indicator/NY.GDP.PCAP.KD?format=json&per_page=20000&date=2000:2026",
+        "retrieved_at": "2026-10-17T18:21:49Z",
+        "sha256": "336ae1241978c1c928097651ff15b9a1d912e0903ab0143091a7cba5cef38ea6",
+        "bytes": 75883
+      },
+      "worldbank_multi_NV.IND.TOTL.ZS_20261017.json": {
+        "source_id": "worldbank_wdi",
+        "url": "https://api.worldbank.org/v2/country/TUN;DZA;EGY;LBY;MAR;JOR;TUR;AZE;MDA;ITA;ESP;THA;MEX/indicator/NV.IND.TOTL.ZS?format=json&per_page=20000&date=2000:2026",
+        "retrieved_at": "2026-10-17T18:21:49Z",
+        "sha256": "47365fdf2cb4f9a87a8698951e83a3005903aa8435ae1bcb4beafdcce6b4a1de",
+        "bytes": 83655
+      }
+    },
+    "indicator_names": {
+      "NY.GDP.MKTP.CD": "GDP (current US$)",
+      "NY.GDP.MKTP.KD": "GDP (constant 2015 US$)",
+      "SP.POP.TOTL": "Population, total",
+      "NV.IND.TOTL.ZS": "Industry (including construction), value added (% of GDP)",
+      "EG.ELC.ACCS.ZS": "Access to electricity (% of population)",
+      "EG.USE.PCAP.KG.OE": "Energy use (kg of oil equivalent per capita)",
+      "EG.IMP.CONS.ZS": "Energy imports, net (% of energy use)",
+      "EG.USE.ELEC.KH.PC": "Electric power consumption (kWh per capita)",
+      "NY.GDP.PCAP.KD": "GDP per capita (constant 2015 US$)"
+    }
+  },
+  "weather_daily_slim": {
+    "name": "Daily weather by governorate (team-provided file)",
+    "publisher": "Unknown",
+    "landing_page": "",
+    "url": "",
+    "licence": "Unknown",
+    "notes": "Provenance not documented. Temperature unit degC and precipitation unit mm confirmed by the team, not by the file. Coordinates/timezone added by the team (approximate).",
+    "files": {
+      "weather_daily_slim.csv": {
+        "sha256": "4bc242447515b04f6be1701eea0cd834c35f5bfbc83a4ed5ba48151142c0b5e5",
+        "bytes": 8470084,
+        "retrieved_at": "user_provided_file"
+      }
+    }
+  },
+  "nasa_power_monthly": {
+    "name": "NASA POWER - monthly point data (community RE)",
+    "publisher": "NASA Langley Research Center (POWER)",
+    "landing_page": "https://power.larc.nasa.gov/",
+    "url": "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=ALLSKY_SFC_SW_DWN,T2M,WS10M,WS50M&community=RE&longitude={lon}&latitude={lat}&start=1981&end=2024&format=CSV",
+    "licence": "To verify (NASA requests acknowledgement of the POWER project)",
+    "notes": "Coarse model grid (~0.5 degree): nearby governorates can share a grid cell and return identical values. Fill value -999 = missing (dropped). One API call per governorate coordinate.",
+    "files": {
+      "nasa_power_monthly_TN-11_20261017.csv": {
+        "source_id": "nasa_power_monthly",
+        "url": "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=ALLSKY_SFC_SW_DWN,T2M,WS10M,WS50M&community=RE&longitude=10.1815&latitude=36.8065&start=1981&end=2024&format=CSV",
+        "retrieved_at": "2026-10-17T18:21:09Z",
+        "sha256": "6e14f8aeb0cb822ee9325b4c30a8d323fca58db6fb67973b953ea1541f2ad28b",
+        "bytes": 16052,
+        "location_id": "TN-11"
+      },
+      "nasa_power_monthly_TN-12_20261017.csv": {
+        "source_id": "nasa_power_monthly",
+        "url": "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=ALLSKY_SFC_SW_DWN,T2M,WS10M,WS50M&community=RE&longitude=10.1647&latitude=36.8665&start=1981&end=2024&format=CSV",
+        "retrieved_at": "2026-10-17T18:21:09Z",
+        "sha256": "8af1289e7049542da482e662ca246f9587756369ef651ef1454a9121a034c8b8",
+        "bytes": 16052,
+        "location_id": "TN-12"
+      },
+      "nasa_power_monthly_TN-13_20261017.csv": {
+        "source_id": "nasa_power_monthly",
+        "url": "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=ALLSKY_SFC_SW_DWN,T2M,WS10M,WS50M&community=RE&longitude=10.2189&latitude=36.7531&start=1981&end=2024&format=CSV",
+        "retrieved_at": "2026-10-17T18:21:09Z",
+        "sha256": "9a71d404ce97c237a3d9bcf673bda9a888b043808d91a857cfffcb39cf048162",
+        "bytes": 16052,
+        "location_id": "TN-13"
+      },
+      "nasa_power_monthly_TN-14_20261017.csv": {
+        "source_id": "nasa_power_monthly",
+        "url": "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=ALLSKY_SFC_SW_DWN,T2M,WS10M,WS50M&community=RE&longitude=10.0863&latitude=36.8101&start=1981&end=2024&format=CSV",
+        "retrieved_at": "2026-10-17T18:21:09Z",
+        "sha256": "088a411eadb2a45f382ce043bc941b73e52b7181b0798faddda82138a00cabdf",
+        "bytes": 16052,
+        "location_id": "TN-14"
+      },
+      "nasa_power_monthly_TN-21_20261017.csv": {
+        "source_id": "nasa_power_monthly",
+        "url": "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=ALLSKY_SFC_SW_DWN,T2M,WS10M,WS50M&community=RE&longitude=10.7357&latitude=36.4513&start=1981&end=2024&format=CSV",
+        "retrieved_at": "2026-10-17T18:21:09Z",
+        "sha256": "e66ed18a00712a3edd2f15ef55998d1aaef57ec41a1a1f920e3c3c5f75a1a44e",
+        "bytes": 16066,
+        "location_id": "TN-21"
+      },
+      "nasa_power_monthly_TN-22_20261017.csv": {
+        "source_id": "nasa_power_monthly",
+        "url": "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=ALLSKY_SFC_SW_DWN,T2M,WS10M,WS50M&community=RE&longitude=10.1429&latitude=36.4029&start=1981&end=2024&format=CSV",
+        "retrieved_at": "2026-10-17T18:21:09Z",
+        "sha256": "b82f9596f9d9648557426ec44e0a986f1ed76e30b80dc354a7479ad3cec2cc7c",
+        "bytes": 16008,
+        "location_id": "TN-22"
+      },
+      "nasa_power_monthly_TN-23_20261017.csv": {
+        "source_id": "nasa_power_monthly",
+        "url": "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=ALLSKY_SFC_SW_DWN,T2M,WS10M,WS50M&community=RE&longitude=9.8739&latitude=37.2744&start=1981&end=2024&format=CSV",
+        "retrieved_at": "2026-10-17T18:21:09Z",
+        "sha256": "d2984f613ed053d2ab28399d0b114e0beef8a5b36c422ecc5e4985a00d350452",
+        "bytes": 16062,
+        "location_id": "TN-23"
+      },
+      "nasa_power_monthly_TN-31_20261017.csv": {
+        "source_id": "nasa_power_monthly",
+        "url": "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=ALLSKY_SFC_SW_DWN,T2M,WS10M,WS50M&community=RE&longitude=9.1817&latitude=36.7256&start=1981&end=2024&format=CSV",
+        "retrieved_at": "2026-10-17T18:21:09Z",
+        "sha256": "bfbf5dbeaf12a4a6843889b436d2f570d8710ed727c7c07ea51c6a6f77cc31bd",
+        "bytes": 15958,
+        "location_id": "TN-31"
+      },
+      "nasa_power_monthly_TN-32_20261017.csv": {
+        "source_id": "nasa_power_monthly",
+        "url": "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=ALLSKY_SFC_SW_DWN,T2M,WS10M,WS50M&community=RE&longitude=8.7802&latitude=36.5011&start=1981&end=2024&format=CSV",
+        "retrieved_at": "2026-10-17T18:21:09Z",
+        "sha256": "07495c0a00598656ba32cf21ce6a5c2145ab3e606bcca8d1df2c0e2357daac35",
+        "bytes": 15957,
+        "location_id": "TN-32"
+      },
+      "nasa_power_monthly_TN-33_20261017.csv": {
+        "source_id": "nasa_power_monthly",
+        "url": "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=ALLSKY_SFC_SW_DWN,T2M,WS10M,WS50M&community=RE&longitude=8.7049&latitude=36.1742&start=1981&end=2024&format=CSV",
+        "retrieved_at": "2026-10-17T18:21:09Z",
+        "sha256": "c786fa7986af28a680e5e61437f79d0d91e574c51c8a06d1d88736530bd95932",
+        "bytes": 15914,
+        "location_id": "TN-33"
+      },
+      "nasa_power_monthly_TN-34_20261017.csv": {
+        "source_id": "nasa_power_monthly",
+        "url": "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=ALLSKY_SFC_SW_DWN,T2M,WS10M,WS50M&community=RE&longitude=9.3708&latitude=36.0849&start=1981&end=2024&format=CSV",
+        "retrieved_at": "2026-10-17T18:21:09Z",
+        "sha256": "f7d722de28bd0902beca11b71cb6caa47f173c22ab8031f5f6a4d4852eb96e22",
+        "bytes": 15909,
+        "location_id": "TN-34"
+      },
+      "nasa_power_monthly_TN-41_20261017.csv": {
+        "source_id": "nasa_power_monthly",
+        "url": "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=ALLSKY_SFC_SW_DWN,T2M,WS10M,WS50M&community=RE&longitude=10.0963&latitude=35.6781&start=1981&end=2024&format=CSV",
+        "retrieved_at": "2026-10-17T18:21:09Z",
+        "sha256": "91f451c221944a3647ef97f93d71ae221a9cd00947517ae32e1d790376cceb4b",
+        "bytes": 16005,
+        "location_id": "TN-41"
+      },
+      "nasa_power_monthly_TN-42_20261017.csv": {
+        "source_id": "nasa_power_monthly",
+        "url": "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=ALLSKY_SFC_SW_DWN,T2M,WS10M,WS50M&community=RE&longitude=8.8365&latitude=35.1676&start=1981&end=2024&format=CSV",
+        "retrieved_at": "2026-10-17T18:21:09Z",
+        "sha256": "9673d2e8cda65dac92e79eab2e42e244c474697111149cdef57ec9ade2e470ae",
+        "bytes": 15910,
+        "location_id": "TN-42"
+      },
+      "nasa_power_monthly_TN-43_20261017.csv": {
+        "source_id": "nasa_power_monthly",
+        "url": "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=ALLSKY_SFC_SW_DWN,T2M,WS10M,WS50M&community=RE&longitude=9.4849&latitude=35.0382&start=1981&end=2024&format=CSV",
+        "retrieved_at": "2026-10-17T18:21:09Z",
+        "sha256": "89792daa672ed0fd14d85b06ca3869f9e3f2822cf0d941c6ce5611b581b12e04",
+        "bytes": 15963,
+        "location_id": "TN-43"
+      },
+      "nasa_power_monthly_TN-51_20261017.csv": {
+        "source_id": "nasa_power_monthly",
+        "url": "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=ALLSKY_SFC_SW_DWN,T2M,WS10M,WS50M&community=RE&longitude=10.6369&latitude=35.8256&start=1981&end=2024&format=CSV",
+        "retrieved_at": "2026-10-17T18:21:09Z",
+        "sha256": "81eadeabe33d04d2d6756da218a7370b0975121bfa4c903a1d56629a7143f354",
+        "bytes": 16054,
+        "location_id": "TN-51"
+      },
+      "nasa_power_monthly_TN-52_20261017.csv": {
+        "source_id": "nasa_power_monthly",
+        "url": "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=ALLSKY_SFC_SW_DWN,T2M,WS10M,WS50M&community=RE&longitude=10.8262&latitude=35.777&start=1981&end=2024&format=CSV",
+        "retrieved_at": "2026-10-17T18:21:09Z",
+        "sha256": "5d25a4a2ea8c9b247f61da52445556f76c061bb5be73846feac974a4ddf62de3",
+        "bytes": 16053,
+        "location_id": "TN-52"
+      },
+      "nasa_power_monthly_TN-53_20261017.csv": {
+        "source_id": "nasa_power_monthly",
+        "url": "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=ALLSKY_SFC_SW_DWN,T2M,WS10M,WS50M&community=RE&longitude=11.0622&latitude=35.5047&start=1981&end=2024&format=CSV",
+        "retrieved_at": "2026-10-17T18:21:09Z",
+        "sha256": "ff6d82fdc054f7c94ab38892aa6f2868467eb9dc93813d7265d067db96de1314",
+        "bytes": 16053,
+        "location_id": "TN-53"
+      },
+      "nasa_power_monthly_TN-61_20261017.csv": {
+        "source_id": "nasa_power_monthly",
+        "url": "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=ALLSKY_SFC_SW_DWN,T2M,WS10M,WS50M&community=RE&longitude=10.7603&latitude=34.7406&start=1981&end=2024&format=CSV",
+        "retrieved_at": "2026-10-17T18:21:09Z",
+        "sha256": "de6ace05093b3a3b9ccd17efa4eb8a71698aa7caa338fc30e6bbbfe037d50015",
+        "bytes": 16080,
+        "location_id": "TN-61"
+      },
+      "nasa_power_monthly_TN-71_20261017.csv": {
+        "source_id": "nasa_power_monthly",
+        "url": "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=ALLSKY_SFC_SW_DWN,T2M,WS10M,WS50M&community=RE&longitude=8.7842&latitude=34.425&start=1981&end=2024&format=CSV",
+        "retrieved_at": "2026-10-17T18:21:09Z",
+        "sha256": "29d8907cfa598260b6f4b79f777a96602943db57acd0da8dc3c3f20a2488e49d",
+        "bytes": 15956,
+        "location_id": "TN-71"
+      },
+      "nasa_power_monthly_TN-72_20261017.csv": {
+        "source_id": "nasa_power_monthly",
+        "url": "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=ALLSKY_SFC_SW_DWN,T2M,WS10M,WS50M&community=RE&longitude=8.1335&latitude=33.9197&start=1981&end=2024&format=CSV",
+        "retrieved_at": "2026-10-17T18:21:09Z",
+        "sha256": "976084f0d5404a1246612775d75dae487df7929c468a19a7a90f4fe014c7e90b",
+        "bytes": 16022,
+        "location_id": "TN-72"
+      },
+      "nasa_power_monthly_TN-73_20261017.csv": {
+        "source_id": "nasa_power_monthly",
+        "url": "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=ALLSKY_SFC_SW_DWN,T2M,WS10M,WS50M&community=RE&longitude=8.969&latitude=33.7044&start=1981&end=2024&format=CSV",
+        "retrieved_at": "2026-10-17T18:21:09Z",
+        "sha256": "bff8b2f162fdb32d98675573599e22e7e6f5749f65dbaae288fd197f3ed7f015",
+        "bytes": 16035,
+        "location_id": "TN-73"
+      },
+      "nasa_power_monthly_TN-81_20261017.csv": {
+        "source_id": "nasa_power_monthly",
+        "url": "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=ALLSKY_SFC_SW_DWN,T2M,WS10M,WS50M&community=RE&longitude=10.0982&latitude=33.8815&start=1981&end=2024&format=CSV",
+        "retrieved_at": "2026-10-17T18:21:09Z",
+        "sha256": "277abcff2c215b663b82180807e7626c98dc4b39715b92233b4a2e3ab1d81707",
+        "bytes": 16048,
+        "location_id": "TN-81"
+      },
+      "nasa_power_monthly_TN-82_20261017.csv": {
+        "source_id": "nasa_power_monthly",
+        "url": "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=ALLSKY_SFC_SW_DWN,T2M,WS10M,WS50M&community=RE&longitude=10.5055&latitude=33.3549&start=1981&end=2024&format=CSV",
+        "retrieved_at": "2026-10-17T18:21:09Z",
+        "sha256": "8d79fe9ed8c7eaff1349240504b224d8d500f4ea2e9aaebdd7a4d17518ea0d5d",
+        "bytes": 16039,
+        "location_id": "TN-82"
+      },
+      "nasa_power_monthly_TN-83_20261017.csv": {
+        "source_id": "nasa_power_monthly",
+        "url": "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=ALLSKY_SFC_SW_DWN,T2M,WS10M,WS50M&community=RE&longitude=10.4518&latitude=32.9297&start=1981&end=2024&format=CSV",
+        "retrieved_at": "2026-10-17T18:21:09Z",
+        "sha256": "b3987b36db1f8f9c4fe9f46eb3bc1135ed430f0ad8d88a5ccd0902462f809b95",
+        "bytes": 16018,
+        "location_id": "TN-83"
+      }
+    }
+  }
+}

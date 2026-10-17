@@ -1,0 +1,172 @@
+{
+  "electricity_mix.csv": {
+    "rows": 1226,
+    "columns": [
+      "country",
+      "period",
+      "frequency",
+      "indicator",
+      "technology",
+      "technology_class",
+      "value",
+      "unit",
+      "source_id",
+      "source_url",
+      "source_page",
+      "retrieved_at",
+      "quality_flag"
+    ],
+    "bytes": 238659,
+    "sha256": "5549167ec1c119f74a14be79fe8e25c00d766b35f594e7974956f9546d2aa57f",
+    "period_min": "2000",
+    "period_max": "2025-12",
+    "schema_version": "1.0.0",
+    "transform_version": "teip-build-1.0",
+    "created_at": "2026-10-17T18:42:11Z"
+  },
+  "energy_tunisia.csv": {
+    "rows": 2408,
+    "columns": [
+      "country",
+      "period",
+      "frequency",
+      "indicator",
+      "carrier",
+      "sector",
+      "value",
+      "unit",
+      "source_id",
+      "source_url",
+      "source_page",
+      "retrieved_at",
+      "quality_flag"
+    ],
+    "bytes": 436660,
+    "sha256": "e05320913300d6fea9e1affeba1c935dd49f6d92d7e7c7dcf628b393d12f2e2f",
+    "period_min": "1750",
+    "period_max": "2025-12",
+    "schema_version": "1.0.0",
+    "transform_version": "teip-build-1.0",
+    "created_at": "2026-10-17T18:42:11Z"
+  },
+  "macro_tunisia.csv": {
+    "rows": 257,
+    "columns": [
+      "country",
+      "period",
+      "frequency",
+      "indicator",
+      "value",
+      "unit",
+      "currency",
+      "price_basis",
+      "base_year",
+      "source_id",
+      "source_url",
+      "source_page",
+      "retrieved_at",
+      "quality_flag"
+    ],
+    "bytes": 56402,
+    "sha256": "284c9c3d286e464de19f4708ad4d2972ca0a8e537635c9cf313ca1c222eb8c84",
+    "period_min": "1960",
+    "period_max": "2025",
+    "schema_version": "1.0.0",
+    "transform_version": "teip-build-1.0",
+    "created_at": "2026-10-17T18:42:11Z"
+  },
+  "weather_tunisia.csv": {
+    "rows": 622560,
+    "columns": [
+      "location_id",
+      "timestamp",
+      "parameter",
+      "value",
+      "unit"
+    ],
+    "bytes": 27031003,
+    "sha256": "24ac49db8f36bd819e5def6ad11fc60f76d050e9de2a5cb1acc4f3ec17c6c5c9",
+    "period_min": "2009-01-01",
+    "period_max": "2026-10-03",
+    "schema_version": "1.0.0",
+    "transform_version": "teip-build-1.0",
+    "created_at": "2026-10-17T18:42:11Z"
+  },
+  "weather_locations.csv": {
+    "rows": 24,
+    "columns": [
+      "location_id",
+      "location_name",
+      "country",
+      "admin_level",
+      "latitude",
+      "longitude",
+      "coordinate_type",
+      "coordinate_precision_deg",
+      "timezone",
+      "utc_offset_standard"
+    ],
+    "bytes": 2474,
+    "sha256": "f94a95f2c5d7aa791889f10782c4b575721356f34b98e8e3ec0a65b65800b408",
+    "period_min": null,
+    "period_max": null,
+    "schema_version": "1.0.0",
+    "transform_version": "teip-build-1.0",
+    "created_at": "2026-10-17T18:42:11Z"
+  },
+  "solar_wind_tunisia.csv": {
+    "rows": 49824,
+    "columns": [
+      "location_id",
+      "period",
+      "parameter",
+      "value",
+      "unit",
+      "source_id"
+    ],
+    "bytes": 3267674,
+    "sha256": "9dc7c4b1ad0f0fa29b95f45a976f4e3b58e322516d089eb2132966506099ca0b",
+    "period_min": "1981-01",
+    "period_max": "2024-12",
+    "schema_version": "1.0.0",
+    "transform_version": "teip-build-solar-wind-1.0",
+    "created_at": "2026-10-17T18:42:21Z"
+  },
+  "countries_energy.csv": {
+    "rows": 3340,
+    "columns": [
+      "country",
+      "year",
+      "indicator",
+      "value",
+      "unit",
+      "source_id",
+      "source_url",
+      "retrieved_at",
+      "quality_flag"
+    ],
+    "bytes": 676447,
+    "sha256": "1b5caa4440d9f65b3ad7c194f01171f86e30aae6e87f215311fb4e9623699c0c",
+    "period_min": "2000",
+    "period_max": "2025",
+    "schema_version": "1.0.0",
+    "transform_version": "teip-build-countries-1.0",
+    "created_at": "2026-10-17T18:42:24Z"
+  },
+  "countries_reference.csv": {
+    "rows": 13,
+    "columns": [
+      "country",
+      "country_name",
+      "region",
+      "role"
+    ],
+    "bytes": 496,
+    "sha256": "cb944dea466e4ee7d381ba80f1cdcd96928e4c19dadb429f6133f7126a2d4446",
+    "period_min": null,
+    "period_max": null,
+    "schema_version": "1.0.0",
+    "transform_version": "teip-build-countries-1.0",
+    "created_at": "2026-10-17T18:42:24Z"
+  }
+}

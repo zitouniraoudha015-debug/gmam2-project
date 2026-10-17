@@ -1,0 +1,5 @@
+dataset,parameter,unit,first_period,last_period,n_obs
+solar_wind_tunisia,solar_irradiance_all_sky,kWh_per_m2_per_day,1984-01,2024-12,11808
+solar_wind_tunisia,temperature_2m,degC,1981-01,2024-12,12672
+solar_wind_tunisia,wind_speed_10m,m_per_s,1981-01,2024-12,12672
+solar_wind_tunisia,wind_speed_50m,m_per_s,1981-01,2024-12,12672
