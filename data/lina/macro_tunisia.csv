@@ -1,0 +1,345 @@
+country,period,frequency,indicator,value,unit,currency_base,source_name,retrieved_at,quality_flag
+TUN,1900,annual,population_total,1878648.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1901,annual,population_total,1905207.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1902,annual,population_total,1934610.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1903,annual,population_total,1966929.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1904,annual,population_total,1999787.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1905,annual,population_total,2033194.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1906,annual,population_total,2067159.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1907,annual,population_total,2101691.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1908,annual,population_total,2136800.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1909,annual,population_total,2167536.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1910,annual,population_total,2193797.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1911,annual,population_total,2215480.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1912,annual,population_total,2232478.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1913,annual,population_total,2244684.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1914,annual,population_total,2256956.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1915,annual,population_total,2269295.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1916,annual,population_total,2281700.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1917,annual,population_total,2294174.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1918,annual,population_total,2305774.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1919,annual,population_total,2320238.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1920,annual,population_total,2337611.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1921,annual,population_total,2357940.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1922,annual,population_total,2381271.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1923,annual,population_total,2407651.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1924,annual,population_total,2434323.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1925,annual,population_total,2461290.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1926,annual,population_total,2488557.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1927,annual,population_total,2516125.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1928,annual,population_total,2543999.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1929,annual,population_total,2575619.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1930,annual,population_total,2611086.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1931,annual,population_total,2650506.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1932,annual,population_total,2693984.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1933,annual,population_total,2741631.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1934,annual,population_total,2790121.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1935,annual,population_total,2839468.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1936,annual,population_total,2889688.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1937,annual,population_total,2940796.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1938,annual,population_total,2992808.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1939,annual,population_total,3044090.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1940,annual,population_total,3094602.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1941,annual,population_total,3144308.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1942,annual,population_total,3193166.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1943,annual,population_total,3241136.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1944,annual,population_total,3289826.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1945,annual,population_total,3339248.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1946,annual,population_total,3389413.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1947,annual,population_total,3440331.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1948,annual,population_total,3492014.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1949,annual,population_total,3547297.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1950,annual,population_total,3608997.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1951,annual,population_total,3682102.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1952,annual,population_total,3758189.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1953,annual,population_total,3837404.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1954,annual,population_total,3919526.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1955,annual,population_total,4005135.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1956,annual,population_total,4082608.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1957,annual,population_total,4136609.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1958,annual,population_total,4177717.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1959,annual,population_total,4220907.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1960,annual,population_total,4267299.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1961,annual,population_total,4316281.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1962,annual,population_total,4369139.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1963,annual,population_total,4427131.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1964,annual,population_total,4489875.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1965,annual,population_total,4561390.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1966,annual,population_total,4652294.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1967,annual,population_total,4760975.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1968,annual,population_total,4879909.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1969,annual,population_total,5004694.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1970,annual,population_total,5131394.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1971,annual,population_total,5261660.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1972,annual,population_total,5396564.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1973,annual,population_total,5537244.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1974,annual,population_total,5684686.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1975,annual,population_total,5839266.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1976,annual,population_total,5996993.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1977,annual,population_total,6155927.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1978,annual,population_total,6309393.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1979,annual,population_total,6456418.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1980,annual,population_total,6606194.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1981,annual,population_total,6758291.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1982,annual,population_total,6908649.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1983,annual,population_total,7053797.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1984,annual,population_total,7220050.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1985,annual,population_total,7409907.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1986,annual,population_total,7600300.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1987,annual,population_total,7789990.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1988,annual,population_total,7974447.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1989,annual,population_total,8151665.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1990,annual,population_total,8324509.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1991,annual,population_total,8501826.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1992,annual,population_total,8682509.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1993,annual,population_total,8857916.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1994,annual,population_total,9018447.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1995,annual,population_total,9161263.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1996,annual,population_total,9294433.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1997,annual,population_total,9421273.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1998,annual,population_total,9541669.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1999,annual,population_total,9655966.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,2000,annual,population_total,9764940.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,2001,annual,population_total,9869679.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,2002,annual,population_total,9971521.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,2003,annual,population_total,10071638.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,2004,annual,population_total,10166170.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,2005,annual,population_total,10255474.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,2006,annual,population_total,10346408.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,2007,annual,population_total,10441705.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,2008,annual,population_total,10542637.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,2009,annual,population_total,10650682.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,2010,annual,population_total,10765984.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,2011,annual,population_total,10886041.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,2012,annual,population_total,11009649.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,2013,annual,population_total,11141365.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,2014,annual,population_total,11274295.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,2015,annual,population_total,11402270.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,2016,annual,population_total,11528676.0,people,,Our World in Data - Energy dataset,2026-10-17,source_conflict
+TUN,2017,annual,population_total,11650504.0,people,,Our World in Data - Energy dataset,2026-10-17,source_conflict
+TUN,2018,annual,population_total,11765515.0,people,,Our World in Data - Energy dataset,2026-10-17,source_conflict
+TUN,2019,annual,population_total,11875084.0,people,,Our World in Data - Energy dataset,2026-10-17,source_conflict
+TUN,2020,annual,population_total,11974058.0,people,,Our World in Data - Energy dataset,2026-10-17,source_conflict
+TUN,2021,annual,population_total,12048625.0,people,,Our World in Data - Energy dataset,2026-10-17,source_conflict
+TUN,2022,annual,population_total,12119338.0,people,,Our World in Data - Energy dataset,2026-10-17,source_conflict
+TUN,2023,annual,population_total,12200434.0,people,,Our World in Data - Energy dataset,2026-10-17,source_conflict
+TUN,2024,annual,population_total,12277103.0,people,,Our World in Data - Energy dataset,2026-10-17,source_conflict
+TUN,2025,annual,population_total,12348576.0,people,,Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1913,annual,gdp,2631090000.0,"international-$ (2011 prices, PPP)","international-$, 2011 prices (PPP-adjusted)",Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1950,annual,gdp,6250082100.0,"international-$ (2011 prices, PPP)","international-$, 2011 prices (PPP-adjusted)",Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1951,annual,gdp,6316776058.0,"international-$ (2011 prices, PPP)","international-$, 2011 prices (PPP-adjusted)",Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1952,annual,gdp,7094844783.0,"international-$ (2011 prices, PPP)","international-$, 2011 prices (PPP-adjusted)",Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1953,annual,gdp,7363862753.0,"international-$ (2011 prices, PPP)","international-$, 2011 prices (PPP-adjusted)",Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1954,annual,gdp,7524500846.0,"international-$ (2011 prices, PPP)","international-$, 2011 prices (PPP-adjusted)",Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1955,annual,gdp,7134355814.0,"international-$ (2011 prices, PPP)","international-$, 2011 prices (PPP-adjusted)",Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1956,annual,gdp,7607077377.0,"international-$ (2011 prices, PPP)","international-$, 2011 prices (PPP-adjusted)",Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1957,annual,gdp,7297218326.0,"international-$ (2011 prices, PPP)","international-$, 2011 prices (PPP-adjusted)",Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1958,annual,gdp,8247023500.0,"international-$ (2011 prices, PPP)","international-$, 2011 prices (PPP-adjusted)",Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1959,annual,gdp,7905441743.0,"international-$ (2011 prices, PPP)","international-$, 2011 prices (PPP-adjusted)",Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1960,annual,gdp,8883345622.0,"international-$ (2011 prices, PPP)","international-$, 2011 prices (PPP-adjusted)",Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1961,annual,gdp,9650494413.0,"international-$ (2011 prices, PPP)","international-$, 2011 prices (PPP-adjusted)",Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1962,annual,gdp,9421840763.0,"international-$ (2011 prices, PPP)","international-$, 2011 prices (PPP-adjusted)",Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1963,annual,gdp,10848703085.0,"international-$ (2011 prices, PPP)","international-$, 2011 prices (PPP-adjusted)",Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1964,annual,gdp,11318439637.0,"international-$ (2011 prices, PPP)","international-$, 2011 prices (PPP-adjusted)",Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1965,annual,gdp,12030743530.0,"international-$ (2011 prices, PPP)","international-$, 2011 prices (PPP-adjusted)",Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1966,annual,gdp,12325981048.0,"international-$ (2011 prices, PPP)","international-$, 2011 prices (PPP-adjusted)",Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1967,annual,gdp,12245109778.0,"international-$ (2011 prices, PPP)","international-$, 2011 prices (PPP-adjusted)",Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1968,annual,gdp,13537296963.0,"international-$ (2011 prices, PPP)","international-$, 2011 prices (PPP-adjusted)",Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1969,annual,gdp,14014620952.0,"international-$ (2011 prices, PPP)","international-$, 2011 prices (PPP-adjusted)",Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1970,annual,gdp,14847201687.0,"international-$ (2011 prices, PPP)","international-$, 2011 prices (PPP-adjusted)",Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1971,annual,gdp,16419089140.0,"international-$ (2011 prices, PPP)","international-$, 2011 prices (PPP-adjusted)",Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1972,annual,gdp,19331282416.0,"international-$ (2011 prices, PPP)","international-$, 2011 prices (PPP-adjusted)",Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1973,annual,gdp,19208793632.0,"international-$ (2011 prices, PPP)","international-$, 2011 prices (PPP-adjusted)",Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1974,annual,gdp,20753292238.0,"international-$ (2011 prices, PPP)","international-$, 2011 prices (PPP-adjusted)",Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1975,annual,gdp,22239762733.0,"international-$ (2011 prices, PPP)","international-$, 2011 prices (PPP-adjusted)",Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1976,annual,gdp,23993808706.0,"international-$ (2011 prices, PPP)","international-$, 2011 prices (PPP-adjusted)",Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1977,annual,gdp,24812912197.0,"international-$ (2011 prices, PPP)","international-$, 2011 prices (PPP-adjusted)",Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1978,annual,gdp,26410558703.0,"international-$ (2011 prices, PPP)","international-$, 2011 prices (PPP-adjusted)",Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1979,annual,gdp,28142817664.0,"international-$ (2011 prices, PPP)","international-$, 2011 prices (PPP-adjusted)",Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1980,annual,gdp,30237858313.0,"international-$ (2011 prices, PPP)","international-$, 2011 prices (PPP-adjusted)",Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1981,annual,gdp,31905564960.0,"international-$ (2011 prices, PPP)","international-$, 2011 prices (PPP-adjusted)",Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1982,annual,gdp,31737804555.0,"international-$ (2011 prices, PPP)","international-$, 2011 prices (PPP-adjusted)",Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1983,annual,gdp,33229307822.0,"international-$ (2011 prices, PPP)","international-$, 2011 prices (PPP-adjusted)",Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1984,annual,gdp,35132350649.0,"international-$ (2011 prices, PPP)","international-$, 2011 prices (PPP-adjusted)",Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1985,annual,gdp,37105675442.0,"international-$ (2011 prices, PPP)","international-$, 2011 prices (PPP-adjusted)",Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1986,annual,gdp,36535414658.0,"international-$ (2011 prices, PPP)","international-$, 2011 prices (PPP-adjusted)",Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1987,annual,gdp,38972400033.0,"international-$ (2011 prices, PPP)","international-$, 2011 prices (PPP-adjusted)",Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1988,annual,gdp,39018886689.0,"international-$ (2011 prices, PPP)","international-$, 2011 prices (PPP-adjusted)",Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1989,annual,gdp,40468768291.0,"international-$ (2011 prices, PPP)","international-$, 2011 prices (PPP-adjusted)",Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1990,annual,gdp,43649701957.0,"international-$ (2011 prices, PPP)","international-$, 2011 prices (PPP-adjusted)",Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1991,annual,gdp,45587109207.0,"international-$ (2011 prices, PPP)","international-$, 2011 prices (PPP-adjusted)",Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1992,annual,gdp,49384845105.0,"international-$ (2011 prices, PPP)","international-$, 2011 prices (PPP-adjusted)",Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1993,annual,gdp,50757975923.0,"international-$ (2011 prices, PPP)","international-$, 2011 prices (PPP-adjusted)",Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1994,annual,gdp,52754322601.0,"international-$ (2011 prices, PPP)","international-$, 2011 prices (PPP-adjusted)",Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1995,annual,gdp,54252486853.0,"international-$ (2011 prices, PPP)","international-$, 2011 prices (PPP-adjusted)",Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1996,annual,gdp,58083472037.0,"international-$ (2011 prices, PPP)","international-$, 2011 prices (PPP-adjusted)",Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1997,annual,gdp,61515605479.0,"international-$ (2011 prices, PPP)","international-$, 2011 prices (PPP-adjusted)",Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1998,annual,gdp,64700491559.0,"international-$ (2011 prices, PPP)","international-$, 2011 prices (PPP-adjusted)",Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1999,annual,gdp,68718201843.0,"international-$ (2011 prices, PPP)","international-$, 2011 prices (PPP-adjusted)",Our World in Data - Energy dataset,2026-10-17,observed
+TUN,2000,annual,gdp,71818861344.0,"international-$ (2011 prices, PPP)","international-$, 2011 prices (PPP-adjusted)",Our World in Data - Energy dataset,2026-10-17,observed
+TUN,2001,annual,gdp,75444595962.0,"international-$ (2011 prices, PPP)","international-$, 2011 prices (PPP-adjusted)",Our World in Data - Energy dataset,2026-10-17,observed
+TUN,2002,annual,gdp,76877531228.0,"international-$ (2011 prices, PPP)","international-$, 2011 prices (PPP-adjusted)",Our World in Data - Energy dataset,2026-10-17,observed
+TUN,2003,annual,gdp,81240064067.0,"international-$ (2011 prices, PPP)","international-$, 2011 prices (PPP-adjusted)",Our World in Data - Energy dataset,2026-10-17,observed
+TUN,2004,annual,gdp,86232298416.0,"international-$ (2011 prices, PPP)","international-$, 2011 prices (PPP-adjusted)",Our World in Data - Energy dataset,2026-10-17,observed
+TUN,2005,annual,gdp,89804282207.0,"international-$ (2011 prices, PPP)","international-$, 2011 prices (PPP-adjusted)",Our World in Data - Energy dataset,2026-10-17,observed
+TUN,2006,annual,gdp,95016289901.0,"international-$ (2011 prices, PPP)","international-$, 2011 prices (PPP-adjusted)",Our World in Data - Energy dataset,2026-10-17,observed
+TUN,2007,annual,gdp,101101822575.0,"international-$ (2011 prices, PPP)","international-$, 2011 prices (PPP-adjusted)",Our World in Data - Energy dataset,2026-10-17,observed
+TUN,2008,annual,gdp,105766317552.0,"international-$ (2011 prices, PPP)","international-$, 2011 prices (PPP-adjusted)",Our World in Data - Energy dataset,2026-10-17,observed
+TUN,2009,annual,gdp,109299724050.0,"international-$ (2011 prices, PPP)","international-$, 2011 prices (PPP-adjusted)",Our World in Data - Energy dataset,2026-10-17,observed
+TUN,2010,annual,gdp,112484995734.0,"international-$ (2011 prices, PPP)","international-$, 2011 prices (PPP-adjusted)",Our World in Data - Energy dataset,2026-10-17,observed
+TUN,2011,annual,gdp,110760053250.0,"international-$ (2011 prices, PPP)","international-$, 2011 prices (PPP-adjusted)",Our World in Data - Energy dataset,2026-10-17,observed
+TUN,2012,annual,gdp,115430801370.0,"international-$ (2011 prices, PPP)","international-$, 2011 prices (PPP-adjusted)",Our World in Data - Energy dataset,2026-10-17,observed
+TUN,2013,annual,gdp,118235775346.0,"international-$ (2011 prices, PPP)","international-$, 2011 prices (PPP-adjusted)",Our World in Data - Energy dataset,2026-10-17,observed
+TUN,2014,annual,gdp,121889250523.0,"international-$ (2011 prices, PPP)","international-$, 2011 prices (PPP-adjusted)",Our World in Data - Energy dataset,2026-10-17,observed
+TUN,2015,annual,gdp,123069138453.0,"international-$ (2011 prices, PPP)","international-$, 2011 prices (PPP-adjusted)",Our World in Data - Energy dataset,2026-10-17,observed
+TUN,2016,annual,gdp,124443824545.0,"international-$ (2011 prices, PPP)","international-$, 2011 prices (PPP-adjusted)",Our World in Data - Energy dataset,2026-10-17,observed
+TUN,2017,annual,gdp,127228891219.0,"international-$ (2011 prices, PPP)","international-$, 2011 prices (PPP-adjusted)",Our World in Data - Energy dataset,2026-10-17,observed
+TUN,2018,annual,gdp,130568635947.0,"international-$ (2011 prices, PPP)","international-$, 2011 prices (PPP-adjusted)",Our World in Data - Energy dataset,2026-10-17,observed
+TUN,2019,annual,gdp,132642060864.0,"international-$ (2011 prices, PPP)","international-$, 2011 prices (PPP-adjusted)",Our World in Data - Energy dataset,2026-10-17,observed
+TUN,2020,annual,gdp,120945694784.0,"international-$ (2011 prices, PPP)","international-$, 2011 prices (PPP-adjusted)",Our World in Data - Energy dataset,2026-10-17,observed
+TUN,2021,annual,gdp,126273349199.0,"international-$ (2011 prices, PPP)","international-$, 2011 prices (PPP-adjusted)",Our World in Data - Energy dataset,2026-10-17,observed
+TUN,2022,annual,gdp,129457959410.0,"international-$ (2011 prices, PPP)","international-$, 2011 prices (PPP-adjusted)",Our World in Data - Energy dataset,2026-10-17,observed
+TUN,1961,annual,gdp,866155428.5714287,US$,"USD, current prices","World Bank GDP (current US$, NY.GDP.MKTP.CD) via DataHub 'core/gdp' mirror",2026-10-17,observed
+TUN,1962,annual,gdp,880027733.3333334,US$,"USD, current prices","World Bank GDP (current US$, NY.GDP.MKTP.CD) via DataHub 'core/gdp' mirror",2026-10-17,observed
+TUN,1963,annual,gdp,1026737600.0,US$,"USD, current prices","World Bank GDP (current US$, NY.GDP.MKTP.CD) via DataHub 'core/gdp' mirror",2026-10-17,observed
+TUN,1964,annual,gdp,1025866792.1568629,US$,"USD, current prices","World Bank GDP (current US$, NY.GDP.MKTP.CD) via DataHub 'core/gdp' mirror",2026-10-17,observed
+TUN,1965,annual,gdp,991047619.0476187,US$,"USD, current prices","World Bank GDP (current US$, NY.GDP.MKTP.CD) via DataHub 'core/gdp' mirror",2026-10-17,observed
+TUN,1966,annual,gdp,1040952380.9523808,US$,"USD, current prices","World Bank GDP (current US$, NY.GDP.MKTP.CD) via DataHub 'core/gdp' mirror",2026-10-17,observed
+TUN,1967,annual,gdp,1085714285.7142856,US$,"USD, current prices","World Bank GDP (current US$, NY.GDP.MKTP.CD) via DataHub 'core/gdp' mirror",2026-10-17,observed
+TUN,1968,annual,gdp,1214666666.6666665,US$,"USD, current prices","World Bank GDP (current US$, NY.GDP.MKTP.CD) via DataHub 'core/gdp' mirror",2026-10-17,observed
+TUN,1969,annual,gdp,1289904761.9047618,US$,"USD, current prices","World Bank GDP (current US$, NY.GDP.MKTP.CD) via DataHub 'core/gdp' mirror",2026-10-17,observed
+TUN,1970,annual,gdp,1439238095.2380953,US$,"USD, current prices","World Bank GDP (current US$, NY.GDP.MKTP.CD) via DataHub 'core/gdp' mirror",2026-10-17,observed
+TUN,1971,annual,gdp,1685162272.4065197,US$,"USD, current prices","World Bank GDP (current US$, NY.GDP.MKTP.CD) via DataHub 'core/gdp' mirror",2026-10-17,observed
+TUN,1972,annual,gdp,2237556148.510846,US$,"USD, current prices","World Bank GDP (current US$, NY.GDP.MKTP.CD) via DataHub 'core/gdp' mirror",2026-10-17,observed
+TUN,1973,annual,gdp,2730813385.326236,US$,"USD, current prices","World Bank GDP (current US$, NY.GDP.MKTP.CD) via DataHub 'core/gdp' mirror",2026-10-17,observed
+TUN,1974,annual,gdp,3545868575.146389,US$,"USD, current prices","World Bank GDP (current US$, NY.GDP.MKTP.CD) via DataHub 'core/gdp' mirror",2026-10-17,observed
+TUN,1975,annual,gdp,4328965587.532659,US$,"USD, current prices","World Bank GDP (current US$, NY.GDP.MKTP.CD) via DataHub 'core/gdp' mirror",2026-10-17,observed
+TUN,1976,annual,gdp,4508191942.160807,US$,"USD, current prices","World Bank GDP (current US$, NY.GDP.MKTP.CD) via DataHub 'core/gdp' mirror",2026-10-17,observed
+TUN,1977,annual,gdp,5109324009.324009,US$,"USD, current prices","World Bank GDP (current US$, NY.GDP.MKTP.CD) via DataHub 'core/gdp' mirror",2026-10-17,observed
+TUN,1978,annual,gdp,5968460080.1113,US$,"USD, current prices","World Bank GDP (current US$, NY.GDP.MKTP.CD) via DataHub 'core/gdp' mirror",2026-10-17,observed
+TUN,1979,annual,gdp,7188863903.636748,US$,"USD, current prices","World Bank GDP (current US$, NY.GDP.MKTP.CD) via DataHub 'core/gdp' mirror",2026-10-17,observed
+TUN,1980,annual,gdp,8744134354.161522,US$,"USD, current prices","World Bank GDP (current US$, NY.GDP.MKTP.CD) via DataHub 'core/gdp' mirror",2026-10-17,observed
+TUN,1981,annual,gdp,8428445294.084292,US$,"USD, current prices","World Bank GDP (current US$, NY.GDP.MKTP.CD) via DataHub 'core/gdp' mirror",2026-10-17,observed
+TUN,1982,annual,gdp,8133580051.70251,US$,"USD, current prices","World Bank GDP (current US$, NY.GDP.MKTP.CD) via DataHub 'core/gdp' mirror",2026-10-17,observed
+TUN,1983,annual,gdp,8350582747.835413,US$,"USD, current prices","World Bank GDP (current US$, NY.GDP.MKTP.CD) via DataHub 'core/gdp' mirror",2026-10-17,observed
+TUN,1984,annual,gdp,8254541194.825658,US$,"USD, current prices","World Bank GDP (current US$, NY.GDP.MKTP.CD) via DataHub 'core/gdp' mirror",2026-10-17,observed
+TUN,1985,annual,gdp,8410226052.611397,US$,"USD, current prices","World Bank GDP (current US$, NY.GDP.MKTP.CD) via DataHub 'core/gdp' mirror",2026-10-17,observed
+TUN,1986,annual,gdp,9017806654.416904,US$,"USD, current prices","World Bank GDP (current US$, NY.GDP.MKTP.CD) via DataHub 'core/gdp' mirror",2026-10-17,observed
+TUN,1987,annual,gdp,9696715910.70907,US$,"USD, current prices","World Bank GDP (current US$, NY.GDP.MKTP.CD) via DataHub 'core/gdp' mirror",2026-10-17,observed
+TUN,1988,annual,gdp,10096245762.435242,US$,"USD, current prices","World Bank GDP (current US$, NY.GDP.MKTP.CD) via DataHub 'core/gdp' mirror",2026-10-17,observed
+TUN,1989,annual,gdp,10101851744.562693,US$,"USD, current prices","World Bank GDP (current US$, NY.GDP.MKTP.CD) via DataHub 'core/gdp' mirror",2026-10-17,observed
+TUN,1990,annual,gdp,12290568181.818182,US$,"USD, current prices","World Bank GDP (current US$, NY.GDP.MKTP.CD) via DataHub 'core/gdp' mirror",2026-10-17,observed
+TUN,1991,annual,gdp,13074782608.695652,US$,"USD, current prices","World Bank GDP (current US$, NY.GDP.MKTP.CD) via DataHub 'core/gdp' mirror",2026-10-17,observed
+TUN,1992,annual,gdp,15496708060.41837,US$,"USD, current prices","World Bank GDP (current US$, NY.GDP.MKTP.CD) via DataHub 'core/gdp' mirror",2026-10-17,observed
+TUN,1993,annual,gdp,14608335608.154287,US$,"USD, current prices","World Bank GDP (current US$, NY.GDP.MKTP.CD) via DataHub 'core/gdp' mirror",2026-10-17,observed
+TUN,1994,annual,gdp,15633174304.090536,US$,"USD, current prices","World Bank GDP (current US$, NY.GDP.MKTP.CD) via DataHub 'core/gdp' mirror",2026-10-17,observed
+TUN,1995,annual,gdp,18030876599.3444,US$,"USD, current prices","World Bank GDP (current US$, NY.GDP.MKTP.CD) via DataHub 'core/gdp' mirror",2026-10-17,observed
+TUN,1996,annual,gdp,19587161806.765507,US$,"USD, current prices","World Bank GDP (current US$, NY.GDP.MKTP.CD) via DataHub 'core/gdp' mirror",2026-10-17,observed
+TUN,1997,annual,gdp,20746210353.844982,US$,"USD, current prices","World Bank GDP (current US$, NY.GDP.MKTP.CD) via DataHub 'core/gdp' mirror",2026-10-17,observed
+TUN,1998,annual,gdp,21802893587.125957,US$,"USD, current prices","World Bank GDP (current US$, NY.GDP.MKTP.CD) via DataHub 'core/gdp' mirror",2026-10-17,observed
+TUN,1999,annual,gdp,22943202174.966805,US$,"USD, current prices","World Bank GDP (current US$, NY.GDP.MKTP.CD) via DataHub 'core/gdp' mirror",2026-10-17,observed
+TUN,2000,annual,gdp,21473528160.77824,US$,"USD, current prices","World Bank GDP (current US$, NY.GDP.MKTP.CD) via DataHub 'core/gdp' mirror",2026-10-17,observed
+TUN,2001,annual,gdp,22065832448.86228,US$,"USD, current prices","World Bank GDP (current US$, NY.GDP.MKTP.CD) via DataHub 'core/gdp' mirror",2026-10-17,observed
+TUN,2002,annual,gdp,23141616604.5242,US$,"USD, current prices","World Bank GDP (current US$, NY.GDP.MKTP.CD) via DataHub 'core/gdp' mirror",2026-10-17,observed
+TUN,2003,annual,gdp,27453902261.462925,US$,"USD, current prices","World Bank GDP (current US$, NY.GDP.MKTP.CD) via DataHub 'core/gdp' mirror",2026-10-17,observed
+TUN,2004,annual,gdp,31183885241.439552,US$,"USD, current prices","World Bank GDP (current US$, NY.GDP.MKTP.CD) via DataHub 'core/gdp' mirror",2026-10-17,observed
+TUN,2005,annual,gdp,32272186694.80428,US$,"USD, current prices","World Bank GDP (current US$, NY.GDP.MKTP.CD) via DataHub 'core/gdp' mirror",2026-10-17,observed
+TUN,2006,annual,gdp,34376664600.589775,US$,"USD, current prices","World Bank GDP (current US$, NY.GDP.MKTP.CD) via DataHub 'core/gdp' mirror",2026-10-17,observed
+TUN,2007,annual,gdp,38915353866.75699,US$,"USD, current prices","World Bank GDP (current US$, NY.GDP.MKTP.CD) via DataHub 'core/gdp' mirror",2026-10-17,observed
+TUN,2008,annual,gdp,44859439902.21906,US$,"USD, current prices","World Bank GDP (current US$, NY.GDP.MKTP.CD) via DataHub 'core/gdp' mirror",2026-10-17,observed
+TUN,2009,annual,gdp,43455740497.30611,US$,"USD, current prices","World Bank GDP (current US$, NY.GDP.MKTP.CD) via DataHub 'core/gdp' mirror",2026-10-17,observed
+TUN,2010,annual,gdp,46206091937.96283,US$,"USD, current prices","World Bank GDP (current US$, NY.GDP.MKTP.CD) via DataHub 'core/gdp' mirror",2026-10-17,observed
+TUN,2011,annual,gdp,48123325825.07389,US$,"USD, current prices","World Bank GDP (current US$, NY.GDP.MKTP.CD) via DataHub 'core/gdp' mirror",2026-10-17,observed
+TUN,2012,annual,gdp,47311401812.67335,US$,"USD, current prices","World Bank GDP (current US$, NY.GDP.MKTP.CD) via DataHub 'core/gdp' mirror",2026-10-17,observed
+TUN,2013,annual,gdp,48685446413.95297,US$,"USD, current prices","World Bank GDP (current US$, NY.GDP.MKTP.CD) via DataHub 'core/gdp' mirror",2026-10-17,observed
+TUN,2014,annual,gdp,50271812920.612015,US$,"USD, current prices","World Bank GDP (current US$, NY.GDP.MKTP.CD) via DataHub 'core/gdp' mirror",2026-10-17,observed
+TUN,2015,annual,gdp,45779494041.92953,US$,"USD, current prices","World Bank GDP (current US$, NY.GDP.MKTP.CD) via DataHub 'core/gdp' mirror",2026-10-17,observed
+TUN,2016,annual,gdp,44360072680.44765,US$,"USD, current prices","World Bank GDP (current US$, NY.GDP.MKTP.CD) via DataHub 'core/gdp' mirror",2026-10-17,observed
+TUN,2017,annual,gdp,42163530590.9462,US$,"USD, current prices","World Bank GDP (current US$, NY.GDP.MKTP.CD) via DataHub 'core/gdp' mirror",2026-10-17,observed
+TUN,2018,annual,gdp,42686580020.83218,US$,"USD, current prices","World Bank GDP (current US$, NY.GDP.MKTP.CD) via DataHub 'core/gdp' mirror",2026-10-17,observed
+TUN,2019,annual,gdp,41905540184.42405,US$,"USD, current prices","World Bank GDP (current US$, NY.GDP.MKTP.CD) via DataHub 'core/gdp' mirror",2026-10-17,observed
+TUN,2020,annual,gdp,42491816475.71184,US$,"USD, current prices","World Bank GDP (current US$, NY.GDP.MKTP.CD) via DataHub 'core/gdp' mirror",2026-10-17,observed
+TUN,2021,annual,gdp,46812290143.34397,US$,"USD, current prices","World Bank GDP (current US$, NY.GDP.MKTP.CD) via DataHub 'core/gdp' mirror",2026-10-17,observed
+TUN,2022,annual,gdp,44579761022.89928,US$,"USD, current prices","World Bank GDP (current US$, NY.GDP.MKTP.CD) via DataHub 'core/gdp' mirror",2026-10-17,observed
+TUN,2023,annual,gdp,48529595416.65326,US$,"USD, current prices","World Bank GDP (current US$, NY.GDP.MKTP.CD) via DataHub 'core/gdp' mirror",2026-10-17,observed
+TUN,1960,annual,population_total,4267288.0,people,,"World Bank population, total (SP.POP.TOTL) via DataHub 'core/population' mirror",2026-10-17,observed
+TUN,1961,annual,population_total,4316278.0,people,,"World Bank population, total (SP.POP.TOTL) via DataHub 'core/population' mirror",2026-10-17,observed
+TUN,1962,annual,population_total,4369136.0,people,,"World Bank population, total (SP.POP.TOTL) via DataHub 'core/population' mirror",2026-10-17,observed
+TUN,1963,annual,population_total,4427131.0,people,,"World Bank population, total (SP.POP.TOTL) via DataHub 'core/population' mirror",2026-10-17,observed
+TUN,1964,annual,population_total,4489869.0,people,,"World Bank population, total (SP.POP.TOTL) via DataHub 'core/population' mirror",2026-10-17,observed
+TUN,1965,annual,population_total,4561385.0,people,,"World Bank population, total (SP.POP.TOTL) via DataHub 'core/population' mirror",2026-10-17,observed
+TUN,1966,annual,population_total,4652287.0,people,,"World Bank population, total (SP.POP.TOTL) via DataHub 'core/population' mirror",2026-10-17,observed
+TUN,1967,annual,population_total,4760970.0,people,,"World Bank population, total (SP.POP.TOTL) via DataHub 'core/population' mirror",2026-10-17,observed
+TUN,1968,annual,population_total,4879899.0,people,,"World Bank population, total (SP.POP.TOTL) via DataHub 'core/population' mirror",2026-10-17,observed
+TUN,1969,annual,population_total,5004697.0,people,,"World Bank population, total (SP.POP.TOTL) via DataHub 'core/population' mirror",2026-10-17,observed
+TUN,1970,annual,population_total,5131396.0,people,,"World Bank population, total (SP.POP.TOTL) via DataHub 'core/population' mirror",2026-10-17,observed
+TUN,1971,annual,population_total,5261658.0,people,,"World Bank population, total (SP.POP.TOTL) via DataHub 'core/population' mirror",2026-10-17,observed
+TUN,1972,annual,population_total,5396557.0,people,,"World Bank population, total (SP.POP.TOTL) via DataHub 'core/population' mirror",2026-10-17,observed
+TUN,1973,annual,population_total,5537242.0,people,,"World Bank population, total (SP.POP.TOTL) via DataHub 'core/population' mirror",2026-10-17,observed
+TUN,1974,annual,population_total,5684674.0,people,,"World Bank population, total (SP.POP.TOTL) via DataHub 'core/population' mirror",2026-10-17,observed
+TUN,1975,annual,population_total,5839262.0,people,,"World Bank population, total (SP.POP.TOTL) via DataHub 'core/population' mirror",2026-10-17,observed
+TUN,1976,annual,population_total,5996994.0,people,,"World Bank population, total (SP.POP.TOTL) via DataHub 'core/population' mirror",2026-10-17,observed
+TUN,1977,annual,population_total,6155931.0,people,,"World Bank population, total (SP.POP.TOTL) via DataHub 'core/population' mirror",2026-10-17,observed
+TUN,1978,annual,population_total,6309390.0,people,,"World Bank population, total (SP.POP.TOTL) via DataHub 'core/population' mirror",2026-10-17,observed
+TUN,1979,annual,population_total,6456419.0,people,,"World Bank population, total (SP.POP.TOTL) via DataHub 'core/population' mirror",2026-10-17,observed
+TUN,1980,annual,population_total,6606195.0,people,,"World Bank population, total (SP.POP.TOTL) via DataHub 'core/population' mirror",2026-10-17,observed
+TUN,1981,annual,population_total,6758284.0,people,,"World Bank population, total (SP.POP.TOTL) via DataHub 'core/population' mirror",2026-10-17,observed
+TUN,1982,annual,population_total,6908642.0,people,,"World Bank population, total (SP.POP.TOTL) via DataHub 'core/population' mirror",2026-10-17,observed
+TUN,1983,annual,population_total,7053800.0,people,,"World Bank population, total (SP.POP.TOTL) via DataHub 'core/population' mirror",2026-10-17,observed
+TUN,1984,annual,population_total,7220044.0,people,,"World Bank population, total (SP.POP.TOTL) via DataHub 'core/population' mirror",2026-10-17,observed
+TUN,1985,annual,population_total,7409903.0,people,,"World Bank population, total (SP.POP.TOTL) via DataHub 'core/population' mirror",2026-10-17,observed
+TUN,1986,annual,population_total,7600301.0,people,,"World Bank population, total (SP.POP.TOTL) via DataHub 'core/population' mirror",2026-10-17,observed
+TUN,1987,annual,population_total,7789987.0,people,,"World Bank population, total (SP.POP.TOTL) via DataHub 'core/population' mirror",2026-10-17,observed
+TUN,1988,annual,population_total,7974440.0,people,,"World Bank population, total (SP.POP.TOTL) via DataHub 'core/population' mirror",2026-10-17,observed
+TUN,1989,annual,population_total,8151660.0,people,,"World Bank population, total (SP.POP.TOTL) via DataHub 'core/population' mirror",2026-10-17,observed
+TUN,1990,annual,population_total,8324509.0,people,,"World Bank population, total (SP.POP.TOTL) via DataHub 'core/population' mirror",2026-10-17,observed
+TUN,1991,annual,population_total,8501827.0,people,,"World Bank population, total (SP.POP.TOTL) via DataHub 'core/population' mirror",2026-10-17,observed
+TUN,1992,annual,population_total,8682512.0,people,,"World Bank population, total (SP.POP.TOTL) via DataHub 'core/population' mirror",2026-10-17,observed
+TUN,1993,annual,population_total,8857910.0,people,,"World Bank population, total (SP.POP.TOTL) via DataHub 'core/population' mirror",2026-10-17,observed
+TUN,1994,annual,population_total,9018448.0,people,,"World Bank population, total (SP.POP.TOTL) via DataHub 'core/population' mirror",2026-10-17,observed
+TUN,1995,annual,population_total,9161258.0,people,,"World Bank population, total (SP.POP.TOTL) via DataHub 'core/population' mirror",2026-10-17,observed
+TUN,1996,annual,population_total,9294432.0,people,,"World Bank population, total (SP.POP.TOTL) via DataHub 'core/population' mirror",2026-10-17,observed
+TUN,1997,annual,population_total,9421270.0,people,,"World Bank population, total (SP.POP.TOTL) via DataHub 'core/population' mirror",2026-10-17,observed
+TUN,1998,annual,population_total,9541667.0,people,,"World Bank population, total (SP.POP.TOTL) via DataHub 'core/population' mirror",2026-10-17,observed
+TUN,1999,annual,population_total,9655963.0,people,,"World Bank population, total (SP.POP.TOTL) via DataHub 'core/population' mirror",2026-10-17,observed
+TUN,2000,annual,population_total,9764935.0,people,,"World Bank population, total (SP.POP.TOTL) via DataHub 'core/population' mirror",2026-10-17,observed
+TUN,2001,annual,population_total,9869677.0,people,,"World Bank population, total (SP.POP.TOTL) via DataHub 'core/population' mirror",2026-10-17,observed
+TUN,2002,annual,population_total,9971515.0,people,,"World Bank population, total (SP.POP.TOTL) via DataHub 'core/population' mirror",2026-10-17,observed
+TUN,2003,annual,population_total,10071632.0,people,,"World Bank population, total (SP.POP.TOTL) via DataHub 'core/population' mirror",2026-10-17,observed
+TUN,2004,annual,population_total,10166163.0,people,,"World Bank population, total (SP.POP.TOTL) via DataHub 'core/population' mirror",2026-10-17,observed
+TUN,2005,annual,population_total,10255472.0,people,,"World Bank population, total (SP.POP.TOTL) via DataHub 'core/population' mirror",2026-10-17,observed
+TUN,2006,annual,population_total,10346410.0,people,,"World Bank population, total (SP.POP.TOTL) via DataHub 'core/population' mirror",2026-10-17,observed
+TUN,2007,annual,population_total,10441702.0,people,,"World Bank population, total (SP.POP.TOTL) via DataHub 'core/population' mirror",2026-10-17,observed
+TUN,2008,annual,population_total,10542635.0,people,,"World Bank population, total (SP.POP.TOTL) via DataHub 'core/population' mirror",2026-10-17,observed
+TUN,2009,annual,population_total,10650681.0,people,,"World Bank population, total (SP.POP.TOTL) via DataHub 'core/population' mirror",2026-10-17,observed
+TUN,2010,annual,population_total,10765980.0,people,,"World Bank population, total (SP.POP.TOTL) via DataHub 'core/population' mirror",2026-10-17,observed
+TUN,2011,annual,population_total,10886035.0,people,,"World Bank population, total (SP.POP.TOTL) via DataHub 'core/population' mirror",2026-10-17,observed
+TUN,2012,annual,population_total,11009647.0,people,,"World Bank population, total (SP.POP.TOTL) via DataHub 'core/population' mirror",2026-10-17,observed
+TUN,2013,annual,population_total,11141361.0,people,,"World Bank population, total (SP.POP.TOTL) via DataHub 'core/population' mirror",2026-10-17,observed
+TUN,2014,annual,population_total,11274288.0,people,,"World Bank population, total (SP.POP.TOTL) via DataHub 'core/population' mirror",2026-10-17,observed
+TUN,2015,annual,population_total,11402264.0,people,,"World Bank population, total (SP.POP.TOTL) via DataHub 'core/population' mirror",2026-10-17,observed
+TUN,2016,annual,population_total,11528674.0,people,,"World Bank population, total (SP.POP.TOTL) via DataHub 'core/population' mirror",2026-10-17,source_conflict
+TUN,2017,annual,population_total,11650498.0,people,,"World Bank population, total (SP.POP.TOTL) via DataHub 'core/population' mirror",2026-10-17,source_conflict
+TUN,2018,annual,population_total,11765514.0,people,,"World Bank population, total (SP.POP.TOTL) via DataHub 'core/population' mirror",2026-10-17,source_conflict
+TUN,2019,annual,population_total,11875081.0,people,,"World Bank population, total (SP.POP.TOTL) via DataHub 'core/population' mirror",2026-10-17,source_conflict
+TUN,2020,annual,population_total,11974057.0,people,,"World Bank population, total (SP.POP.TOTL) via DataHub 'core/population' mirror",2026-10-17,source_conflict
+TUN,2021,annual,population_total,12048622.0,people,,"World Bank population, total (SP.POP.TOTL) via DataHub 'core/population' mirror",2026-10-17,source_conflict
+TUN,2022,annual,population_total,12119334.0,people,,"World Bank population, total (SP.POP.TOTL) via DataHub 'core/population' mirror",2026-10-17,source_conflict
+TUN,2023,annual,population_total,12200431.0,people,,"World Bank population, total (SP.POP.TOTL) via DataHub 'core/population' mirror",2026-10-17,source_conflict
+TUN,2024,annual,population_total,12277109.0,people,,"World Bank population, total (SP.POP.TOTL) via DataHub 'core/population' mirror",2026-10-17,source_conflict
+TUN,2025,annual,population_total,12348573.0,people,,"World Bank population, total (SP.POP.TOTL) via DataHub 'core/population' mirror",2026-10-17,observed
+TUN,2021-01-01,annual,population_total,11785020.0,people,,INS Tunisie - Estimation de la population (statistiques/111),2026-10-17,source_internal_inconsistency
+TUN,2022-01-01,annual,population_total,11803588.0,people,,INS Tunisie - Estimation de la population (statistiques/111),2026-10-17,source_conflict
+TUN,2023-01-01,annual,population_total,11850232.0,people,,INS Tunisie - Estimation de la population (statistiques/111),2026-10-17,source_conflict
+TUN,2024-01-01,annual,population_total,11887412.0,people,,INS Tunisie - Estimation de la population (statistiques/111),2026-10-17,source_conflict
+TUN,2025-01-01,annual,population_total,11973446.0,people,,INS Tunisie - Estimation de la population (statistiques/111),2026-10-17,observed
+TUN,2026-01-01,annual,population_total,11992843.0,people,,INS Tunisie - Estimation de la population (statistiques/111),2026-10-17,observed
+TUN,2016-07-01,annual,population_total,11292778.0,people,,INS Tunisie - Estimation de la population (statistiques/111),2026-10-17,source_conflict
+TUN,2017-07-01,annual,population_total,11418219.0,people,,INS Tunisie - Estimation de la population (statistiques/111),2026-10-17,source_conflict
+TUN,2018-07-01,annual,population_total,11532078.0,people,,INS Tunisie - Estimation de la population (statistiques/111),2026-10-17,source_conflict
+TUN,2019-07-01,annual,population_total,11638066.0,people,,INS Tunisie - Estimation de la population (statistiques/111),2026-10-17,source_conflict
+TUN,2020-07-01,annual,population_total,11726178.0,people,,INS Tunisie - Estimation de la population (statistiques/111),2026-10-17,source_conflict
+TUN,2021-07-01,annual,population_total,11783723.0,people,,INS Tunisie - Estimation de la population (statistiques/111),2026-10-17,source_conflict
+TUN,2022-07-01,annual,population_total,11826910.0,people,,INS Tunisie - Estimation de la population (statistiques/111),2026-10-17,source_conflict
+TUN,2023-07-01,annual,population_total,11868822.0,people,,INS Tunisie - Estimation de la population (statistiques/111),2026-10-17,source_conflict
+TUN,2024-07-01,annual,population_total,11958938.0,people,,INS Tunisie - Estimation de la population (statistiques/111),2026-10-17,source_conflict
