@@ -1,0 +1,502 @@
+{
+  "schema_version": "teip.table_vision.v1",
+  "report": "Rapport_Annuel_steg_2020_fr",
+  "source_image": "Rapport_Annuel_steg_2020_fr_p078_table001_Bilan au 31 decembre_passifs.png",
+  "source_image_path": "C:\\Users\\Adam\\Desktop\\energy\\reports_parsed\\Rapport_Annuel_steg_2020_fr\\tables\\Rapport_Annuel_steg_2020_fr_p078_table001_Bilan au 31 decembre_passifs.png",
+  "page": 78,
+  "title_from_filename": "Bilan au 31 decembre passifs",
+  "model_requested": "google/gemma-4-31b-it",
+  "model_used": "google/gemma-4-31b-it",
+  "analyzed_at": "2026-10-13T16:04:04.341329+00:00",
+  "status": "success",
+  "analysis": {
+    "title": "Bilan au 31 decembre passifs",
+    "table_type": "financial_statement",
+    "unit_context": "DT",
+    "language": "French",
+    "year_context": "2020",
+    "columns": [
+      {
+        "column_id": "c2019",
+        "label": "2019*",
+        "kind": "year",
+        "year": 2019,
+        "unit": "DT",
+        "base_year": null
+      },
+      {
+        "column_id": "c2020",
+        "label": "2020",
+        "kind": "year",
+        "year": 2020,
+        "unit": "DT",
+        "base_year": null
+      }
+    ],
+    "rows": [
+      {
+        "row_id": "r001",
+        "label": "CAPITAUX PROPRES",
+        "parent_row_id": null,
+        "level": 0,
+        "role": "heading",
+        "section": null,
+        "cells": {}
+      },
+      {
+        "row_id": "r002",
+        "label": "Fonds de dotation",
+        "parent_row_id": "r001",
+        "level": 1,
+        "role": "component",
+        "section": "CAPITAUX PROPRES",
+        "cells": {
+          "c2019": {
+            "raw": "75 194 652",
+            "value": 75194652,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "75 194 652",
+            "value": 75194652,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r003",
+        "label": "Réserves légales",
+        "parent_row_id": "r001",
+        "level": 1,
+        "role": "component",
+        "section": "CAPITAUX PROPRES",
+        "cells": {
+          "c2019": {
+            "raw": "235 002",
+            "value": 235002,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "235 002",
+            "value": 235002,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r004",
+        "label": "Autres capitaux propres",
+        "parent_row_id": "r001",
+        "level": 1,
+        "role": "component",
+        "section": "CAPITAUX PROPRES",
+        "cells": {
+          "c2019": {
+            "raw": "1 589 243 203",
+            "value": 1589243203,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "1 590 079 814",
+            "value": 1590079814,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r005",
+        "label": "Résultats reportés",
+        "parent_row_id": "r001",
+        "level": 1,
+        "role": "component",
+        "section": "CAPITAUX PROPRES",
+        "cells": {
+          "c2019": {
+            "raw": "-3 990 848 635",
+            "value": -3990848635,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "-3 884 438 725",
+            "value": -3884438725,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r006",
+        "label": "Total des capitaux propres avant résultat de l'exercice",
+        "parent_row_id": "r001",
+        "level": 1,
+        "role": "subtotal",
+        "section": "CAPITAUX PROPRES",
+        "cells": {
+          "c2019": {
+            "raw": "-2 326 175 778",
+            "value": -2326175778,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "-2 218 929 257",
+            "value": -2218929257,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r007",
+        "label": "Résultat de l'exercice",
+        "parent_row_id": "r001",
+        "level": 1,
+        "role": "component",
+        "section": "CAPITAUX PROPRES",
+        "cells": {
+          "c2019": {
+            "raw": "106 409 910",
+            "value": 106409910,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "-60 170 126",
+            "value": -60170126,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r008",
+        "label": "Total des capitaux propres avant affectation",
+        "parent_row_id": "r001",
+        "level": 1,
+        "role": "total",
+        "section": "CAPITAUX PROPRES",
+        "cells": {
+          "c2019": {
+            "raw": "-2 219 765 868",
+            "value": -2219765868,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "-2 279 099 383",
+            "value": -2279099383,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r009",
+        "label": "PASSIFS",
+        "parent_row_id": null,
+        "level": 0,
+        "role": "heading",
+        "section": null,
+        "cells": {}
+      },
+      {
+        "row_id": "r010",
+        "label": "Passifs non courants",
+        "parent_row_id": "r009",
+        "level": 1,
+        "role": "heading",
+        "section": "PASSIFS",
+        "cells": {}
+      },
+      {
+        "row_id": "r011",
+        "label": "Emprunts",
+        "parent_row_id": "r010",
+        "level": 2,
+        "role": "component",
+        "section": "Passifs non courants",
+        "cells": {
+          "c2019": {
+            "raw": "6 345 901 310",
+            "value": 6345901310,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "6 995 835 634",
+            "value": 6995835634,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r012",
+        "label": "Dépôts de garantie",
+        "parent_row_id": "r010",
+        "level": 2,
+        "role": "component",
+        "section": "Passifs non courants",
+        "cells": {
+          "c2019": {
+            "raw": "405 668 074",
+            "value": 405668074,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "432 228 724",
+            "value": 432228724,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r013",
+        "label": "Provisions pour risques et charges",
+        "parent_row_id": "r010",
+        "level": 2,
+        "role": "component",
+        "section": "Passifs non courants",
+        "cells": {
+          "c2019": {
+            "raw": "427 794 366",
+            "value": 427794366,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "597 673 015",
+            "value": 597673015,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r014",
+        "label": "Autres passifs non courants",
+        "parent_row_id": "r010",
+        "level": 2,
+        "role": "component",
+        "section": "Passifs non courants",
+        "cells": {
+          "c2019": {
+            "raw": "1 009 000",
+            "value": 1009000,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "1 009 000",
+            "value": 1009000,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r015",
+        "label": "Total des passifs non courants",
+        "parent_row_id": "r010",
+        "level": 2,
+        "role": "subtotal",
+        "section": "Passifs non courants",
+        "cells": {
+          "c2019": {
+            "raw": "7 180 372 750",
+            "value": 7180372750,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "8 026 746 373",
+            "value": 8026746373,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r016",
+        "label": "Passifs courants",
+        "parent_row_id": "r009",
+        "level": 1,
+        "role": "heading",
+        "section": "PASSIFS",
+        "cells": {}
+      },
+      {
+        "row_id": "r017",
+        "label": "Fournisseurs et comptes rattachés",
+        "parent_row_id": "r016",
+        "level": 2,
+        "role": "component",
+        "section": "Passifs courants",
+        "cells": {
+          "c2019": {
+            "raw": "3 306 266 891",
+            "value": 3306266891,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "2 599 713 030",
+            "value": 2599713030,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r018",
+        "label": "Autres passifs courants",
+        "parent_row_id": "r016",
+        "level": 2,
+        "role": "component",
+        "section": "Passifs courants",
+        "cells": {
+          "c2019": {
+            "raw": "540 118 977",
+            "value": 540118977,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "820 995 024",
+            "value": 820995024,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r019",
+        "label": "Concours bancaires et autres passifs financiers",
+        "parent_row_id": "r016",
+        "level": 2,
+        "role": "component",
+        "section": "Passifs courants",
+        "cells": {
+          "c2019": {
+            "raw": "1 553 036 886",
+            "value": 1553036886,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "1 726 778 740",
+            "value": 1726778740,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r020",
+        "label": "Total des passifs courants",
+        "parent_row_id": "r016",
+        "level": 2,
+        "role": "subtotal",
+        "section": "Passifs courants",
+        "cells": {
+          "c2019": {
+            "raw": "5 399 422 754",
+            "value": 5399422754,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "5 147 486 794",
+            "value": 5147486794,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r021",
+        "label": "Total des passifs",
+        "parent_row_id": "r009",
+        "level": 1,
+        "role": "total",
+        "section": "PASSIFS",
+        "cells": {
+          "c2019": {
+            "raw": "12 579 795 504",
+            "value": 12579795504,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "13 174 233 167",
+            "value": 13174233167,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r022",
+        "label": "TOTAL DES CAPITAUX PROPRES ET PASSIFS",
+        "parent_row_id": null,
+        "level": 0,
+        "role": "total",
+        "section": null,
+        "cells": {
+          "c2019": {
+            "raw": "10 360 029 636",
+            "value": 10360029636,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "10 895 133 784",
+            "value": 10895133784,
+            "status": "observed",
+            "note": null
+          }
+        }
+      }
+    ],
+    "footnotes": [],
+    "uncertainties": [],
+    "confidence": "high"
+  },
+  "raw_model_response": null,
+  "validation_errors": [],
+  "usage": {
+    "prompt_tokens": 1242,
+    "completion_tokens": 4253,
+    "total_tokens": 5495,
+    "cost": 0.0015578,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0015578,
+      "upstream_inference_prompt_cost": 0.00011178,
+      "upstream_inference_completions_cost": 0.00144602
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "error": null,
+  "duration_seconds": 152.34,
+  "image_sha256": "63573d5990c7c9b8f7063c0c2552368f3d73b13372840df219e30b04f2ed22ca"
+}

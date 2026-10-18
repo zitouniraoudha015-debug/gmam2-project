@@ -1,0 +1,254 @@
+{
+  "schema_version": "teip.table_vision.v1",
+  "report": "Rapport_Annuel_steg_2020_fr",
+  "source_image": "Rapport_Annuel_steg_2020_fr_p074_table001_Chiffre d'affaire electricite.png",
+  "source_image_path": "C:\\Users\\Adam\\Desktop\\energy\\reports_parsed\\Rapport_Annuel_steg_2020_fr\\tables\\Rapport_Annuel_steg_2020_fr_p074_table001_Chiffre d'affaire electricite.png",
+  "page": 74,
+  "title_from_filename": "Chiffre d'affaire electricite",
+  "model_requested": "google/gemma-4-31b-it",
+  "model_used": "google/gemma-4-31b-it",
+  "analyzed_at": "2026-10-13T15:57:22.050965+00:00",
+  "status": "success",
+  "analysis": {
+    "title": "Chiffre d'affaire electricite",
+    "table_type": "multi_year_comparison",
+    "unit_context": "MDT",
+    "language": "French",
+    "year_context": "2020",
+    "columns": [
+      {
+        "column_id": "c2018",
+        "label": "2018",
+        "kind": "year",
+        "year": 2018,
+        "unit": "MDT",
+        "base_year": null
+      },
+      {
+        "column_id": "c2019",
+        "label": "2019",
+        "kind": "year",
+        "year": 2019,
+        "unit": "MDT",
+        "base_year": null
+      },
+      {
+        "column_id": "c2020",
+        "label": "2020",
+        "kind": "year",
+        "year": 2020,
+        "unit": "MDT",
+        "base_year": null
+      },
+      {
+        "column_id": "c_var_val",
+        "label": "Var 2020/2019 En valeur",
+        "kind": "absolute_variation",
+        "year": null,
+        "unit": "MDT",
+        "base_year": null
+      },
+      {
+        "column_id": "c_var_pct",
+        "label": "Var 2020/2019 En %",
+        "kind": "percentage_variation",
+        "year": null,
+        "unit": "%",
+        "base_year": null
+      }
+    ],
+    "rows": [
+      {
+        "row_id": "r001",
+        "label": "Haute Tension",
+        "parent_row_id": null,
+        "level": 0,
+        "role": "component",
+        "section": null,
+        "cells": {
+          "c2018": {
+            "raw": "259",
+            "value": 259,
+            "status": "observed",
+            "note": null
+          },
+          "c2019": {
+            "raw": "351",
+            "value": 351,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "468",
+            "value": 468,
+            "status": "observed",
+            "note": null
+          },
+          "c_var_val": {
+            "raw": "117",
+            "value": 117,
+            "status": "observed",
+            "note": null
+          },
+          "c_var_pct": {
+            "raw": "33,3",
+            "value": 33.3,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r002",
+        "label": "Moyenne Tension",
+        "parent_row_id": null,
+        "level": 0,
+        "role": "component",
+        "section": null,
+        "cells": {
+          "c2018": {
+            "raw": "1 457",
+            "value": 1457,
+            "status": "observed",
+            "note": null
+          },
+          "c2019": {
+            "raw": "1 867",
+            "value": 1867,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "1 754",
+            "value": 1754,
+            "status": "observed",
+            "note": null
+          },
+          "c_var_val": {
+            "raw": "-113",
+            "value": -113,
+            "status": "observed",
+            "note": null
+          },
+          "c_var_pct": {
+            "raw": "-6,1",
+            "value": -6.1,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r003",
+        "label": "Basse Tension",
+        "parent_row_id": null,
+        "level": 0,
+        "role": "component",
+        "section": null,
+        "cells": {
+          "c2018": {
+            "raw": "1 526",
+            "value": 1526,
+            "status": "observed",
+            "note": null
+          },
+          "c2019": {
+            "raw": "1 851",
+            "value": 1851,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "1 767",
+            "value": 1767,
+            "status": "observed",
+            "note": null
+          },
+          "c_var_val": {
+            "raw": "-84",
+            "value": -84,
+            "status": "observed",
+            "note": null
+          },
+          "c_var_pct": {
+            "raw": "-4,5",
+            "value": -4.5,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r004",
+        "label": "TOTAL",
+        "parent_row_id": null,
+        "level": 0,
+        "role": "total",
+        "section": null,
+        "cells": {
+          "c2018": {
+            "raw": "3 242",
+            "value": 3242,
+            "status": "observed",
+            "note": null
+          },
+          "c2019": {
+            "raw": "4 069",
+            "value": 4069,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "3 989",
+            "value": 3989,
+            "status": "observed",
+            "note": null
+          },
+          "c_var_val": {
+            "raw": "-80",
+            "value": -80,
+            "status": "observed",
+            "note": null
+          },
+          "c_var_pct": {
+            "raw": "-2,0",
+            "value": -2.0,
+            "status": "observed",
+            "note": null
+          }
+        }
+      }
+    ],
+    "footnotes": [],
+    "uncertainties": [],
+    "confidence": "high"
+  },
+  "raw_model_response": null,
+  "validation_errors": [],
+  "usage": {
+    "prompt_tokens": 1258,
+    "completion_tokens": 1691,
+    "total_tokens": 2949,
+    "cost": 0.00068816,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00068816,
+      "upstream_inference_prompt_cost": 0.00011322,
+      "upstream_inference_completions_cost": 0.00057494
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "error": null,
+  "duration_seconds": 70.02,
+  "image_sha256": "ce757263a4e82353ed81f03c44db4c162024f531dade6636b79164ff829109d7"
+}

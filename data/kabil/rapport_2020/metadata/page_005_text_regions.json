@@ -1,0 +1,1511 @@
+{
+  "page": 5,
+  "page_width": 595.2760009765625,
+  "page_height": 841.8900146484375,
+  "lines": [
+    {
+      "text": "ORGANIGRAMME GENERAL AU 31-12-2020",
+      "native_text": "ORGANIGRAMME GENERAL AU 31-12-2020",
+      "bbox": [
+        166.74099731445312,
+        54.91703414916992,
+        474.6076354980469,
+        75.65303802490234
+      ],
+      "font_size": 18.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 0,
+      "line_index": 0,
+      "heading_level": 3
+    },
+    {
+      "text": "CONSEIL D’ADMINISTRATION",
+      "native_text": "CONSEIL D’ADMINISTRATION",
+      "bbox": [
+        158.53399658203125,
+        81.73603057861328,
+        450.3283996582031,
+        109.72003173828125
+      ],
+      "font_size": 24.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 2,
+      "line_index": 0,
+      "heading_level": 2
+    },
+    {
+      "text": "DIRECTION GENERALE",
+      "native_text": "DIRECTION GENERALE",
+      "bbox": [
+        230.52699279785156,
+        113.17603302001953,
+        378.33331298828125,
+        131.83203125
+      ],
+      "font_size": 16.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 3,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "DIRECTION",
+      "native_text": "DIRECTION",
+      "bbox": [
+        463.7829895019531,
+        161.16099548339844,
+        509.27655029296875,
+        172.31399536132812
+      ],
+      "font_size": 9.5,
+      "bold": true,
+      "method": "native",
+      "block_index": 10,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "COOPERATION",
+      "native_text": "COOPERATION",
+      "bbox": [
+        456.021484375,
+        170.66099548339844,
+        517.0380249023438,
+        181.81399536132812
+      ],
+      "font_size": 9.5,
+      "bold": true,
+      "method": "native",
+      "block_index": 10,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": " ET COMMUNICATION ",
+      "native_text": " ET COMMUNICATION ",
+      "bbox": [
+        441.771484375,
+        180.16099548339844,
+        533.4417114257812,
+        191.31399536132812
+      ],
+      "font_size": 9.5,
+      "bold": true,
+      "method": "native",
+      "block_index": 10,
+      "line_index": 2,
+      "heading_level": 0
+    },
+    {
+      "text": "Aref KHELIA",
+      "native_text": "Aref KHELIA",
+      "bbox": [
+        462.3389892578125,
+        190.1644744873047,
+        510.73004150390625,
+        201.31747436523438
+      ],
+      "font_size": 9.5,
+      "bold": true,
+      "method": "native",
+      "block_index": 13,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "CONSEILLERS",
+      "native_text": "CONSEILLERS",
+      "bbox": [
+        87.6800537109375,
+        187.2634735107422,
+        137.76480102539062,
+        198.41647338867188
+      ],
+      "font_size": 9.161468505859375,
+      "bold": true,
+      "method": "native",
+      "block_index": 18,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "Ahmed CHERIF",
+      "native_text": "Ahmed CHERIF",
+      "bbox": [
+        85.34761047363281,
+        197.26695251464844,
+        140.09811401367188,
+        208.41995239257812
+      ],
+      "font_size": 9.161468505859375,
+      "bold": true,
+      "method": "native",
+      "block_index": 18,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "Radhouane DAMERGI",
+      "native_text": "Radhouane DAMERGI",
+      "bbox": [
+        73.43803405761719,
+        207.2704315185547,
+        151.99887084960938,
+        218.42343139648438
+      ],
+      "font_size": 9.161468505859375,
+      "bold": true,
+      "method": "native",
+      "block_index": 18,
+      "line_index": 2,
+      "heading_level": 0
+    },
+    {
+      "text": "PRESIDENT",
+      "native_text": "PRESIDENT",
+      "bbox": [
+        253.0780029296875,
+        182.7445068359375,
+        345.7093505859375,
+        206.1622772216797
+      ],
+      "font_size": 19.927640914916992,
+      "bold": true,
+      "method": "native",
+      "block_index": 21,
+      "line_index": 0,
+      "heading_level": 3
+    },
+    {
+      "text": "DIRECTEUR ",
+      "native_text": "DIRECTEUR ",
+      "bbox": [
+        252.28167724609375,
+        203.74871826171875,
+        351.0208740234375,
+        227.16648864746094
+      ],
+      "font_size": 19.927640914916992,
+      "bold": true,
+      "method": "native",
+      "block_index": 21,
+      "line_index": 1,
+      "heading_level": 3
+    },
+    {
+      "text": "Raﬁk BEZZAOUIA",
+      "native_text": "Raﬁk BEZZAOUIA",
+      "bbox": [
+        80.4530258178711,
+        217.27391052246094,
+        144.98388671875,
+        228.42691040039062
+      ],
+      "font_size": 9.161468505859375,
+      "bold": true,
+      "method": "native",
+      "block_index": 22,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "DEPARTEMENT DES",
+      "native_text": "DEPARTEMENT DES",
+      "bbox": [
+        447.4524841308594,
+        215.02598571777344,
+        523.4951782226562,
+        226.17898559570312
+      ],
+      "font_size": 9.5,
+      "bold": true,
+      "method": "native",
+      "block_index": 23,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "SERVICES  CENTRAUX",
+      "native_text": "SERVICES  CENTRAUX",
+      "bbox": [
+        442.0849914550781,
+        224.52598571777344,
+        528.8740844726562,
+        235.67898559570312
+      ],
+      "font_size": 9.5,
+      "bold": true,
+      "method": "native",
+      "block_index": 23,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "Hela BARGAOUI",
+      "native_text": "Hela BARGAOUI",
+      "bbox": [
+        82.95333099365234,
+        227.2773895263672,
+        142.4923858642578,
+        238.43038940429688
+      ],
+      "font_size": 9.161468505859375,
+      "bold": true,
+      "method": "native",
+      "block_index": 28,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "Héla GHANMI",
+      "native_text": "Héla GHANMI",
+      "bbox": [
+        457.5984802246094,
+        236.5244598388672,
+        513.35302734375,
+        247.67745971679688
+      ],
+      "font_size": 9.5,
+      "bold": true,
+      "method": "native",
+      "block_index": 31,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "GENERAL ",
+      "native_text": "GENERAL ",
+      "bbox": [
+        260.32464599609375,
+        224.7529296875,
+        342.9639587402344,
+        248.1707000732422
+      ],
+      "font_size": 19.927640914916992,
+      "bold": true,
+      "method": "native",
+      "block_index": 32,
+      "line_index": 0,
+      "heading_level": 3
+    },
+    {
+      "text": "Hichem ANENE",
+      "native_text": "Hichem ANENE",
+      "bbox": [
+        236.4346923828125,
+        251.76116943359375,
+        362.3745422363281,
+        275.178955078125
+      ],
+      "font_size": 19.927640914916992,
+      "bold": true,
+      "method": "native",
+      "block_index": 32,
+      "line_index": 1,
+      "heading_level": 3
+    },
+    {
+      "text": "CELLULE  D’ACCES",
+      "native_text": "CELLULE  D’ACCES",
+      "bbox": [
+        449.94146728515625,
+        265.82244873046875,
+        520.3411254882812,
+        276.9754333496094
+      ],
+      "font_size": 9.5,
+      "bold": true,
+      "method": "native",
+      "block_index": 41,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "A L’INFORMATION",
+      "native_text": "A L’INFORMATION",
+      "bbox": [
+        447.84197998046875,
+        275.32244873046875,
+        522.43408203125,
+        286.4754333496094
+      ],
+      "font_size": 9.5,
+      "bold": true,
+      "method": "native",
+      "block_index": 41,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "Ahlem INOUBLI ",
+      "native_text": "Ahlem INOUBLI ",
+      "bbox": [
+        453.9124755859375,
+        284.82244873046875,
+        518.501953125,
+        295.9754333496094
+      ],
+      "font_size": 9.5,
+      "bold": true,
+      "method": "native",
+      "block_index": 46,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "DIRECTION ",
+      "native_text": "DIRECTION ",
+      "bbox": [
+        91.55860900878906,
+        266.237060546875,
+        135.86436462402344,
+        277.3900451660156
+      ],
+      "font_size": 9.161468505859375,
+      "bold": true,
+      "method": "native",
+      "block_index": 47,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "DES RELATIONS",
+      "native_text": "DES RELATIONS",
+      "bbox": [
+        83.4834213256836,
+        276.24053955078125,
+        141.9508056640625,
+        287.3935241699219
+      ],
+      "font_size": 9.161468505859375,
+      "bold": true,
+      "method": "native",
+      "block_index": 47,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "AVEC LE CITOYEN",
+      "native_text": "AVEC LE CITOYEN",
+      "bbox": [
+        79.94942474365234,
+        286.2440185546875,
+        145.48480224609375,
+        297.3970031738281
+      ],
+      "font_size": 9.161468505859375,
+      "bold": true,
+      "method": "native",
+      "block_index": 47,
+      "line_index": 2,
+      "heading_level": 0
+    },
+    {
+      "text": "Mounir GHABRI",
+      "native_text": "Mounir GHABRI",
+      "bbox": [
+        83.59828186035156,
+        296.24749755859375,
+        141.838623046875,
+        307.4004821777344
+      ],
+      "font_size": 9.161468505859375,
+      "bold": true,
+      "method": "native",
+      "block_index": 50,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "SECRETARIAT PERMANENT ",
+      "native_text": "SECRETARIAT PERMANENT ",
+      "bbox": [
+        434.5369873046875,
+        317.9830322265625,
+        538.7484741210938,
+        329.1360168457031
+      ],
+      "font_size": 9.308060646057129,
+      "bold": true,
+      "method": "native",
+      "block_index": 52,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "DIRECTION",
+      "native_text": "DIRECTION",
+      "bbox": [
+        89.56190490722656,
+        321.175537109375,
+        131.87095642089844,
+        332.3285217285156
+      ],
+      "font_size": 9.161468505859375,
+      "bold": true,
+      "method": "native",
+      "block_index": 59,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "CONTRÔLE DE GESTION",
+      "native_text": "CONTRÔLE DE GESTION",
+      "bbox": [
+        65.83992767333984,
+        331.1790466308594,
+        155.59205627441406,
+        342.33203125
+      ],
+      "font_size": 9.161468505859375,
+      "bold": true,
+      "method": "native",
+      "block_index": 59,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "DE LA COMMISSION DE ",
+      "native_text": "DE LA COMMISSION DE ",
+      "bbox": [
+        440.3646545410156,
+        327.4830322265625,
+        532.9107666015625,
+        338.6360168457031
+      ],
+      "font_size": 9.308060646057129,
+      "bold": true,
+      "method": "native",
+      "block_index": 63,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "CONTROLE DES MARCHES",
+      "native_text": "CONTROLE DES MARCHES",
+      "bbox": [
+        435.6131286621094,
+        336.9830322265625,
+        535.6103515625,
+        348.1360168457031
+      ],
+      "font_size": 9.308060646057129,
+      "bold": true,
+      "method": "native",
+      "block_index": 63,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "Zohra BOUCHNAK",
+      "native_text": "Zohra BOUCHNAK",
+      "bbox": [
+        76.45075988769531,
+        342.1800537109375,
+        144.98297119140625,
+        353.3330383300781
+      ],
+      "font_size": 9.161468505859375,
+      "bold": true,
+      "method": "native",
+      "block_index": 64,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "Nabil ZRIBI",
+      "native_text": "Nabil ZRIBI",
+      "bbox": [
+        463.3869934082031,
+        346.4830322265625,
+        507.8374938964844,
+        357.6360168457031
+      ],
+      "font_size": 9.5,
+      "bold": true,
+      "method": "native",
+      "block_index": 65,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "DIRECTION AUDIT",
+      "native_text": "DIRECTION AUDIT",
+      "bbox": [
+        76.7864990234375,
+        370.9840393066406,
+        145.2913360595703,
+        382.13702392578125
+      ],
+      "font_size": 9.161468505859375,
+      "bold": true,
+      "method": "native",
+      "block_index": 66,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "ET INSPECTION",
+      "native_text": "ET INSPECTION",
+      "bbox": [
+        82.21118927001953,
+        380.987548828125,
+        139.87545776367188,
+        392.1405334472656
+      ],
+      "font_size": 9.161468505859375,
+      "bold": true,
+      "method": "native",
+      "block_index": 73,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "Lotﬁ BATTIKH",
+      "native_text": "Lotﬁ BATTIKH",
+      "bbox": [
+        85.25042724609375,
+        391.9885559082031,
+        136.84153747558594,
+        403.14154052734375
+      ],
+      "font_size": 9.161468505859375,
+      "bold": true,
+      "method": "native",
+      "block_index": 77,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "DIRECTION",
+      "native_text": "DIRECTION",
+      "bbox": [
+        463.82501220703125,
+        371.18402099609375,
+        506.1331481933594,
+        382.3370056152344
+      ],
+      "font_size": 9.161468505859375,
+      "bold": true,
+      "method": "native",
+      "block_index": 78,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "DE LA GOUVERNANCE",
+      "native_text": "DE LA GOUVERNANCE",
+      "bbox": [
+        443.3808288574219,
+        382.1850280761719,
+        526.5800170898438,
+        393.3380126953125
+      ],
+      "font_size": 9.161468505859375,
+      "bold": true,
+      "method": "native",
+      "block_index": 78,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "Mohamed Ali SOUILEM",
+      "native_text": "Mohamed Ali SOUILEM",
+      "bbox": [
+        442.0202331542969,
+        393.18603515625,
+        527.9486083984375,
+        404.3390197753906
+      ],
+      "font_size": 9.161468505859375,
+      "bold": true,
+      "method": "native",
+      "block_index": 78,
+      "line_index": 2,
+      "heading_level": 0
+    },
+    {
+      "text": "DIRECTION CENTRALE",
+      "native_text": "DIRECTION CENTRALE",
+      "bbox": [
+        70.26115417480469,
+        418.09503173828125,
+        153.25540161132812,
+        429.2480163574219
+      ],
+      "font_size": 9.161468505859375,
+      "bold": true,
+      "method": "native",
+      "block_index": 79,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "DE LA STRATEGIE ET DE LA ",
+      "native_text": "DE LA STRATEGIE ET DE LA ",
+      "bbox": [
+        63.17548370361328,
+        427.59503173828125,
+        162.33599853515625,
+        438.7480163574219
+      ],
+      "font_size": 9.161468505859375,
+      "bold": true,
+      "method": "native",
+      "block_index": 79,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "DIRECTION",
+      "native_text": "DIRECTION",
+      "bbox": [
+        463.5157775878906,
+        423.27252197265625,
+        505.82391357421875,
+        434.4255065917969
+      ],
+      "font_size": 9.161468505859375,
+      "bold": true,
+      "method": "native",
+      "block_index": 86,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "GESTION DES RISQUES",
+      "native_text": "GESTION DES RISQUES",
+      "bbox": [
+        442.3647766113281,
+        432.77252197265625,
+        526.9811401367188,
+        443.9255065917969
+      ],
+      "font_size": 9.161468505859375,
+      "bold": true,
+      "method": "native",
+      "block_index": 86,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "Mohsen BEN ALI",
+      "native_text": "Mohsen BEN ALI",
+      "bbox": [
+        454.60125732421875,
+        442.27252197265625,
+        514.7490234375,
+        453.4255065917969
+      ],
+      "font_size": 9.161468505859375,
+      "bold": true,
+      "method": "native",
+      "block_index": 90,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "PLANIFICATION",
+      "native_text": "PLANIFICATION",
+      "bbox": [
+        82.17073059082031,
+        437.09503173828125,
+        141.34400939941406,
+        448.2480163574219
+      ],
+      "font_size": 9.161468505859375,
+      "bold": true,
+      "method": "native",
+      "block_index": 91,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "Med Lassâad BEN RAHAL",
+      "native_text": "Med Lassâad BEN RAHAL",
+      "bbox": [
+        63.85240173339844,
+        446.5810241699219,
+        159.65982055664062,
+        457.7340087890625
+      ],
+      "font_size": 9.356414794921875,
+      "bold": true,
+      "method": "native",
+      "block_index": 91,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "DIRECTION CENTRALE",
+      "native_text": "DIRECTION CENTRALE",
+      "bbox": [
+        70.16397094726562,
+        473.1855163574219,
+        153.15821838378906,
+        484.3385009765625
+      ],
+      "font_size": 9.161468505859375,
+      "bold": true,
+      "method": "native",
+      "block_index": 92,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "DIRECTION SECURITE",
+      "native_text": "DIRECTION SECURITE",
+      "bbox": [
+        444.6795654296875,
+        473.603515625,
+        524.57177734375,
+        484.7565002441406
+      ],
+      "font_size": 9.161468505859375,
+      "bold": true,
+      "method": "native",
+      "block_index": 93,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "ET ENVIRONNEMENT",
+      "native_text": "ET ENVIRONNEMENT",
+      "bbox": [
+        445.20965576171875,
+        483.103515625,
+        524.0346069335938,
+        494.2565002441406
+      ],
+      "font_size": 9.161468505859375,
+      "bold": true,
+      "method": "native",
+      "block_index": 100,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": " DE L’EQUIPEMENT",
+      "native_text": " DE L’EQUIPEMENT",
+      "bbox": [
+        77.14362335205078,
+        484.1865234375,
+        146.17062377929688,
+        495.3395080566406
+      ],
+      "font_size": 9.161468505859375,
+      "bold": true,
+      "method": "native",
+      "block_index": 101,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "Jomâa SOUISSI    ",
+      "native_text": "Jomâa SOUISSI    ",
+      "bbox": [
+        457.03973388671875,
+        492.603515625,
+        520.19140625,
+        503.7565002441406
+      ],
+      "font_size": 9.161468505859375,
+      "bold": true,
+      "method": "native",
+      "block_index": 105,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "Nejib SAYARI",
+      "native_text": "Nejib SAYARI",
+      "bbox": [
+        87.32154083251953,
+        495.1875305175781,
+        135.99179077148438,
+        506.34051513671875
+      ],
+      "font_size": 9.161468505859375,
+      "bold": true,
+      "method": "native",
+      "block_index": 106,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "DIRECTION CENTRALE",
+      "native_text": "DIRECTION CENTRALE",
+      "bbox": [
+        443.1246032714844,
+        520.8185424804688,
+        526.117919921875,
+        531.9715576171875
+      ],
+      "font_size": 9.161468505859375,
+      "bold": true,
+      "method": "native",
+      "block_index": 107,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "DIRECTION CENTRALE",
+      "native_text": "DIRECTION CENTRALE",
+      "bbox": [
+        70.27510833740234,
+        519.4403686523438,
+        153.26934814453125,
+        530.5933837890625
+      ],
+      "font_size": 9.161468505859375,
+      "bold": true,
+      "method": "native",
+      "block_index": 108,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "DE L’INFORMATIQUE ET DES ",
+      "native_text": "DE L’INFORMATIQUE ET DES ",
+      "bbox": [
+        59.840972900390625,
+        528.9403686523438,
+        165.70724487304688,
+        540.0933837890625
+      ],
+      "font_size": 9.161468505859375,
+      "bold": true,
+      "method": "native",
+      "block_index": 108,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "DES RESSOURCES",
+      "native_text": "DES RESSOURCES",
+      "bbox": [
+        452.4101867675781,
+        530.3185424804688,
+        516.8394165039062,
+        541.4715576171875
+      ],
+      "font_size": 9.161468505859375,
+      "bold": true,
+      "method": "native",
+      "block_index": 115,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "TELECOMMUNICATIONS",
+      "native_text": "TELECOMMUNICATIONS",
+      "bbox": [
+        65.92829132080078,
+        538.4403686523438,
+        157.63031005859375,
+        549.5933837890625
+      ],
+      "font_size": 9.161468505859375,
+      "bold": true,
+      "method": "native",
+      "block_index": 119,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "Jamel BELGAROUI",
+      "native_text": "Jamel BELGAROUI",
+      "bbox": [
+        78.78321838378906,
+        547.9403686523438,
+        144.77891540527344,
+        559.0933837890625
+      ],
+      "font_size": 9.161468505859375,
+      "bold": true,
+      "method": "native",
+      "block_index": 120,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "HUMAINES",
+      "native_text": "HUMAINES",
+      "bbox": [
+        463.8603515625,
+        539.8185424804688,
+        505.3919372558594,
+        550.9715576171875
+      ],
+      "font_size": 9.161468505859375,
+      "bold": true,
+      "method": "native",
+      "block_index": 121,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "Sarra EL MOULDI",
+      "native_text": "Sarra EL MOULDI",
+      "bbox": [
+        453.2053527832031,
+        549.3185424804688,
+        516.046875,
+        560.4715576171875
+      ],
+      "font_size": 9.161468505859375,
+      "bold": true,
+      "method": "native",
+      "block_index": 121,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "DIRECTION DES",
+      "native_text": "DIRECTION DES",
+      "bbox": [
+        456.0855712890625,
+        574.6360473632812,
+        514.436279296875,
+        585.7890625
+      ],
+      "font_size": 9.161468505859375,
+      "bold": true,
+      "method": "native",
+      "block_index": 128,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "AFFAIRES JURIDIQUES",
+      "native_text": "AFFAIRES JURIDIQUES",
+      "bbox": [
+        444.838623046875,
+        584.1360473632812,
+        525.6929931640625,
+        595.2890625
+      ],
+      "font_size": 9.161468505859375,
+      "bold": true,
+      "method": "native",
+      "block_index": 128,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "DIRECTION ",
+      "native_text": "DIRECTION ",
+      "bbox": [
+        90.3040542602539,
+        569.4768676757812,
+        134.60980224609375,
+        580.6298828125
+      ],
+      "font_size": 9.161468505859375,
+      "bold": true,
+      "method": "native",
+      "block_index": 132,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "DE LA MAÎTRISE",
+      "native_text": "DE LA MAÎTRISE",
+      "bbox": [
+        81.82245635986328,
+        578.9768676757812,
+        141.087646484375,
+        590.1298828125
+      ],
+      "font_size": 9.161468505859375,
+      "bold": true,
+      "method": "native",
+      "block_index": 132,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "DE LA TECHNOLOGIE",
+      "native_text": "DE LA TECHNOLOGIE",
+      "bbox": [
+        72.11279296875,
+        588.4768676757812,
+        150.79554748535156,
+        599.6298828125
+      ],
+      "font_size": 9.161468505859375,
+      "bold": true,
+      "method": "native",
+      "block_index": 132,
+      "line_index": 2,
+      "heading_level": 0
+    },
+    {
+      "text": "Kamel ACHOUR",
+      "native_text": "Kamel ACHOUR",
+      "bbox": [
+        455.88238525390625,
+        594.1395263671875,
+        514.64306640625,
+        605.2925415039062
+      ],
+      "font_size": 9.161468505859375,
+      "bold": true,
+      "method": "native",
+      "block_index": 133,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "Néjib CHTOUROU",
+      "native_text": "Néjib CHTOUROU",
+      "bbox": [
+        78.03224182128906,
+        597.9768676757812,
+        144.8751983642578,
+        609.1298828125
+      ],
+      "font_size": 9.161468505859375,
+      "bold": true,
+      "method": "native",
+      "block_index": 134,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "DIRECTION CENTRALE",
+      "native_text": "DIRECTION CENTRALE",
+      "bbox": [
+        443.76959228515625,
+        620.2835083007812,
+        526.7628784179688,
+        631.4365234375
+      ],
+      "font_size": 9.161468505859375,
+      "bold": true,
+      "method": "native",
+      "block_index": 135,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "DES FINANCES ET",
+      "native_text": "DES FINANCES ET",
+      "bbox": [
+        452.99334716796875,
+        629.7835083007812,
+        517.5313110351562,
+        640.9365234375
+      ],
+      "font_size": 9.161468505859375,
+      "bold": true,
+      "method": "native",
+      "block_index": 142,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "DIRECTION",
+      "native_text": "DIRECTION",
+      "bbox": [
+        91.24427795410156,
+        624.3875122070312,
+        133.5524444580078,
+        635.54052734375
+      ],
+      "font_size": 9.161468505859375,
+      "bold": true,
+      "method": "native",
+      "block_index": 144,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "DES AFFAIRES GENERALES",
+      "native_text": "DES AFFAIRES GENERALES",
+      "bbox": [
+        64.76578521728516,
+        635.3884887695312,
+        160.02920532226562,
+        646.54150390625
+      ],
+      "font_size": 9.161468505859375,
+      "bold": true,
+      "method": "native",
+      "block_index": 144,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "Houda AYED",
+      "native_text": "Houda AYED",
+      "bbox": [
+        89.20339965820312,
+        646.3895263671875,
+        135.59510803222656,
+        657.5425415039062
+      ],
+      "font_size": 9.161468505859375,
+      "bold": true,
+      "method": "native",
+      "block_index": 147,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "COMPTABILITE",
+      "native_text": "COMPTABILITE",
+      "bbox": [
+        457.49920654296875,
+        639.2835083007812,
+        513.022705078125,
+        650.4365234375
+      ],
+      "font_size": 9.161468505859375,
+      "bold": true,
+      "method": "native",
+      "block_index": 148,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "Adel BEN LASSOUED",
+      "native_text": "Adel BEN LASSOUED",
+      "bbox": [
+        446.9237060546875,
+        648.7835083007812,
+        523.5921020507812,
+        659.9365234375
+      ],
+      "font_size": 9.161468505859375,
+      "bold": true,
+      "method": "native",
+      "block_index": 148,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "DIRECTION CENTRALE ",
+      "native_text": "DIRECTION CENTRALE ",
+      "bbox": [
+        69.96075439453125,
+        670.4719848632812,
+        154.95082092285156,
+        681.625
+      ],
+      "font_size": 9.161468505859375,
+      "bold": true,
+      "method": "native",
+      "block_index": 149,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "DIRECTION CENTRALE",
+      "native_text": "DIRECTION CENTRALE",
+      "bbox": [
+        443.7607727050781,
+        670.947021484375,
+        526.7540893554688,
+        682.1000366210938
+      ],
+      "font_size": 9.161468505859375,
+      "bold": true,
+      "method": "native",
+      "block_index": 150,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "DE LA DISTRIBUTION ",
+      "native_text": "DE LA DISTRIBUTION ",
+      "bbox": [
+        72.31086730957031,
+        679.9719848632812,
+        152.59274291992188,
+        691.125
+      ],
+      "font_size": 9.161468505859375,
+      "bold": true,
+      "method": "native",
+      "block_index": 160,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "D’ELECTRICITE ET DU GAZ",
+      "native_text": "D’ELECTRICITE ET DU GAZ",
+      "bbox": [
+        63.56421661376953,
+        689.4719848632812,
+        159.34092712402344,
+        700.625
+      ],
+      "font_size": 9.161468505859375,
+      "bold": true,
+      "method": "native",
+      "block_index": 160,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "D’ORGANISATION ET ",
+      "native_text": "D’ORGANISATION ET ",
+      "bbox": [
+        445.8458251953125,
+        680.447021484375,
+        526.6737060546875,
+        691.6000366210938
+      ],
+      "font_size": 9.161468505859375,
+      "bold": true,
+      "method": "native",
+      "block_index": 161,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "SYSTEME D’INFORMATION",
+      "native_text": "SYSTEME D’INFORMATION",
+      "bbox": [
+        435.5707092285156,
+        689.947021484375,
+        534.9581909179688,
+        701.1000366210938
+      ],
+      "font_size": 9.161468505859375,
+      "bold": true,
+      "method": "native",
+      "block_index": 161,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "Abderrahim TAAMALLAH",
+      "native_text": "Abderrahim TAAMALLAH",
+      "bbox": [
+        64.69509887695312,
+        698.9719848632812,
+        158.21182250976562,
+        710.125
+      ],
+      "font_size": 9.161468505859375,
+      "bold": true,
+      "method": "native",
+      "block_index": 162,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "Marouen OUERDANI",
+      "native_text": "Marouen OUERDANI",
+      "bbox": [
+        447.3477783203125,
+        699.447021484375,
+        523.1776123046875,
+        710.6000366210938
+      ],
+      "font_size": 9.161468505859375,
+      "bold": true,
+      "method": "native",
+      "block_index": 163,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "DIRECTION CENTRALE ",
+      "native_text": "DIRECTION CENTRALE ",
+      "bbox": [
+        77.39849853515625,
+        742.92529296875,
+        166.86170959472656,
+        754.6653442382812
+      ],
+      "font_size": 9.643651008605957,
+      "bold": true,
+      "method": "native",
+      "block_index": 173,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "DE LA PRODUCTION ",
+      "native_text": "DE LA PRODUCTION ",
+      "bbox": [
+        81.081298828125,
+        753.92529296875,
+        163.1798553466797,
+        765.6653442382812
+      ],
+      "font_size": 9.643651008605957,
+      "bold": true,
+      "method": "native",
+      "block_index": 174,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "DIRECTION CENTRALE ",
+      "native_text": "DIRECTION CENTRALE ",
+      "bbox": [
+        257.260498046875,
+        742.92529296875,
+        346.7236633300781,
+        754.6653442382812
+      ],
+      "font_size": 9.643651008605957,
+      "bold": true,
+      "method": "native",
+      "block_index": 175,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "RESEAU DE TRANSPORT ",
+      "native_text": "RESEAU DE TRANSPORT ",
+      "bbox": [
+        254.11709594726562,
+        753.92529296875,
+        349.87451171875,
+        765.6653442382812
+      ],
+      "font_size": 9.643651008605957,
+      "bold": true,
+      "method": "native",
+      "block_index": 175,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "DIRECTION CENTRALE ",
+      "native_text": "DIRECTION CENTRALE ",
+      "bbox": [
+        435.86700439453125,
+        742.92529296875,
+        525.3320922851562,
+        754.6653442382812
+      ],
+      "font_size": 9.643651008605957,
+      "bold": true,
+      "method": "native",
+      "block_index": 176,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "DE LA PRODUCTION ET ",
+      "native_text": "DE LA PRODUCTION ET ",
+      "bbox": [
+        433.9046936035156,
+        753.92529296875,
+        527.3009643554688,
+        765.6653442382812
+      ],
+      "font_size": 9.643651008605957,
+      "bold": true,
+      "method": "native",
+      "block_index": 176,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "D’ELECTRICITE",
+      "native_text": "D’ELECTRICITE",
+      "bbox": [
+        93.01319885253906,
+        764.92529296875,
+        149.15264892578125,
+        776.6653442382812
+      ],
+      "font_size": 9.643651008605957,
+      "bold": true,
+      "method": "native",
+      "block_index": 177,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "Tarek HRIGA",
+      "native_text": "Tarek HRIGA",
+      "bbox": [
+        96.51930236816406,
+        775.92529296875,
+        145.64097595214844,
+        787.6653442382812
+      ],
+      "font_size": 9.643651008605957,
+      "bold": true,
+      "method": "native",
+      "block_index": 178,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "D’ELECTRICITE",
+      "native_text": "D’ELECTRICITE",
+      "bbox": [
+        272.87518310546875,
+        764.92529296875,
+        329.01458740234375,
+        776.6653442382812
+      ],
+      "font_size": 9.643651008605957,
+      "bold": true,
+      "method": "native",
+      "block_index": 179,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "Assâad GHANNOUCHI",
+      "native_text": "Assâad GHANNOUCHI",
+      "bbox": [
+        257.1116943359375,
+        775.92529296875,
+        344.7715759277344,
+        787.6653442382812
+      ],
+      "font_size": 9.643651008605957,
+      "bold": true,
+      "method": "native",
+      "block_index": 179,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "DU TRANSPORT GAZ",
+      "native_text": "DU TRANSPORT GAZ",
+      "bbox": [
+        438.4058837890625,
+        764.92529296875,
+        520.689453125,
+        776.6653442382812
+      ],
+      "font_size": 9.643651008605957,
+      "bold": true,
+      "method": "native",
+      "block_index": 180,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "Abdelmajid SAHBANI",
+      "native_text": "Abdelmajid SAHBANI",
+      "bbox": [
+        437.82928466796875,
+        775.92529296875,
+        521.2586669921875,
+        787.6653442382812
+      ],
+      "font_size": 9.643651008605957,
+      "bold": true,
+      "method": "native",
+      "block_index": 180,
+      "line_index": 1,
+      "heading_level": 0
+    }
+  ]
+}

@@ -1,0 +1,256 @@
+{
+  "schema_version": "teip.table_vision.v1",
+  "report": "Rapport_Annuel_steg_2020_fr",
+  "source_image": "Rapport_Annuel_steg_2020_fr_p024_table001_Consommation de combustible pour la production d'electricite.png",
+  "source_image_path": "C:\\Users\\Adam\\Desktop\\energy\\reports_parsed\\Rapport_Annuel_steg_2020_fr\\tables\\Rapport_Annuel_steg_2020_fr_p024_table001_Consommation de combustible pour la production d'electricite.png",
+  "page": 24,
+  "title_from_filename": "Consommation de combustible pour la production d'electricite",
+  "model_requested": "google/gemma-4-31b-it",
+  "model_used": "google/gemma-4-31b-it",
+  "analyzed_at": "2026-10-13T15:32:56.686018+00:00",
+  "status": "success",
+  "analysis": {
+    "title": "Consommation de combustible pour la production d'electricite",
+    "table_type": "multi_year_comparison",
+    "unit_context": "ktep",
+    "language": "French",
+    "year_context": "2020",
+    "columns": [
+      {
+        "column_id": "c2019",
+        "label": "2019",
+        "kind": "year",
+        "year": 2019,
+        "unit": "ktep",
+        "base_year": null
+      },
+      {
+        "column_id": "c2020",
+        "label": "2020",
+        "kind": "year",
+        "year": 2020,
+        "unit": "ktep",
+        "base_year": null
+      },
+      {
+        "column_id": "cvar_pct",
+        "label": "Var % 2020/2019",
+        "kind": "percentage_variation",
+        "year": null,
+        "unit": "%",
+        "base_year": null
+      },
+      {
+        "column_id": "cpart_pct",
+        "label": "Part % 2020",
+        "kind": "share",
+        "year": null,
+        "unit": "%",
+        "base_year": null
+      }
+    ],
+    "rows": [
+      {
+        "row_id": "r001",
+        "label": "Gaz Naturel",
+        "parent_row_id": null,
+        "level": 0,
+        "role": "component",
+        "section": null,
+        "cells": {
+          "c2019": {
+            "raw": "3 571,4",
+            "value": 3571.4,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "3 407,7",
+            "value": 3407.7,
+            "status": "observed",
+            "note": null
+          },
+          "cvar_pct": {
+            "raw": "-4,6",
+            "value": -4.6,
+            "status": "observed",
+            "note": null
+          },
+          "cpart_pct": {
+            "raw": "83,2",
+            "value": 83.2,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r002",
+        "label": "Gas-oil",
+        "parent_row_id": null,
+        "level": 0,
+        "role": "component",
+        "section": null,
+        "cells": {
+          "c2019": {
+            "raw": "0,2",
+            "value": 0.2,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "5,4",
+            "value": 5.4,
+            "status": "observed",
+            "note": null
+          },
+          "cvar_pct": {
+            "raw": "-",
+            "value": null,
+            "status": "dash",
+            "note": null
+          },
+          "cpart_pct": {
+            "raw": "0,1",
+            "value": 0.1,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r003",
+        "label": "Total STEG",
+        "parent_row_id": null,
+        "level": 0,
+        "role": "subtotal",
+        "section": null,
+        "cells": {
+          "c2019": {
+            "raw": "3 571,6",
+            "value": 3571.6,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "3 413,1",
+            "value": 3413.1,
+            "status": "observed",
+            "note": null
+          },
+          "cvar_pct": {
+            "raw": "-4,4",
+            "value": -4.4,
+            "status": "observed",
+            "note": null
+          },
+          "cpart_pct": {
+            "raw": "83,3",
+            "value": 83.3,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r004",
+        "label": "Gaz naturel pour CPC",
+        "parent_row_id": null,
+        "level": 0,
+        "role": "component",
+        "section": null,
+        "cells": {
+          "c2019": {
+            "raw": "624,4",
+            "value": 624.4,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "680,9",
+            "value": 680.9,
+            "status": "observed",
+            "note": null
+          },
+          "cvar_pct": {
+            "raw": "9,0",
+            "value": 9.0,
+            "status": "observed",
+            "note": null
+          },
+          "cpart_pct": {
+            "raw": "16,7",
+            "value": 16.7,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r005",
+        "label": "Total Général",
+        "parent_row_id": null,
+        "level": 0,
+        "role": "total",
+        "section": null,
+        "cells": {
+          "c2019": {
+            "raw": "4 196",
+            "value": 4196,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "4 094",
+            "value": 4094,
+            "status": "observed",
+            "note": null
+          },
+          "cvar_pct": {
+            "raw": "-2,4",
+            "value": -2.4,
+            "status": "observed",
+            "note": null
+          },
+          "cpart_pct": {
+            "raw": "100",
+            "value": 100,
+            "status": "observed",
+            "note": null
+          }
+        }
+      }
+    ],
+    "footnotes": [],
+    "uncertainties": [],
+    "confidence": "high"
+  },
+  "raw_model_response": null,
+  "validation_errors": [],
+  "usage": {
+    "prompt_tokens": 1244,
+    "completion_tokens": 1700,
+    "total_tokens": 2944,
+    "cost": 0.00068996,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00068996,
+      "upstream_inference_prompt_cost": 0.00011196,
+      "upstream_inference_completions_cost": 0.000578
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "error": null,
+  "duration_seconds": 57.97,
+  "image_sha256": "e11afa1f05ed5e44032bf185992b5fdc5ea246d2784b0041f852a3c6ac615841"
+}

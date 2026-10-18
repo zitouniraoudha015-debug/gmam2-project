@@ -1,0 +1,400 @@
+{
+  "schema_version": "teip.table_vision.v1",
+  "report": "Rapport_Annuel_steg_2020_fr",
+  "source_image": "Rapport_Annuel_steg_2020_fr_p079_table001_Etat de resultat au 31 decembre.png",
+  "source_image_path": "C:\\Users\\Adam\\Desktop\\energy\\reports_parsed\\Rapport_Annuel_steg_2020_fr\\tables\\Rapport_Annuel_steg_2020_fr_p079_table001_Etat de resultat au 31 decembre.png",
+  "page": 79,
+  "title_from_filename": "Etat de resultat au 31 decembre",
+  "model_requested": "google/gemma-4-31b-it",
+  "model_used": "google/gemma-4-31b-it",
+  "analyzed_at": "2026-10-13T16:06:05.110609+00:00",
+  "status": "success",
+  "analysis": {
+    "title": "Etat de resultat au 31 decembre",
+    "table_type": "financial_statement",
+    "unit_context": "DT",
+    "language": "French",
+    "year_context": null,
+    "columns": [
+      {
+        "column_id": "c2019",
+        "label": "2019",
+        "kind": "year",
+        "year": 2019,
+        "unit": "DT",
+        "base_year": null
+      },
+      {
+        "column_id": "c2020",
+        "label": "2020",
+        "kind": "year",
+        "year": 2020,
+        "unit": "DT",
+        "base_year": null
+      }
+    ],
+    "rows": [
+      {
+        "row_id": "r001",
+        "label": "REVENUS",
+        "parent_row_id": null,
+        "level": 0,
+        "role": "total",
+        "section": null,
+        "cells": {
+          "c2019": {
+            "raw": "5 473 687 548",
+            "value": 5473687548,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "5 281 721 967",
+            "value": 5281721967,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r002",
+        "label": "Subvention d'exploitation",
+        "parent_row_id": "r001",
+        "level": 1,
+        "role": "component",
+        "section": null,
+        "cells": {
+          "c2019": {
+            "raw": "1 242 000 000",
+            "value": 1242000000,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "100 000 000",
+            "value": 100000000,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r003",
+        "label": "Coût des ventes",
+        "parent_row_id": "r001",
+        "level": 1,
+        "role": "component",
+        "section": null,
+        "cells": {
+          "c2019": {
+            "raw": "-7 014 105 830",
+            "value": -7014105830,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "-5 225 369 510",
+            "value": -5225369510,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r004",
+        "label": "MARGE BRUTE",
+        "parent_row_id": null,
+        "level": 0,
+        "role": "subtotal",
+        "section": null,
+        "cells": {
+          "c2019": {
+            "raw": "-298 418 282",
+            "value": -298418282,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "156 352 457",
+            "value": 156352457,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r005",
+        "label": "Autres produits d'exploitation",
+        "parent_row_id": null,
+        "level": 0,
+        "role": "component",
+        "section": null,
+        "cells": {
+          "c2019": {
+            "raw": "77 341 935",
+            "value": 77341935,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "281 269 076",
+            "value": 281269076,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r006",
+        "label": "Frais d'administration",
+        "parent_row_id": null,
+        "level": 0,
+        "role": "component",
+        "section": null,
+        "cells": {
+          "c2019": {
+            "raw": "-62 141 757",
+            "value": -62141757,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "-65 361 657",
+            "value": -65361657,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r007",
+        "label": "Autres charges d'exploitation",
+        "parent_row_id": null,
+        "level": 0,
+        "role": "component",
+        "section": null,
+        "cells": {
+          "c2019": {
+            "raw": "-260 861 595",
+            "value": -260861595,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "-238 655 266",
+            "value": -238655266,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r008",
+        "label": "RESULTAT D'EXPLOITATION",
+        "parent_row_id": null,
+        "level": 0,
+        "role": "subtotal",
+        "section": null,
+        "cells": {
+          "c2019": {
+            "raw": "-544 079 699",
+            "value": -544079699,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "133 604 611",
+            "value": 133604611,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r009",
+        "label": "Charges financières nettes",
+        "parent_row_id": null,
+        "level": 0,
+        "role": "component",
+        "section": null,
+        "cells": {
+          "c2019": {
+            "raw": "646 540 612",
+            "value": 646540612,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "-170 561 305",
+            "value": -170561305,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r010",
+        "label": "Produits des placements",
+        "parent_row_id": null,
+        "level": 0,
+        "role": "component",
+        "section": null,
+        "cells": {
+          "c2019": {
+            "raw": "7 493 990",
+            "value": 7493990,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "1 131 411",
+            "value": 1131411,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r011",
+        "label": "Autres gains ordinaires",
+        "parent_row_id": null,
+        "level": 0,
+        "role": "component",
+        "section": null,
+        "cells": {
+          "c2019": {
+            "raw": "13 874 850",
+            "value": 13874850,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "15 453 499",
+            "value": 15453499,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r012",
+        "label": "Autres pertes ordinaires",
+        "parent_row_id": null,
+        "level": 0,
+        "role": "component",
+        "section": null,
+        "cells": {
+          "c2019": {
+            "raw": "-11 018 418",
+            "value": -11018418,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "-33 695 631",
+            "value": -33695631,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r013",
+        "label": "RESULTAT DES ACTIVITES ORDINAIRES AVANT IMPÔT",
+        "parent_row_id": null,
+        "level": 0,
+        "role": "subtotal",
+        "section": null,
+        "cells": {
+          "c2019": {
+            "raw": "112 721 336",
+            "value": 112721336,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "-54 067 416",
+            "value": -54067416,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r014",
+        "label": "Impôt sur les bénéfices",
+        "parent_row_id": null,
+        "level": 0,
+        "role": "component",
+        "section": null,
+        "cells": {
+          "c2019": {
+            "raw": "-6 311 426",
+            "value": -6311426,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "-6 102 710",
+            "value": -6102710,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r015",
+        "label": "RESULTAT NET DE L'EXERCICE",
+        "parent_row_id": null,
+        "level": 0,
+        "role": "total",
+        "section": null,
+        "cells": {
+          "c2019": {
+            "raw": "106 409 910",
+            "value": 106409910,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "-60 170 126",
+            "value": -60170126,
+            "status": "observed",
+            "note": null
+          }
+        }
+      }
+    ],
+    "footnotes": [],
+    "uncertainties": [],
+    "confidence": "high"
+  },
+  "raw_model_response": null,
+  "validation_errors": [],
+  "usage": {
+    "prompt_tokens": 1261,
+    "completion_tokens": 3162,
+    "total_tokens": 4423,
+    "cost": 0.00118857,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00118857,
+      "upstream_inference_prompt_cost": 0.00011349,
+      "upstream_inference_completions_cost": 0.00107508
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "error": null,
+  "duration_seconds": 118.75,
+  "image_sha256": "35697f841d9984759c2188d862ddfaca1f1f01b8fcda5105c578b387d9da79b9"
+}

@@ -1,0 +1,991 @@
+{
+  "method": "native_lines",
+  "native_quality": {
+    "status": "usable",
+    "characters": 1729,
+    "replacement_ratio": 0.0,
+    "private_use_ratio": 0.0,
+    "odd_glyph_ratio": 0.0,
+    "french_word_ratio": 0.4116,
+    "shifted_word_ratio": 0.3384,
+    "suspicion_score": 0.0,
+    "reason": "none"
+  },
+  "line_count": 33,
+  "suspicious_lines": 0,
+  "ocr_attempted_lines": 0,
+  "repaired_lines": 0,
+  "unrecovered_lines": 0,
+  "ocr_errors": [],
+  "lines": [
+    {
+      "block_index": 0,
+      "line_index": 0,
+      "native_text": "MAÎTRISE DE LA TECHNOLOGIE",
+      "bbox": [
+        81.25980377197266,
+        99.98703002929688,
+        235.91102600097656,
+        113.81102752685547
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 23,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.5,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "MAÎTRISE DE LA TECHNOLOGIE"
+    },
+    {
+      "block_index": 2,
+      "line_index": 0,
+      "native_text": "RECHERCHE ET INNOVATION",
+      "bbox": [
+        200.12899780273438,
+        121.94003295898438,
+        394.8409423828125,
+        140.72402954101562
+      ],
+      "fonts": [
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 21,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.3333,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "RECHERCHE ET INNOVATION"
+    },
+    {
+      "block_index": 3,
+      "line_index": 0,
+      "native_text": " Les axes de recherche consistent à la prospection de sujets innovants à fort apport ",
+      "bbox": [
+        70.86609649658203,
+        161.47801208496094,
+        528.2615356445312,
+        177.9140167236328
+      ],
+      "fonts": [
+        "Agenda-Regular",
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 70,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.2857,
+        "shifted_word_ratio": 0.2143,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": " Les axes de recherche consistent à la prospection de sujets innovants à fort apport "
+    },
+    {
+      "block_index": 3,
+      "line_index": 1,
+      "native_text": "technologique et économique pour la STEG, ainsi qu’aux actions de soutien aux ",
+      "bbox": [
+        70.62370300292969,
+        177.7160186767578,
+        527.8820190429688,
+        193.84400939941406
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 66,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.6154,
+        "shifted_word_ratio": 0.5385,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "technologique et économique pour la STEG, ainsi qu’aux actions de soutien aux "
+    },
+    {
+      "block_index": 4,
+      "line_index": 0,
+      "native_text": "unités STEG sur des thématiques qui intéressent leurs activités.",
+      "bbox": [
+        71.25370025634766,
+        193.7160186767578,
+        420.65167236328125,
+        209.84400939941406
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 56,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.4444,
+        "shifted_word_ratio": 0.3333,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "unités STEG sur des thématiques qui intéressent leurs activités."
+    },
+    {
+      "block_index": 5,
+      "line_index": 0,
+      "native_text": "n La production de l’hydrogène vert à partir des énergies renouvelables :",
+      "bbox": [
+        71.79129791259766,
+        223.47801208496094,
+        490.2098693847656,
+        239.9140167236328
+      ],
+      "fonts": [
+        "ZapfDingbatsITC",
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 62,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.3333,
+        "shifted_word_ratio": 0.25,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "n La production de l’hydrogène vert à partir des énergies renouvelables :"
+    },
+    {
+      "block_index": 6,
+      "line_index": 0,
+      "native_text": " Deux appels à projet de production d’hydrogène vert ont été lancés:",
+      "bbox": [
+        70.86609649658203,
+        245.38502502441406,
+        456.8446960449219,
+        261.5130310058594
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 57,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.4167,
+        "shifted_word_ratio": 0.3333,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": " Deux appels à projet de production d’hydrogène vert ont été lancés:"
+    },
+    {
+      "block_index": 7,
+      "line_index": 0,
+      "native_text": "• Le 1er projet consiste à produire de l’hydrogène vert par le biais d’un électrolyseur ",
+      "bbox": [
+        86.73159790039062,
+        266.8160400390625,
+        528.6343383789062,
+        283.25201416015625
+      ],
+      "fonts": [
+        "Agenda-Regular",
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 73,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.3125,
+        "shifted_word_ratio": 0.25,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "• Le 1er projet consiste à produire de l’hydrogène vert par le biais d’un électrolyseur "
+    },
+    {
+      "block_index": 7,
+      "line_index": 1,
+      "native_text": "de puissance 150 kW alimenté à 100 % par une installation photovoltaïque de ",
+      "bbox": [
+        96.76789855957031,
+        283.05401611328125,
+        527.3223876953125,
+        299.1820373535156
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 63,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.4,
+        "shifted_word_ratio": 0.4,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "de puissance 150 kW alimenté à 100 % par une installation photovoltaïque de "
+    },
+    {
+      "block_index": 7,
+      "line_index": 2,
+      "native_text": "250 kWc. ",
+      "bbox": [
+        94.9666976928711,
+        299.05401611328125,
+        147.75372314453125,
+        315.1820373535156
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 7,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "250 kWc. "
+    },
+    {
+      "block_index": 8,
+      "line_index": 0,
+      "native_text": "• Le 2ème projet consiste à l’implémentation de deux prototypes pour la production ",
+      "bbox": [
+        86.75440216064453,
+        320.48602294921875,
+        527.10107421875,
+        336.9219970703125
+      ],
+      "fonts": [
+        "Agenda-Regular",
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 70,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.4615,
+        "shifted_word_ratio": 0.3846,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "• Le 2ème projet consiste à l’implémentation de deux prototypes pour la production "
+    },
+    {
+      "block_index": 8,
+      "line_index": 1,
+      "native_text": "d’électricité et d’hydrogène à Sousse et Béja. Le consortium est composé de ",
+      "bbox": [
+        96.76010131835938,
+        336.7239990234375,
+        527.2706298828125,
+        352.8520202636719
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 64,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.4286,
+        "shifted_word_ratio": 0.3571,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "d’électricité et d’hydrogène à Sousse et Béja. Le consortium est composé de "
+    },
+    {
+      "block_index": 8,
+      "line_index": 2,
+      "native_text": "la STEG, l’Ecole Nationale d’Ingénieurs de Tunis (ENIT) et d’autres partenaires ",
+      "bbox": [
+        96.6895980834961,
+        352.7239990234375,
+        527.455322265625,
+        368.8520202636719
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 69,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.2857,
+        "shifted_word_ratio": 0.2143,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "la STEG, l’Ecole Nationale d’Ingénieurs de Tunis (ENIT) et d’autres partenaires "
+    },
+    {
+      "block_index": 8,
+      "line_index": 3,
+      "native_text": "internationaux. ",
+      "bbox": [
+        96.75779724121094,
+        368.7239990234375,
+        182.673828125,
+        384.8520202636719
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 15,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "internationaux. "
+    },
+    {
+      "block_index": 9,
+      "line_index": 0,
+      "native_text": "n La coopération avec le Commissariat à l’Energie Atomique et aux Energies ",
+      "bbox": [
+        71.79129791259766,
+        411.82403564453125,
+        526.890869140625,
+        428.260009765625
+      ],
+      "fonts": [
+        "ZapfDingbatsITC",
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 63,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.3846,
+        "shifted_word_ratio": 0.3077,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "n La coopération avec le Commissariat à l’Energie Atomique et aux Energies "
+    },
+    {
+      "block_index": 10,
+      "line_index": 0,
+      "native_text": "Alternatives (CEA) et l’Agence Nationale pour la Maîtrise de l’Energie (ANME):",
+      "bbox": [
+        84.85209655761719,
+        427.82403564453125,
+        524.6802978515625,
+        444.260009765625
+      ],
+      "fonts": [
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 68,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.3077,
+        "shifted_word_ratio": 0.3077,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "Alternatives (CEA) et l’Agence Nationale pour la Maîtrise de l’Energie (ANME):"
+    },
+    {
+      "block_index": 11,
+      "line_index": 0,
+      "native_text": "Cette coopération s’est axée sur quatre thèmes de recherche : La mobilité électrique, ",
+      "bbox": [
+        70.88390350341797,
+        449.4930114746094,
+        529.3434448242188,
+        465.9289855957031
+      ],
+      "fonts": [
+        "Agenda-Regular",
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 73,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.3846,
+        "shifted_word_ratio": 0.2308,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "Cette coopération s’est axée sur quatre thèmes de recherche : La mobilité électrique, "
+    },
+    {
+      "block_index": 11,
+      "line_index": 1,
+      "native_text": "l’étude d’impact d’injection de l’électricité des toits solaires dans le réseau, la ",
+      "bbox": [
+        71.18090057373047,
+        465.7309875488281,
+        527.2786865234375,
+        481.8590087890625
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 72,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.375,
+        "shifted_word_ratio": 0.375,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "l’étude d’impact d’injection de l’électricité des toits solaires dans le réseau, la "
+    },
+    {
+      "block_index": 11,
+      "line_index": 2,
+      "native_text": "plateforme de stockage d’électricité par le vecteur hydrogène et l’hybridation ",
+      "bbox": [
+        71.38999938964844,
+        481.7309875488281,
+        527.12744140625,
+        497.8590087890625
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 69,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.4167,
+        "shifted_word_ratio": 0.4167,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "plateforme de stockage d’électricité par le vecteur hydrogène et l’hybridation "
+    },
+    {
+      "block_index": 11,
+      "line_index": 3,
+      "native_text": "technologique au service de la vie en milieu désertique.",
+      "bbox": [
+        70.6260986328125,
+        497.7309875488281,
+        384.5315246582031,
+        513.8590087890625
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 48,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.4444,
+        "shifted_word_ratio": 0.4444,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "technologique au service de la vie en milieu désertique."
+    },
+    {
+      "block_index": 12,
+      "line_index": 0,
+      "native_text": "n La collaboration STEG / Universités :",
+      "bbox": [
+        71.79129791259766,
+        540.83203125,
+        291.2989807128906,
+        557.2680053710938
+      ],
+      "fonts": [
+        "ZapfDingbatsITC",
+        "Agenda-Bold",
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 33,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.4,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "n La collaboration STEG / Universités :"
+    },
+    {
+      "block_index": 13,
+      "line_index": 0,
+      "native_text": "Dans le cadre des contrats de recherche entre la STEG et les universités tunisiennes, ",
+      "bbox": [
+        71.25489807128906,
+        562.739013671875,
+        529.3923950195312,
+        578.8670043945312
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 72,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.6429,
+        "shifted_word_ratio": 0.5,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "Dans le cadre des contrats de recherche entre la STEG et les universités tunisiennes, "
+    },
+    {
+      "block_index": 13,
+      "line_index": 1,
+      "native_text": "trois projets de recherche ont été réalisés:",
+      "bbox": [
+        71.03289794921875,
+        578.5010375976562,
+        306.4573974609375,
+        594.93701171875
+      ],
+      "fonts": [
+        "Agenda-Bold",
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 38,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.4286,
+        "shifted_word_ratio": 0.4286,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "trois projets de recherche ont été réalisés:"
+    },
+    {
+      "block_index": 15,
+      "line_index": 0,
+      "native_text": "• Une recherche doctorale portant sur« la caractérisation du réseau électrique de ",
+      "bbox": [
+        69.72370147705078,
+        600.4089965820312,
+        527.3262939453125,
+        616.5369873046875
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 70,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.4545,
+        "shifted_word_ratio": 0.3636,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "• Une recherche doctorale portant sur« la caractérisation du réseau électrique de "
+    },
+    {
+      "block_index": 15,
+      "line_index": 1,
+      "native_text": "la STEG pour la définition d’un schéma de communication CPL robuste pour le ",
+      "bbox": [
+        79.68810272216797,
+        616.4089965820312,
+        527.3226318359375,
+        632.5369873046875
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 63,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.5714,
+        "shifted_word_ratio": 0.5,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "la STEG pour la définition d’un schéma de communication CPL robuste pour le "
+    },
+    {
+      "block_index": 15,
+      "line_index": 2,
+      "native_text": "Smart-Grid », soutenue en décembre 2020, entrant dans le cadre d’un partenariat ",
+      "bbox": [
+        79.31729888916016,
+        632.4089965820312,
+        528.2610473632812,
+        648.5369873046875
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 68,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.3333,
+        "shifted_word_ratio": 0.3333,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "Smart-Grid », soutenue en décembre 2020, entrant dans le cadre d’un partenariat "
+    },
+    {
+      "block_index": 15,
+      "line_index": 3,
+      "native_text": "entre la STEG et l’Ecole Polytechnique de Tunis;",
+      "bbox": [
+        79.76010131835938,
+        648.1710205078125,
+        347.10601806640625,
+        664.6069946289062
+      ],
+      "fonts": [
+        "Agenda-Regular",
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 41,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.5556,
+        "shifted_word_ratio": 0.4444,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "entre la STEG et l’Ecole Polytechnique de Tunis;"
+    },
+    {
+      "block_index": 16,
+      "line_index": 0,
+      "native_text": "Un postdoctoral portant sur «l’analyse prédictive à la maintenance des câbles ",
+      "bbox": [
+        70.96929931640625,
+        670.0780029296875,
+        527.5162353515625,
+        686.2059936523438
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 67,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.3333,
+        "shifted_word_ratio": 0.25,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "Un postdoctoral portant sur «l’analyse prédictive à la maintenance des câbles "
+    },
+    {
+      "block_index": 16,
+      "line_index": 1,
+      "native_text": "souterrains HTA et l’estimation des pertes techniques par le biais de Machine ",
+      "bbox": [
+        71.19969940185547,
+        686.0780029296875,
+        527.32373046875,
+        702.2059936523438
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 66,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.3846,
+        "shifted_word_ratio": 0.3846,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "souterrains HTA et l’estimation des pertes techniques par le biais de Machine "
+    },
+    {
+      "block_index": 16,
+      "line_index": 2,
+      "native_text": "Learning», initié dans le cadre d’un partenariat entre la STEG et l’Ecole Polytechnique ",
+      "bbox": [
+        71.25489807128906,
+        701.8400268554688,
+        527.3231201171875,
+        718.2760009765625
+      ],
+      "fonts": [
+        "Agenda-Regular",
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 75,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.4667,
+        "shifted_word_ratio": 0.4,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "Learning», initié dans le cadre d’un partenariat entre la STEG et l’Ecole Polytechnique "
+    },
+    {
+      "block_index": 16,
+      "line_index": 3,
+      "native_text": "de Tunis;",
+      "bbox": [
+        71.256103515625,
+        717.8400268554688,
+        122.4801025390625,
+        734.2760009765625
+      ],
+      "fonts": [
+        "Agenda-Regular",
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 8,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.5,
+        "shifted_word_ratio": 0.5,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "de Tunis;"
+    },
+    {
+      "block_index": 17,
+      "line_index": 0,
+      "native_text": "58",
+      "bbox": [
+        504.2850036621094,
+        762.02880859375,
+        524.125,
+        782.956787109375
+      ],
+      "fonts": [
+        "Futura-Light"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 2,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "58"
+    },
+    {
+      "block_index": 18,
+      "line_index": 0,
+      "native_text": "RAPPORT ANNUEL 2020",
+      "bbox": [
+        408.0899963378906,
+        784.482421875,
+        504.9849548339844,
+        796.2544555664062
+      ],
+      "fonts": [
+        "Futura-Light"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 17,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "RAPPORT ANNUEL 2020"
+    }
+  ]
+}

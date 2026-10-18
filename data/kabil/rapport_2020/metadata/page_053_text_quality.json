@@ -1,0 +1,546 @@
+{
+  "method": "native_lines",
+  "native_quality": {
+    "status": "usable",
+    "characters": 836,
+    "replacement_ratio": 0.0,
+    "private_use_ratio": 0.0,
+    "odd_glyph_ratio": 0.0,
+    "french_word_ratio": 0.3973,
+    "shifted_word_ratio": 0.3356,
+    "suspicion_score": 0.0,
+    "reason": "none"
+  },
+  "line_count": 18,
+  "suspicious_lines": 0,
+  "ocr_attempted_lines": 0,
+  "repaired_lines": 0,
+  "unrecovered_lines": 0,
+  "ocr_errors": [],
+  "lines": [
+    {
+      "block_index": 0,
+      "line_index": 0,
+      "native_text": "RESSOURCES HUMAINES ET SECURITE DU PERSONNEL",
+      "bbox": [
+        75.96849822998047,
+        86.05001831054688,
+        341.08343505859375,
+        99.87401580810547
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 39,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.3333,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "RESSOURCES HUMAINES ET SECURITE DU PERSONNEL"
+    },
+    {
+      "block_index": 2,
+      "line_index": 0,
+      "native_text": "DEVELOPPEMENT DE LA GESTION DES RESSOURCES HUMAINES",
+      "bbox": [
+        85.64070129394531,
+        113.43704223632812,
+        510.0039367675781,
+        132.22103881835938
+      ],
+      "fonts": [
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 45,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.4286,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "DEVELOPPEMENT DE LA GESTION DES RESSOURCES HUMAINES"
+    },
+    {
+      "block_index": 3,
+      "line_index": 0,
+      "native_text": "En matière de développement de la Gestion des Ressources Humaines, plusieurs ",
+      "bbox": [
+        71.46489715576172,
+        147.30503845214844,
+        526.88916015625,
+        163.7410430908203
+      ],
+      "fonts": [
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 66,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.4545,
+        "shifted_word_ratio": 0.3636,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "En matière de développement de la Gestion des Ressources Humaines, plusieurs "
+    },
+    {
+      "block_index": 3,
+      "line_index": 1,
+      "native_text": "actions ont été accomplies durant l’année 2020, soient: ",
+      "bbox": [
+        71.39649963378906,
+        163.30503845214844,
+        380.4311218261719,
+        179.7410430908203
+      ],
+      "fonts": [
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 48,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.375,
+        "shifted_word_ratio": 0.375,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "actions ont été accomplies durant l’année 2020, soient: "
+    },
+    {
+      "block_index": 4,
+      "line_index": 0,
+      "native_text": "• L’élaboration du Référentiel des emplois-types clés et des compétences et sa ",
+      "bbox": [
+        72.55840301513672,
+        184.97398376464844,
+        527.3043212890625,
+        201.4099884033203
+      ],
+      "fonts": [
+        "Agenda-Regular",
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 67,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.4615,
+        "shifted_word_ratio": 0.4615,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "• L’élaboration du Référentiel des emplois-types clés et des compétences et sa "
+    },
+    {
+      "block_index": 4,
+      "line_index": 1,
+      "native_text": "validation par le Comité de pilotage. Dans ce cadre, la démarche suivante a été ",
+      "bbox": [
+        81.66950225830078,
+        201.2119903564453,
+        527.3232421875,
+        217.33998107910156
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 66,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.4286,
+        "shifted_word_ratio": 0.3571,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "validation par le Comité de pilotage. Dans ce cadre, la démarche suivante a été "
+    },
+    {
+      "block_index": 5,
+      "line_index": 0,
+      "native_text": "adoptée :",
+      "bbox": [
+        82.29229736328125,
+        217.2119903564453,
+        135.80308532714844,
+        233.33998107910156
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 8,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "adoptée :"
+    },
+    {
+      "block_index": 6,
+      "line_index": 0,
+      "native_text": "• L’organisation de 58 ateliers de travail, afin d’élaborer les fiches de poste ",
+      "bbox": [
+        98.10440063476562,
+        238.88099670410156,
+        497.2004089355469,
+        255.0089874267578
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 67,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.3846,
+        "shifted_word_ratio": 0.3846,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "• L’organisation de 58 ateliers de travail, afin d’élaborer les fiches de poste "
+    },
+    {
+      "block_index": 6,
+      "line_index": 1,
+      "native_text": "couvertes par les emplois types clés ; ",
+      "bbox": [
+        108.09500122070312,
+        254.88099670410156,
+        311.9715881347656,
+        271.0090026855469
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 32,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.3333,
+        "shifted_word_ratio": 0.3333,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "couvertes par les emplois types clés ; "
+    },
+    {
+      "block_index": 7,
+      "line_index": 0,
+      "native_text": "• La définition de 18 critères de compétence ; ",
+      "bbox": [
+        98.10440063476562,
+        276.54998779296875,
+        345.7710876464844,
+        292.6780090332031
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 38,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.5,
+        "shifted_word_ratio": 0.3333,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "• La définition de 18 critères de compétence ; "
+    },
+    {
+      "block_index": 8,
+      "line_index": 0,
+      "native_text": "• La rédaction, modélisation et consolidation de plus de 235 fiches de ",
+      "bbox": [
+        98.10440063476562,
+        298.22003173828125,
+        477.18206787109375,
+        314.3480529785156
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 59,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.6,
+        "shifted_word_ratio": 0.5,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "• La rédaction, modélisation et consolidation de plus de 235 fiches de "
+    },
+    {
+      "block_index": 8,
+      "line_index": 1,
+      "native_text": "postes et de 80 fiches emplois-types clés.",
+      "bbox": [
+        108.2300033569336,
+        314.22003173828125,
+        334.4904479980469,
+        330.3480529785156
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 36,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.2857,
+        "shifted_word_ratio": 0.2857,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "postes et de 80 fiches emplois-types clés."
+    },
+    {
+      "block_index": 9,
+      "line_index": 0,
+      "native_text": "• L’élaboration de la Politique de Gestion et de Développement Managérial visant ",
+      "bbox": [
+        72.55840301513672,
+        335.6510314941406,
+        528.26123046875,
+        352.0870056152344
+      ],
+      "fonts": [
+        "Agenda-Regular",
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 69,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.4167,
+        "shifted_word_ratio": 0.4167,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "• L’élaboration de la Politique de Gestion et de Développement Managérial visant "
+    },
+    {
+      "block_index": 9,
+      "line_index": 1,
+      "native_text": "à permettre aux managers de l’entreprise, d’acquérir de nouvelles pratiques ",
+      "bbox": [
+        82.29229736328125,
+        351.8890075683594,
+        527.517578125,
+        368.01702880859375
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 66,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.25,
+        "shifted_word_ratio": 0.25,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "à permettre aux managers de l’entreprise, d’acquérir de nouvelles pratiques "
+    },
+    {
+      "block_index": 9,
+      "line_index": 2,
+      "native_text": "managériales, afin d’améliorer et de renforcer leurs compétences managériales ",
+      "bbox": [
+        82.73390197753906,
+        367.8890075683594,
+        527.5167236328125,
+        384.01702880859375
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 69,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.3,
+        "shifted_word_ratio": 0.3,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "managériales, afin d’améliorer et de renforcer leurs compétences managériales "
+    },
+    {
+      "block_index": 9,
+      "line_index": 3,
+      "native_text": "et ce, pour une meilleure conduite de changement. ",
+      "bbox": [
+        82.5947036743164,
+        383.8890075683594,
+        378.22991943359375,
+        400.01702880859375
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 42,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.5,
+        "shifted_word_ratio": 0.5,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "et ce, pour une meilleure conduite de changement. "
+    },
+    {
+      "block_index": 10,
+      "line_index": 0,
+      "native_text": "52",
+      "bbox": [
+        504.14300537109375,
+        762.02880859375,
+        523.9829711914062,
+        782.956787109375
+      ],
+      "fonts": [
+        "Futura-Light"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 2,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "52"
+    },
+    {
+      "block_index": 11,
+      "line_index": 0,
+      "native_text": "RAPPORT ANNUEL 2020",
+      "bbox": [
+        407.7120056152344,
+        783.773681640625,
+        504.60693359375,
+        795.5457153320312
+      ],
+      "fonts": [
+        "Futura-Light"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 17,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "RAPPORT ANNUEL 2020"
+    }
+  ]
+}

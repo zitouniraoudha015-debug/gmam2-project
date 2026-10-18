@@ -1,0 +1,159 @@
+{
+  "schema_version": "teip.chart_vision.test.v2",
+  "report": "Rapport_Annuel_steg_2020_fr",
+  "source_image": "Rapport_Annuel_steg_2020_fr_p030_fig001_Drr aux 100 km.png",
+  "source_image_path": "C:\\Users\\Adam\\Desktop\\energy\\reports_parsed\\Rapport_Annuel_steg_2020_fr\\figures_filtered\\charts_for_extraction\\Rapport_Annuel_steg_2020_fr_p030_fig001_Drr aux 100 km.png",
+  "page": 30,
+  "title_from_filename": "Drr aux 100 km",
+  "model_requested": "google/gemma-4-31b-it",
+  "model_used": "google/gemma-4-31b-it",
+  "analyzed_at": "2026-10-13T15:06:03.537097+00:00",
+  "status": "success",
+  "analysis": {
+    "title": "DRR/100 km",
+    "figure_type": "line_chart",
+    "language": "French",
+    "description": "A line chart showing the evolution of DRR per 100 km from 2015 to 2020. The chart features a blue line with red markers at each data point, with explicit numerical values printed above each marker.",
+    "subject": "DRR per 100 km",
+    "x_axis": {
+      "label": "Années",
+      "unit": "Year",
+      "categories_or_range": [
+        "2015",
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020"
+      ],
+      "scale": "linear"
+    },
+    "y_axis": {
+      "label": null,
+      "unit": null,
+      "range": "4 to 12",
+      "scale": "linear"
+    },
+    "legend": [],
+    "time_period": {
+      "start": "2015",
+      "end": "2020",
+      "granularity": "yearly"
+    },
+    "units": [
+      "DRR/100 km"
+    ],
+    "data_points": [
+      {
+        "series": "DRR/100 km",
+        "category_or_time": "2015",
+        "value": 6.19,
+        "unit": null,
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "DRR/100 km",
+        "category_or_time": "2016",
+        "value": 5.74,
+        "unit": null,
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "DRR/100 km",
+        "category_or_time": "2017",
+        "value": 6.99,
+        "unit": null,
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "DRR/100 km",
+        "category_or_time": "2018",
+        "value": 7.58,
+        "unit": null,
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "DRR/100 km",
+        "category_or_time": "2019",
+        "value": 9.0,
+        "unit": null,
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "DRR/100 km",
+        "category_or_time": "2020",
+        "value": 8.49,
+        "unit": null,
+        "value_kind": "explicit_label",
+        "notes": "Value is in bold"
+      }
+    ],
+    "visible_text": [
+      "DRR/100 km",
+      "Années",
+      "12",
+      "10",
+      "8",
+      "6",
+      "4",
+      "2015",
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "6,19",
+      "5,74",
+      "6,99",
+      "7,58",
+      "9,00",
+      "8,49"
+    ],
+    "trends": [
+      "General upward trend from 2016 to 2019",
+      "Slight decrease between 2015 and 2016",
+      "Decrease between 2019 and 2020"
+    ],
+    "key_observations": [
+      "The peak value occurred in 2019 at 9.00",
+      "The lowest value occurred in 2016 at 5.74"
+    ],
+    "comparisons": [
+      "The 2020 value (8.49) is higher than the 2015 starting value (6.19)"
+    ],
+    "uncertainties": [],
+    "data_extraction_feasibility": "high",
+    "confidence": "high"
+  },
+  "raw_model_response": null,
+  "usage": {
+    "prompt_tokens": 851,
+    "completion_tokens": 1099,
+    "total_tokens": 1950,
+    "cost": 0.00044513,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 128,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00044513,
+      "upstream_inference_prompt_cost": 7.147e-05,
+      "upstream_inference_completions_cost": 0.00037366
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "error": null,
+  "duration_seconds": 37.38
+}

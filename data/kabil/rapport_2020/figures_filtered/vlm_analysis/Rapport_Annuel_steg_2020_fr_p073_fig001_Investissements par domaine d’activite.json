@@ -1,0 +1,341 @@
+{
+  "schema_version": "teip.chart_vision.test.v2",
+  "report": "Rapport_Annuel_steg_2020_fr",
+  "source_image": "Rapport_Annuel_steg_2020_fr_p073_fig001_Investissements par domaine d’activite.png",
+  "source_image_path": "C:\\Users\\Adam\\Desktop\\energy\\reports_parsed\\Rapport_Annuel_steg_2020_fr\\figures_filtered\\charts_for_extraction\\Rapport_Annuel_steg_2020_fr_p073_fig001_Investissements par domaine d’activite.png",
+  "page": 73,
+  "title_from_filename": "Investissements par domaine d’activite",
+  "model_requested": "google/gemma-4-31b-it",
+  "model_used": "google/gemma-4-31b-it",
+  "analyzed_at": "2026-10-13T15:18:25.014116+00:00",
+  "status": "success",
+  "analysis": {
+    "title": "Investissements par domaine d’activite",
+    "figure_type": "bar_chart",
+    "language": "French",
+    "description": "A grouped bar chart showing investments across five different activity domains from 2016 to 2020. Each year has a cluster of five colored bars representing different sectors.",
+    "subject": "Investments by activity domain",
+    "x_axis": {
+      "label": "Années",
+      "unit": "Year",
+      "categories_or_range": [
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020"
+      ],
+      "scale": "categorical"
+    },
+    "y_axis": {
+      "label": "(MDT)",
+      "unit": "Million Tunisian Dinars",
+      "range": [
+        0,
+        800
+      ],
+      "scale": "linear"
+    },
+    "legend": [
+      {
+        "label": "Production Electricité",
+        "color": "yellow",
+        "description": "Electricity Production"
+      },
+      {
+        "label": "Transport Electricité",
+        "color": "green",
+        "description": "Electricity Transmission"
+      },
+      {
+        "label": "Distribution Electricité",
+        "color": "red",
+        "description": "Electricity Distribution"
+      },
+      {
+        "label": "Gaz",
+        "color": "blue",
+        "description": "Gas"
+      },
+      {
+        "label": "Divers",
+        "color": "grey",
+        "description": "Miscellaneous"
+      }
+    ],
+    "time_period": {
+      "start": "2016",
+      "end": "2020",
+      "granularity": "yearly"
+    },
+    "units": [
+      "MDT"
+    ],
+    "data_points": [
+      {
+        "series": "Production Electricité",
+        "category_or_time": "2016",
+        "value": 335,
+        "unit": "MDT",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Transport Electricité",
+        "category_or_time": "2016",
+        "value": 55,
+        "unit": "MDT",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Distribution Electricité",
+        "category_or_time": "2016",
+        "value": 121,
+        "unit": "MDT",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Gaz",
+        "category_or_time": "2016",
+        "value": 79,
+        "unit": "MDT",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Divers",
+        "category_or_time": "2016",
+        "value": 33,
+        "unit": "MDT",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Production Electricité",
+        "category_or_time": "2017",
+        "value": 115,
+        "unit": "MDT",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Transport Electricité",
+        "category_or_time": "2017",
+        "value": 203,
+        "unit": "MDT",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Distribution Electricité",
+        "category_or_time": "2017",
+        "value": 137,
+        "unit": "MDT",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Gaz",
+        "category_or_time": "2017",
+        "value": 79,
+        "unit": "MDT",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Divers",
+        "category_or_time": "2017",
+        "value": 12,
+        "unit": "MDT",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Production Electricité",
+        "category_or_time": "2018",
+        "value": 698,
+        "unit": "MDT",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Transport Electricité",
+        "category_or_time": "2018",
+        "value": 203,
+        "unit": "MDT",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Distribution Electricité",
+        "category_or_time": "2018",
+        "value": 150,
+        "unit": "MDT",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Gaz",
+        "category_or_time": "2018",
+        "value": 95,
+        "unit": "MDT",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Divers",
+        "category_or_time": "2018",
+        "value": 15,
+        "unit": "MDT",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Production Electricité",
+        "category_or_time": "2019",
+        "value": 614,
+        "unit": "MDT",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Transport Electricité",
+        "category_or_time": "2019",
+        "value": 88,
+        "unit": "MDT",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Distribution Electricité",
+        "category_or_time": "2019",
+        "value": 157,
+        "unit": "MDT",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Gaz",
+        "category_or_time": "2019",
+        "value": 101,
+        "unit": "MDT",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Divers",
+        "category_or_time": "2019",
+        "value": 44,
+        "unit": "MDT",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Production Electricité",
+        "category_or_time": "2020",
+        "value": 185,
+        "unit": "MDT",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Transport Electricité",
+        "category_or_time": "2020",
+        "value": 28,
+        "unit": "MDT",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Distribution Electricité",
+        "category_or_time": "2020",
+        "value": 128,
+        "unit": "MDT",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Gaz",
+        "category_or_time": "2020",
+        "value": 77,
+        "unit": "MDT",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Divers",
+        "category_or_time": "2020",
+        "value": 23,
+        "unit": "MDT",
+        "value_kind": "explicit_label",
+        "notes": null
+      }
+    ],
+    "visible_text": [
+      "(MDT)",
+      "800",
+      "600",
+      "400",
+      "200",
+      "0",
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "Années",
+      "Production Electricité",
+      "Transport Electricité",
+      "Distribution Electricité",
+      "Gaz",
+      "Divers"
+    ],
+    "trends": [
+      {
+        "series": "Production Electricité",
+        "observation": "Peaked in 2018 (698 MDT) and 2019 (614 MDT) before dropping significantly in 2020 (185 MDT)."
+      }
+    ],
+    "key_observations": [
+      "Production Electricité is the dominant investment area in most years, especially 2018 and 2019.",
+      "Investments in 2018 were the highest overall across the observed period."
+    ],
+    "comparisons": [
+      {
+        "comparison": "Production Electricité vs others in 2018",
+        "observation": "Production Electricité (698 MDT) was more than 3 times the next highest category (Transport Electricité at 203 MDT)."
+      }
+    ],
+    "uncertainties": [],
+    "data_extraction_feasibility": "high",
+    "confidence": "high"
+  },
+  "raw_model_response": null,
+  "usage": {
+    "prompt_tokens": 851,
+    "completion_tokens": 2505,
+    "total_tokens": 3356,
+    "cost": 0.00092829,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00092829,
+      "upstream_inference_prompt_cost": 7.659e-05,
+      "upstream_inference_completions_cost": 0.0008517
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "error": null,
+  "duration_seconds": 149.9
+}

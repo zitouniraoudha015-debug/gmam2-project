@@ -1,0 +1,370 @@
+{
+  "method": "native_lines",
+  "native_quality": {
+    "status": "usable",
+    "characters": 189,
+    "replacement_ratio": 0.0,
+    "private_use_ratio": 0.0,
+    "odd_glyph_ratio": 0.0,
+    "french_word_ratio": 0.3077,
+    "shifted_word_ratio": 0.0,
+    "suspicion_score": 0.0,
+    "reason": "none"
+  },
+  "line_count": 12,
+  "suspicious_lines": 0,
+  "ocr_attempted_lines": 0,
+  "repaired_lines": 0,
+  "unrecovered_lines": 0,
+  "ocr_errors": [],
+  "lines": [
+    {
+      "block_index": 1,
+      "line_index": 0,
+      "native_text": "RESSOURCES",
+      "bbox": [
+        325.9620056152344,
+        268.5039978027344,
+        488.0370178222656,
+        303.5439758300781
+      ],
+      "fonts": [
+        "Agenda-Semibold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 10,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "RESSOURCES"
+    },
+    {
+      "block_index": 1,
+      "line_index": 1,
+      "native_text": "HUMAINES",
+      "bbox": [
+        325.9620056152344,
+        300.5039978027344,
+        465.6360168457031,
+        335.5439758300781
+      ],
+      "fonts": [
+        "Agenda-Semibold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 8,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "HUMAINES"
+    },
+    {
+      "block_index": 1,
+      "line_index": 2,
+      "native_text": "ET SECURITE",
+      "bbox": [
+        325.9620056152344,
+        332.5040283203125,
+        481.33203125,
+        367.54400634765625
+      ],
+      "fonts": [
+        "Agenda-Semibold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 10,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.5,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "ET SECURITE"
+    },
+    {
+      "block_index": 1,
+      "line_index": 3,
+      "native_text": "DU PERSONNEL",
+      "bbox": [
+        325.9620056152344,
+        364.5040283203125,
+        523.1790161132812,
+        399.54400634765625
+      ],
+      "fonts": [
+        "Agenda-Semibold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 11,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.5,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "DU PERSONNEL"
+    },
+    {
+      "block_index": 6,
+      "line_index": 0,
+      "native_text": "• EFFECTIFS",
+      "bbox": [
+        321.5539855957031,
+        427.416015625,
+        387.00396728515625,
+        443.76800537109375
+      ],
+      "fonts": [
+        "Agenda-Semibold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 10,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "• EFFECTIFS"
+    },
+    {
+      "block_index": 6,
+      "line_index": 1,
+      "native_text": "• FORMATION ET PERFECTIONNEMENT",
+      "bbox": [
+        321.5539855957031,
+        443.416015625,
+        549.4151611328125,
+        459.76800537109375
+      ],
+      "fonts": [
+        "Agenda-Semibold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 28,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.3333,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "• FORMATION ET PERFECTIONNEMENT"
+    },
+    {
+      "block_index": 6,
+      "line_index": 2,
+      "native_text": "• ACTIONS SOCIALES ET MEDICALES",
+      "bbox": [
+        321.5539855957031,
+        459.416015625,
+        532.776123046875,
+        475.76800537109375
+      ],
+      "fonts": [
+        "Agenda-Semibold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 27,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.25,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "• ACTIONS SOCIALES ET MEDICALES"
+    },
+    {
+      "block_index": 6,
+      "line_index": 3,
+      "native_text": "• DEVELOPPEMENT DE LA GESTION DES ",
+      "bbox": [
+        321.5539855957031,
+        475.416015625,
+        554.5474853515625,
+        491.76800537109375
+      ],
+      "fonts": [
+        "Agenda-Semibold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 28,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.6,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "• DEVELOPPEMENT DE LA GESTION DES "
+    },
+    {
+      "block_index": 6,
+      "line_index": 4,
+      "native_text": "RESSOURCES HUMAINES",
+      "bbox": [
+        331.4599914550781,
+        491.416015625,
+        475.4681396484375,
+        507.76800537109375
+      ],
+      "fonts": [
+        "Agenda-Semibold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 18,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "RESSOURCES HUMAINES"
+    },
+    {
+      "block_index": 6,
+      "line_index": 5,
+      "native_text": "• SECURITE DU PERSONNEL",
+      "bbox": [
+        321.5539855957031,
+        507.4159851074219,
+        481.09515380859375,
+        523.7680053710938
+      ],
+      "fonts": [
+        "Agenda-Semibold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 20,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.3333,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "• SECURITE DU PERSONNEL"
+    },
+    {
+      "block_index": 27,
+      "line_index": 0,
+      "native_text": "45",
+      "bbox": [
+        504.6520080566406,
+        761.3201293945312,
+        523.083984375,
+        782.2481079101562
+      ],
+      "fonts": [
+        "Futura-Light"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 2,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "45"
+    },
+    {
+      "block_index": 28,
+      "line_index": 0,
+      "native_text": "RAPPORT ANNUEL 2020",
+      "bbox": [
+        408.56298828125,
+        784.482421875,
+        505.4569396972656,
+        796.2544555664062
+      ],
+      "fonts": [
+        "Futura-Light"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 17,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "RAPPORT ANNUEL 2020"
+    }
+  ]
+}

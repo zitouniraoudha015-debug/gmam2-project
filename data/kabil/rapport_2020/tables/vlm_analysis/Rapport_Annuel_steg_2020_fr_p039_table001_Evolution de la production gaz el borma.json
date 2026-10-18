@@ -1,0 +1,256 @@
+{
+  "schema_version": "teip.table_vision.v1",
+  "report": "Rapport_Annuel_steg_2020_fr",
+  "source_image": "Rapport_Annuel_steg_2020_fr_p039_table001_Evolution de la production gaz el borma.png",
+  "source_image_path": "C:\\Users\\Adam\\Desktop\\energy\\reports_parsed\\Rapport_Annuel_steg_2020_fr\\tables\\Rapport_Annuel_steg_2020_fr_p039_table001_Evolution de la production gaz el borma.png",
+  "page": 39,
+  "title_from_filename": "Evolution de la production gaz el borma",
+  "model_requested": "google/gemma-4-31b-it",
+  "model_used": "google/gemma-4-31b-it",
+  "analyzed_at": "2026-10-13T15:49:55.635232+00:00",
+  "status": "success",
+  "analysis": {
+    "title": "Evolution de la production gaz el borma",
+    "table_type": "time_series",
+    "unit_context": "ktep",
+    "language": "French",
+    "year_context": null,
+    "columns": [
+      {
+        "column_id": "c2019",
+        "label": "2019",
+        "kind": "year",
+        "year": 2019,
+        "unit": "ktep",
+        "base_year": null
+      },
+      {
+        "column_id": "c2020",
+        "label": "2020",
+        "kind": "year",
+        "year": 2020,
+        "unit": "ktep",
+        "base_year": null
+      },
+      {
+        "column_id": "c_var_qty",
+        "label": "Evolution 2020/2019 en Qté",
+        "kind": "absolute_variation",
+        "year": null,
+        "unit": "ktep",
+        "base_year": null
+      },
+      {
+        "column_id": "c_var_pct",
+        "label": "Evolution 2020/2019 en %",
+        "kind": "percentage_variation",
+        "year": null,
+        "unit": "%",
+        "base_year": null
+      }
+    ],
+    "rows": [
+      {
+        "row_id": "r001",
+        "label": "Fuel gaz SITEP",
+        "parent_row_id": null,
+        "level": 0,
+        "role": "component",
+        "section": null,
+        "cells": {
+          "c2019": {
+            "raw": "60",
+            "value": 60,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "53",
+            "value": 53,
+            "status": "observed",
+            "note": null
+          },
+          "c_var_qty": {
+            "raw": "-7",
+            "value": -7,
+            "status": "observed",
+            "note": null
+          },
+          "c_var_pct": {
+            "raw": "-12",
+            "value": -12,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r002",
+        "label": "Fuel gaz Station",
+        "parent_row_id": null,
+        "level": 0,
+        "role": "component",
+        "section": null,
+        "cells": {
+          "c2019": {
+            "raw": "10",
+            "value": 10,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "11",
+            "value": 11,
+            "status": "observed",
+            "note": null
+          },
+          "c_var_qty": {
+            "raw": "1",
+            "value": 1,
+            "status": "observed",
+            "note": null
+          },
+          "c_var_pct": {
+            "raw": "10",
+            "value": 10,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r003",
+        "label": "Gaz expédié vers Gabès",
+        "parent_row_id": null,
+        "level": 0,
+        "role": "component",
+        "section": null,
+        "cells": {
+          "c2019": {
+            "raw": "409",
+            "value": 409,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "313",
+            "value": 313,
+            "status": "observed",
+            "note": null
+          },
+          "c_var_qty": {
+            "raw": "-96",
+            "value": -96,
+            "status": "observed",
+            "note": null
+          },
+          "c_var_pct": {
+            "raw": "-23",
+            "value": -23,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r004",
+        "label": "TOTAL",
+        "parent_row_id": null,
+        "level": 0,
+        "role": "total",
+        "section": null,
+        "cells": {
+          "c2019": {
+            "raw": "479",
+            "value": 479,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "377",
+            "value": 377,
+            "status": "observed",
+            "note": null
+          },
+          "c_var_qty": {
+            "raw": "-102",
+            "value": -102,
+            "status": "observed",
+            "note": null
+          },
+          "c_var_pct": {
+            "raw": "-21",
+            "value": -21,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r005",
+        "label": "CONDENSAT",
+        "parent_row_id": null,
+        "level": 0,
+        "role": "component",
+        "section": null,
+        "cells": {
+          "c2019": {
+            "raw": "33",
+            "value": 33,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "30",
+            "value": 30,
+            "status": "observed",
+            "note": null
+          },
+          "c_var_qty": {
+            "raw": "-3",
+            "value": -3,
+            "status": "observed",
+            "note": null
+          },
+          "c_var_pct": {
+            "raw": "-9",
+            "value": -9,
+            "status": "observed",
+            "note": null
+          }
+        }
+      }
+    ],
+    "footnotes": [],
+    "uncertainties": [],
+    "confidence": "high"
+  },
+  "raw_model_response": null,
+  "validation_errors": [],
+  "usage": {
+    "prompt_tokens": 1249,
+    "completion_tokens": 1631,
+    "total_tokens": 2880,
+    "cost": 0.00067944,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00067944,
+      "upstream_inference_prompt_cost": 0.0001249,
+      "upstream_inference_completions_cost": 0.00055454
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "error": null,
+  "duration_seconds": 17.88,
+  "image_sha256": "3bc73e5572220a4a17ee19bba17c69a4effca15af2784bb47f0cf0734ea4640d"
+}

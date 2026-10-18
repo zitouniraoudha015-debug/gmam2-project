@@ -1,0 +1,256 @@
+{
+  "schema_version": "teip.table_vision.v1",
+  "report": "Rapport_Annuel_steg_2020_fr",
+  "source_image": "Rapport_Annuel_steg_2020_fr_p040_table001_Consommation gaz des centrales electriques (steg+ cpc).png",
+  "source_image_path": "C:\\Users\\Adam\\Desktop\\energy\\reports_parsed\\Rapport_Annuel_steg_2020_fr\\tables\\Rapport_Annuel_steg_2020_fr_p040_table001_Consommation gaz des centrales electriques (steg+ cpc).png",
+  "page": 40,
+  "title_from_filename": "Consommation gaz des centrales electriques (steg+ cpc)",
+  "model_requested": "google/gemma-4-31b-it",
+  "model_used": "google/gemma-4-31b-it",
+  "analyzed_at": "2026-10-13T15:52:18.996721+00:00",
+  "status": "success",
+  "analysis": {
+    "title": "Consommation gaz des centrales electriques (steg+ cpc)",
+    "table_type": "multi_year_comparison",
+    "unit_context": "ktep",
+    "language": "French",
+    "year_context": null,
+    "columns": [
+      {
+        "column_id": "c2019_ktep",
+        "label": "Consommation 2019 ktep",
+        "kind": "year",
+        "year": 2019,
+        "unit": "ktep",
+        "base_year": null
+      },
+      {
+        "column_id": "c2019_part",
+        "label": "Consommation 2019 Part %",
+        "kind": "share",
+        "year": 2019,
+        "unit": "%",
+        "base_year": null
+      },
+      {
+        "column_id": "c2020_ktep",
+        "label": "Consommation 2020 ktep",
+        "kind": "year",
+        "year": 2020,
+        "unit": "ktep",
+        "base_year": null
+      },
+      {
+        "column_id": "c2020_part",
+        "label": "Consommation 2020 Part %",
+        "kind": "share",
+        "year": 2020,
+        "unit": "%",
+        "base_year": null
+      }
+    ],
+    "rows": [
+      {
+        "row_id": "r001",
+        "label": "Turbines à Vapeur",
+        "parent_row_id": null,
+        "level": 0,
+        "role": "component",
+        "section": null,
+        "cells": {
+          "c2019_ktep": {
+            "raw": "756",
+            "value": 756,
+            "status": "observed",
+            "note": null
+          },
+          "c2019_part": {
+            "raw": "18",
+            "value": 18,
+            "status": "observed",
+            "note": null
+          },
+          "c2020_ktep": {
+            "raw": "608",
+            "value": 608,
+            "status": "observed",
+            "note": null
+          },
+          "c2020_part": {
+            "raw": "15",
+            "value": 15,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r002",
+        "label": "Cycles Combinés",
+        "parent_row_id": null,
+        "level": 0,
+        "role": "component",
+        "section": null,
+        "cells": {
+          "c2019_ktep": {
+            "raw": "1 818",
+            "value": 1818,
+            "status": "observed",
+            "note": null
+          },
+          "c2019_part": {
+            "raw": "43",
+            "value": 43,
+            "status": "observed",
+            "note": null
+          },
+          "c2020_ktep": {
+            "raw": "1 829",
+            "value": 1829,
+            "status": "observed",
+            "note": null
+          },
+          "c2020_part": {
+            "raw": "45",
+            "value": 45,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r003",
+        "label": "Turbines à combustion",
+        "parent_row_id": null,
+        "level": 0,
+        "role": "component",
+        "section": null,
+        "cells": {
+          "c2019_ktep": {
+            "raw": "998",
+            "value": 998,
+            "status": "observed",
+            "note": null
+          },
+          "c2019_part": {
+            "raw": "24",
+            "value": 24,
+            "status": "observed",
+            "note": null
+          },
+          "c2020_ktep": {
+            "raw": "971",
+            "value": 971,
+            "status": "observed",
+            "note": null
+          },
+          "c2020_part": {
+            "raw": "24",
+            "value": 24,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r004",
+        "label": "CPC",
+        "parent_row_id": null,
+        "level": 0,
+        "role": "component",
+        "section": null,
+        "cells": {
+          "c2019_ktep": {
+            "raw": "624",
+            "value": 624,
+            "status": "observed",
+            "note": null
+          },
+          "c2019_part": {
+            "raw": "15",
+            "value": 15,
+            "status": "observed",
+            "note": null
+          },
+          "c2020_ktep": {
+            "raw": "681",
+            "value": 681,
+            "status": "observed",
+            "note": null
+          },
+          "c2020_part": {
+            "raw": "16",
+            "value": 16,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r005",
+        "label": "TOTAL",
+        "parent_row_id": null,
+        "level": 0,
+        "role": "total",
+        "section": null,
+        "cells": {
+          "c2019_ktep": {
+            "raw": "4 196",
+            "value": 4196,
+            "status": "observed",
+            "note": null
+          },
+          "c2019_part": {
+            "raw": "100",
+            "value": 100,
+            "status": "observed",
+            "note": null
+          },
+          "c2020_ktep": {
+            "raw": "4 089",
+            "value": 4089,
+            "status": "observed",
+            "note": null
+          },
+          "c2020_part": {
+            "raw": "100",
+            "value": 100,
+            "status": "observed",
+            "note": null
+          }
+        }
+      }
+    ],
+    "footnotes": [],
+    "uncertainties": [],
+    "confidence": "high"
+  },
+  "raw_model_response": null,
+  "validation_errors": [],
+  "usage": {
+    "prompt_tokens": 1255,
+    "completion_tokens": 1737,
+    "total_tokens": 2992,
+    "cost": 0.00070353,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00070353,
+      "upstream_inference_prompt_cost": 0.00011295,
+      "upstream_inference_completions_cost": 0.00059058
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "error": null,
+  "duration_seconds": 61.94,
+  "image_sha256": "18d8b8ac8862cfc9e21de64c62747a424894d5b763a51f1d561e6fac3e3ea4fb"
+}

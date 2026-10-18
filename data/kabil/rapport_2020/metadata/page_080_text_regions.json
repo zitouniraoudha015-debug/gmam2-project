@@ -1,0 +1,1463 @@
+{
+  "page": 80,
+  "page_width": 595.2760009765625,
+  "page_height": 841.8900146484375,
+  "lines": [
+    {
+      "text": "FINANCES",
+      "native_text": "FINANCES",
+      "bbox": [
+        79.37010192871094,
+        97.15304565429688,
+        129.47970581054688,
+        110.97704315185547
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 0,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "ETAT DES FLUX DE TRESORERIE AU 31 DECEMBRE ",
+      "native_text": "ETAT DES FLUX DE TRESORERIE AU 31 DECEMBRE ",
+      "bbox": [
+        72.50550079345703,
+        122.29302978515625,
+        388.9759216308594,
+        140.7250213623047
+      ],
+      "font_size": 16.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 2,
+      "line_index": 0,
+      "heading_level": 2
+    },
+    {
+      "text": "En DT",
+      "native_text": "En DT",
+      "bbox": [
+        493.3760070800781,
+        140.79502868652344,
+        516.4140014648438,
+        152.30502319335938
+      ],
+      "font_size": 10.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 3,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "2019*\t",
+      "native_text": "2019*\t",
+      "bbox": [
+        392.07940673828125,
+        160.75701904296875,
+        421.99542236328125,
+        174.84503173828125
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 4,
+      "line_index": 1,
+      "heading_level": 3
+    },
+    {
+      "text": "2020",
+      "native_text": "2020",
+      "bbox": [
+        471.7879943847656,
+        160.75701904296875,
+        495.2840270996094,
+        174.84503173828125
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 4,
+      "line_index": 2,
+      "heading_level": 3
+    },
+    {
+      "text": "FLUX DE TRESORERIE LIES A L’EXPLOITATION\t",
+      "native_text": "FLUX DE TRESORERIE LIES A L’EXPLOITATION\t",
+      "bbox": [
+        78.51490020751953,
+        180.75701904296875,
+        302.66046142578125,
+        194.84503173828125
+      ],
+      "font_size": 11.879393577575684,
+      "bold": true,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 0,
+      "heading_level": 3
+    },
+    {
+      "text": "Résultat net\t",
+      "native_text": "Résultat net\t",
+      "bbox": [
+        78.52639770507812,
+        197.85699462890625,
+        142.11080932617188,
+        211.94500732421875
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 2,
+      "heading_level": 3
+    },
+    {
+      "text": "106 409 910\t",
+      "native_text": "106 409 910\t",
+      "bbox": [
+        380.23040771484375,
+        197.85699462890625,
+        438.9944152832031,
+        211.94500732421875
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 3,
+      "heading_level": 3
+    },
+    {
+      "text": "-60 170 126",
+      "native_text": "-60 170 126",
+      "bbox": [
+        462.5263977050781,
+        197.85699462890625,
+        515.2880249023438,
+        211.94500732421875
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 4,
+      "heading_level": 3
+    },
+    {
+      "text": "Effets des modifications comptables sur les résultats reportés\t",
+      "native_text": "Effets des modifications comptables sur les résultats reportés\t",
+      "bbox": [
+        78.47470092773438,
+        214.95703125,
+        360.6388244628906,
+        229.0450439453125
+      ],
+      "font_size": 11.447270393371582,
+      "bold": true,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 5,
+      "heading_level": 3
+    },
+    {
+      "text": "Ajustements pour :\t",
+      "native_text": "Ajustements pour :\t",
+      "bbox": [
+        77.74520111083984,
+        232.0570068359375,
+        175.28121948242188,
+        246.14501953125
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 7,
+      "heading_level": 3
+    },
+    {
+      "text": "- Amortissements & provisions\t",
+      "native_text": "- Amortissements & provisions\t",
+      "bbox": [
+        75.1592025756836,
+        249.36099243164062,
+        224.3000030517578,
+        263.18499755859375
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 9,
+      "heading_level": 0
+    },
+    {
+      "text": "695 901 941 \t",
+      "native_text": "695 901 941 \t",
+      "bbox": [
+        380.61920166015625,
+        249.36099243164062,
+        439.09521484375,
+        263.18499755859375
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 10,
+      "heading_level": 0
+    },
+    {
+      "text": "655 709 951",
+      "native_text": "655 709 951",
+      "bbox": [
+        461.0552062988281,
+        249.36099243164062,
+        515.2927856445312,
+        263.18499755859375
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 11,
+      "heading_level": 0
+    },
+    {
+      "text": "- Amortissement des subventions\t",
+      "native_text": "- Amortissement des subventions\t",
+      "bbox": [
+        75.1592025756836,
+        266.4610290527344,
+        238.51881408691406,
+        280.2850341796875
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 12,
+      "heading_level": 0
+    },
+    {
+      "text": "-91 301 660 \t",
+      "native_text": "-91 301 660 \t",
+      "bbox": [
+        382.2152099609375,
+        266.4610290527344,
+        439.09521484375,
+        280.2850341796875
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 13,
+      "heading_level": 0
+    },
+    {
+      "text": "-92 831 191",
+      "native_text": "-92 831 191",
+      "bbox": [
+        468.0391845703125,
+        266.4610290527344,
+        515.2820434570312,
+        280.2850341796875
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 14,
+      "heading_level": 0
+    },
+    {
+      "text": "- Gains et pertes de change latents\t",
+      "native_text": "- Gains et pertes de change latents\t",
+      "bbox": [
+        75.1592025756836,
+        283.5610046386719,
+        244.50802612304688,
+        297.385009765625
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 15,
+      "heading_level": 0
+    },
+    {
+      "text": "-840 698 496 \t",
+      "native_text": "-840 698 496 \t",
+      "bbox": [
+        370.5992126464844,
+        283.5610046386719,
+        439.0952453613281,
+        297.385009765625
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 16,
+      "heading_level": 0
+    },
+    {
+      "text": "-10 361",
+      "native_text": "-10 361",
+      "bbox": [
+        484.959228515625,
+        283.5610046386719,
+        515.2820434570312,
+        297.385009765625
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 17,
+      "heading_level": 0
+    },
+    {
+      "text": "Variation des : \t",
+      "native_text": "Variation des : \t",
+      "bbox": [
+        77.74520111083984,
+        300.45703125,
+        154.180419921875,
+        314.5450439453125
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 18,
+      "heading_level": 3
+    },
+    {
+      "text": "- Stocks\t",
+      "native_text": "- Stocks\t",
+      "bbox": [
+        75.1592025756836,
+        317.7610168457031,
+        116.36720275878906,
+        331.58502197265625
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 20,
+      "heading_level": 0
+    },
+    {
+      "text": "-51 440 151 \t",
+      "native_text": "-51 440 151 \t",
+      "bbox": [
+        386.1752014160156,
+        317.7610168457031,
+        439.09521484375,
+        331.58502197265625
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 21,
+      "heading_level": 0
+    },
+    {
+      "text": "-35 783 906",
+      "native_text": "-35 783 906",
+      "bbox": [
+        460.79119873046875,
+        317.7610168457031,
+        515.2820434570312,
+        331.58502197265625
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 22,
+      "heading_level": 0
+    },
+    {
+      "text": "- Clients et comptes rattachés\t",
+      "native_text": "- Clients et comptes rattachés\t",
+      "bbox": [
+        75.1592025756836,
+        334.86102294921875,
+        222.17001342773438,
+        348.6850280761719
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 23,
+      "heading_level": 0
+    },
+    {
+      "text": "-402 471 529 \t",
+      "native_text": "-402 471 529 \t",
+      "bbox": [
+        376.1672058105469,
+        334.86102294921875,
+        439.09521484375,
+        348.6850280761719
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 24,
+      "heading_level": 0
+    },
+    {
+      "text": "-287 267 211",
+      "native_text": "-287 267 211",
+      "bbox": [
+        460.5632019042969,
+        334.86102294921875,
+        515.2928466796875,
+        348.6850280761719
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 25,
+      "heading_level": 0
+    },
+    {
+      "text": "- Autres actifs courants\t",
+      "native_text": "- Autres actifs courants\t",
+      "bbox": [
+        75.1592025756836,
+        351.9610290527344,
+        188.63479614257812,
+        365.7850341796875
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 26,
+      "heading_level": 0
+    },
+    {
+      "text": "-72 344 537 \t",
+      "native_text": "-72 344 537 \t",
+      "bbox": [
+        381.2792053222656,
+        351.9610290527344,
+        439.0832214355469,
+        365.7850341796875
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 27,
+      "heading_level": 0
+    },
+    {
+      "text": "-45 205 962",
+      "native_text": "-45 205 962",
+      "bbox": [
+        460.23919677734375,
+        351.9610290527344,
+        515.2796020507812,
+        365.7850341796875
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 28,
+      "heading_level": 0
+    },
+    {
+      "text": "- Fournisseurs d’exploitation\t",
+      "native_text": "- Fournisseurs d’exploitation\t",
+      "bbox": [
+        75.1592025756836,
+        369.0610046386719,
+        212.15963745117188,
+        382.885009765625
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 29,
+      "heading_level": 0
+    },
+    {
+      "text": "1 137 290 012 \t",
+      "native_text": "1 137 290 012 \t",
+      "bbox": [
+        376.2392272949219,
+        369.0610046386719,
+        439.0952453613281,
+        382.885009765625
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 30,
+      "heading_level": 0
+    },
+    {
+      "text": "-626 260 352",
+      "native_text": "-626 260 352",
+      "bbox": [
+        455.25921630859375,
+        369.0610046386719,
+        515.2916259765625,
+        382.885009765625
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 31,
+      "heading_level": 0
+    },
+    {
+      "text": "- Autres passifs courants\t",
+      "native_text": "- Autres passifs courants\t",
+      "bbox": [
+        75.1592025756836,
+        386.1610107421875,
+        194.11880493164062,
+        399.9850158691406
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 32,
+      "heading_level": 0
+    },
+    {
+      "text": "104 289 515 \t",
+      "native_text": "104 289 515 \t",
+      "bbox": [
+        381.5552062988281,
+        386.1610107421875,
+        439.0832214355469,
+        399.9850158691406
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 33,
+      "heading_level": 0
+    },
+    {
+      "text": "305 315 608",
+      "native_text": "305 315 608",
+      "bbox": [
+        460.9232177734375,
+        386.1610107421875,
+        515.271240234375,
+        399.9850158691406
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 34,
+      "heading_level": 0
+    },
+    {
+      "text": "- Résultat des cessions\t",
+      "native_text": "- Résultat des cessions\t",
+      "bbox": [
+        75.1592025756836,
+        403.2610168457031,
+        185.1920166015625,
+        417.08502197265625
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 35,
+      "heading_level": 0
+    },
+    {
+      "text": "1 093 242 \t",
+      "native_text": "1 093 242 \t",
+      "bbox": [
+        391.5632019042969,
+        403.2610168457031,
+        439.0832214355469,
+        417.08502197265625
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 36,
+      "heading_level": 0
+    },
+    {
+      "text": "395 563",
+      "native_text": "395 563",
+      "bbox": [
+        479.7032165527344,
+        403.2610168457031,
+        515.2796020507812,
+        417.08502197265625
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 37,
+      "heading_level": 0
+    },
+    {
+      "text": "Flux de trésorerie provenant de l’exploitation\t",
+      "native_text": "Flux de trésorerie provenant de l’exploitation\t",
+      "bbox": [
+        78.52639770507812,
+        420.1570129394531,
+        306.9308166503906,
+        434.2450256347656
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 38,
+      "heading_level": 3
+    },
+    {
+      "text": "586 728 247\t",
+      "native_text": "586 728 247\t",
+      "bbox": [
+        378.8984069824219,
+        420.1570129394531,
+        438.9944152832031,
+        434.2450256347656
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 39,
+      "heading_level": 3
+    },
+    {
+      "text": "-186 107 987",
+      "native_text": "-186 107 987",
+      "bbox": [
+        456.0704040527344,
+        420.1570129394531,
+        515.286865234375,
+        434.2450256347656
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 40,
+      "heading_level": 3
+    },
+    {
+      "text": "FLUX DE TRESORERIE LIES AUX ACTIVITÉS D’INVESTISSEMENT \t",
+      "native_text": "FLUX DE TRESORERIE LIES AUX ACTIVITÉS D’INVESTISSEMENT \t",
+      "bbox": [
+        78.47470092773438,
+        437.25701904296875,
+        365.95361328125,
+        451.34503173828125
+      ],
+      "font_size": 11.447270393371582,
+      "bold": true,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 41,
+      "heading_level": 3
+    },
+    {
+      "text": "Cession d’immobilisations corporelles\t",
+      "native_text": "Cession d’immobilisations corporelles\t",
+      "bbox": [
+        78.11119842529297,
+        454.5610046386719,
+        260.8363952636719,
+        468.385009765625
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 43,
+      "heading_level": 0
+    },
+    {
+      "text": "9 737 427\t",
+      "native_text": "9 737 427\t",
+      "bbox": [
+        393.2672119140625,
+        454.5610046386719,
+        439.09521484375,
+        468.385009765625
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 44,
+      "heading_level": 0
+    },
+    {
+      "text": "9 481 657",
+      "native_text": "9 481 657",
+      "bbox": [
+        472.20318603515625,
+        454.5610046386719,
+        515.281982421875,
+        468.385009765625
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 45,
+      "heading_level": 0
+    },
+    {
+      "text": "Cession d’immobilisations financières\t",
+      "native_text": "Cession d’immobilisations financières\t",
+      "bbox": [
+        78.11119842529297,
+        471.6610107421875,
+        258.4975891113281,
+        485.4850158691406
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 46,
+      "heading_level": 0
+    },
+    {
+      "text": "17 146 010\t",
+      "native_text": "17 146 010\t",
+      "bbox": [
+        392.06719970703125,
+        471.6610107421875,
+        439.09521484375,
+        485.4850158691406
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 47,
+      "heading_level": 0
+    },
+    {
+      "text": "11 342 392",
+      "native_text": "11 342 392",
+      "bbox": [
+        471.0992126464844,
+        471.6610107421875,
+        515.2904663085938,
+        485.4850158691406
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 48,
+      "heading_level": 0
+    },
+    {
+      "text": "Acquisitions d’immobilisations incorporelles\t",
+      "native_text": "Acquisitions d’immobilisations incorporelles\t",
+      "bbox": [
+        77.43440246582031,
+        488.7610168457031,
+        290.1607971191406,
+        502.58502197265625
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 49,
+      "heading_level": 0
+    },
+    {
+      "text": "-492 556",
+      "native_text": "-492 556",
+      "bbox": [
+        474.64642333984375,
+        488.7610168457031,
+        515.2880249023438,
+        502.58502197265625
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 51,
+      "heading_level": 0
+    },
+    {
+      "text": "Acquisitions d’immobilisations corporelles\t",
+      "native_text": "Acquisitions d’immobilisations corporelles\t",
+      "bbox": [
+        77.43440246582031,
+        505.8609924316406,
+        281.5807800292969,
+        519.6849975585938
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 52,
+      "heading_level": 0
+    },
+    {
+      "text": "-1 092 127 036\t",
+      "native_text": "-1 092 127 036\t",
+      "bbox": [
+        372.07037353515625,
+        505.8609924316406,
+        439.09039306640625,
+        519.6849975585938
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 53,
+      "heading_level": 0
+    },
+    {
+      "text": "-628 561 653",
+      "native_text": "-628 561 653",
+      "bbox": [
+        457.5343933105469,
+        505.8609924316406,
+        515.2868041992188,
+        519.6849975585938
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 54,
+      "heading_level": 0
+    },
+    {
+      "text": "Acquisitions d’immobilisations financières\t",
+      "native_text": "Acquisitions d’immobilisations financières\t",
+      "bbox": [
+        77.43440246582031,
+        522.9609985351562,
+        279.2419738769531,
+        536.7850341796875
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 55,
+      "heading_level": 0
+    },
+    {
+      "text": "-28 240 530\t",
+      "native_text": "-28 240 530\t",
+      "bbox": [
+        380.722412109375,
+        522.9609985351562,
+        439.0904235839844,
+        536.7850341796875
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 56,
+      "heading_level": 0
+    },
+    {
+      "text": "-20 953 940",
+      "native_text": "-20 953 940",
+      "bbox": [
+        459.75439453125,
+        522.9609985351562,
+        515.2772216796875,
+        536.7850341796875
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 57,
+      "heading_level": 0
+    },
+    {
+      "text": "Flux de trésorerie liés à l’investissement\t",
+      "native_text": "Flux de trésorerie liés à l’investissement\t",
+      "bbox": [
+        78.52639770507812,
+        539.8569946289062,
+        279.7088317871094,
+        553.9450073242188
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 58,
+      "heading_level": 3
+    },
+    {
+      "text": "-1 093 484 129\t",
+      "native_text": "-1 093 484 129\t",
+      "bbox": [
+        369.17840576171875,
+        539.8569946289062,
+        438.9944152832031,
+        553.9450073242188
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 59,
+      "heading_level": 3
+    },
+    {
+      "text": "-629 184 100",
+      "native_text": "-629 184 100",
+      "bbox": [
+        455.66241455078125,
+        539.8569946289062,
+        515.2880249023438,
+        553.9450073242188
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 60,
+      "heading_level": 3
+    },
+    {
+      "text": "FLUX DE TRESORERIE LIES AUX ACTIVITES DE FINANCEMENT\t",
+      "native_text": "FLUX DE TRESORERIE LIES AUX ACTIVITES DE FINANCEMENT\t",
+      "bbox": [
+        78.48049926757812,
+        556.95703125,
+        360.7593994140625,
+        571.0450439453125
+      ],
+      "font_size": 11.696152687072754,
+      "bold": true,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 61,
+      "heading_level": 3
+    },
+    {
+      "text": "Emprunts\t",
+      "native_text": "Emprunts\t",
+      "bbox": [
+        78.34639739990234,
+        574.260986328125,
+        126.71839904785156,
+        588.0850219726562
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 63,
+      "heading_level": 0
+    },
+    {
+      "text": "2 801 139 918\t",
+      "native_text": "2 801 139 918\t",
+      "bbox": [
+        378.14239501953125,
+        574.260986328125,
+        439.0904235839844,
+        588.0850219726562
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 64,
+      "heading_level": 0
+    },
+    {
+      "text": "2 733 253 556",
+      "native_text": "2 733 253 556",
+      "bbox": [
+        453.57440185546875,
+        574.260986328125,
+        515.28564453125,
+        588.0850219726562
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 65,
+      "heading_level": 0
+    },
+    {
+      "text": "Remboursement d’emprunts\t",
+      "native_text": "Remboursement d’emprunts\t",
+      "bbox": [
+        78.34639739990234,
+        591.3609619140625,
+        217.69522094726562,
+        605.1849975585938
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 66,
+      "heading_level": 0
+    },
+    {
+      "text": "-2 362 897 140\t",
+      "native_text": "-2 362 897 140\t",
+      "bbox": [
+        370.4383850097656,
+        591.3609619140625,
+        439.09039306640625,
+        605.1849975585938
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 67,
+      "heading_level": 0
+    },
+    {
+      "text": "-1 934 211 130",
+      "native_text": "-1 934 211 130",
+      "bbox": [
+        457.0423889160156,
+        591.3609619140625,
+        515.2772827148438,
+        605.1849975585938
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 68,
+      "heading_level": 0
+    },
+    {
+      "text": "Subventions d’investissement\t",
+      "native_text": "Subventions d’investissement\t",
+      "bbox": [
+        78.05120086669922,
+        608.4609985351562,
+        222.0668487548828,
+        622.2850341796875
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 69,
+      "heading_level": 0
+    },
+    {
+      "text": "106 937 799\t",
+      "native_text": "106 937 799\t",
+      "bbox": [
+        382.731201171875,
+        608.4609985351562,
+        439.09521484375,
+        622.2850341796875
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 70,
+      "heading_level": 0
+    },
+    {
+      "text": "93 667 802",
+      "native_text": "93 667 802",
+      "bbox": [
+        464.7152099609375,
+        608.4609985351562,
+        515.2916259765625,
+        622.2850341796875
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 71,
+      "heading_level": 0
+    },
+    {
+      "text": "Dépôts de garantie engagés\t",
+      "native_text": "Dépôts de garantie engagés\t",
+      "bbox": [
+        78.34639739990234,
+        625.5609741210938,
+        213.36558532714844,
+        639.385009765625
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 72,
+      "heading_level": 0
+    },
+    {
+      "text": "81 483 636\t",
+      "native_text": "81 483 636\t",
+      "bbox": [
+        388.2464294433594,
+        625.5609741210938,
+        439.0904235839844,
+        639.385009765625
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 73,
+      "heading_level": 0
+    },
+    {
+      "text": "52 205 365",
+      "native_text": "52 205 365",
+      "bbox": [
+        465.3824157714844,
+        625.5609741210938,
+        515.2880249023438,
+        639.385009765625
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 74,
+      "heading_level": 0
+    },
+    {
+      "text": "Dépôts de garantie décaissés\t",
+      "native_text": "Dépôts de garantie décaissés\t",
+      "bbox": [
+        78.34639739990234,
+        642.6610107421875,
+        219.4951934814453,
+        656.4850463867188
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 75,
+      "heading_level": 0
+    },
+    {
+      "text": "-37 897 310\t",
+      "native_text": "-37 897 310\t",
+      "bbox": [
+        385.222412109375,
+        642.6610107421875,
+        439.0904235839844,
+        656.4850463867188
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 76,
+      "heading_level": 0
+    },
+    {
+      "text": "-25 644 715",
+      "native_text": "-25 644 715",
+      "bbox": [
+        463.09039306640625,
+        642.6610107421875,
+        515.2772216796875,
+        656.4850463867188
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 77,
+      "heading_level": 0
+    },
+    {
+      "text": "Flux de trésorerie provenant des activités de financement\t",
+      "native_text": "Flux de trésorerie provenant des activités de financement\t",
+      "bbox": [
+        78.51490020751953,
+        659.5570068359375,
+        362.0780029296875,
+        673.64501953125
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 78,
+      "heading_level": 3
+    },
+    {
+      "text": "588 766 903\t",
+      "native_text": "588 766 903\t",
+      "bbox": [
+        378.04998779296875,
+        659.5570068359375,
+        439.0199890136719,
+        673.64501953125
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 79,
+      "heading_level": 3
+    },
+    {
+      "text": "919 270 878",
+      "native_text": "919 270 878",
+      "bbox": [
+        459.7200012207031,
+        659.5809936523438,
+        515.2871704101562,
+        673.5969848632812
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 80,
+      "heading_level": 3
+    },
+    {
+      "text": "VARIATION DE TRESORERIE\t",
+      "native_text": "VARIATION DE TRESORERIE\t",
+      "bbox": [
+        77.75140380859375,
+        676.656982421875,
+        214.09774780273438,
+        690.7449951171875
+      ],
+      "font_size": 11.818629264831543,
+      "bold": true,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 81,
+      "heading_level": 3
+    },
+    {
+      "text": "82 011 021\t",
+      "native_text": "82 011 021\t",
+      "bbox": [
+        391.3912048339844,
+        676.656982421875,
+        438.9173278808594,
+        690.7449951171875
+      ],
+      "font_size": 11.818629264831543,
+      "bold": true,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 82,
+      "heading_level": 3
+    },
+    {
+      "text": "103 978 791",
+      "native_text": "103 978 791",
+      "bbox": [
+        463.40789794921875,
+        676.656982421875,
+        515.2816162109375,
+        690.7449951171875
+      ],
+      "font_size": 11.818629264831543,
+      "bold": true,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 83,
+      "heading_level": 3
+    },
+    {
+      "text": "Trésorerie au début de l’exercice\t",
+      "native_text": "Trésorerie au début de l’exercice\t",
+      "bbox": [
+        77.78119659423828,
+        693.7570190429688,
+        241.48284912109375,
+        707.8450317382812
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 84,
+      "heading_level": 3
+    },
+    {
+      "text": "240 332 476\t",
+      "native_text": "240 332 476\t",
+      "bbox": [
+        382.14599609375,
+        693.7570190429688,
+        438.9960021972656,
+        707.8450317382812
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 85,
+      "heading_level": 3
+    },
+    {
+      "text": "322 343 495",
+      "native_text": "322 343 495",
+      "bbox": [
+        458.7120056152344,
+        693.7570190429688,
+        515.2896728515625,
+        707.8450317382812
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 86,
+      "heading_level": 3
+    },
+    {
+      "text": "Trésorerie à la fin de l’exercice\t",
+      "native_text": "Trésorerie à la fin de l’exercice\t",
+      "bbox": [
+        77.78119659423828,
+        710.8569946289062,
+        229.3628387451172,
+        724.9450073242188
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 87,
+      "heading_level": 3
+    },
+    {
+      "text": "322 343 495\t",
+      "native_text": "322 343 495\t",
+      "bbox": [
+        382.00799560546875,
+        710.8569946289062,
+        438.9960021972656,
+        724.9450073242188
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 88,
+      "heading_level": 3
+    },
+    {
+      "text": "426 322 286",
+      "native_text": "426 322 286",
+      "bbox": [
+        457.3800048828125,
+        710.8569946289062,
+        515.2788696289062,
+        724.9450073242188
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 89,
+      "heading_level": 3
+    },
+    {
+      "text": "* Etat retraité en 2020",
+      "native_text": "* Etat retraité en 2020",
+      "bbox": [
+        74.61080169677734,
+        733.8946533203125,
+        164.00576782226562,
+        745.4046630859375
+      ],
+      "font_size": 10.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 14,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "79",
+      "native_text": "79",
+      "bbox": [
+        504.2850036621094,
+        762.7374267578125,
+        524.125,
+        783.6654052734375
+      ],
+      "font_size": 16.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 15,
+      "line_index": 0,
+      "heading_level": 2
+    },
+    {
+      "text": "RAPPORT ANNUEL 2020",
+      "native_text": "RAPPORT ANNUEL 2020",
+      "bbox": [
+        409.5069885253906,
+        784.482421875,
+        506.4019470214844,
+        796.2544555664062
+      ],
+      "font_size": 9.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 16,
+      "line_index": 0,
+      "heading_level": 0
+    }
+  ]
+}

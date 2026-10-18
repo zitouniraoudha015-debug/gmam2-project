@@ -1,0 +1,159 @@
+{
+  "schema_version": "teip.chart_vision.test.v2",
+  "report": "Rapport_Annuel_steg_2020_fr",
+  "source_image": "Rapport_Annuel_steg_2020_fr_p030_fig002_Dd aux 100 km.png",
+  "source_image_path": "C:\\Users\\Adam\\Desktop\\energy\\reports_parsed\\Rapport_Annuel_steg_2020_fr\\figures_filtered\\charts_for_extraction\\Rapport_Annuel_steg_2020_fr_p030_fig002_Dd aux 100 km.png",
+  "page": 30,
+  "title_from_filename": "Dd aux 100 km",
+  "model_requested": "google/gemma-4-31b-it",
+  "model_used": "google/gemma-4-31b-it",
+  "analyzed_at": "2026-10-13T15:06:50.577552+00:00",
+  "status": "success",
+  "analysis": {
+    "title": "DD/100 km",
+    "figure_type": "line_chart",
+    "language": "French",
+    "description": "A line chart showing the evolution of DD/100 km from 2015 to 2020. The chart features a yellow line with blue circular markers at each data point, with explicit numerical values printed above each marker.",
+    "subject": "DD/100 km",
+    "x_axis": {
+      "label": "Années",
+      "unit": "Year",
+      "categories_or_range": [
+        "2015",
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020"
+      ],
+      "scale": "linear"
+    },
+    "y_axis": {
+      "label": null,
+      "unit": null,
+      "range": {
+        "min": 1.7,
+        "max": 2.9
+      },
+      "scale": "linear"
+    },
+    "legend": [],
+    "time_period": {
+      "start": "2015",
+      "end": "2020",
+      "granularity": "yearly"
+    },
+    "units": [
+      "DD/100 km"
+    ],
+    "data_points": [
+      {
+        "series": "DD/100 km",
+        "category_or_time": "2015",
+        "value": 1.99,
+        "unit": null,
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "DD/100 km",
+        "category_or_time": "2016",
+        "value": 2.1,
+        "unit": null,
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "DD/100 km",
+        "category_or_time": "2017",
+        "value": 2.24,
+        "unit": null,
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "DD/100 km",
+        "category_or_time": "2018",
+        "value": 2.15,
+        "unit": null,
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "DD/100 km",
+        "category_or_time": "2019",
+        "value": 2.47,
+        "unit": null,
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "DD/100 km",
+        "category_or_time": "2020",
+        "value": 2.25,
+        "unit": null,
+        "value_kind": "explicit_label",
+        "notes": null
+      }
+    ],
+    "visible_text": [
+      "DD/100 km",
+      "Années",
+      "1,7",
+      "2,1",
+      "2,5",
+      "2,9",
+      "2015",
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "1,99",
+      "2,10",
+      "2,24",
+      "2,15",
+      "2,47",
+      "2,25"
+    ],
+    "trends": [
+      "General upward trend from 2015 to 2019, followed by a decrease in 2020."
+    ],
+    "key_observations": [
+      "The peak value occurred in 2019 at 2.47.",
+      "The lowest value in the period was in 2015 at 1.99."
+    ],
+    "comparisons": [
+      "The value in 2020 (2.25) is higher than the starting value in 2015 (1.99)."
+    ],
+    "uncertainties": [],
+    "data_extraction_feasibility": "high",
+    "confidence": "high"
+  },
+  "raw_model_response": null,
+  "usage": {
+    "prompt_tokens": 847,
+    "completion_tokens": 1078,
+    "total_tokens": 1925,
+    "cost": 0.00043763,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 128,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00043763,
+      "upstream_inference_prompt_cost": 7.111e-05,
+      "upstream_inference_completions_cost": 0.00036652
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "error": null,
+  "duration_seconds": 45.02
+}

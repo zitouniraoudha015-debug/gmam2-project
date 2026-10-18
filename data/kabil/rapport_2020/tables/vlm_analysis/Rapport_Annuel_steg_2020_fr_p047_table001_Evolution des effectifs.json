@@ -1,0 +1,290 @@
+{
+  "schema_version": "teip.table_vision.v1",
+  "report": "Rapport_Annuel_steg_2020_fr",
+  "source_image": "Rapport_Annuel_steg_2020_fr_p047_table001_Evolution des effectifs.png",
+  "source_image_path": "C:\\Users\\Adam\\Desktop\\energy\\reports_parsed\\Rapport_Annuel_steg_2020_fr\\tables\\Rapport_Annuel_steg_2020_fr_p047_table001_Evolution des effectifs.png",
+  "page": 47,
+  "title_from_filename": "Evolution des effectifs",
+  "model_requested": "google/gemma-4-31b-it",
+  "model_used": "google/gemma-4-31b-it",
+  "analyzed_at": "2026-10-13T15:55:45.717248+00:00",
+  "status": "success",
+  "analysis": {
+    "title": "Evolution des effectifs",
+    "table_type": "multi_year_comparison",
+    "unit_context": "other",
+    "language": "French",
+    "year_context": null,
+    "columns": [
+      {
+        "column_id": "c2019",
+        "label": "2019",
+        "kind": "year",
+        "year": 2019,
+        "unit": "personnes",
+        "base_year": null
+      },
+      {
+        "column_id": "c2020",
+        "label": "2020",
+        "kind": "year",
+        "year": 2020,
+        "unit": "personnes",
+        "base_year": null
+      },
+      {
+        "column_id": "c_evol_nombre",
+        "label": "En nombre",
+        "kind": "absolute_variation",
+        "year": null,
+        "unit": "personnes",
+        "base_year": null
+      },
+      {
+        "column_id": "c_evol_pct",
+        "label": "En %",
+        "kind": "percentage_variation",
+        "year": null,
+        "unit": "%",
+        "base_year": null
+      }
+    ],
+    "rows": [
+      {
+        "row_id": "r001",
+        "label": "Cadre",
+        "parent_row_id": null,
+        "level": 0,
+        "role": "component",
+        "section": null,
+        "cells": {
+          "c2019": {
+            "raw": "4 252",
+            "value": 4252,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "4 955",
+            "value": 4955,
+            "status": "observed",
+            "note": null
+          },
+          "c_evol_nombre": {
+            "raw": "703",
+            "value": 703,
+            "status": "observed",
+            "note": null
+          },
+          "c_evol_pct": {
+            "raw": "16,5",
+            "value": 16.5,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r002",
+        "label": "Maîtrise",
+        "parent_row_id": null,
+        "level": 0,
+        "role": "component",
+        "section": null,
+        "cells": {
+          "c2019": {
+            "raw": "5 313",
+            "value": 5313,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "4 729",
+            "value": 4729,
+            "status": "observed",
+            "note": null
+          },
+          "c_evol_nombre": {
+            "raw": "- 584",
+            "value": -584,
+            "status": "observed",
+            "note": null
+          },
+          "c_evol_pct": {
+            "raw": "-11",
+            "value": -11,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r003",
+        "label": "Exécution",
+        "parent_row_id": null,
+        "level": 0,
+        "role": "component",
+        "section": null,
+        "cells": {
+          "c2019": {
+            "raw": "3 902",
+            "value": 3902,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "4 207",
+            "value": 4207,
+            "status": "observed",
+            "note": null
+          },
+          "c_evol_nombre": {
+            "raw": "305",
+            "value": 305,
+            "status": "observed",
+            "note": null
+          },
+          "c_evol_pct": {
+            "raw": "7,7",
+            "value": 7.7,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r004",
+        "label": "Effectif inscrit",
+        "parent_row_id": null,
+        "level": 0,
+        "role": "total",
+        "section": null,
+        "cells": {
+          "c2019": {
+            "raw": "13 467",
+            "value": 13467,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "13 891",
+            "value": 13891,
+            "status": "observed",
+            "note": null
+          },
+          "c_evol_nombre": {
+            "raw": "424",
+            "value": 424,
+            "status": "observed",
+            "note": null
+          },
+          "c_evol_pct": {
+            "raw": "3,1",
+            "value": 3.1,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r005",
+        "label": "Effectif non disponible",
+        "parent_row_id": null,
+        "level": 0,
+        "role": "component",
+        "section": null,
+        "cells": {
+          "c2019": {
+            "raw": "404",
+            "value": 404,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "390",
+            "value": 390,
+            "status": "observed",
+            "note": null
+          },
+          "c_evol_nombre": {
+            "raw": "-14",
+            "value": -14,
+            "status": "observed",
+            "note": null
+          },
+          "c_evol_pct": {
+            "raw": "-3,5",
+            "value": -3.5,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r006",
+        "label": "Effectif en activité",
+        "parent_row_id": null,
+        "level": 0,
+        "role": "total",
+        "section": null,
+        "cells": {
+          "c2019": {
+            "raw": "13 063",
+            "value": 13063,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "13 501",
+            "value": 13501,
+            "status": "observed",
+            "note": null
+          },
+          "c_evol_nombre": {
+            "raw": "438",
+            "value": 438,
+            "status": "observed",
+            "note": null
+          },
+          "c_evol_pct": {
+            "raw": "3,4",
+            "value": 3.4,
+            "status": "observed",
+            "note": null
+          }
+        }
+      }
+    ],
+    "footnotes": [],
+    "uncertainties": [],
+    "confidence": "high"
+  },
+  "raw_model_response": null,
+  "validation_errors": [],
+  "usage": {
+    "prompt_tokens": 1244,
+    "completion_tokens": 1939,
+    "total_tokens": 3183,
+    "cost": 0.00077122,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00077122,
+      "upstream_inference_prompt_cost": 0.00011196,
+      "upstream_inference_completions_cost": 0.00065926
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "error": null,
+  "duration_seconds": 65.3,
+  "image_sha256": "dc030e2f084207f44489fe2d8728b736e7b51b0a4b7d97a0c7d6ad5eb2d60272"
+}

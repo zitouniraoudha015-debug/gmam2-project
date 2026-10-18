@@ -1,0 +1,1424 @@
+{
+  "method": "native_lines",
+  "native_quality": {
+    "status": "usable",
+    "characters": 885,
+    "replacement_ratio": 0.0,
+    "private_use_ratio": 0.0,
+    "odd_glyph_ratio": 0.0,
+    "french_word_ratio": 0.3916,
+    "shifted_word_ratio": 0.3077,
+    "suspicion_score": 0.0,
+    "reason": "none"
+  },
+  "line_count": 48,
+  "suspicious_lines": 0,
+  "ocr_attempted_lines": 0,
+  "repaired_lines": 0,
+  "unrecovered_lines": 0,
+  "ocr_errors": [],
+  "lines": [
+    {
+      "block_index": 1,
+      "line_index": 0,
+      "native_text": "ELECTRICITE",
+      "bbox": [
+        81.96849822998047,
+        86.52304077148438,
+        142.14849853515625,
+        100.34703826904297
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 11,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "ELECTRICITE"
+    },
+    {
+      "block_index": 3,
+      "line_index": 0,
+      "native_text": "TRANSPORT D’ELECTRICITE",
+      "bbox": [
+        181.24600219726562,
+        112.74102020263672,
+        411.6720275878906,
+        136.2210235595703
+      ],
+      "fonts": [
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 22,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "TRANSPORT D’ELECTRICITE"
+    },
+    {
+      "block_index": 4,
+      "line_index": 0,
+      "native_text": "EVOLUTION DE LA LONGUEUR DU RESEAU DE TRANSPORT ELECTRICITE",
+      "bbox": [
+        71.07929992675781,
+        148.7490234375,
+        523.11181640625,
+        167.18101501464844
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 51,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.4444,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "EVOLUTION DE LA LONGUEUR DU RESEAU DE TRANSPORT ELECTRICITE"
+    },
+    {
+      "block_index": 5,
+      "line_index": 0,
+      "native_text": "Le réseau de transport a atteint une longueur de 6 793 km en 2020 contre 6 985 km ",
+      "bbox": [
+        71.21649932861328,
+        177.6830291748047,
+        526.722900390625,
+        194.11903381347656
+      ],
+      "fonts": [
+        "Agenda-Light",
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 64,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.3846,
+        "shifted_word_ratio": 0.3077,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "Le réseau de transport a atteint une longueur de 6 793 km en 2020 contre 6 985 km "
+    },
+    {
+      "block_index": 5,
+      "line_index": 1,
+      "native_text": "en 2019, suite au démantèlement de quelques lignes.",
+      "bbox": [
+        71.38059997558594,
+        193.6830291748047,
+        354.22174072265625,
+        210.11903381347656
+      ],
+      "fonts": [
+        "Agenda-Bold",
+        "Agenda-Light"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 44,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.4286,
+        "shifted_word_ratio": 0.4286,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "en 2019, suite au démantèlement de quelques lignes."
+    },
+    {
+      "block_index": 5,
+      "line_index": 2,
+      "native_text": "L’évolution de la longueur du réseau de transport d’électricité est schématisée par ",
+      "bbox": [
+        71.22730255126953,
+        210.0330352783203,
+        528.6897583007812,
+        226.02102661132812
+      ],
+      "fonts": [
+        "Agenda-Light"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 72,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.5,
+        "shifted_word_ratio": 0.5,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "L’évolution de la longueur du réseau de transport d’électricité est schématisée par "
+    },
+    {
+      "block_index": 5,
+      "line_index": 3,
+      "native_text": "le graphique ci-dessous :",
+      "bbox": [
+        71.1552963256836,
+        226.0330352783203,
+        205.8521270751953,
+        242.02102661132812
+      ],
+      "fonts": [
+        "Agenda-Light"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 22,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.25,
+        "shifted_word_ratio": 0.25,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "le graphique ci-dessous :"
+    },
+    {
+      "block_index": 6,
+      "line_index": 0,
+      "native_text": "KV",
+      "bbox": [
+        128.36199951171875,
+        262.6094665527344,
+        138.5004425048828,
+        273.11260986328125
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 2,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "KV"
+    },
+    {
+      "block_index": 8,
+      "line_index": 0,
+      "native_text": "400",
+      "bbox": [
+        128.8470001220703,
+        287.8674621582031,
+        140.36769104003906,
+        298.37060546875
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 3,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "400"
+    },
+    {
+      "block_index": 10,
+      "line_index": 0,
+      "native_text": "210",
+      "bbox": [
+        186.70361328125,
+        281.5552062988281,
+        197.8905487060547,
+        292.058349609375
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 3,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "210"
+    },
+    {
+      "block_index": 10,
+      "line_index": 1,
+      "native_text": "208",
+      "bbox": [
+        188.4450225830078,
+        293.2253723144531,
+        201.82009887695312,
+        303.728515625
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 3,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "208"
+    },
+    {
+      "block_index": 12,
+      "line_index": 0,
+      "native_text": "225",
+      "bbox": [
+        129.87123107910156,
+        321.0817565917969,
+        140.36770629882812,
+        331.58489990234375
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 3,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "225"
+    },
+    {
+      "block_index": 14,
+      "line_index": 0,
+      "native_text": "2 902",
+      "bbox": [
+        428.968505859375,
+        311.5146789550781,
+        448.2588806152344,
+        322.017822265625
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "2 902"
+    },
+    {
+      "block_index": 14,
+      "line_index": 1,
+      "native_text": "2 921",
+      "bbox": [
+        432.6610107421875,
+        323.8321533203125,
+        449.7286071777344,
+        334.3352966308594
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "2 921"
+    },
+    {
+      "block_index": 16,
+      "line_index": 0,
+      "native_text": "150",
+      "bbox": [
+        130.91087341308594,
+        354.29608154296875,
+        140.36769104003906,
+        364.7992248535156
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 3,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "150"
+    },
+    {
+      "block_index": 18,
+      "line_index": 0,
+      "native_text": "2 331",
+      "bbox": [
+        376.2158203125,
+        343.42523193359375,
+        392.41455078125,
+        353.9283752441406
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "2 331"
+    },
+    {
+      "block_index": 18,
+      "line_index": 1,
+      "native_text": "2 377",
+      "bbox": [
+        383.8105163574219,
+        356.3900451660156,
+        402.189208984375,
+        366.8931884765625
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "2 377"
+    },
+    {
+      "block_index": 22,
+      "line_index": 0,
+      "native_text": "1 360",
+      "bbox": [
+        289.59234619140625,
+        374.6793518066406,
+        307.2616882324219,
+        385.1824951171875
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "1 360"
+    },
+    {
+      "block_index": 22,
+      "line_index": 1,
+      "native_text": "1 479",
+      "bbox": [
+        304.3532409667969,
+        386.996826171875,
+        321.2923278808594,
+        397.4999694824219
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "1 479"
+    },
+    {
+      "block_index": 23,
+      "line_index": 0,
+      "native_text": "90",
+      "bbox": [
+        132.61279296875,
+        387.5104064941406,
+        140.36769104003906,
+        398.0135498046875
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 2,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "90"
+    },
+    {
+      "block_index": 26,
+      "line_index": 0,
+      "native_text": "km",
+      "bbox": [
+        446.1728515625,
+        430.6322021484375,
+        457.2868347167969,
+        441.1353454589844
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 2,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "km"
+    },
+    {
+      "block_index": 27,
+      "line_index": 0,
+      "native_text": "500",
+      "bbox": [
+        196.1820068359375,
+        432.533447265625,
+        207.5409698486328,
+        443.0365905761719
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 3,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "500"
+    },
+    {
+      "block_index": 27,
+      "line_index": 1,
+      "native_text": "0",
+      "bbox": [
+        147.1728515625,
+        440.0734558105469,
+        151.10035705566406,
+        450.57659912109375
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 1,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "0"
+    },
+    {
+      "block_index": 27,
+      "line_index": 2,
+      "native_text": "1000",
+      "bbox": [
+        238.28338623046875,
+        432.533447265625,
+        252.0912628173828,
+        443.0365905761719
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "1000"
+    },
+    {
+      "block_index": 27,
+      "line_index": 3,
+      "native_text": "1500",
+      "bbox": [
+        282.7720642089844,
+        432.533447265625,
+        296.15643310546875,
+        443.0365905761719
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "1500"
+    },
+    {
+      "block_index": 27,
+      "line_index": 4,
+      "native_text": "2000",
+      "bbox": [
+        327.1067199707031,
+        432.533447265625,
+        342.3855285644531,
+        443.0365905761719
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "2000"
+    },
+    {
+      "block_index": 27,
+      "line_index": 5,
+      "native_text": "2500",
+      "bbox": [
+        373.27423095703125,
+        432.533447265625,
+        388.1294860839844,
+        443.0365905761719
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "2500"
+    },
+    {
+      "block_index": 27,
+      "line_index": 6,
+      "native_text": "3000",
+      "bbox": [
+        419.0450134277344,
+        432.533447265625,
+        434.1697998046875,
+        443.0365905761719
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "3000"
+    },
+    {
+      "block_index": 28,
+      "line_index": 0,
+      "native_text": "• 2020         • 2019",
+      "bbox": [
+        287.26300048828125,
+        455.86090087890625,
+        362.6927490234375,
+        473.11590576171875
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 10,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "• 2020         • 2019"
+    },
+    {
+      "block_index": 29,
+      "line_index": 0,
+      "native_text": "PERTES SUR LE RESEAU DE TRANSPORT",
+      "bbox": [
+        71.08820343017578,
+        481.0870056152344,
+        323.5714111328125,
+        499.5190124511719
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 28,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.5,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "PERTES SUR LE RESEAU DE TRANSPORT"
+    },
+    {
+      "block_index": 30,
+      "line_index": 0,
+      "native_text": "En 2020, le taux de pertes enregistré sur le réseau de transport d’électricité a ",
+      "bbox": [
+        71.46499633789062,
+        512.8560180664062,
+        527.3946533203125,
+        529.2919921875
+      ],
+      "fonts": [
+        "Agenda-Bold",
+        "Agenda-Light"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 67,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.5,
+        "shifted_word_ratio": 0.4286,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "En 2020, le taux de pertes enregistré sur le réseau de transport d’électricité a "
+    },
+    {
+      "block_index": 30,
+      "line_index": 1,
+      "native_text": "atteint 2,32 %.",
+      "bbox": [
+        70.93930053710938,
+        528.8560180664062,
+        153.56300354003906,
+        545.2919921875
+      ],
+      "fonts": [
+        "Agenda-Light",
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 13,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "atteint 2,32 %."
+    },
+    {
+      "block_index": 31,
+      "line_index": 1,
+      "native_text": "2018\t",
+      "bbox": [
+        371.04681396484375,
+        545.8560180664062,
+        399.84478759765625,
+        562.2919921875
+      ],
+      "fonts": [
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "2018\t"
+    },
+    {
+      "block_index": 31,
+      "line_index": 2,
+      "native_text": "2019\t",
+      "bbox": [
+        428.08282470703125,
+        545.8560180664062,
+        456.79681396484375,
+        562.2919921875
+      ],
+      "fonts": [
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "2019\t"
+    },
+    {
+      "block_index": 31,
+      "line_index": 3,
+      "native_text": "2020",
+      "bbox": [
+        484.15283203125,
+        545.8560180664062,
+        511.5647888183594,
+        562.2919921875
+      ],
+      "fonts": [
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "2020"
+    },
+    {
+      "block_index": 32,
+      "line_index": 0,
+      "native_text": " Taux de Pertes sur réseau de transport (en %)\t",
+      "bbox": [
+        73.70079803466797,
+        570.093994140625,
+        330.32080078125,
+        586.2219848632812
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 37,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.5,
+        "shifted_word_ratio": 0.5,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": " Taux de Pertes sur réseau de transport (en %)\t"
+    },
+    {
+      "block_index": 32,
+      "line_index": 1,
+      "native_text": "2,3\t",
+      "bbox": [
+        376.184814453125,
+        570.093994140625,
+        394.81597900390625,
+        586.2219848632812
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 3,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "2,3\t"
+    },
+    {
+      "block_index": 32,
+      "line_index": 2,
+      "native_text": "2,4\t",
+      "bbox": [
+        433.01080322265625,
+        570.093994140625,
+        451.9905700683594,
+        586.2219848632812
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 3,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "2,4\t"
+    },
+    {
+      "block_index": 32,
+      "line_index": 3,
+      "native_text": "2,32",
+      "bbox": [
+        486.6059875488281,
+        569.8560180664062,
+        509.1278076171875,
+        586.2919921875
+      ],
+      "fonts": [
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "2,32"
+    },
+    {
+      "block_index": 33,
+      "line_index": 0,
+      "native_text": "EVOLUTION DES RATIOS D’EXPLOITATION TECHNIQUE",
+      "bbox": [
+        71.08820343017578,
+        611.9300537109375,
+        431.3121643066406,
+        630.362060546875
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 41,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.1667,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "EVOLUTION DES RATIOS D’EXPLOITATION TECHNIQUE"
+    },
+    {
+      "block_index": 34,
+      "line_index": 0,
+      "native_text": "Durant l’année 2020, les ratios d’exploitation technique du réseau de transport ",
+      "bbox": [
+        71.46499633789062,
+        640.864013671875,
+        527.0784912109375,
+        657.2999877929688
+      ],
+      "fonts": [
+        "Agenda-Bold",
+        "Agenda-Light"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 69,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.3333,
+        "shifted_word_ratio": 0.3333,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "Durant l’année 2020, les ratios d’exploitation technique du réseau de transport "
+    },
+    {
+      "block_index": 34,
+      "line_index": 1,
+      "native_text": "d’électricité ont enregistré:",
+      "bbox": [
+        71.3821029663086,
+        656.864013671875,
+        224.82078552246094,
+        673.2999877929688
+      ],
+      "fonts": [
+        "Agenda-Bold",
+        "Agenda-Light"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 27,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.5,
+        "shifted_word_ratio": 0.5,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "d’électricité ont enregistré:"
+    },
+    {
+      "block_index": 35,
+      "line_index": 0,
+      "native_text": "• Une diminution de 47 % de l’Energie Non Distribuée (END) sur le réseau de ",
+      "bbox": [
+        83.86940002441406,
+        672.864013671875,
+        520.9649658203125,
+        689.2999877929688
+      ],
+      "fonts": [
+        "Agenda-Light",
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 61,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.4615,
+        "shifted_word_ratio": 0.3846,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "• Une diminution de 47 % de l’Energie Non Distribuée (END) sur le réseau de "
+    },
+    {
+      "block_index": 35,
+      "line_index": 1,
+      "native_text": "transport, passant de 555 MWh en 2019 à 294,3 MWh en 2020 ;",
+      "bbox": [
+        93.71009826660156,
+        688.864013671875,
+        450.9645690917969,
+        705.2999877929688
+      ],
+      "fonts": [
+        "Agenda-Bold",
+        "Agenda-Light"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 47,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.375,
+        "shifted_word_ratio": 0.375,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "transport, passant de 555 MWh en 2019 à 294,3 MWh en 2020 ;"
+    },
+    {
+      "block_index": 35,
+      "line_index": 2,
+      "native_text": "• Une diminution de 51,3% du Temps de Coupure Equivalent (TCE) : 8 mn 23 sec ",
+      "bbox": [
+        83.8927993774414,
+        704.864013671875,
+        526.005615234375,
+        721.2999877929688
+      ],
+      "fonts": [
+        "Agenda-Light",
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 61,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.3636,
+        "shifted_word_ratio": 0.2727,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "• Une diminution de 51,3% du Temps de Coupure Equivalent (TCE) : 8 mn 23 sec "
+    },
+    {
+      "block_index": 35,
+      "line_index": 3,
+      "native_text": "en 2020 contre 17 mn 13 sec en 2019;",
+      "bbox": [
+        94.07369995117188,
+        720.864013671875,
+        298.4110107421875,
+        737.2999877929688
+      ],
+      "fonts": [
+        "Agenda-Bold",
+        "Agenda-Light"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 28,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.4,
+        "shifted_word_ratio": 0.4,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "en 2020 contre 17 mn 13 sec en 2019;"
+    },
+    {
+      "block_index": 36,
+      "line_index": 0,
+      "native_text": "26",
+      "bbox": [
+        504.427001953125,
+        762.02880859375,
+        524.2669677734375,
+        782.956787109375
+      ],
+      "fonts": [
+        "Futura-Light"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 2,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "26"
+    },
+    {
+      "block_index": 37,
+      "line_index": 0,
+      "native_text": "RAPPORT ANNUEL 2020",
+      "bbox": [
+        407.239990234375,
+        784.482421875,
+        504.1339416503906,
+        796.2544555664062
+      ],
+      "fonts": [
+        "Futura-Light"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 17,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "RAPPORT ANNUEL 2020"
+    }
+  ]
+}

@@ -1,0 +1,1502 @@
+{
+  "method": "native_lines",
+  "native_quality": {
+    "status": "usable",
+    "characters": 385,
+    "replacement_ratio": 0.0,
+    "private_use_ratio": 0.0,
+    "odd_glyph_ratio": 0.0,
+    "french_word_ratio": 0.1212,
+    "shifted_word_ratio": 0.0,
+    "suspicion_score": 0.0,
+    "reason": "none"
+  },
+  "line_count": 51,
+  "suspicious_lines": 0,
+  "ocr_attempted_lines": 0,
+  "repaired_lines": 0,
+  "unrecovered_lines": 0,
+  "ocr_errors": [],
+  "lines": [
+    {
+      "block_index": 0,
+      "line_index": 0,
+      "native_text": "BILANS ET CHIFFRES CLES",
+      "bbox": [
+        88.11019897460938,
+        80.85299682617188,
+        212.43621826171875,
+        94.67699432373047
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 20,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.25,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "BILANS ET CHIFFRES CLES"
+    },
+    {
+      "block_index": 2,
+      "line_index": 0,
+      "native_text": "EVOLUTION DES VENTES D’ELECTRICITE HAUTE TENSION",
+      "bbox": [
+        71.25489807128906,
+        114.09303283691406,
+        399.71307373046875,
+        130.2210235595703
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 43,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.1429,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "EVOLUTION DES VENTES D’ELECTRICITE HAUTE TENSION"
+    },
+    {
+      "block_index": 3,
+      "line_index": 0,
+      "native_text": "1500",
+      "bbox": [
+        178.29949951171875,
+        139.45802307128906,
+        195.6964111328125,
+        150.23353576660156
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "1500"
+    },
+    {
+      "block_index": 4,
+      "line_index": 0,
+      "native_text": "1400",
+      "bbox": [
+        179.63613891601562,
+        169.16896057128906,
+        197.23695373535156,
+        179.95301818847656
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "1400"
+    },
+    {
+      "block_index": 5,
+      "line_index": 0,
+      "native_text": "1 377",
+      "bbox": [
+        208.86900329589844,
+        150.94708251953125,
+        226.60800170898438,
+        161.0247802734375
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "1 377"
+    },
+    {
+      "block_index": 5,
+      "line_index": 1,
+      "native_text": "1 358",
+      "bbox": [
+        239.4870147705078,
+        159.94879150390625,
+        257.84808349609375,
+        170.0264892578125
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "1 358"
+    },
+    {
+      "block_index": 5,
+      "line_index": 2,
+      "native_text": "1 302",
+      "bbox": [
+        266.5572204589844,
+        172.388427734375,
+        284.6558532714844,
+        182.46612548828125
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "1 302"
+    },
+    {
+      "block_index": 5,
+      "line_index": 3,
+      "native_text": "1 262",
+      "bbox": [
+        292.0819396972656,
+        184.451904296875,
+        310.2972106933594,
+        194.52960205078125
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "1 262"
+    },
+    {
+      "block_index": 6,
+      "line_index": 0,
+      "native_text": "1300",
+      "bbox": [
+        181.58447265625,
+        198.8798370361328,
+        198.77749633789062,
+        209.6468048095703
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "1300"
+    },
+    {
+      "block_index": 7,
+      "line_index": 0,
+      "native_text": "1 178",
+      "bbox": [
+        319.4631652832031,
+        203.47877502441406,
+        336.9105529785156,
+        213.74893188476562
+      ],
+      "fonts": [
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "1 178"
+    },
+    {
+      "block_index": 8,
+      "line_index": 0,
+      "native_text": "1200",
+      "bbox": [
+        182.9308319091797,
+        228.5907745361328,
+        200.3180389404297,
+        239.36585998535156
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "1200"
+    },
+    {
+      "block_index": 13,
+      "line_index": 0,
+      "native_text": "1100",
+      "bbox": [
+        186.32586669921875,
+        258.3016357421875,
+        201.85858154296875,
+        268.9988708496094
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "1100"
+    },
+    {
+      "block_index": 14,
+      "line_index": 0,
+      "native_text": "2016 ",
+      "bbox": [
+        218.64187622070312,
+        266.8624267578125,
+        239.2301788330078,
+        279.5699157714844
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "2016 "
+    },
+    {
+      "block_index": 14,
+      "line_index": 1,
+      "native_text": "2017 ",
+      "bbox": [
+        247.46853637695312,
+        262.69329833984375,
+        267.5867614746094,
+        275.3316345214844
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "2017 "
+    },
+    {
+      "block_index": 14,
+      "line_index": 2,
+      "native_text": "2018 2019 2020",
+      "bbox": [
+        274.03125,
+        251.3311004638672,
+        344.8671875,
+        271.4262390136719
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 12,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "2018 2019 2020"
+    },
+    {
+      "block_index": 39,
+      "line_index": 0,
+      "native_text": "Années",
+      "bbox": [
+        363.7799987792969,
+        286.2070007324219,
+        393.4000244140625,
+        297.7170104980469
+      ],
+      "fonts": [
+        "Agenda-RegularItalic"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 6,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "Années"
+    },
+    {
+      "block_index": 70,
+      "line_index": 0,
+      "native_text": "EVOLUTION DES VENTES D’ELECTRICITE MOYENNE TENSION",
+      "bbox": [
+        68.42030334472656,
+        328.8170166015625,
+        418.58770751953125,
+        344.9450378417969
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 45,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.1429,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "EVOLUTION DES VENTES D’ELECTRICITE MOYENNE TENSION"
+    },
+    {
+      "block_index": 71,
+      "line_index": 0,
+      "native_text": "7 200",
+      "bbox": [
+        173.53250122070312,
+        354.18255615234375,
+        194.98794555664062,
+        365.1285705566406
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "7 200"
+    },
+    {
+      "block_index": 72,
+      "line_index": 0,
+      "native_text": " 7 000",
+      "bbox": [
+        171.7589111328125,
+        374.2810974121094,
+        196.03009033203125,
+        385.3453674316406
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": " 7 000"
+    },
+    {
+      "block_index": 73,
+      "line_index": 0,
+      "native_text": "6 856",
+      "bbox": [
+        263.7086181640625,
+        376.7269287109375,
+        284.95654296875,
+        386.80462646484375
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "6 856"
+    },
+    {
+      "block_index": 73,
+      "line_index": 1,
+      "native_text": "6 956",
+      "bbox": [
+        288.2613525390625,
+        363.8586120605469,
+        309.4509582519531,
+        373.9363098144531
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "6 956"
+    },
+    {
+      "block_index": 74,
+      "line_index": 0,
+      "native_text": " 6 800",
+      "bbox": [
+        172.39324951171875,
+        394.3796691894531,
+        197.07223510742188,
+        405.4610290527344
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": " 6 800"
+    },
+    {
+      "block_index": 75,
+      "line_index": 0,
+      "native_text": "6 489",
+      "bbox": [
+        207.04100036621094,
+        406.54010009765625,
+        228.38612365722656,
+        416.6177978515625
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "6 489"
+    },
+    {
+      "block_index": 75,
+      "line_index": 1,
+      "native_text": "6 666",
+      "bbox": [
+        236.3370819091797,
+        400.5914611816406,
+        257.9349060058594,
+        410.6691589355469
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "6 666"
+    },
+    {
+      "block_index": 76,
+      "line_index": 0,
+      "native_text": " 6 600",
+      "bbox": [
+        173.49363708496094,
+        414.47821044921875,
+        198.11436462402344,
+        425.55712890625
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": " 6 600"
+    },
+    {
+      "block_index": 77,
+      "line_index": 0,
+      "native_text": "6 359",
+      "bbox": [
+        315.63287353515625,
+        417.5538330078125,
+        336.7933044433594,
+        427.823974609375
+      ],
+      "fonts": [
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "6 359"
+    },
+    {
+      "block_index": 78,
+      "line_index": 0,
+      "native_text": "6 400",
+      "bbox": [
+        177.01165771484375,
+        434.5767517089844,
+        199.15647888183594,
+        445.55169677734375
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "6 400"
+    },
+    {
+      "block_index": 79,
+      "line_index": 0,
+      "native_text": "6 200",
+      "bbox": [
+        178.26739501953125,
+        454.67529296875,
+        200.1986083984375,
+        465.6412658691406
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "6 200"
+    },
+    {
+      "block_index": 84,
+      "line_index": 0,
+      "native_text": "6 000",
+      "bbox": [
+        178.7657928466797,
+        474.77386474609375,
+        201.24073791503906,
+        485.7626647949219
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "6 000"
+    },
+    {
+      "block_index": 86,
+      "line_index": 0,
+      "native_text": "2016 ",
+      "bbox": [
+        215.23388671875,
+        483.9764404296875,
+        235.8221893310547,
+        496.6839294433594
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "2016 "
+    },
+    {
+      "block_index": 86,
+      "line_index": 1,
+      "native_text": "2017 ",
+      "bbox": [
+        244.060546875,
+        479.8072814941406,
+        264.1788024902344,
+        492.4456787109375
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "2017 "
+    },
+    {
+      "block_index": 86,
+      "line_index": 2,
+      "native_text": "2018 2019 2020",
+      "bbox": [
+        270.6232604980469,
+        468.44512939453125,
+        341.45916748046875,
+        488.540283203125
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 12,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "2018 2019 2020"
+    },
+    {
+      "block_index": 95,
+      "line_index": 0,
+      "native_text": "Années",
+      "bbox": [
+        388.34698486328125,
+        496.9150085449219,
+        417.9670104980469,
+        508.4250183105469
+      ],
+      "fonts": [
+        "Agenda-RegularItalic"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 6,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "Années"
+    },
+    {
+      "block_index": 147,
+      "line_index": 0,
+      "native_text": "EVOLUTION DES VENTES D’ELECTRICITE BASSE TENSION",
+      "bbox": [
+        71.25489807128906,
+        542.1240234375,
+        394.5567626953125,
+        558.2520141601562
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 43,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.1429,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "EVOLUTION DES VENTES D’ELECTRICITE BASSE TENSION"
+    },
+    {
+      "block_index": 148,
+      "line_index": 0,
+      "native_text": "9 000",
+      "bbox": [
+        182.6513671875,
+        568.9403076171875,
+        204.2648468017578,
+        579.5078125
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "9 000"
+    },
+    {
+      "block_index": 149,
+      "line_index": 0,
+      "native_text": "8 169 7 835",
+      "bbox": [
+        297.14727783203125,
+        586.2099609375,
+        340.8837585449219,
+        598.2905883789062
+      ],
+      "fonts": [
+        "Agenda-Regular",
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 8,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "8 169 7 835"
+    },
+    {
+      "block_index": 150,
+      "line_index": 0,
+      "native_text": "8 000",
+      "bbox": [
+        184.1206512451172,
+        598.3524780273438,
+        205.79014587402344,
+        608.9224243164062
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "8 000"
+    },
+    {
+      "block_index": 151,
+      "line_index": 0,
+      "native_text": "7 171",
+      "bbox": [
+        217.89999389648438,
+        619.734619140625,
+        233.59426879882812,
+        629.426025390625
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "7 171"
+    },
+    {
+      "block_index": 151,
+      "line_index": 1,
+      "native_text": "7 466 7 390",
+      "bbox": [
+        244.92332458496094,
+        613.0296630859375,
+        291.1742858886719,
+        623.4530029296875
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 8,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "7 466 7 390"
+    },
+    {
+      "block_index": 152,
+      "line_index": 0,
+      "native_text": "7 000",
+      "bbox": [
+        186.1595001220703,
+        627.7647705078125,
+        207.31544494628906,
+        638.3130493164062
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "7 000"
+    },
+    {
+      "block_index": 153,
+      "line_index": 0,
+      "native_text": "GWh",
+      "bbox": [
+        100.94400024414062,
+        218.33203125,
+        114.75599670410156,
+        243.80804443359375
+      ],
+      "fonts": [
+        "Agenda-RegularItalic"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 3,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "GWh"
+    },
+    {
+      "block_index": 153,
+      "line_index": 1,
+      "native_text": "GWh",
+      "bbox": [
+        100.94400024414062,
+        419.592041015625,
+        114.75599670410156,
+        445.0680236816406
+      ],
+      "fonts": [
+        "Agenda-RegularItalic"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 3,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "GWh"
+    },
+    {
+      "block_index": 153,
+      "line_index": 2,
+      "native_text": "GWh",
+      "bbox": [
+        100.94400024414062,
+        632.4249877929688,
+        114.75599670410156,
+        657.9010009765625
+      ],
+      "fonts": [
+        "Agenda-RegularItalic"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 3,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "GWh"
+    },
+    {
+      "block_index": 154,
+      "line_index": 0,
+      "native_text": "6 000",
+      "bbox": [
+        187.22727966308594,
+        657.177001953125,
+        208.84075927734375,
+        667.7445678710938
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "6 000"
+    },
+    {
+      "block_index": 159,
+      "line_index": 0,
+      "native_text": "5 000",
+      "bbox": [
+        189.14474487304688,
+        686.5892333984375,
+        210.36605834960938,
+        697.1403198242188
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "5 000"
+    },
+    {
+      "block_index": 160,
+      "line_index": 0,
+      "native_text": "2016 ",
+      "bbox": [
+        226.33099365234375,
+        692.8017578125,
+        246.13011169433594,
+        705.0221557617188
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "2016 "
+    },
+    {
+      "block_index": 160,
+      "line_index": 1,
+      "native_text": "2017 ",
+      "bbox": [
+        254.05271911621094,
+        688.792236328125,
+        273.3998107910156,
+        700.9461059570312
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "2017 "
+    },
+    {
+      "block_index": 160,
+      "line_index": 2,
+      "native_text": "2018 2019 2020",
+      "bbox": [
+        279.5972900390625,
+        677.8650512695312,
+        347.718017578125,
+        697.1902465820312
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 12,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "2018 2019 2020"
+    },
+    {
+      "block_index": 184,
+      "line_index": 0,
+      "native_text": "Années",
+      "bbox": [
+        374.1730041503906,
+        709.9860229492188,
+        403.79302978515625,
+        721.4960327148438
+      ],
+      "fonts": [
+        "Agenda-RegularItalic"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 6,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "Années"
+    },
+    {
+      "block_index": 205,
+      "line_index": 0,
+      "native_text": "13",
+      "bbox": [
+        504.2850036621094,
+        761.3201293945312,
+        524.125,
+        782.2481079101562
+      ],
+      "fonts": [
+        "Futura-Light"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 2,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "13"
+    },
+    {
+      "block_index": 206,
+      "line_index": 0,
+      "native_text": "RAPPORT ANNUEL 2020",
+      "bbox": [
+        409.5069885253906,
+        784.482421875,
+        506.4019470214844,
+        796.2544555664062
+      ],
+      "fonts": [
+        "Futura-Light"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 17,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "RAPPORT ANNUEL 2020"
+    }
+  ]
+}

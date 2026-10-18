@@ -1,0 +1,231 @@
+{
+  "page": 44,
+  "page_width": 595.2760009765625,
+  "page_height": 841.8900146484375,
+  "lines": [
+    {
+      "text": "GAZ NATUREL ET GPL",
+      "native_text": "GAZ NATUREL ET GPL",
+      "bbox": [
+        75.96849822998047,
+        86.05001831054688,
+        182.64730834960938,
+        99.87401580810547
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 0,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "• L’alimentation en gaz naturel des communes de Tataouine, Sidi Bouzid et Sbeitla;",
+      "native_text": "• L’alimentation en gaz naturel des communes de Tataouine, Sidi Bouzid et Sbeitla;",
+      "bbox": [
+        83.90840148925781,
+        114.09303283691406,
+        524.7035522460938,
+        130.2210235595703
+      ],
+      "font_size": 13.929823875427246,
+      "bold": false,
+      "method": "native",
+      "block_index": 2,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "• L’alimentation du Technopole de Monastir.",
+      "native_text": "• L’alimentation du Technopole de Monastir.",
+      "bbox": [
+        83.90840148925781,
+        130.09303283691406,
+        327.3177185058594,
+        146.2210235595703
+      ],
+      "font_size": 13.929823875427246,
+      "bold": false,
+      "method": "native",
+      "block_index": 2,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "• La signature de quatre contrats, le 20/11/2020 relatifs aux travaux de pose pour ",
+      "native_text": "• La signature de quatre contrats, le 20/11/2020 relatifs aux travaux de pose pour ",
+      "bbox": [
+        83.90840148925781,
+        146.09303283691406,
+        528.5924682617188,
+        162.2210235595703
+      ],
+      "font_size": 13.929823875427246,
+      "bold": false,
+      "method": "native",
+      "block_index": 2,
+      "line_index": 2,
+      "heading_level": 0
+    },
+    {
+      "text": "l’alimentation en gaz naturel de 11 communes du Nord-Ouest ;",
+      "native_text": "l’alimentation en gaz naturel de 11 communes du Nord-Ouest ;",
+      "bbox": [
+        93.85810089111328,
+        162.09303283691406,
+        436.5854797363281,
+        178.2210235595703
+      ],
+      "font_size": 13.929823875427246,
+      "bold": false,
+      "method": "native",
+      "block_index": 2,
+      "line_index": 3,
+      "heading_level": 0
+    },
+    {
+      "text": "• La signature d’un contrat, le 24/11/2020 relatif au Contrôle Non Destructif de ",
+      "native_text": "• La signature d’un contrat, le 24/11/2020 relatif au Contrôle Non Destructif de ",
+      "bbox": [
+        83.90840148925781,
+        178.09303283691406,
+        527.2953491210938,
+        194.2210235595703
+      ],
+      "font_size": 13.929823875427246,
+      "bold": false,
+      "method": "native",
+      "block_index": 2,
+      "line_index": 4,
+      "heading_level": 0
+    },
+    {
+      "text": "renforcement du réseau gaz.",
+      "native_text": "renforcement du réseau gaz.",
+      "bbox": [
+        94.06719970703125,
+        194.09303283691406,
+        254.55079650878906,
+        210.2210235595703
+      ],
+      "font_size": 13.929823875427246,
+      "bold": false,
+      "method": "native",
+      "block_index": 2,
+      "line_index": 5,
+      "heading_level": 0
+    },
+    {
+      "text": "PERSPECTIVES DE DEVELOPPEMENT DU RESEAU GAZ",
+      "native_text": "PERSPECTIVES DE DEVELOPPEMENT DU RESEAU GAZ",
+      "bbox": [
+        71.08809661865234,
+        225.259033203125,
+        413.0113220214844,
+        243.69102478027344
+      ],
+      "font_size": 16.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 3,
+      "line_index": 0,
+      "heading_level": 3
+    },
+    {
+      "text": "Les projets Gaz programmés pour les prochaines années consistent en :",
+      "native_text": "Les projets Gaz programmés pour les prochaines années consistent en :",
+      "bbox": [
+        71.24720001220703,
+        251.5970001220703,
+        459.90069580078125,
+        267.7250061035156
+      ],
+      "font_size": 13.859292984008789,
+      "bold": false,
+      "method": "native",
+      "block_index": 4,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "• L’alimentation des communes de Siliana, d’El Hamma et de Kébili ;",
+      "native_text": "• L’alimentation des communes de Siliana, d’El Hamma et de Kébili ;",
+      "bbox": [
+        69.74659729003906,
+        267.59698486328125,
+        436.27655029296875,
+        283.7250061035156
+      ],
+      "font_size": 13.859292984008789,
+      "bold": false,
+      "method": "native",
+      "block_index": 4,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "• Le projet de renforcement du gazoduc Mourouj-Zriba-Msaken ;",
+      "native_text": "• Le projet de renforcement du gazoduc Mourouj-Zriba-Msaken ;",
+      "bbox": [
+        69.74659729003906,
+        283.59698486328125,
+        423.9024353027344,
+        299.7250061035156
+      ],
+      "font_size": 13.859292984008789,
+      "bold": false,
+      "method": "native",
+      "block_index": 4,
+      "line_index": 2,
+      "heading_level": 0
+    },
+    {
+      "text": "• Et le projet de secours de la région du Sahel.",
+      "native_text": "• Et le projet de secours de la région du Sahel.",
+      "bbox": [
+        69.74659729003906,
+        299.59698486328125,
+        320.0282897949219,
+        315.7250061035156
+      ],
+      "font_size": 13.859292984008789,
+      "bold": false,
+      "method": "native",
+      "block_index": 4,
+      "line_index": 3,
+      "heading_level": 0
+    },
+    {
+      "text": "43",
+      "native_text": "43",
+      "bbox": [
+        504.427001953125,
+        762.02880859375,
+        524.2669677734375,
+        782.956787109375
+      ],
+      "font_size": 16.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 5,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "RAPPORT ANNUEL 2020",
+      "native_text": "RAPPORT ANNUEL 2020",
+      "bbox": [
+        407.85400390625,
+        784.482421875,
+        504.7489318847656,
+        796.2544555664062
+      ],
+      "font_size": 9.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 0,
+      "heading_level": 0
+    }
+  ]
+}

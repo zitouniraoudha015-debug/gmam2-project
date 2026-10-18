@@ -1,0 +1,109 @@
+{
+  "method": "native_lines",
+  "native_quality": {
+    "status": "usable",
+    "characters": 67,
+    "replacement_ratio": 0.0,
+    "private_use_ratio": 0.0,
+    "odd_glyph_ratio": 0.0,
+    "french_word_ratio": 0.1,
+    "shifted_word_ratio": 0.1,
+    "suspicion_score": 0.0,
+    "reason": "none"
+  },
+  "line_count": 3,
+  "suspicious_lines": 0,
+  "ocr_attempted_lines": 0,
+  "repaired_lines": 0,
+  "unrecovered_lines": 0,
+  "ocr_errors": [],
+  "lines": [
+    {
+      "block_index": 0,
+      "line_index": 0,
+      "native_text": "Conception, réalisation et impression",
+      "bbox": [
+        238.04800415039062,
+        734.1707763671875,
+        385.1139831542969,
+        745.5908203125
+      ],
+      "fonts": [
+        "Agenda-Light"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 34,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.25,
+        "shifted_word_ratio": 0.25,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "Conception, réalisation et impression"
+    },
+    {
+      "block_index": 1,
+      "line_index": 0,
+      "native_text": "MEDIA HORIZON",
+      "bbox": [
+        275.572998046875,
+        743.9407958984375,
+        348.03302001953125,
+        755.6207885742188
+      ],
+      "fonts": [
+        "Agenda-Semibold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 12,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "MEDIA HORIZON"
+    },
+    {
+      "block_index": 1,
+      "line_index": 1,
+      "native_text": "media.horizon@gnet.tn",
+      "bbox": [
+        265.3609924316406,
+        754.0908203125,
+        358.322998046875,
+        765.6107788085938
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 21,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "media.horizon@gnet.tn"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "page": 81,
+  "page_width": 595.2760009765625,
+  "page_height": 841.8900146484375,
+  "lines": [
+    {
+      "text": "Conception, réalisation et impression",
+      "native_text": "Conception, réalisation et impression",
+      "bbox": [
+        238.04800415039062,
+        734.1707763671875,
+        385.1139831542969,
+        745.5908203125
+      ],
+      "font_size": 10.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 0,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "MEDIA HORIZON",
+      "native_text": "MEDIA HORIZON",
+      "bbox": [
+        275.572998046875,
+        743.9407958984375,
+        348.03302001953125,
+        755.6207885742188
+      ],
+      "font_size": 10.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 1,
+      "line_index": 0,
+      "heading_level": 3
+    },
+    {
+      "text": "media.horizon@gnet.tn",
+      "native_text": "media.horizon@gnet.tn",
+      "bbox": [
+        265.3609924316406,
+        754.0908203125,
+        358.322998046875,
+        765.6107788085938
+      ],
+      "font_size": 10.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 1,
+      "line_index": 1,
+      "heading_level": 0
+    }
+  ]
+}

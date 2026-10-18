@@ -1,0 +1,312 @@
+{
+  "method": "native_lines",
+  "native_quality": {
+    "status": "usable",
+    "characters": 165,
+    "replacement_ratio": 0.0,
+    "private_use_ratio": 0.0,
+    "odd_glyph_ratio": 0.0,
+    "french_word_ratio": 0.28,
+    "shifted_word_ratio": 0.0,
+    "suspicion_score": 0.0,
+    "reason": "none"
+  },
+  "line_count": 10,
+  "suspicious_lines": 0,
+  "ocr_attempted_lines": 0,
+  "repaired_lines": 0,
+  "unrecovered_lines": 0,
+  "ocr_errors": [],
+  "lines": [
+    {
+      "block_index": 0,
+      "line_index": 0,
+      "native_text": "MAÎTRISE DE",
+      "bbox": [
+        279.99200439453125,
+        282.8819885253906,
+        455.123046875,
+        321.4259948730469
+      ],
+      "fonts": [
+        "Agenda-Semibold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 10,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.5,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "MAÎTRISE DE"
+    },
+    {
+      "block_index": 0,
+      "line_index": 1,
+      "native_text": "LA TECHNOLOGIE",
+      "bbox": [
+        279.9679870605469,
+        316.8819885253906,
+        529.639404296875,
+        355.4259948730469
+      ],
+      "fonts": [
+        "Agenda-Semibold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 13,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.5,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "LA TECHNOLOGIE"
+    },
+    {
+      "block_index": 5,
+      "line_index": 0,
+      "native_text": "• PROJETS D’ENERGIES ALTERNATIVES",
+      "bbox": [
+        278.32598876953125,
+        372.19000244140625,
+        495.4365539550781,
+        388.5419921875
+      ],
+      "fonts": [
+        "Agenda-Semibold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 30,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "• PROJETS D’ENERGIES ALTERNATIVES"
+    },
+    {
+      "block_index": 5,
+      "line_index": 1,
+      "native_text": "• RECHERCHE ET INNOVATION",
+      "bbox": [
+        278.32598876953125,
+        388.19000244140625,
+        456.130126953125,
+        404.5419921875
+      ],
+      "fonts": [
+        "Agenda-Semibold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 22,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.3333,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "• RECHERCHE ET INNOVATION"
+    },
+    {
+      "block_index": 5,
+      "line_index": 2,
+      "native_text": "• ACTIVITES DU CENTRE ESSAIS ",
+      "bbox": [
+        278.32598876953125,
+        404.19000244140625,
+        462.950927734375,
+        420.5419921875
+      ],
+      "fonts": [
+        "Agenda-Semibold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 24,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.25,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "• ACTIVITES DU CENTRE ESSAIS "
+    },
+    {
+      "block_index": 5,
+      "line_index": 3,
+      "native_text": "  ET CONTRÔLE TECHNIQUE ",
+      "bbox": [
+        279.2130126953125,
+        420.19000244140625,
+        446.186767578125,
+        436.5419921875
+      ],
+      "fonts": [
+        "Agenda-Semibold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 19,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.3333,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "  ET CONTRÔLE TECHNIQUE "
+    },
+    {
+      "block_index": 5,
+      "line_index": 4,
+      "native_text": "  DU MATERIEL ELECTRIQUE ",
+      "bbox": [
+        279.2130126953125,
+        436.19000244140625,
+        442.1281433105469,
+        452.5419921875
+      ],
+      "fonts": [
+        "Agenda-Semibold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 20,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.3333,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "  DU MATERIEL ELECTRIQUE "
+    },
+    {
+      "block_index": 5,
+      "line_index": 5,
+      "native_text": "  ET GAZIER",
+      "bbox": [
+        279.2130126953125,
+        452.19000244140625,
+        345.7969665527344,
+        468.5419921875
+      ],
+      "fonts": [
+        "Agenda-Semibold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 8,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.5,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "  ET GAZIER"
+    },
+    {
+      "block_index": 28,
+      "line_index": 0,
+      "native_text": "55",
+      "bbox": [
+        504.6520080566406,
+        761.3201293945312,
+        523.083984375,
+        782.2481079101562
+      ],
+      "fonts": [
+        "Futura-Light"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 2,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "55"
+    },
+    {
+      "block_index": 29,
+      "line_index": 0,
+      "native_text": "RAPPORT ANNUEL 2020",
+      "bbox": [
+        408.56298828125,
+        784.482421875,
+        505.4569396972656,
+        796.2544555664062
+      ],
+      "fonts": [
+        "Futura-Light"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 17,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "RAPPORT ANNUEL 2020"
+    }
+  ]
+}

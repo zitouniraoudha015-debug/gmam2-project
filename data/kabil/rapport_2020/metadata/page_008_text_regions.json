@@ -1,0 +1,295 @@
+{
+  "page": 8,
+  "page_width": 595.2760009765625,
+  "page_height": 841.8900146484375,
+  "lines": [
+    {
+      "text": "• Le renouvellement de la certification du Système de Management et Qualité de ",
+      "native_text": "• Le renouvellement de la certification du Système de Management et Qualité de ",
+      "bbox": [
+        72.53079986572266,
+        212.7370147705078,
+        527.5726318359375,
+        228.72500610351562
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 0,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "la Direction Centrale des Ressources Humaines au référentiel ISO 9001 version ",
+      "native_text": "la Direction Centrale des Ressources Humaines au référentiel ISO 9001 version ",
+      "bbox": [
+        79.6593017578125,
+        228.7370147705078,
+        527.2391967773438,
+        244.72500610351562
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 0,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "2015 ;",
+      "native_text": "2015 ;",
+      "bbox": [
+        77.76329803466797,
+        244.7370147705078,
+        107.44190979003906,
+        260.7250061035156
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 0,
+      "line_index": 2,
+      "heading_level": 0
+    },
+    {
+      "text": "• Le 1er audit de suivi de la certification ISO 9001 version 2015 des Systèmes de ",
+      "native_text": "• Le 1er audit de suivi de la certification ISO 9001 version 2015 des Systèmes de ",
+      "bbox": [
+        72.53079986572266,
+        269.239990234375,
+        527.5744018554688,
+        285.2279968261719
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 1,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "Management de la Qualité du Centre d’Essais et Mesures de la STEG en janvier ",
+      "native_text": "Management de la Qualité du Centre d’Essais et Mesures de la STEG en janvier ",
+      "bbox": [
+        79.72530364990234,
+        285.239990234375,
+        528.6898803710938,
+        301.2279968261719
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 1,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "2020, ainsi que du Centre de Formation et de Perfectionnement de Khélidia en ",
+      "native_text": "2020, ainsi que du Centre de Formation et de Perfectionnement de Khélidia en ",
+      "bbox": [
+        77.76329803466797,
+        301.239990234375,
+        527.2386474609375,
+        317.2279968261719
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 1,
+      "line_index": 2,
+      "heading_level": 0
+    },
+    {
+      "text": "novembre 2020 ;",
+      "native_text": "novembre 2020 ;",
+      "bbox": [
+        79.87169647216797,
+        317.239990234375,
+        175.08428955078125,
+        333.2279968261719
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 1,
+      "line_index": 3,
+      "heading_level": 0
+    },
+    {
+      "text": "• Le recadrage du Programme Smart Grid et l’ouverture des offres de soumission ",
+      "native_text": "• Le recadrage du Programme Smart Grid et l’ouverture des offres de soumission ",
+      "bbox": [
+        72.53079986572266,
+        341.7439880371094,
+        527.2393798828125,
+        357.73199462890625
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 2,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "en décembre 2020 ;",
+      "native_text": "en décembre 2020 ;",
+      "bbox": [
+        79.74569702148438,
+        357.7439880371094,
+        190.09091186523438,
+        373.73199462890625
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 2,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "• La signature d’une convention de partenariat pour la réalisation d’un projet pilote ",
+      "native_text": "• La signature d’une convention de partenariat pour la réalisation d’un projet pilote ",
+      "bbox": [
+        72.53079986572266,
+        382.2480163574219,
+        527.5728149414062,
+        398.23602294921875
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 3,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "de ferme solaire flottante de 200 kWc au lac de Tunis et d’une étude du potentiel ",
+      "native_text": "de ferme solaire flottante de 200 kWc au lac de Tunis et d’une étude du potentiel ",
+      "bbox": [
+        79.74569702148438,
+        398.2480163574219,
+        527.4110107421875,
+        414.23602294921875
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 3,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "solaire flottant en Tunisie ;",
+      "native_text": "solaire flottant en Tunisie ;",
+      "bbox": [
+        79.69049835205078,
+        414.2480163574219,
+        223.5040740966797,
+        430.23602294921875
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 3,
+      "line_index": 2,
+      "heading_level": 0
+    },
+    {
+      "text": "• La prise de mesures visant à protéger la santé et la sécurité des agents sur les lieux ",
+      "native_text": "• La prise de mesures visant à protéger la santé et la sécurité des agents sur les lieux ",
+      "bbox": [
+        72.53079986572266,
+        438.75201416015625,
+        527.9562377929688,
+        454.7400207519531
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 4,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "du travail, et ce, dans le cadre de la lutte contre la pandémie COVID 19 : la révision ",
+      "native_text": "du travail, et ce, dans le cadre de la lutte contre la pandémie COVID 19 : la révision ",
+      "bbox": [
+        79.74569702148438,
+        454.75201416015625,
+        527.2401733398438,
+        470.7400207519531
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 4,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "des horaires de travail, le travail à distance et la tenue de la majorité des réunions ",
+      "native_text": "des horaires de travail, le travail à distance et la tenue de la majorité des réunions ",
+      "bbox": [
+        79.74569702148438,
+        470.75201416015625,
+        527.5900268554688,
+        486.7400207519531
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 4,
+      "line_index": 2,
+      "heading_level": 0
+    },
+    {
+      "text": "en mode visioconférence et ce, pour respecter les normes du protocole sanitaire.",
+      "native_text": "en mode visioconférence et ce, pour respecter les normes du protocole sanitaire.",
+      "bbox": [
+        79.74569702148438,
+        486.75201416015625,
+        523.4042358398438,
+        502.7400207519531
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 4,
+      "line_index": 3,
+      "heading_level": 0
+    },
+    {
+      "text": "7",
+      "native_text": "7",
+      "bbox": [
+        509.3869934082031,
+        764.15478515625,
+        519.3070068359375,
+        785.082763671875
+      ],
+      "font_size": 16.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 5,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "RAPPORT ANNUEL 2020",
+      "native_text": "RAPPORT ANNUEL 2020",
+      "bbox": [
+        409.5069885253906,
+        786.6082763671875,
+        506.4019470214844,
+        798.3803100585938
+      ],
+      "font_size": 9.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 0,
+      "heading_level": 0
+    }
+  ]
+}

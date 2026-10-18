@@ -1,0 +1,631 @@
+{
+  "method": "native_lines",
+  "native_quality": {
+    "status": "usable",
+    "characters": 355,
+    "replacement_ratio": 0.0,
+    "private_use_ratio": 0.0,
+    "odd_glyph_ratio": 0.0,
+    "french_word_ratio": 0.0357,
+    "shifted_word_ratio": 0.0,
+    "suspicion_score": 0.0,
+    "reason": "none"
+  },
+  "line_count": 21,
+  "suspicious_lines": 0,
+  "ocr_attempted_lines": 0,
+  "repaired_lines": 0,
+  "unrecovered_lines": 0,
+  "ocr_errors": [],
+  "lines": [
+    {
+      "block_index": 686,
+      "line_index": 0,
+      "native_text": "COMPOSITION DU CONSEIL",
+      "bbox": [
+        111.9000015258789,
+        63.99604034423828,
+        485.5069580078125,
+        101.92803955078125
+      ],
+      "fonts": [
+        "Futura-Light"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 20,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.3333,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "COMPOSITION DU CONSEIL"
+    },
+    {
+      "block_index": 687,
+      "line_index": 0,
+      "native_text": "D’ADMINISTRATION",
+      "bbox": [
+        171.6219940185547,
+        98.79602813720703,
+        425.7808532714844,
+        136.72802734375
+      ],
+      "fonts": [
+        "Futura-Light"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 16,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "D’ADMINISTRATION"
+    },
+    {
+      "block_index": 688,
+      "line_index": 0,
+      "native_text": "PRESIDENT DIRECTEUR GENERAL",
+      "bbox": [
+        165.48399353027344,
+        168.1000213623047,
+        383.13037109375,
+        186.78802490234375
+      ],
+      "fonts": [
+        "Agenda-Semibold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 25,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "PRESIDENT DIRECTEUR GENERAL"
+    },
+    {
+      "block_index": 690,
+      "line_index": 0,
+      "native_text": "M.    Hichem ANENE",
+      "bbox": [
+        165.3520050048828,
+        203.843994140625,
+        295.8320617675781,
+        222.27598571777344
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 13,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "M.    Hichem ANENE"
+    },
+    {
+      "block_index": 691,
+      "line_index": 0,
+      "native_text": "ADMINISTRATEURS REPRESENTANT L’ETAT",
+      "bbox": [
+        164.68899536132812,
+        257.61199951171875,
+        445.17864990234375,
+        276.29998779296875
+      ],
+      "fonts": [
+        "Agenda-Semibold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 33,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "ADMINISTRATEURS REPRESENTANT L’ETAT"
+    },
+    {
+      "block_index": 693,
+      "line_index": 0,
+      "native_text": "Ms.   Moncef AOUADI",
+      "bbox": [
+        165.3520050048828,
+        293.35601806640625,
+        307.7471923828125,
+        311.78802490234375
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 15,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "Ms.   Moncef AOUADI"
+    },
+    {
+      "block_index": 694,
+      "line_index": 0,
+      "native_text": "       Lotfi  OUHIBI",
+      "bbox": [
+        165.1179962158203,
+        320.8590087890625,
+        277.2540283203125,
+        339.291015625
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 11,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "       Lotfi  OUHIBI"
+    },
+    {
+      "block_index": 695,
+      "line_index": 0,
+      "native_text": "       Kamel AYARI",
+      "bbox": [
+        165.1179962158203,
+        348.3630065917969,
+        273.0364074707031,
+        366.7950134277344
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 10,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "       Kamel AYARI"
+    },
+    {
+      "block_index": 696,
+      "line_index": 0,
+      "native_text": "       Belhassen CHIBOUB",
+      "bbox": [
+        165.1179962158203,
+        375.86700439453125,
+        319.7372131347656,
+        394.29901123046875
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 16,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "       Belhassen CHIBOUB"
+    },
+    {
+      "block_index": 697,
+      "line_index": 0,
+      "native_text": "       Faiez MSALLEM",
+      "bbox": [
+        165.1179962158203,
+        403.37103271484375,
+        291.29083251953125,
+        421.80303955078125
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 12,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "       Faiez MSALLEM"
+    },
+    {
+      "block_index": 698,
+      "line_index": 0,
+      "native_text": "       Amor SAIDANI",
+      "bbox": [
+        165.1179962158203,
+        430.8750305175781,
+        286.7452392578125,
+        449.3070373535156
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 11,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "       Amor SAIDANI"
+    },
+    {
+      "block_index": 699,
+      "line_index": 0,
+      "native_text": "       Adel GUETAT",
+      "bbox": [
+        165.1179962158203,
+        458.3790283203125,
+        277.0188293457031,
+        476.81103515625
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 10,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "       Adel GUETAT"
+    },
+    {
+      "block_index": 700,
+      "line_index": 0,
+      "native_text": "       Abdelaziz BEN SAID",
+      "bbox": [
+        165.1179962158203,
+        485.8830261230469,
+        318.78045654296875,
+        504.3150329589844
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 16,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "       Abdelaziz BEN SAID"
+    },
+    {
+      "block_index": 701,
+      "line_index": 0,
+      "native_text": "Mme.  Neila BEN KHALIFA",
+      "bbox": [
+        165.3520050048828,
+        513.3870239257812,
+        331.15203857421875,
+        531.8190307617188
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 19,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "Mme.  Neila BEN KHALIFA"
+    },
+    {
+      "block_index": 703,
+      "line_index": 0,
+      "native_text": "ADMINISTRATEURS REPRESENTANT LE PERSONNEL",
+      "bbox": [
+        164.68899536132812,
+        568.155029296875,
+        502.64105224609375,
+        586.843017578125
+      ],
+      "fonts": [
+        "Agenda-Semibold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 38,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.25,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "ADMINISTRATEURS REPRESENTANT LE PERSONNEL"
+    },
+    {
+      "block_index": 705,
+      "line_index": 0,
+      "native_text": "Ms.    Abdelkader JELASSI ",
+      "bbox": [
+        165.3520050048828,
+        603.8990478515625,
+        330.16326904296875,
+        622.3310546875
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 20,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "Ms.    Abdelkader JELASSI "
+    },
+    {
+      "block_index": 706,
+      "line_index": 0,
+      "native_text": "       Mohamed Atef BOUABDALLAH",
+      "bbox": [
+        165.1179962158203,
+        631.4030151367188,
+        395.51165771484375,
+        649.8350219726562
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 22,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "       Mohamed Atef BOUABDALLAH"
+    },
+    {
+      "block_index": 707,
+      "line_index": 0,
+      "native_text": "CONTRÔLEUR D’ETAT",
+      "bbox": [
+        165.20799255371094,
+        686.1710205078125,
+        309.29119873046875,
+        704.8590087890625
+      ],
+      "fonts": [
+        "Agenda-Semibold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 16,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "CONTRÔLEUR D’ETAT"
+    },
+    {
+      "block_index": 710,
+      "line_index": 0,
+      "native_text": "M.    Héni HADJ FRAJ ",
+      "bbox": [
+        165.3520050048828,
+        721.9150390625,
+        299.7840270996094,
+        740.3470458984375
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 14,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "M.    Héni HADJ FRAJ "
+    },
+    {
+      "block_index": 711,
+      "line_index": 0,
+      "native_text": "3",
+      "bbox": [
+        509.3869934082031,
+        764.15478515625,
+        519.3070068359375,
+        785.082763671875
+      ],
+      "fonts": [
+        "Futura-Light"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 1,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "3"
+    },
+    {
+      "block_index": 712,
+      "line_index": 0,
+      "native_text": "RAPPORT ANNUEL 2020",
+      "bbox": [
+        409.5069885253906,
+        786.6082763671875,
+        506.4019470214844,
+        798.3803100585938
+      ],
+      "fonts": [
+        "Futura-Light"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 17,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "RAPPORT ANNUEL 2020"
+    }
+  ]
+}

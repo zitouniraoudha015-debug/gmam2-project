@@ -1,0 +1,887 @@
+{
+  "page": 11,
+  "page_width": 595.2760009765625,
+  "page_height": 841.8900146484375,
+  "lines": [
+    {
+      "text": "BILANS ET CHIFFRES CLES",
+      "native_text": "BILANS ET CHIFFRES CLES",
+      "bbox": [
+        85.03939819335938,
+        80.85299682617188,
+        209.36541748046875,
+        94.67699432373047
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 0,
+      "line_index": 0,
+      "heading_level": 3
+    },
+    {
+      "text": "BILAN ELECTRICITE",
+      "native_text": "BILAN ELECTRICITE",
+      "bbox": [
+        71.25489807128906,
+        115.51002502441406,
+        179.8948974609375,
+        131.6380157470703
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 2,
+      "line_index": 0,
+      "heading_level": 3
+    },
+    {
+      "text": "En GWh",
+      "native_text": "En GWh",
+      "bbox": [
+        484.09600830078125,
+        144.17300415039062,
+        524.02001953125,
+        157.98500061035156
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 3,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "2020",
+      "native_text": "2020",
+      "bbox": [
+        272.5409851074219,
+        175.0770263671875,
+        296.0370178222656,
+        189.1650390625
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 4,
+      "line_index": 0,
+      "heading_level": 3
+    },
+    {
+      "text": "Electricité disponible   ",
+      "native_text": "Electricité disponible   ",
+      "bbox": [
+        114.35299682617188,
+        175.1259765625,
+        228.15621948242188,
+        189.2139892578125
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 5,
+      "line_index": 0,
+      "heading_level": 3
+    },
+    {
+      "text": "Electricité distribuée ",
+      "native_text": "Electricité distribuée ",
+      "bbox": [
+        343.9880065917969,
+        175.1259765625,
+        450.8935852050781,
+        189.2139892578125
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 0,
+      "heading_level": 3
+    },
+    {
+      "text": "2020",
+      "native_text": "2020",
+      "bbox": [
+        489.510009765625,
+        175.1259765625,
+        513.0060424804688,
+        189.2139892578125
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 7,
+      "line_index": 0,
+      "heading_level": 3
+    },
+    {
+      "text": "19 791",
+      "native_text": "19 791",
+      "bbox": [
+        270.3760070800781,
+        197.0770263671875,
+        298.3480224609375,
+        211.1650390625
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 10,
+      "line_index": 0,
+      "heading_level": 3
+    },
+    {
+      "text": "1 - ENERGIE INJECTEE SUR LE RESEAU",
+      "native_text": "1 - ENERGIE INJECTEE SUR LE RESEAU",
+      "bbox": [
+        76.81099700927734,
+        197.1259765625,
+        257.1101989746094,
+        211.2139892578125
+      ],
+      "font_size": 11.939848899841309,
+      "bold": true,
+      "method": "native",
+      "block_index": 11,
+      "line_index": 0,
+      "heading_level": 3
+    },
+    {
+      "text": "1 - CONSOMMATION FACTUREE",
+      "native_text": "1 - CONSOMMATION FACTUREE",
+      "bbox": [
+        311.3810119628906,
+        197.1259765625,
+        470.6210632324219,
+        211.2139892578125
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 12,
+      "line_index": 0,
+      "heading_level": 3
+    },
+    {
+      "text": "16 144",
+      "native_text": "16 144",
+      "bbox": [
+        487.0899963378906,
+        197.1259765625,
+        515.85400390625,
+        211.2139892578125
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 13,
+      "line_index": 0,
+      "heading_level": 3
+    },
+    {
+      "text": "16 163",
+      "native_text": "16 163",
+      "bbox": [
+        271.47900390625,
+        219.28103637695312,
+        297.3738098144531,
+        233.10504150390625
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 14,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "1.1 - Consommation nationale",
+      "native_text": "1.1 - Consommation nationale",
+      "bbox": [
+        311.0950012207031,
+        219.32998657226562,
+        449.56414794921875,
+        233.15399169921875
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 15,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "15 495",
+      "native_text": "15 495",
+      "bbox": [
+        487.17999267578125,
+        219.32998657226562,
+        515.739990234375,
+        233.15399169921875
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 16,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "1.1 - Production STEG ",
+      "native_text": "1.1 - Production STEG ",
+      "bbox": [
+        76.5281982421875,
+        219.32998657226562,
+        178.2209930419922,
+        233.15399169921875
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 17,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "   (par source d’énergie primaire )",
+      "native_text": "   (par source d’énergie primaire )",
+      "bbox": [
+        76.535400390625,
+        231.32998657226562,
+        231.81900024414062,
+        245.15399169921875
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 17,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "15 632",
+      "native_text": "15 632",
+      "bbox": [
+        270.86199951171875,
+        253.28103637695312,
+        298.2663879394531,
+        267.10504150390625
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 18,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "Gaz",
+      "native_text": "Gaz",
+      "bbox": [
+        106.87139892578125,
+        253.32998657226562,
+        125.4113998413086,
+        267.15399169921875
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 19,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "Haute Tension\t",
+      "native_text": "Haute Tension\t",
+      "bbox": [
+        347.10198974609375,
+        253.32998657226562,
+        418.3687744140625,
+        267.15399169921875
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 20,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "1 178",
+      "native_text": "1 178",
+      "bbox": [
+        491.22698974609375,
+        253.32998657226562,
+        511.3978271484375,
+        267.15399169921875
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 21,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "20",
+      "native_text": "20",
+      "bbox": [
+        278.22601318359375,
+        275.2810363769531,
+        289.79400634765625,
+        289.10504150390625
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 22,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "Gas-oil ",
+      "native_text": "Gas-oil ",
+      "bbox": [
+        106.87139892578125,
+        275.3299865722656,
+        143.327392578125,
+        289.15399169921875
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 23,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "Moyenne Tension\t",
+      "native_text": "Moyenne Tension\t",
+      "bbox": [
+        347.10198974609375,
+        275.3299865722656,
+        434.662353515625,
+        289.15399169921875
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 24,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "6 359",
+      "native_text": "6 359",
+      "bbox": [
+        488.83099365234375,
+        275.3299865722656,
+        514.0994262695312,
+        289.15399169921875
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 25,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "46",
+      "native_text": "46",
+      "bbox": [
+        278.614013671875,
+        297.2810363769531,
+        290.2900085449219,
+        311.10504150390625
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 26,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "Hydraulique",
+      "native_text": "Hydraulique",
+      "bbox": [
+        106.87139892578125,
+        297.3299865722656,
+        164.56500244140625,
+        311.15399169921875
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 27,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "Basse Tension\t",
+      "native_text": "Basse Tension\t",
+      "bbox": [
+        347.10198974609375,
+        297.3299865722656,
+        415.30633544921875,
+        311.15399169921875
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 28,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "7 835",
+      "native_text": "7 835",
+      "bbox": [
+        488.7590026855469,
+        297.3299865722656,
+        513.537841796875,
+        311.15399169921875
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 29,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "465",
+      "native_text": "465",
+      "bbox": [
+        275.8479919433594,
+        319.281005859375,
+        292.9839782714844,
+        333.1050109863281
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 30,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "Eolienne",
+      "native_text": "Eolienne",
+      "bbox": [
+        106.87139892578125,
+        319.33001708984375,
+        147.81539916992188,
+        333.1540222167969
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 31,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "Fraudes et Proratas",
+      "native_text": "Fraudes et Proratas",
+      "bbox": [
+        347.10198974609375,
+        319.33001708984375,
+        437.48956298828125,
+        333.1540222167969
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 32,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "123",
+      "native_text": "123",
+      "bbox": [
+        494.489013671875,
+        319.33001708984375,
+        508.301025390625,
+        333.1540222167969
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 33,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "0,2",
+      "native_text": "0,2",
+      "bbox": [
+        277.781005859375,
+        341.281005859375,
+        291.6529846191406,
+        355.1050109863281
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 34,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "Solaire",
+      "native_text": "Solaire",
+      "bbox": [
+        106.87139892578125,
+        341.33001708984375,
+        138.77700805664062,
+        355.1540222167969
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 35,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": " 1.2- Ventes GECOL",
+      "native_text": " 1.2- Ventes GECOL",
+      "bbox": [
+        311.10198974609375,
+        341.33001708984375,
+        402.0835876464844,
+        355.1540222167969
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 36,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "649",
+      "native_text": "649",
+      "bbox": [
+        492.64599609375,
+        341.33001708984375,
+        510.2859802246094,
+        355.1540222167969
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 37,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "3 415",
+      "native_text": "3 415",
+      "bbox": [
+        273.0920104980469,
+        363.281005859375,
+        295.43603515625,
+        377.1050109863281
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 38,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "1.2 - Achats STEG auprès de CPC*",
+      "native_text": "1.2 - Achats STEG auprès de CPC*",
+      "bbox": [
+        76.5281982421875,
+        363.33001708984375,
+        235.29537963867188,
+        377.1540222167969
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 39,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "3 602",
+      "native_text": "3 602",
+      "bbox": [
+        488.3940124511719,
+        363.1260070800781,
+        514.3500366210938,
+        377.2140197753906
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 40,
+      "line_index": 0,
+      "heading_level": 3
+    },
+    {
+      "text": "2- PERTES TOTALES",
+      "native_text": "2- PERTES TOTALES",
+      "bbox": [
+        311.0929870605469,
+        363.1260070800781,
+        406.4066467285156,
+        377.2140197753906
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 41,
+      "line_index": 0,
+      "heading_level": 3
+    },
+    {
+      "text": "   (transport et distribution)",
+      "native_text": "   (transport et distribution)",
+      "bbox": [
+        311.10198974609375,
+        375.1260070800781,
+        449.3624267578125,
+        389.2140197753906
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 41,
+      "line_index": 1,
+      "heading_level": 3
+    },
+    {
+      "text": "49",
+      "native_text": "49",
+      "bbox": [
+        278.5710144042969,
+        397.281005859375,
+        290.24700927734375,
+        411.1050109863281
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 42,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "1.3 - Echanges + Achats SONELGAZ",
+      "native_text": "1.3 - Echanges + Achats SONELGAZ",
+      "bbox": [
+        76.5281982421875,
+        397.33001708984375,
+        242.31182861328125,
+        411.1540222167969
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 43,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "164",
+      "native_text": "164",
+      "bbox": [
+        276.99798583984375,
+        419.281005859375,
+        291.8299865722656,
+        433.1050109863281
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 44,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "1.4 - Achats auprès des tiers",
+      "native_text": "1.4 - Achats auprès des tiers",
+      "bbox": [
+        76.5281982421875,
+        419.33001708984375,
+        207.46620178222656,
+        433.1540222167969
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 45,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "- 45",
+      "native_text": "- 45",
+      "bbox": [
+        273.7330017089844,
+        441.0769958496094,
+        292.2010192871094,
+        455.1650085449219
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 46,
+      "line_index": 0,
+      "heading_level": 3
+    },
+    {
+      "text": "2 - AUTOCONSOMMATION ",
+      "native_text": "2 - AUTOCONSOMMATION ",
+      "bbox": [
+        76.52580261230469,
+        441.1260070800781,
+        217.3601837158203,
+        455.2140197753906
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 47,
+      "line_index": 0,
+      "heading_level": 3
+    },
+    {
+      "text": "   SYSTÈME ELECTRIQUE",
+      "native_text": "   SYSTÈME ELECTRIQUE",
+      "bbox": [
+        76.535400390625,
+        453.1260070800781,
+        195.1361846923828,
+        467.2140197753906
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 47,
+      "line_index": 1,
+      "heading_level": 3
+    },
+    {
+      "text": "19 746",
+      "native_text": "19 746",
+      "bbox": [
+        269.6000061035156,
+        476.0769958496094,
+        299.4896240234375,
+        490.1650085449219
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 48,
+      "line_index": 0,
+      "heading_level": 3
+    },
+    {
+      "text": "    TOTAL GENERAL",
+      "native_text": "    TOTAL GENERAL",
+      "bbox": [
+        76.535400390625,
+        476.1260070800781,
+        170.3669891357422,
+        490.2140197753906
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 49,
+      "line_index": 0,
+      "heading_level": 3
+    },
+    {
+      "text": "TOTAL GENERAL",
+      "native_text": "TOTAL GENERAL",
+      "bbox": [
+        354.7760009765625,
+        476.1260070800781,
+        437.7596130371094,
+        490.2140197753906
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 50,
+      "line_index": 0,
+      "heading_level": 3
+    },
+    {
+      "text": "19 746",
+      "native_text": "19 746",
+      "bbox": [
+        486.5679931640625,
+        476.1260070800781,
+        516.4575805664062,
+        490.2140197753906
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 51,
+      "line_index": 0,
+      "heading_level": 3
+    },
+    {
+      "text": "* CPC : Carthage Power Company ",
+      "native_text": "* CPC : Carthage Power Company ",
+      "bbox": [
+        73.19339752197266,
+        503.7660217285156,
+        212.74139404296875,
+        515.2760620117188
+      ],
+      "font_size": 10.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 53,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "10",
+      "native_text": "10",
+      "bbox": [
+        504.2850036621094,
+        761.3201293945312,
+        524.125,
+        782.2481079101562
+      ],
+      "font_size": 16.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 54,
+      "line_index": 0,
+      "heading_level": 2
+    },
+    {
+      "text": "RAPPORT ANNUEL 2020",
+      "native_text": "RAPPORT ANNUEL 2020",
+      "bbox": [
+        407.239990234375,
+        784.482421875,
+        504.1339416503906,
+        796.2544555664062
+      ],
+      "font_size": 9.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 55,
+      "line_index": 0,
+      "heading_level": 0
+    }
+  ]
+}

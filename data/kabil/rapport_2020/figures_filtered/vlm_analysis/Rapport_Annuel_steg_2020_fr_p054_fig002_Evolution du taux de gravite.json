@@ -1,0 +1,144 @@
+{
+  "schema_version": "teip.chart_vision.test.v2",
+  "report": "Rapport_Annuel_steg_2020_fr",
+  "source_image": "Rapport_Annuel_steg_2020_fr_p054_fig002_Evolution du taux de gravite.png",
+  "source_image_path": "C:\\Users\\Adam\\Desktop\\energy\\reports_parsed\\Rapport_Annuel_steg_2020_fr\\figures_filtered\\charts_for_extraction\\Rapport_Annuel_steg_2020_fr_p054_fig002_Evolution du taux de gravite.png",
+  "page": 54,
+  "title_from_filename": "Evolution du taux de gravite",
+  "model_requested": "google/gemma-4-31b-it",
+  "model_used": "google/gemma-4-31b-it",
+  "analyzed_at": "2026-10-13T15:15:53.112226+00:00",
+  "status": "success",
+  "analysis": {
+    "title": "Evolution du taux de gravite",
+    "figure_type": "line_chart",
+    "language": "French",
+    "description": "A line chart showing the evolution of a rate over five years from 2016 to 2020, with data points marked by blue circles and explicit numerical labels above each point.",
+    "subject": "Taux de gravité",
+    "x_axis": {
+      "label": "Années",
+      "unit": "Year",
+      "categories_or_range": [
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020"
+      ],
+      "scale": "categorical"
+    },
+    "y_axis": {
+      "label": null,
+      "unit": null,
+      "range": "0,15 to 0,40",
+      "scale": "linear"
+    },
+    "legend": [],
+    "time_period": {
+      "start": "2016",
+      "end": "2020",
+      "granularity": "yearly"
+    },
+    "units": [],
+    "data_points": [
+      {
+        "series": "Taux de gravité",
+        "category_or_time": "2016",
+        "value": 0.27,
+        "unit": null,
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Taux de gravité",
+        "category_or_time": "2017",
+        "value": 0.22,
+        "unit": null,
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Taux de gravité",
+        "category_or_time": "2018",
+        "value": 0.26,
+        "unit": null,
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Taux de gravité",
+        "category_or_time": "2019",
+        "value": 0.25,
+        "unit": null,
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Taux de gravité",
+        "category_or_time": "2020",
+        "value": 0.27,
+        "unit": null,
+        "value_kind": "explicit_label",
+        "notes": "Value is bolded"
+      }
+    ],
+    "visible_text": [
+      "0,40",
+      "0,35",
+      "0,30",
+      "0,25",
+      "0,20",
+      "0,15",
+      "0,27",
+      "0,22",
+      "0,26",
+      "0,25",
+      "0,27",
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "Années"
+    ],
+    "trends": [
+      "The rate decreased from 2016 to 2017, increased in 2018, slightly decreased in 2019, and returned to the 2016 level in 2020."
+    ],
+    "key_observations": [
+      "The value for 2020 (0,27) is identical to the value for 2016 (0,27).",
+      "The lowest point occurred in 2017 (0,22)."
+    ],
+    "comparisons": [
+      "2020 vs 2016: No change (0,27)."
+    ],
+    "uncertainties": [],
+    "data_extraction_feasibility": "high",
+    "confidence": "high"
+  },
+  "raw_model_response": null,
+  "usage": {
+    "prompt_tokens": 855,
+    "completion_tokens": 975,
+    "total_tokens": 1830,
+    "cost": 0.00040845,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00040845,
+      "upstream_inference_prompt_cost": 7.695e-05,
+      "upstream_inference_completions_cost": 0.0003315
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "error": null,
+  "duration_seconds": 77.1
+}

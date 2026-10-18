@@ -1,0 +1,1431 @@
+{
+  "page": 37,
+  "page_width": 595.2760009765625,
+  "page_height": 841.8900146484375,
+  "lines": [
+    {
+      "text": "GAZ NATUREL ET GPL",
+      "native_text": "GAZ NATUREL ET GPL",
+      "bbox": [
+        73.70079803466797,
+        86.05001831054688,
+        180.37960815429688,
+        99.87401580810547
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 0,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "PRELEVEMENTS ET ACHATS GAZ",
+      "native_text": "PRELEVEMENTS ET ACHATS GAZ",
+      "bbox": [
+        71.08809661865234,
+        113.78900146484375,
+        281.43048095703125,
+        132.2209930419922
+      ],
+      "font_size": 16.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 2,
+      "line_index": 0,
+      "heading_level": 3
+    },
+    {
+      "text": "Les prélèvements de gaz naturel ont atteint 5 393 ktep en 2020 contre 5 680 ktep ",
+      "native_text": "Les prélèvements de gaz naturel ont atteint 5 393 ktep en 2020 contre 5 680 ktep ",
+      "bbox": [
+        71.4530029296875,
+        142.72300720214844,
+        527.073974609375,
+        159.1590118408203
+      ],
+      "font_size": 14.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 3,
+      "line_index": 0,
+      "heading_level": 3
+    },
+    {
+      "text": "en 2019, soit une baisse de 5 % qui s’explique par la baisse de la demande suite aux ",
+      "native_text": "en 2019, soit une baisse de 5 % qui s’explique par la baisse de la demande suite aux ",
+      "bbox": [
+        71.39659881591797,
+        158.72300720214844,
+        527.8822021484375,
+        175.1590118408203
+      ],
+      "font_size": 14.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 3,
+      "line_index": 1,
+      "heading_level": 3
+    },
+    {
+      "text": "effets de la pandémie COVID 19. ",
+      "native_text": "effets de la pandémie COVID 19. ",
+      "bbox": [
+        71.256103515625,
+        174.9610137939453,
+        252.3825225830078,
+        191.08900451660156
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 3,
+      "line_index": 2,
+      "heading_level": 0
+    },
+    {
+      "text": "La production du gaz national a enregistré une hausse de 4 %, suite à l’entrée ",
+      "native_text": "La production du gaz national a enregistré une hausse de 4 %, suite à l’entrée ",
+      "bbox": [
+        71.46499633789062,
+        190.72300720214844,
+        527.3233642578125,
+        207.1590118408203
+      ],
+      "font_size": 14.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 3,
+      "line_index": 3,
+      "heading_level": 3
+    },
+    {
+      "text": "en production du Gaz Nawara (206 ktep) et l’augmentation de production des ",
+      "native_text": "en production du Gaz Nawara (206 ktep) et l’augmentation de production des ",
+      "bbox": [
+        71.256103515625,
+        206.9610137939453,
+        527.51611328125,
+        223.08900451660156
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 3,
+      "line_index": 4,
+      "heading_level": 0
+    },
+    {
+      "text": "gaz Maâmoura et Franig, malgrè la diminution de la disponibilité des gaz Miskar, ",
+      "native_text": "gaz Maâmoura et Franig, malgrè la diminution de la disponibilité des gaz Miskar, ",
+      "bbox": [
+        70.99579620361328,
+        222.9610137939453,
+        529.3935546875,
+        239.08900451660156
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 3,
+      "line_index": 5,
+      "heading_level": 0
+    },
+    {
+      "text": "Hasdrubal, Chergui et du Gaz Commercial Sud, suite à la fermeture de la vanne de ",
+      "native_text": "Hasdrubal, Chergui et du Gaz Commercial Sud, suite à la fermeture de la vanne de ",
+      "bbox": [
+        71.25499725341797,
+        238.9610137939453,
+        527.3231201171875,
+        255.08900451660156
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 3,
+      "line_index": 6,
+      "heading_level": 0
+    },
+    {
+      "text": "Kammour (à cause des protestations sociales). ",
+      "native_text": "Kammour (à cause des protestations sociales). ",
+      "bbox": [
+        71.25499725341797,
+        254.9610137939453,
+        336.5213928222656,
+        271.0890197753906
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 3,
+      "line_index": 7,
+      "heading_level": 0
+    },
+    {
+      "text": "Quant à l’achat de quantités de gaz algérien, il a baissé de 9 %, suite à la baisse de ",
+      "native_text": "Quant à l’achat de quantités de gaz algérien, il a baissé de 9 %, suite à la baisse de ",
+      "bbox": [
+        71.03479766845703,
+        270.7230224609375,
+        527.2945556640625,
+        287.15899658203125
+      ],
+      "font_size": 13.929823875427246,
+      "bold": true,
+      "method": "native",
+      "block_index": 3,
+      "line_index": 8,
+      "heading_level": 3
+    },
+    {
+      "text": "la demande.",
+      "native_text": "la demande.",
+      "bbox": [
+        71.18099975585938,
+        286.96099853515625,
+        137.72146606445312,
+        303.0890197753906
+      ],
+      "font_size": 13.929823875427246,
+      "bold": false,
+      "method": "native",
+      "block_index": 3,
+      "line_index": 9,
+      "heading_level": 0
+    },
+    {
+      "text": "EVOLUTION DES PRELEVEMENTS DE GAZ",
+      "native_text": "EVOLUTION DES PRELEVEMENTS DE GAZ",
+      "bbox": [
+        71.08820343017578,
+        317.7970275878906,
+        339.237060546875,
+        336.2290344238281
+      ],
+      "font_size": 16.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 4,
+      "line_index": 0,
+      "heading_level": 3
+    },
+    {
+      "text": "En ktep",
+      "native_text": "En ktep",
+      "bbox": [
+        488.15655517578125,
+        339.46502685546875,
+        524.0570068359375,
+        353.27703857421875
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 5,
+      "line_index": 4,
+      "heading_level": 0
+    },
+    {
+      "text": "    Evolution 2020/2019",
+      "native_text": "    Evolution 2020/2019",
+      "bbox": [
+        417.4560241699219,
+        365.1950378417969,
+        516.8748168945312,
+        378.1090393066406
+      ],
+      "font_size": 10.833744049072266,
+      "bold": true,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 2,
+      "heading_level": 0
+    },
+    {
+      "text": "2019\t",
+      "native_text": "2019\t",
+      "bbox": [
+        323.35400390625,
+        377.2610168457031,
+        346.98150634765625,
+        391.3490295410156
+      ],
+      "font_size": 11.757551193237305,
+      "bold": true,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 4,
+      "heading_level": 0
+    },
+    {
+      "text": "2020",
+      "native_text": "2020",
+      "bbox": [
+        376.5879211425781,
+        377.2610168457031,
+        399.1429748535156,
+        391.3490295410156
+      ],
+      "font_size": 11.757551193237305,
+      "bold": true,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 5,
+      "heading_level": 0
+    },
+    {
+      "text": " en Qté\t",
+      "native_text": " en Qté\t",
+      "bbox": [
+        427.11456298828125,
+        388.2610168457031,
+        463.22552490234375,
+        402.3490295410156
+      ],
+      "font_size": 11.757551193237305,
+      "bold": true,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 7,
+      "heading_level": 0
+    },
+    {
+      "text": "en %",
+      "native_text": "en %",
+      "bbox": [
+        483.6504821777344,
+        388.2610168457031,
+        506.0914611816406,
+        402.3490295410156
+      ],
+      "font_size": 11.757551193237305,
+      "bold": true,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 8,
+      "heading_level": 0
+    },
+    {
+      "text": "Achat contractuel\t",
+      "native_text": "Achat contractuel\t",
+      "bbox": [
+        129.875,
+        414.46502685546875,
+        218.60897827148438,
+        428.2890319824219
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 11,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "2 770\t",
+      "native_text": "2 770\t",
+      "bbox": [
+        320.7230224609375,
+        414.46502685546875,
+        349.2950439453125,
+        428.2890319824219
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 11,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "2 572\t",
+      "native_text": "2 572\t",
+      "bbox": [
+        375.3830261230469,
+        414.46502685546875,
+        402.6350402832031,
+        428.2890319824219
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 11,
+      "line_index": 2,
+      "heading_level": 0
+    },
+    {
+      "text": "-198\t",
+      "native_text": "-198\t",
+      "bbox": [
+        433.7630310058594,
+        414.46502685546875,
+        456.25103759765625,
+        428.2890319824219
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 11,
+      "line_index": 3,
+      "heading_level": 0
+    },
+    {
+      "text": "-7",
+      "native_text": "-7",
+      "bbox": [
+        490.2110290527344,
+        414.46502685546875,
+        499.50982666015625,
+        428.2890319824219
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 11,
+      "line_index": 4,
+      "heading_level": 0
+    },
+    {
+      "text": "Achat additionnel\t",
+      "native_text": "Achat additionnel\t",
+      "bbox": [
+        129.875,
+        437.46502685546875,
+        218.15660095214844,
+        451.2890319824219
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 12,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "698\t",
+      "native_text": "698\t",
+      "bbox": [
+        324.46697998046875,
+        437.46502685546875,
+        345.5509948730469,
+        451.2890319824219
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 12,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "526\t",
+      "native_text": "526\t",
+      "bbox": [
+        379.04296875,
+        437.46502685546875,
+        398.9629821777344,
+        451.2890319824219
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 12,
+      "line_index": 2,
+      "heading_level": 0
+    },
+    {
+      "text": "-172\t",
+      "native_text": "-172\t",
+      "bbox": [
+        434.5549621582031,
+        437.46502685546875,
+        455.458984375,
+        451.2890319824219
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 12,
+      "line_index": 3,
+      "heading_level": 0
+    },
+    {
+      "text": "-25",
+      "native_text": "-25",
+      "bbox": [
+        487.4029541015625,
+        437.46502685546875,
+        502.3189392089844,
+        451.2890319824219
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 12,
+      "line_index": 4,
+      "heading_level": 0
+    },
+    {
+      "text": "Redevance consommée\t",
+      "native_text": "Redevance consommée\t",
+      "bbox": [
+        130.78700256347656,
+        460.46502685546875,
+        247.30101013183594,
+        474.2890319824219
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 13,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "450\t",
+      "native_text": "450\t",
+      "bbox": [
+        325.6190185546875,
+        460.46502685546875,
+        345.3230285644531,
+        474.2890319824219
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 13,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "466\t",
+      "native_text": "466\t",
+      "bbox": [
+        379.43902587890625,
+        460.46502685546875,
+        399.49102783203125,
+        474.2890319824219
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 13,
+      "line_index": 2,
+      "heading_level": 0
+    },
+    {
+      "text": "16\t",
+      "native_text": "16\t",
+      "bbox": [
+        439.6910095214844,
+        460.46502685546875,
+        451.2230224609375,
+        474.2890319824219
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 13,
+      "line_index": 3,
+      "heading_level": 0
+    },
+    {
+      "text": "4",
+      "native_text": "4",
+      "bbox": [
+        491.9990234375,
+        460.46502685546875,
+        497.7110290527344,
+        474.2890319824219
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 13,
+      "line_index": 4,
+      "heading_level": 0
+    },
+    {
+      "text": "GAZ ALGERIEN",
+      "native_text": "GAZ ALGERIEN",
+      "bbox": [
+        80.464599609375,
+        413.02197265625,
+        92.20460510253906,
+        475.46002197265625
+      ],
+      "font_size": 10.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 14,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "TOTAL GAZ ALGERIEN\t",
+      "native_text": "TOTAL GAZ ALGERIEN\t",
+      "bbox": [
+        99.04100036621094,
+        483.2610168457031,
+        212.56222534179688,
+        497.3490295410156
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 15,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "3 918\t",
+      "native_text": "3 918\t",
+      "bbox": [
+        321.4729919433594,
+        483.2610168457031,
+        348.7850036621094,
+        497.3490295410156
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 15,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "3 564\t",
+      "native_text": "3 564\t",
+      "bbox": [
+        374.5849914550781,
+        483.2610168457031,
+        403.6730041503906,
+        497.3490295410156
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 15,
+      "line_index": 2,
+      "heading_level": 0
+    },
+    {
+      "text": "-354\t",
+      "native_text": "-354\t",
+      "bbox": [
+        433.09698486328125,
+        483.2610168457031,
+        457.156982421875,
+        497.3490295410156
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 15,
+      "line_index": 3,
+      "heading_level": 0
+    },
+    {
+      "text": "-9",
+      "native_text": "-9",
+      "bbox": [
+        489.760986328125,
+        483.2610168457031,
+        499.9490051269531,
+        497.3490295410156
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 15,
+      "line_index": 4,
+      "heading_level": 0
+    },
+    {
+      "text": "GAZ MAAMOURA & BARAKA\t",
+      "native_text": "GAZ MAAMOURA & BARAKA\t",
+      "bbox": [
+        79.52850341796875,
+        506.4649963378906,
+        224.84613037109375,
+        520.2890014648438
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 16,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "11\t",
+      "native_text": "11\t",
+      "bbox": [
+        330.8684997558594,
+        506.4649963378906,
+        339.83251953125,
+        520.2890014648438
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 16,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "56\t",
+      "native_text": "56\t",
+      "bbox": [
+        382.3125,
+        506.4649963378906,
+        396.3885192871094,
+        520.2890014648438
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 16,
+      "line_index": 2,
+      "heading_level": 0
+    },
+    {
+      "text": "45\t",
+      "native_text": "45\t",
+      "bbox": [
+        438.4364929199219,
+        506.4649963378906,
+        452.260498046875,
+        520.2890014648438
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 16,
+      "line_index": 3,
+      "heading_level": 0
+    },
+    {
+      "text": "409",
+      "native_text": "409",
+      "bbox": [
+        485.9684753417969,
+        506.4649963378906,
+        503.76446533203125,
+        520.2890014648438
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 16,
+      "line_index": 4,
+      "heading_level": 0
+    },
+    {
+      "text": "GAZ MISKAR\t",
+      "native_text": "GAZ MISKAR\t",
+      "bbox": [
+        79.52850341796875,
+        529.4649658203125,
+        145.01251220703125,
+        543.2890014648438
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 17,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "635\t",
+      "native_text": "635\t",
+      "bbox": [
+        325.8885192871094,
+        529.4649658203125,
+        344.8125305175781,
+        543.2890014648438
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 17,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "580\t",
+      "native_text": "580\t",
+      "bbox": [
+        379.2165222167969,
+        529.4649658203125,
+        399.4845275878906,
+        543.2890014648438
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 17,
+      "line_index": 2,
+      "heading_level": 0
+    },
+    {
+      "text": "-55\t",
+      "native_text": "-55\t",
+      "bbox": [
+        436.56451416015625,
+        529.4649658203125,
+        454.14453125,
+        543.2890014648438
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 17,
+      "line_index": 3,
+      "heading_level": 0
+    },
+    {
+      "text": "-9",
+      "native_text": "-9",
+      "bbox": [
+        489.89251708984375,
+        529.4649658203125,
+        499.864501953125,
+        543.2890014648438
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 17,
+      "line_index": 4,
+      "heading_level": 0
+    },
+    {
+      "text": "GAZ HASDRUBAL\t",
+      "native_text": "GAZ HASDRUBAL\t",
+      "bbox": [
+        79.52850341796875,
+        552.4649658203125,
+        167.88331604003906,
+        566.2890014648438
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 18,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "445\t",
+      "native_text": "445\t",
+      "bbox": [
+        325.5885009765625,
+        552.4649658203125,
+        345.12451171875,
+        566.2890014648438
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 18,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "392\t",
+      "native_text": "392\t",
+      "bbox": [
+        379.9725036621094,
+        552.4649658203125,
+        398.7525329589844,
+        566.2890014648438
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 18,
+      "line_index": 2,
+      "heading_level": 0
+    },
+    {
+      "text": "-53\t",
+      "native_text": "-53\t",
+      "bbox": [
+        436.75653076171875,
+        552.4649658203125,
+        453.9885559082031,
+        566.2890014648438
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 18,
+      "line_index": 3,
+      "heading_level": 0
+    },
+    {
+      "text": "-12",
+      "native_text": "-12",
+      "bbox": [
+        488.58453369140625,
+        552.4649658203125,
+        501.196533203125,
+        566.2890014648438
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 18,
+      "line_index": 4,
+      "heading_level": 0
+    },
+    {
+      "text": "GAZ CHERGUI\t",
+      "native_text": "GAZ CHERGUI\t",
+      "bbox": [
+        79.52850341796875,
+        575.4649658203125,
+        151.80210876464844,
+        589.2890014648438
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 19,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "196\t",
+      "native_text": "196\t",
+      "bbox": [
+        326.4884948730469,
+        575.4649658203125,
+        344.2245178222656,
+        589.2890014648438
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 19,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "183\t",
+      "native_text": "183\t",
+      "bbox": [
+        380.884521484375,
+        575.4649658203125,
+        397.8285217285156,
+        589.2890014648438
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 19,
+      "line_index": 2,
+      "heading_level": 0
+    },
+    {
+      "text": "-13\t",
+      "native_text": "-13\t",
+      "bbox": [
+        437.8485107421875,
+        575.4649658203125,
+        452.8725280761719,
+        589.2890014648438
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 19,
+      "line_index": 3,
+      "heading_level": 0
+    },
+    {
+      "text": "-7",
+      "native_text": "-7",
+      "bbox": [
+        490.228515625,
+        575.4649658203125,
+        499.5273132324219,
+        589.2890014648438
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 19,
+      "line_index": 4,
+      "heading_level": 0
+    },
+    {
+      "text": "GAZ FRANIG -SABRIA-BAGUEL-TARFA & GHRIB\t",
+      "native_text": "GAZ FRANIG -SABRIA-BAGUEL-TARFA & GHRIB\t",
+      "bbox": [
+        79.52059936523438,
+        598.4649658203125,
+        296.76202392578125,
+        612.2890014648438
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 20,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "113\t",
+      "native_text": "113\t",
+      "bbox": [
+        328.26202392578125,
+        598.4649658203125,
+        342.4340515136719,
+        612.2890014648438
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 20,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "134\t",
+      "native_text": "134\t",
+      "bbox": [
+        380.97802734375,
+        598.4649658203125,
+        397.7060546875,
+        612.2890014648438
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 20,
+      "line_index": 2,
+      "heading_level": 0
+    },
+    {
+      "text": "21\t",
+      "native_text": "21\t",
+      "bbox": [
+        439.7060546875,
+        598.4649658203125,
+        450.9620666503906,
+        612.2890014648438
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 20,
+      "line_index": 3,
+      "heading_level": 0
+    },
+    {
+      "text": "19",
+      "native_text": "19",
+      "bbox": [
+        490.2980651855469,
+        598.4649658203125,
+        499.4180603027344,
+        612.2890014648438
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 20,
+      "line_index": 4,
+      "heading_level": 0
+    },
+    {
+      "text": "GAZ NAWARA\t",
+      "native_text": "GAZ NAWARA\t",
+      "bbox": [
+        79.52850341796875,
+        621.4649658203125,
+        153.2409210205078,
+        635.2890014648438
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 21,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "0\t",
+      "native_text": "0\t",
+      "bbox": [
+        330.9644775390625,
+        621.4649658203125,
+        339.7364807128906,
+        635.2890014648438
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 21,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "206\t",
+      "native_text": "206\t",
+      "bbox": [
+        379.26446533203125,
+        621.4649658203125,
+        399.448486328125,
+        635.2890014648438
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 21,
+      "line_index": 2,
+      "heading_level": 0
+    },
+    {
+      "text": "206\t",
+      "native_text": "206\t",
+      "bbox": [
+        435.2684631347656,
+        621.4649658203125,
+        455.4524841308594,
+        635.2890014648438
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 21,
+      "line_index": 3,
+      "heading_level": 0
+    },
+    {
+      "text": "0",
+      "native_text": "0",
+      "bbox": [
+        491.824462890625,
+        621.4649658203125,
+        497.9444580078125,
+        635.2890014648438
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 21,
+      "line_index": 4,
+      "heading_level": 0
+    },
+    {
+      "text": " GAZ COMMERCIAL DU SUD*\t",
+      "native_text": " GAZ COMMERCIAL DU SUD*\t",
+      "bbox": [
+        79.37010192871094,
+        644.4649658203125,
+        225.70291137695312,
+        658.2890014648438
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 22,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "362\t",
+      "native_text": "362\t",
+      "bbox": [
+        325.7301025390625,
+        644.4649658203125,
+        344.8209228515625,
+        658.2890014648438
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 22,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "278\t",
+      "native_text": "278\t",
+      "bbox": [
+        379.6221008300781,
+        644.4649658203125,
+        398.9301452636719,
+        658.2890014648438
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 22,
+      "line_index": 2,
+      "heading_level": 0
+    },
+    {
+      "text": "-84\t",
+      "native_text": "-84\t",
+      "bbox": [
+        435.99810791015625,
+        644.4649658203125,
+        454.5621337890625,
+        658.2890014648438
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 22,
+      "line_index": 3,
+      "heading_level": 0
+    },
+    {
+      "text": "-23",
+      "native_text": "-23",
+      "bbox": [
+        487.5381164550781,
+        644.4649658203125,
+        502.2021179199219,
+        658.2890014648438
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 22,
+      "line_index": 4,
+      "heading_level": 0
+    },
+    {
+      "text": "TOTAL GAZ NATIONAL\t",
+      "native_text": "TOTAL GAZ NATIONAL\t",
+      "bbox": [
+        99.04100036621094,
+        667.260986328125,
+        217.6514129638672,
+        681.3489990234375
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 23,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "1 762\t",
+      "native_text": "1 762\t",
+      "bbox": [
+        322.3009948730469,
+        667.260986328125,
+        347.9809875488281,
+        681.3489990234375
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 23,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "1 829\t",
+      "native_text": "1 829\t",
+      "bbox": [
+        375.5329895019531,
+        667.260986328125,
+        402.7489929199219,
+        681.3489990234375
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 23,
+      "line_index": 2,
+      "heading_level": 0
+    },
+    {
+      "text": "67\t",
+      "native_text": "67\t",
+      "bbox": [
+        437.89697265625,
+        667.260986328125,
+        452.3689880371094,
+        681.3489990234375
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 23,
+      "line_index": 3,
+      "heading_level": 0
+    },
+    {
+      "text": "4",
+      "native_text": "4",
+      "bbox": [
+        491.7769775390625,
+        667.260986328125,
+        497.95697021484375,
+        681.3489990234375
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 23,
+      "line_index": 4,
+      "heading_level": 0
+    },
+    {
+      "text": "TOTAL GENERAL\t",
+      "native_text": "TOTAL GENERAL\t",
+      "bbox": [
+        99.04100036621094,
+        690.260986328125,
+        184.7366180419922,
+        704.3489990234375
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 24,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "5 680\t",
+      "native_text": "5 680\t",
+      "bbox": [
+        320.093017578125,
+        690.260986328125,
+        350.1770324707031,
+        704.3489990234375
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 24,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "5 393\t",
+      "native_text": "5 393\t",
+      "bbox": [
+        375.2330322265625,
+        690.260986328125,
+        403.03704833984375,
+        704.3489990234375
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 24,
+      "line_index": 2,
+      "heading_level": 0
+    },
+    {
+      "text": "-287\t",
+      "native_text": "-287\t",
+      "bbox": [
+        433.0130310058594,
+        690.260986328125,
+        457.2650451660156,
+        704.3489990234375
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 24,
+      "line_index": 3,
+      "heading_level": 0
+    },
+    {
+      "text": "-5",
+      "native_text": "-5",
+      "bbox": [
+        490.08502197265625,
+        690.260986328125,
+        499.6610412597656,
+        704.3489990234375
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 24,
+      "line_index": 4,
+      "heading_level": 0
+    },
+    {
+      "text": "* Gaz Commercial du Sud : Quantité de gaz traité de Sitep EB 407, Sonatrach El Borma,Oued Zar, Adam,\t",
+      "native_text": "* Gaz Commercial du Sud : Quantité de gaz traité de Sitep EB 407, Sonatrach El Borma,Oued Zar, Adam,\t",
+      "bbox": [
+        70.35880279541016,
+        718.1289672851562,
+        495.343017578125,
+        729.8690185546875
+      ],
+      "font_size": 10.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 26,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "  Jebel Grouz,Makhrouga-Laarich-Debbech, Chouech-Essaida,Cherouq, après traitement à l’usine GPL. ",
+      "native_text": "  Jebel Grouz,Makhrouga-Laarich-Debbech, Chouech-Essaida,Cherouq, après traitement à l’usine GPL. ",
+      "bbox": [
+        73.70079803466797,
+        729.1289672851562,
+        491.6669616699219,
+        740.8690185546875
+      ],
+      "font_size": 10.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 26,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "36",
+      "native_text": "36",
+      "bbox": [
+        504.427001953125,
+        762.02880859375,
+        524.2669677734375,
+        782.956787109375
+      ],
+      "font_size": 16.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 27,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "RAPPORT ANNUEL 2020",
+      "native_text": "RAPPORT ANNUEL 2020",
+      "bbox": [
+        407.7120056152344,
+        784.482421875,
+        504.60693359375,
+        796.2544555664062
+      ],
+      "font_size": 9.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 28,
+      "line_index": 0,
+      "heading_level": 0
+    }
+  ]
+}

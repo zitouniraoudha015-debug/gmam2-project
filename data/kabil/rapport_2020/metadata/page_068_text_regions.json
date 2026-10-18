@@ -1,0 +1,615 @@
+{
+  "page": 68,
+  "page_width": 595.2760009765625,
+  "page_height": 841.8900146484375,
+  "lines": [
+    {
+      "text": "MANAGEMENT",
+      "native_text": "MANAGEMENT",
+      "bbox": [
+        79.37010192871094,
+        98.57003784179688,
+        155.00369262695312,
+        112.39403533935547
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 0,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "• L’intégration de 34 sites au réseau Multi-Protocol Label Switching (MPLS) STEG ",
+      "native_text": "• L’intégration de 34 sites au réseau Multi-Protocol Label Switching (MPLS) STEG ",
+      "bbox": [
+        69.01509857177734,
+        122.35899353027344,
+        526.9407958984375,
+        138.7949981689453
+      ],
+      "font_size": 14.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 2,
+      "line_index": 0,
+      "heading_level": 3
+    },
+    {
+      "text": "sur fibre optique dont les datacenters assurant ainsi une redondance des liaisons ",
+      "native_text": "sur fibre optique dont les datacenters assurant ainsi une redondance des liaisons ",
+      "bbox": [
+        78.99500274658203,
+        138.5970001220703,
+        526.8074951171875,
+        154.72499084472656
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 2,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "WAN et une augmentation de débit variant selon le site de 10 Mbps à 1 Gbps; ",
+      "native_text": "WAN et une augmentation de débit variant selon le site de 10 Mbps à 1 Gbps; ",
+      "bbox": [
+        77.785400390625,
+        154.5970001220703,
+        514.0297241210938,
+        170.72499084472656
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 2,
+      "line_index": 2,
+      "heading_level": 0
+    },
+    {
+      "text": "• Le renforcement du parc informatique et l’intégration d’environ 30 % des PC dans la ",
+      "native_text": "• Le renforcement du parc informatique et l’intégration d’environ 30 % des PC dans la ",
+      "bbox": [
+        69.01509857177734,
+        173.43104553222656,
+        526.5968627929688,
+        189.5590362548828
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 2,
+      "line_index": 3,
+      "heading_level": 0
+    },
+    {
+      "text": "solution basée sur Active Directory pour 1000 PC (solution dont l’objectif principal ",
+      "native_text": "solution basée sur Active Directory pour 1000 PC (solution dont l’objectif principal ",
+      "bbox": [
+        78.99500274658203,
+        189.43104553222656,
+        526.595947265625,
+        205.5590362548828
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 2,
+      "line_index": 4,
+      "heading_level": 0
+    },
+    {
+      "text": "est de fournir des services centralisés d’identification et d’authentification à un ",
+      "native_text": "est de fournir des services centralisés d’identification et d’authentification à un ",
+      "bbox": [
+        79.05139923095703,
+        205.43104553222656,
+        526.4425048828125,
+        221.5590362548828
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 2,
+      "line_index": 5,
+      "heading_level": 0
+    },
+    {
+      "text": "réseau d’ordinateurs utilisant le système Windows) et l’instauration d’une solution ",
+      "native_text": "réseau d’ordinateurs utilisant le système Windows) et l’instauration d’une solution ",
+      "bbox": [
+        79.19059753417969,
+        221.43104553222656,
+        526.4415893554688,
+        237.5590362548828
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 2,
+      "line_index": 6,
+      "heading_level": 0
+    },
+    {
+      "text": "d’intervention à distance pour les postes de travail Active Directory;",
+      "native_text": "d’intervention à distance pour les postes de travail Active Directory;",
+      "bbox": [
+        79.05139923095703,
+        237.43104553222656,
+        449.884765625,
+        253.5590362548828
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 2,
+      "line_index": 7,
+      "heading_level": 0
+    },
+    {
+      "text": "• L’optimisation du temps de traitement des travaux batch en réduisant à 1/6 la ",
+      "native_text": "• L’optimisation du temps de traitement des travaux batch en réduisant à 1/6 la ",
+      "bbox": [
+        69.01509857177734,
+        256.2659912109375,
+        526.5968017578125,
+        272.3940124511719
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 2,
+      "line_index": 8,
+      "heading_level": 0
+    },
+    {
+      "text": "fenêtre de temps d’exécution ;",
+      "native_text": "fenêtre de temps d’exécution ;",
+      "bbox": [
+        78.59660339355469,
+        272.2659912109375,
+        256.26361083984375,
+        288.3940124511719
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 2,
+      "line_index": 9,
+      "heading_level": 0
+    },
+    {
+      "text": "• La mise en exploitation de la solution de mailing des factures des clients Moyenne ",
+      "native_text": "• La mise en exploitation de la solution de mailing des factures des clients Moyenne ",
+      "bbox": [
+        69.01509857177734,
+        291.10101318359375,
+        526.614990234375,
+        307.2290344238281
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 2,
+      "line_index": 10,
+      "heading_level": 0
+    },
+    {
+      "text": "Tension. ",
+      "native_text": "Tension. ",
+      "bbox": [
+        76.93099975585938,
+        307.10101318359375,
+        124.5281982421875,
+        323.2290344238281
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 2,
+      "line_index": 11,
+      "heading_level": 0
+    },
+    {
+      "text": "n Au niveau de la couverture fonctionnelle :",
+      "native_text": "n Au niveau de la couverture fonctionnelle :",
+      "bbox": [
+        70.8823013305664,
+        331.3670349121094,
+        323.7626647949219,
+        347.8030090332031
+      ],
+      "font_size": 14.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 3,
+      "line_index": 0,
+      "heading_level": 3
+    },
+    {
+      "text": "• Le développement et la mise en place de la « Nouvelle Facture BT/BP » permettant ",
+      "native_text": "• Le développement et la mise en place de la « Nouvelle Facture BT/BP » permettant ",
+      "bbox": [
+        69.01509857177734,
+        350.4389953613281,
+        527.5529174804688,
+        366.5670166015625
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 3,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "une meilleure compréhension et lisibilité de la facture;",
+      "native_text": "une meilleure compréhension et lisibilité de la facture;",
+      "bbox": [
+        79.04900360107422,
+        366.4389953613281,
+        371.8785095214844,
+        382.5670166015625
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 3,
+      "line_index": 2,
+      "heading_level": 0
+    },
+    {
+      "text": "• Le déploiement du nouveau service d’auto-relève à distance à travers le site web ",
+      "native_text": "• Le déploiement du nouveau service d’auto-relève à distance à travers le site web ",
+      "bbox": [
+        69.01509857177734,
+        385.27398681640625,
+        526.6148681640625,
+        401.4020080566406
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 3,
+      "line_index": 3,
+      "heading_level": 0
+    },
+    {
+      "text": "de la STEG, avec génération instantanée d’une facture basée sur les index relevés ",
+      "native_text": "de la STEG, avec génération instantanée d’une facture basée sur les index relevés ",
+      "bbox": [
+        79.05139923095703,
+        401.27398681640625,
+        526.8079223632812,
+        417.4020080566406
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 3,
+      "line_index": 4,
+      "heading_level": 0
+    },
+    {
+      "text": "et introduits par les soins du client;",
+      "native_text": "et introduits par les soins du client;",
+      "bbox": [
+        79.05139923095703,
+        417.27398681640625,
+        272.7329406738281,
+        433.4020080566406
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 3,
+      "line_index": 5,
+      "heading_level": 0
+    },
+    {
+      "text": "• La fourniture et la prise en charge du service de paiement à distance des factures ",
+      "native_text": "• La fourniture et la prise en charge du service de paiement à distance des factures ",
+      "bbox": [
+        69.01509857177734,
+        436.1080017089844,
+        526.80810546875,
+        452.23602294921875
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 3,
+      "line_index": 6,
+      "heading_level": 0
+    },
+    {
+      "text": "BT/BP, à travers les nouveaux canaux de paiements offerts par les partenaires ",
+      "native_text": "BT/BP, à travers les nouveaux canaux de paiements offerts par les partenaires ",
+      "bbox": [
+        79.05020141601562,
+        452.1080017089844,
+        526.8079833984375,
+        468.23602294921875
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 3,
+      "line_index": 7,
+      "heading_level": 0
+    },
+    {
+      "text": "Ooredoo, Tunisie Telecom et Orange;",
+      "native_text": "Ooredoo, Tunisie Telecom et Orange;",
+      "bbox": [
+        78.95780181884766,
+        467.8700256347656,
+        296.5569763183594,
+        484.3059997558594
+      ],
+      "font_size": 14.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 3,
+      "line_index": 8,
+      "heading_level": 3
+    },
+    {
+      "text": "L’amélioration technique sur les services de paiement à distance offerts aux clients ",
+      "native_text": "L’amélioration technique sur les services de paiement à distance offerts aux clients ",
+      "bbox": [
+        70.54630279541016,
+        486.9429931640625,
+        526.8076782226562,
+        503.0710144042969
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 3,
+      "line_index": 9,
+      "heading_level": 0
+    },
+    {
+      "text": "en éliminant la contrainte horaire qui était imposée et la mise à disposition de ce ",
+      "native_text": "en éliminant la contrainte horaire qui était imposée et la mise à disposition de ce ",
+      "bbox": [
+        70.54750061035156,
+        502.9429931640625,
+        526.614501953125,
+        519.0709838867188
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 3,
+      "line_index": 10,
+      "heading_level": 0
+    },
+    {
+      "text": "service 24h/24h.",
+      "native_text": "service 24h/24h.",
+      "bbox": [
+        70.49109649658203,
+        518.9429931640625,
+        161.4057159423828,
+        535.0709838867188
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 3,
+      "line_index": 11,
+      "heading_level": 0
+    },
+    {
+      "text": "n Au niveau de la Sécurité du Système d’information:",
+      "native_text": "n Au niveau de la Sécurité du Système d’information:",
+      "bbox": [
+        70.8823013305664,
+        537.5400390625,
+        378.3711242675781,
+        553.9760131835938
+      ],
+      "font_size": 14.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 4,
+      "line_index": 0,
+      "heading_level": 3
+    },
+    {
+      "text": "La réalisation des premières phases de la mission d’élaboration de la Politique Globale ",
+      "native_text": "La réalisation des premières phases de la mission d’élaboration de la Politique Globale ",
+      "bbox": [
+        70.54239654541016,
+        559.2090454101562,
+        526.586181640625,
+        575.64501953125
+      ],
+      "font_size": 13.929823875427246,
+      "bold": true,
+      "method": "native",
+      "block_index": 5,
+      "line_index": 0,
+      "heading_level": 3
+    },
+    {
+      "text": "de la Sécurité des Systèmes d’Information: Elaboration des orientations stratégiques ",
+      "native_text": "de la Sécurité des Systèmes d’Information: Elaboration des orientations stratégiques ",
+      "bbox": [
+        70.5436019897461,
+        575.2090454101562,
+        526.77734375,
+        591.64501953125
+      ],
+      "font_size": 13.929823875427246,
+      "bold": true,
+      "method": "native",
+      "block_index": 5,
+      "line_index": 1,
+      "heading_level": 3
+    },
+    {
+      "text": "et organisation de la gouvernance de la sécurité du Système d’Information.",
+      "native_text": "et organisation de la gouvernance de la sécurité du Système d’Information.",
+      "bbox": [
+        70.5436019897461,
+        591.447021484375,
+        469.72265625,
+        607.5750122070312
+      ],
+      "font_size": 13.929823875427246,
+      "bold": false,
+      "method": "native",
+      "block_index": 5,
+      "line_index": 2,
+      "heading_level": 0
+    },
+    {
+      "text": "n Au niveau des Télécommunications:",
+      "native_text": "n Au niveau des Télécommunications:",
+      "bbox": [
+        70.8823013305664,
+        610.0440063476562,
+        288.4925537109375,
+        626.47998046875
+      ],
+      "font_size": 14.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 0,
+      "heading_level": 3
+    },
+    {
+      "text": "• L’intégration aux Bureau Centraux de Conduite de 38 nouveaux postes ",
+      "native_text": "• L’intégration aux Bureau Centraux de Conduite de 38 nouveaux postes ",
+      "bbox": [
+        69.02649688720703,
+        631.7130126953125,
+        468.5628967285156,
+        648.1489868164062
+      ],
+      "font_size": 13.929823875427246,
+      "bold": true,
+      "method": "native",
+      "block_index": 7,
+      "line_index": 0,
+      "heading_level": 3
+    },
+    {
+      "text": "télécommandés, dont 10 postes privés et de cogénération des directions ",
+      "native_text": "télécommandés, dont 10 postes privés et de cogénération des directions ",
+      "bbox": [
+        78.42150115966797,
+        647.7130126953125,
+        483.3005676269531,
+        664.1489868164062
+      ],
+      "font_size": 13.929823875427246,
+      "bold": true,
+      "method": "native",
+      "block_index": 7,
+      "line_index": 1,
+      "heading_level": 3
+    },
+    {
+      "text": "régionales; ",
+      "native_text": "régionales; ",
+      "bbox": [
+        79.185302734375,
+        663.9509887695312,
+        141.1090087890625,
+        680.0789794921875
+      ],
+      "font_size": 13.929823875427246,
+      "bold": false,
+      "method": "native",
+      "block_index": 8,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "• La migration vers le support Fibre Optique de 18 liaisons par radio du réseau de ",
+      "native_text": "• La migration vers le support Fibre Optique de 18 liaisons par radio du réseau de ",
+      "bbox": [
+        69.01509857177734,
+        682.5480346679688,
+        526.6148681640625,
+        698.9840087890625
+      ],
+      "font_size": 14.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 8,
+      "line_index": 1,
+      "heading_level": 3
+    },
+    {
+      "text": "télé-conduite des BCC; ",
+      "native_text": "télé-conduite des BCC; ",
+      "bbox": [
+        78.41899871826172,
+        698.7860107421875,
+        212.45921325683594,
+        714.9140014648438
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 8,
+      "line_index": 2,
+      "heading_level": 0
+    },
+    {
+      "text": "• La migration de 8 nouveaux sites au réseau Très Haut Débit de la STEG.",
+      "native_text": "• La migration de 8 nouveaux sites au réseau Très Haut Débit de la STEG.",
+      "bbox": [
+        69.01509857177734,
+        717.3820190429688,
+        472.0556945800781,
+        733.8179931640625
+      ],
+      "font_size": 14.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 8,
+      "line_index": 3,
+      "heading_level": 3
+    },
+    {
+      "text": "67",
+      "native_text": "67",
+      "bbox": [
+        504.14300537109375,
+        762.7374267578125,
+        523.9829711914062,
+        783.6654052734375
+      ],
+      "font_size": 16.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 9,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "RAPPORT ANNUEL 2020",
+      "native_text": "RAPPORT ANNUEL 2020",
+      "bbox": [
+        409.5069885253906,
+        784.482421875,
+        506.4019470214844,
+        796.2544555664062
+      ],
+      "font_size": 9.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 10,
+      "line_index": 0,
+      "heading_level": 0
+    }
+  ]
+}

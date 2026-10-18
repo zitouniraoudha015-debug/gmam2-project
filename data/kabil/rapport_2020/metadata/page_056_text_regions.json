@@ -1,0 +1,167 @@
+{
+  "page": 56,
+  "page_width": 595.2760009765625,
+  "page_height": 841.8900146484375,
+  "lines": [
+    {
+      "text": "MAÎTRISE DE",
+      "native_text": "MAÎTRISE DE",
+      "bbox": [
+        279.99200439453125,
+        282.8819885253906,
+        455.123046875,
+        321.4259948730469
+      ],
+      "font_size": 33.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 0,
+      "line_index": 0,
+      "heading_level": 1
+    },
+    {
+      "text": "LA TECHNOLOGIE",
+      "native_text": "LA TECHNOLOGIE",
+      "bbox": [
+        279.9679870605469,
+        316.8819885253906,
+        529.639404296875,
+        355.4259948730469
+      ],
+      "font_size": 33.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 0,
+      "line_index": 1,
+      "heading_level": 1
+    },
+    {
+      "text": "• PROJETS D’ENERGIES ALTERNATIVES",
+      "native_text": "• PROJETS D’ENERGIES ALTERNATIVES",
+      "bbox": [
+        278.32598876953125,
+        372.19000244140625,
+        495.4365539550781,
+        388.5419921875
+      ],
+      "font_size": 14.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 5,
+      "line_index": 0,
+      "heading_level": 3
+    },
+    {
+      "text": "• RECHERCHE ET INNOVATION",
+      "native_text": "• RECHERCHE ET INNOVATION",
+      "bbox": [
+        278.32598876953125,
+        388.19000244140625,
+        456.130126953125,
+        404.5419921875
+      ],
+      "font_size": 14.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 5,
+      "line_index": 1,
+      "heading_level": 3
+    },
+    {
+      "text": "• ACTIVITES DU CENTRE ESSAIS ",
+      "native_text": "• ACTIVITES DU CENTRE ESSAIS ",
+      "bbox": [
+        278.32598876953125,
+        404.19000244140625,
+        462.950927734375,
+        420.5419921875
+      ],
+      "font_size": 14.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 5,
+      "line_index": 2,
+      "heading_level": 3
+    },
+    {
+      "text": "  ET CONTRÔLE TECHNIQUE ",
+      "native_text": "  ET CONTRÔLE TECHNIQUE ",
+      "bbox": [
+        279.2130126953125,
+        420.19000244140625,
+        446.186767578125,
+        436.5419921875
+      ],
+      "font_size": 14.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 5,
+      "line_index": 3,
+      "heading_level": 3
+    },
+    {
+      "text": "  DU MATERIEL ELECTRIQUE ",
+      "native_text": "  DU MATERIEL ELECTRIQUE ",
+      "bbox": [
+        279.2130126953125,
+        436.19000244140625,
+        442.1281433105469,
+        452.5419921875
+      ],
+      "font_size": 14.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 5,
+      "line_index": 4,
+      "heading_level": 3
+    },
+    {
+      "text": "  ET GAZIER",
+      "native_text": "  ET GAZIER",
+      "bbox": [
+        279.2130126953125,
+        452.19000244140625,
+        345.7969665527344,
+        468.5419921875
+      ],
+      "font_size": 14.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 5,
+      "line_index": 5,
+      "heading_level": 3
+    },
+    {
+      "text": "55",
+      "native_text": "55",
+      "bbox": [
+        504.6520080566406,
+        761.3201293945312,
+        523.083984375,
+        782.2481079101562
+      ],
+      "font_size": 16.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 28,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "RAPPORT ANNUEL 2020",
+      "native_text": "RAPPORT ANNUEL 2020",
+      "bbox": [
+        408.56298828125,
+        784.482421875,
+        505.4569396972656,
+        796.2544555664062
+      ],
+      "font_size": 9.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 29,
+      "line_index": 0,
+      "heading_level": 0
+    }
+  ]
+}

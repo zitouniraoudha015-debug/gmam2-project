@@ -1,0 +1,327 @@
+{
+  "page": 26,
+  "page_width": 595.2760009765625,
+  "page_height": 841.8900146484375,
+  "lines": [
+    {
+      "text": "ELECTRICITE",
+      "native_text": "ELECTRICITE",
+      "bbox": [
+        82.67720031738281,
+        86.52304077148438,
+        142.85720825195312,
+        100.34703826904297
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 0,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "PERSPECTIVES DE DEVELOPPEMENT DU PARC DE PRODUCTION ",
+      "native_text": "PERSPECTIVES DE DEVELOPPEMENT DU PARC DE PRODUCTION ",
+      "bbox": [
+        71.08589935302734,
+        113.78900146484375,
+        481.56842041015625,
+        132.2209930419922
+      ],
+      "font_size": 15.919798851013184,
+      "bold": false,
+      "method": "native",
+      "block_index": 2,
+      "line_index": 0,
+      "heading_level": 3
+    },
+    {
+      "text": " L’année 2020 s’est concrétisée par :",
+      "native_text": " L’année 2020 s’est concrétisée par :",
+      "bbox": [
+        70.86609649658203,
+        142.72300720214844,
+        270.2303771972656,
+        159.1590118408203
+      ],
+      "font_size": 14.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 3,
+      "line_index": 0,
+      "heading_level": 3
+    },
+    {
+      "text": "• Le démarrage des études de faisabilité de deux centrales éoliennes de puissance ",
+      "native_text": "• Le démarrage des études de faisabilité de deux centrales éoliennes de puissance ",
+      "bbox": [
+        72.55840301513672,
+        161.79603576660156,
+        527.3248291015625,
+        177.9240264892578
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 4,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "totale 220 MW et cinq centrales solaires photovoltaïques d’une puissance totale ",
+      "native_text": "totale 220 MW et cinq centrales solaires photovoltaïques d’une puissance totale ",
+      "bbox": [
+        81.9623031616211,
+        177.79603576660156,
+        527.3233642578125,
+        193.9240264892578
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 4,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "300 MW dans le sud tunisien;",
+      "native_text": "300 MW dans le sud tunisien;",
+      "bbox": [
+        81.206298828125,
+        193.79603576660156,
+        242.67529296875,
+        209.9240264892578
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 4,
+      "line_index": 2,
+      "heading_level": 0
+    },
+    {
+      "text": "• La mise à jour de l’étude de faisabilité pour l’implémentation de six centrales ",
+      "native_text": "• La mise à jour de l’étude de faisabilité pour l’implémentation de six centrales ",
+      "bbox": [
+        72.55840301513672,
+        212.63099670410156,
+        527.517822265625,
+        228.7589874267578
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 4,
+      "line_index": 3,
+      "heading_level": 0
+    },
+    {
+      "text": "photovoltaïques de puissance totale 300 MW dans les gouvernorats de Sidi ",
+      "native_text": "photovoltaïques de puissance totale 300 MW dans les gouvernorats de Sidi ",
+      "bbox": [
+        82.73390197753906,
+        228.63099670410156,
+        527.3515014648438,
+        244.7589874267578
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 4,
+      "line_index": 4,
+      "heading_level": 0
+    },
+    {
+      "text": "Bouzid, Kasserine, Médenine, Tataouine, Sfax et Kébili;",
+      "native_text": "Bouzid, Kasserine, Médenine, Tataouine, Sfax et Kébili;",
+      "bbox": [
+        82.59349822998047,
+        244.63099670410156,
+        396.70721435546875,
+        260.7590026855469
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 4,
+      "line_index": 5,
+      "heading_level": 0
+    },
+    {
+      "text": "• La mise à jour de l’étude de faisabilité et l’étude dynamique de raccordement de ",
+      "native_text": "• La mise à jour de l’étude de faisabilité et l’étude dynamique de raccordement de ",
+      "bbox": [
+        72.55840301513672,
+        263.46502685546875,
+        527.3232421875,
+        279.5930480957031
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 4,
+      "line_index": 6,
+      "heading_level": 0
+    },
+    {
+      "text": "la centrale éolienne de puissance 80 MW à Jebel Tbaga dans le gouvernorat de ",
+      "native_text": "la centrale éolienne de puissance 80 MW à Jebel Tbaga dans le gouvernorat de ",
+      "bbox": [
+        82.52269744873047,
+        279.46502685546875,
+        527.32373046875,
+        295.5930480957031
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 4,
+      "line_index": 7,
+      "heading_level": 0
+    },
+    {
+      "text": "Kébili ;",
+      "native_text": "Kébili ;",
+      "bbox": [
+        82.59349822998047,
+        295.46502685546875,
+        119.30430603027344,
+        311.5930480957031
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 4,
+      "line_index": 8,
+      "heading_level": 0
+    },
+    {
+      "text": "• Le lancement des études relatives à la mise en oeuvre de projets d’énergie solaire ",
+      "native_text": "• Le lancement des études relatives à la mise en oeuvre de projets d’énergie solaire ",
+      "bbox": [
+        72.55840301513672,
+        314.29998779296875,
+        527.32470703125,
+        330.4280090332031
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 4,
+      "line_index": 9,
+      "heading_level": 0
+    },
+    {
+      "text": "pilotable en coopération avec la Banque Mondiale dans le cadre du programme ",
+      "native_text": "pilotable en coopération avec la Banque Mondiale dans le cadre du programme ",
+      "bbox": [
+        82.73390197753906,
+        330.29998779296875,
+        527.32373046875,
+        346.4280090332031
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 4,
+      "line_index": 10,
+      "heading_level": 0
+    },
+    {
+      "text": "MENA CSP KIP ;",
+      "native_text": "MENA CSP KIP ;",
+      "bbox": [
+        82.44110107421875,
+        346.29998779296875,
+        169.5546875,
+        362.4280090332031
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 4,
+      "line_index": 11,
+      "heading_level": 3
+    },
+    {
+      "text": "• La signature d’une convention de partenariat pour la réalisation d’un projet ",
+      "native_text": "• La signature d’une convention de partenariat pour la réalisation d’un projet ",
+      "bbox": [
+        72.55840301513672,
+        365.1340026855469,
+        528.26416015625,
+        381.26202392578125
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 4,
+      "line_index": 12,
+      "heading_level": 0
+    },
+    {
+      "text": "pilote de ferme solaire flottante de 200 kWc au lac de Tunis et d’une étude du ",
+      "native_text": "pilote de ferme solaire flottante de 200 kWc au lac de Tunis et d’une étude du ",
+      "bbox": [
+        82.73390197753906,
+        381.1340026855469,
+        526.9862060546875,
+        397.26202392578125
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 4,
+      "line_index": 13,
+      "heading_level": 0
+    },
+    {
+      "text": "potentiel solaire flottant en Tunisie.",
+      "native_text": "potentiel solaire flottant en Tunisie.",
+      "bbox": [
+        82.73390197753906,
+        397.1340026855469,
+        289.1078796386719,
+        413.26202392578125
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 4,
+      "line_index": 14,
+      "heading_level": 0
+    },
+    {
+      "text": "25",
+      "native_text": "25",
+      "bbox": [
+        504.427001953125,
+        762.02880859375,
+        524.2669677734375,
+        782.956787109375
+      ],
+      "font_size": 16.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 5,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "RAPPORT ANNUEL 2020",
+      "native_text": "RAPPORT ANNUEL 2020",
+      "bbox": [
+        409.5069885253906,
+        784.482421875,
+        506.4019470214844,
+        796.2544555664062
+      ],
+      "font_size": 9.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 0,
+      "heading_level": 0
+    }
+  ]
+}

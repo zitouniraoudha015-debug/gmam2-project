@@ -1,0 +1,1420 @@
+{
+  "method": "native_lines",
+  "native_quality": {
+    "status": "usable",
+    "characters": 733,
+    "replacement_ratio": 0.0,
+    "private_use_ratio": 0.0,
+    "odd_glyph_ratio": 0.0,
+    "french_word_ratio": 0.3717,
+    "shifted_word_ratio": 0.2655,
+    "suspicion_score": 0.0,
+    "reason": "none"
+  },
+  "line_count": 48,
+  "suspicious_lines": 0,
+  "ocr_attempted_lines": 0,
+  "repaired_lines": 0,
+  "unrecovered_lines": 0,
+  "ocr_errors": [],
+  "lines": [
+    {
+      "block_index": 10,
+      "line_index": 0,
+      "native_text": "RESSOURCES HUMAINES ET SECURITE DU PERSONNEL",
+      "bbox": [
+        78.23619842529297,
+        86.05001831054688,
+        343.35113525390625,
+        99.87401580810547
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 39,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.3333,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "RESSOURCES HUMAINES ET SECURITE DU PERSONNEL"
+    },
+    {
+      "block_index": 12,
+      "line_index": 0,
+      "native_text": "SECURITE DU PERSONNEL",
+      "bbox": [
+        211.20799255371094,
+        113.43704223632812,
+        385.3008117675781,
+        132.22103881835938
+      ],
+      "fonts": [
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 19,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.3333,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "SECURITE DU PERSONNEL"
+    },
+    {
+      "block_index": 13,
+      "line_index": 0,
+      "native_text": "En matière de sécurité, l’année 2020 s’est caractérisée par:",
+      "bbox": [
+        71.46489715576172,
+        142.6429901123047,
+        399.5367431640625,
+        159.07899475097656
+      ],
+      "fonts": [
+        "Agenda-Bold",
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 52,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.5,
+        "shifted_word_ratio": 0.4,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "En matière de sécurité, l’année 2020 s’est caractérisée par:"
+    },
+    {
+      "block_index": 14,
+      "line_index": 0,
+      "native_text": "• Une baisse du taux de fréquence (TF) par rapport à l’année 2019, passant de 6,32 ",
+      "bbox": [
+        72.55840301513672,
+        164.31199645996094,
+        527.3236083984375,
+        180.7480010986328
+      ],
+      "fonts": [
+        "Agenda-Regular",
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 67,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.4286,
+        "shifted_word_ratio": 0.3571,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "• Une baisse du taux de fréquence (TF) par rapport à l’année 2019, passant de 6,32 "
+    },
+    {
+      "block_index": 14,
+      "line_index": 1,
+      "native_text": "en 2019 à 6,3 en 2020, et ce, suite à la diminution du nombre d’accidents avec ",
+      "bbox": [
+        82.73509979248047,
+        180.31199645996094,
+        528.0681762695312,
+        196.7480010986328
+      ],
+      "fonts": [
+        "Agenda-Bold",
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 63,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.4286,
+        "shifted_word_ratio": 0.4286,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "en 2019 à 6,3 en 2020, et ce, suite à la diminution du nombre d’accidents avec "
+    },
+    {
+      "block_index": 14,
+      "line_index": 2,
+      "native_text": "arrêt, passant de 185 en 2019 à 153 en 2020.",
+      "bbox": [
+        82.29229736328125,
+        196.31199645996094,
+        325.0233459472656,
+        212.7480010986328
+      ],
+      "fonts": [
+        "Agenda-Regular",
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 35,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.5,
+        "shifted_word_ratio": 0.5,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "arrêt, passant de 185 en 2019 à 153 en 2020."
+    },
+    {
+      "block_index": 15,
+      "line_index": 0,
+      "native_text": "EVOLUTION DU TAUX DE FREQUENCE",
+      "bbox": [
+        71.25489807128906,
+        233.2200469970703,
+        290.041259765625,
+        249.34803771972656
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 26,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.4,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "EVOLUTION DU TAUX DE FREQUENCE"
+    },
+    {
+      "block_index": 16,
+      "line_index": 0,
+      "native_text": "9,00",
+      "bbox": [
+        102.46099853515625,
+        273.9424133300781,
+        120.30152893066406,
+        286.3840026855469
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "9,00"
+    },
+    {
+      "block_index": 17,
+      "line_index": 0,
+      "native_text": "8,42",
+      "bbox": [
+        154.71400451660156,
+        272.4124450683594,
+        171.87411499023438,
+        284.8540344238281
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "8,42"
+    },
+    {
+      "block_index": 17,
+      "line_index": 1,
+      "native_text": "8,36",
+      "bbox": [
+        228.468994140625,
+        274.9634094238281,
+        246.02978515625,
+        287.4049987792969
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "8,36"
+    },
+    {
+      "block_index": 20,
+      "line_index": 0,
+      "native_text": "8,00",
+      "bbox": [
+        101.77899932861328,
+        300.6723937988281,
+        120.30101013183594,
+        313.1139831542969
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "8,00"
+    },
+    {
+      "block_index": 21,
+      "line_index": 0,
+      "native_text": "7,42",
+      "bbox": [
+        301.7179870605469,
+        301.7503967285156,
+        317.60260009765625,
+        314.1919860839844
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "7,42"
+    },
+    {
+      "block_index": 23,
+      "line_index": 0,
+      "native_text": "7,00",
+      "bbox": [
+        103.05599975585938,
+        327.40240478515625,
+        120.30144500732422,
+        339.843994140625
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "7,00"
+    },
+    {
+      "block_index": 24,
+      "line_index": 0,
+      "native_text": "6,32",
+      "bbox": [
+        376.7149963378906,
+        333.6404113769531,
+        393.4960632324219,
+        346.0820007324219
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "6,32"
+    },
+    {
+      "block_index": 24,
+      "line_index": 1,
+      "native_text": "6,30",
+      "bbox": [
+        438.04998779296875,
+        329.4220275878906,
+        462.10198974609375,
+        345.8580017089844
+      ],
+      "fonts": [
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "6,30"
+    },
+    {
+      "block_index": 28,
+      "line_index": 0,
+      "native_text": "6,00",
+      "bbox": [
+        101.84400177001953,
+        354.1324157714844,
+        120.30120849609375,
+        366.5740051269531
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "6,00"
+    },
+    {
+      "block_index": 30,
+      "line_index": 0,
+      "native_text": "Années",
+      "bbox": [
+        472.86700439453125,
+        392.1920166015625,
+        508.36297607421875,
+        406.0160217285156
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 6,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "Années"
+    },
+    {
+      "block_index": 31,
+      "line_index": 0,
+      "native_text": "5,00",
+      "bbox": [
+        102.2979965209961,
+        380.8624267578125,
+        120.30160522460938,
+        393.30401611328125
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "5,00"
+    },
+    {
+      "block_index": 31,
+      "line_index": 1,
+      "native_text": "2016\t",
+      "bbox": [
+        157.04800415039062,
+        394.2314147949219,
+        178.19439697265625,
+        406.6730041503906
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "2016\t"
+    },
+    {
+      "block_index": 31,
+      "line_index": 2,
+      "native_text": "2017\t",
+      "bbox": [
+        227.18319702148438,
+        394.2314147949219,
+        247.80038452148438,
+        406.6730041503906
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "2017\t"
+    },
+    {
+      "block_index": 31,
+      "line_index": 3,
+      "native_text": "2018\t",
+      "bbox": [
+        297.6531982421875,
+        394.2314147949219,
+        318.8643798828125,
+        406.6730041503906
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "2018\t"
+    },
+    {
+      "block_index": 31,
+      "line_index": 4,
+      "native_text": "2019\t",
+      "bbox": [
+        367.3132019042969,
+        394.2314147949219,
+        388.4595947265625,
+        406.6730041503906
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "2019\t"
+    },
+    {
+      "block_index": 31,
+      "line_index": 5,
+      "native_text": "2020",
+      "bbox": [
+        438.59320068359375,
+        394.2314147949219,
+        459.0570373535156,
+        406.6730041503906
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "2020"
+    },
+    {
+      "block_index": 33,
+      "line_index": 0,
+      "native_text": "• Une hausse du taux de gravité (TG) passant de 0,25 en 2019 à 0,27 en 2020.",
+      "bbox": [
+        69.72370147705078,
+        424.9820251464844,
+        499.2929992675781,
+        441.4179992675781
+      ],
+      "fonts": [
+        "Agenda-Regular",
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 60,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.5,
+        "shifted_word_ratio": 0.4167,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "• Une hausse du taux de gravité (TG) passant de 0,25 en 2019 à 0,27 en 2020."
+    },
+    {
+      "block_index": 34,
+      "line_index": 0,
+      "native_text": "EVOLUTION DU TAUX DE GRAVITE",
+      "bbox": [
+        71.25489807128906,
+        461.8890075683594,
+        269.8658752441406,
+        478.01702880859375
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 24,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.4,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "EVOLUTION DU TAUX DE GRAVITE"
+    },
+    {
+      "block_index": 35,
+      "line_index": 0,
+      "native_text": "0,40",
+      "bbox": [
+        94.03469848632812,
+        505.0514221191406,
+        112.08042907714844,
+        517.4930419921875
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "0,40"
+    },
+    {
+      "block_index": 36,
+      "line_index": 0,
+      "native_text": "0,35",
+      "bbox": [
+        95.28669738769531,
+        527.7514038085938,
+        112.4695053100586,
+        540.1930541992188
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "0,35"
+    },
+    {
+      "block_index": 37,
+      "line_index": 0,
+      "native_text": "0,27",
+      "bbox": [
+        149.13800048828125,
+        547.00439453125,
+        166.461181640625,
+        559.446044921875
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "0,27"
+    },
+    {
+      "block_index": 38,
+      "line_index": 0,
+      "native_text": "0,30",
+      "bbox": [
+        94.30380249023438,
+        550.4513549804688,
+        112.08061218261719,
+        562.8930053710938
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "0,30"
+    },
+    {
+      "block_index": 42,
+      "line_index": 0,
+      "native_text": "0,22",
+      "bbox": [
+        224.75799560546875,
+        567.4133911132812,
+        242.14598083496094,
+        579.8550415039062
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "0,22"
+    },
+    {
+      "block_index": 42,
+      "line_index": 1,
+      "native_text": "0,26",
+      "bbox": [
+        299.7560119628906,
+        552.744384765625,
+        317.6084289550781,
+        565.18603515625
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "0,26"
+    },
+    {
+      "block_index": 42,
+      "line_index": 2,
+      "native_text": "0,25",
+      "bbox": [
+        377.822998046875,
+        556.5713500976562,
+        395.2218017578125,
+        569.0130004882812
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "0,25"
+    },
+    {
+      "block_index": 42,
+      "line_index": 3,
+      "native_text": "0,27",
+      "bbox": [
+        445.9129943847656,
+        541.8160400390625,
+        469.4329833984375,
+        558.2520141601562
+      ],
+      "fonts": [
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "0,27"
+    },
+    {
+      "block_index": 44,
+      "line_index": 0,
+      "native_text": "0,25",
+      "bbox": [
+        95.07060241699219,
+        573.1514282226562,
+        112.46940612792969,
+        585.5930786132812
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "0,25"
+    },
+    {
+      "block_index": 47,
+      "line_index": 0,
+      "native_text": "0,20",
+      "bbox": [
+        94.08779907226562,
+        595.8513793945312,
+        112.08060455322266,
+        608.2930297851562
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "0,20"
+    },
+    {
+      "block_index": 48,
+      "line_index": 0,
+      "native_text": "0,15",
+      "bbox": [
+        97.57649993896484,
+        618.5513916015625,
+        112.4697036743164,
+        630.9930419921875
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "0,15"
+    },
+    {
+      "block_index": 49,
+      "line_index": 0,
+      "native_text": "Années",
+      "bbox": [
+        470.7409973144531,
+        631.718994140625,
+        506.2369384765625,
+        645.5430297851562
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 6,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "Années"
+    },
+    {
+      "block_index": 50,
+      "line_index": 0,
+      "native_text": "2016\t",
+      "bbox": [
+        150.0330047607422,
+        634.9563598632812,
+        171.1793975830078,
+        647.3980102539062
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "2016\t"
+    },
+    {
+      "block_index": 50,
+      "line_index": 1,
+      "native_text": "2017\t",
+      "bbox": [
+        220.168212890625,
+        634.9563598632812,
+        240.785400390625,
+        647.3980102539062
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "2017\t"
+    },
+    {
+      "block_index": 50,
+      "line_index": 2,
+      "native_text": "2018\t",
+      "bbox": [
+        290.6382141113281,
+        634.9563598632812,
+        311.8493957519531,
+        647.3980102539062
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "2018\t"
+    },
+    {
+      "block_index": 50,
+      "line_index": 3,
+      "native_text": "2019\t",
+      "bbox": [
+        360.2982177734375,
+        634.9563598632812,
+        381.4446105957031,
+        647.3980102539062
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "2019\t"
+    },
+    {
+      "block_index": 50,
+      "line_index": 4,
+      "native_text": "2020",
+      "bbox": [
+        431.5782165527344,
+        634.9563598632812,
+        452.04205322265625,
+        647.3980102539062
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "2020"
+    },
+    {
+      "block_index": 51,
+      "line_index": 0,
+      "native_text": "Durant l’année 2020, on a enregistré un accident mortel d’origine électrique ",
+      "bbox": [
+        71.46489715576172,
+        660.155029296875,
+        527.1420288085938,
+        676.5910034179688
+      ],
+      "fonts": [
+        "Agenda-Bold",
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 66,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.1667,
+        "shifted_word_ratio": 0.1667,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "Durant l’année 2020, on a enregistré un accident mortel d’origine électrique "
+    },
+    {
+      "block_index": 51,
+      "line_index": 1,
+      "native_text": "d’un agent STEG en service (contre 5 en 2019), avec :",
+      "bbox": [
+        71.256103515625,
+        676.3930053710938,
+        371.3026428222656,
+        692.52099609375
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 43,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.5556,
+        "shifted_word_ratio": 0.4444,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "d’un agent STEG en service (contre 5 en 2019), avec :"
+    },
+    {
+      "block_index": 52,
+      "line_index": 0,
+      "native_text": "\t • 32 accidents mortels de tiers.",
+      "bbox": [
+        70.86609649658203,
+        698.06201171875,
+        253.0522918701172,
+        714.1900024414062
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 27,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.25,
+        "shifted_word_ratio": 0.25,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "\t • 32 accidents mortels de tiers."
+    },
+    {
+      "block_index": 53,
+      "line_index": 0,
+      "native_text": "\t • Et 2 accidents mortels d’agents d’entreprises sous-traitantes. ",
+      "bbox": [
+        70.86609649658203,
+        719.7319946289062,
+        428.84893798828125,
+        735.8599853515625
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 57,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.1111,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "\t • Et 2 accidents mortels d’agents d’entreprises sous-traitantes. "
+    },
+    {
+      "block_index": 54,
+      "line_index": 0,
+      "native_text": "53",
+      "bbox": [
+        504.427001953125,
+        762.02880859375,
+        524.2669677734375,
+        782.956787109375
+      ],
+      "fonts": [
+        "Futura-Light"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 2,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "53"
+    },
+    {
+      "block_index": 55,
+      "line_index": 0,
+      "native_text": "RAPPORT ANNUEL 2020",
+      "bbox": [
+        409.9800109863281,
+        783.773681640625,
+        506.87493896484375,
+        795.5457153320312
+      ],
+      "fonts": [
+        "Futura-Light"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 17,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "RAPPORT ANNUEL 2020"
+    }
+  ]
+}

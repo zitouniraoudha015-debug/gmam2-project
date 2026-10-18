@@ -1,0 +1,403 @@
+{
+  "schema_version": "teip.table_vision.v1",
+  "report": "Rapport_Annuel_steg_2020_fr",
+  "source_image": "Rapport_Annuel_steg_2020_fr_p019_table001_Evolution des puissances installees nettes.png",
+  "source_image_path": "C:\\Users\\Adam\\Desktop\\energy\\reports_parsed\\Rapport_Annuel_steg_2020_fr\\tables\\Rapport_Annuel_steg_2020_fr_p019_table001_Evolution des puissances installees nettes.png",
+  "page": 19,
+  "title_from_filename": "Evolution des puissances installees nettes",
+  "model_requested": "google/gemma-4-31b-it",
+  "model_used": "google/gemma-4-31b-it",
+  "analyzed_at": "2026-10-13T15:27:04.790388+00:00",
+  "status": "success",
+  "analysis": {
+    "title": "Evolution des puissances installees nettes",
+    "table_type": "multi_year_comparison",
+    "unit_context": "MW",
+    "language": "French",
+    "year_context": null,
+    "columns": [
+      {
+        "column_id": "c2019",
+        "label": "2019",
+        "kind": "year",
+        "year": 2019,
+        "unit": "MW",
+        "base_year": null
+      },
+      {
+        "column_id": "c2019_part",
+        "label": "Part %",
+        "kind": "share",
+        "year": 2019,
+        "unit": "%",
+        "base_year": null
+      },
+      {
+        "column_id": "c2020",
+        "label": "2020",
+        "kind": "year",
+        "year": 2020,
+        "unit": "MW",
+        "base_year": null
+      },
+      {
+        "column_id": "c2020_part",
+        "label": "Part %",
+        "kind": "share",
+        "year": 2020,
+        "unit": "%",
+        "base_year": null
+      }
+    ],
+    "rows": [
+      {
+        "row_id": "r_steg",
+        "label": "STEG",
+        "parent_row_id": null,
+        "level": 0,
+        "role": "heading",
+        "section": null,
+        "cells": {}
+      },
+      {
+        "row_id": "r001",
+        "label": "Turbines à Vapeur",
+        "parent_row_id": "r_steg",
+        "level": 1,
+        "role": "component",
+        "section": "STEG",
+        "cells": {
+          "c2019": {
+            "raw": "660",
+            "value": 660,
+            "status": "observed",
+            "note": null
+          },
+          "c2019_part": {
+            "raw": "11,7",
+            "value": 11.7,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "660",
+            "value": 660,
+            "status": "observed",
+            "note": null
+          },
+          "c2020_part": {
+            "raw": "11,1",
+            "value": 11.1,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r002",
+        "label": "Cycles Combinés",
+        "parent_row_id": "r_steg",
+        "level": 1,
+        "role": "component",
+        "section": "STEG",
+        "cells": {
+          "c2019": {
+            "raw": "1 612",
+            "value": 1612,
+            "status": "observed",
+            "note": null
+          },
+          "c2019_part": {
+            "raw": "28,5",
+            "value": 28.5,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "1 612",
+            "value": 1612,
+            "status": "observed",
+            "note": null
+          },
+          "c2020_part": {
+            "raw": "27,2",
+            "value": 27.2,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r003",
+        "label": "Turbines à Combustion",
+        "parent_row_id": "r_steg",
+        "level": 1,
+        "role": "component",
+        "section": "STEG",
+        "cells": {
+          "c2019": {
+            "raw": "2 598",
+            "value": 2598,
+            "status": "observed",
+            "note": null
+          },
+          "c2019_part": {
+            "raw": "46,0",
+            "value": 46.0,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "2 879",
+            "value": 2879,
+            "status": "observed",
+            "note": null
+          },
+          "c2020_part": {
+            "raw": "48,5",
+            "value": 48.5,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r004",
+        "label": "Hydraulique",
+        "parent_row_id": "r_steg",
+        "level": 1,
+        "role": "component",
+        "section": "STEG",
+        "cells": {
+          "c2019": {
+            "raw": "62",
+            "value": 62,
+            "status": "observed",
+            "note": null
+          },
+          "c2019_part": {
+            "raw": "1,1",
+            "value": 1.1,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "62",
+            "value": 62,
+            "status": "observed",
+            "note": null
+          },
+          "c2020_part": {
+            "raw": "1,0",
+            "value": 1.0,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r005",
+        "label": "Eolienne",
+        "parent_row_id": "r_steg",
+        "level": 1,
+        "role": "component",
+        "section": "STEG",
+        "cells": {
+          "c2019": {
+            "raw": "240",
+            "value": 240,
+            "status": "observed",
+            "note": null
+          },
+          "c2019_part": {
+            "raw": "4,2",
+            "value": 4.2,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "240",
+            "value": 240,
+            "status": "observed",
+            "note": null
+          },
+          "c2020_part": {
+            "raw": "4,0",
+            "value": 4.0,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r006",
+        "label": "Solaire photovoltaïque",
+        "parent_row_id": "r_steg",
+        "level": 1,
+        "role": "component",
+        "section": "STEG",
+        "cells": {
+          "c2019": {
+            "raw": "10",
+            "value": 10,
+            "status": "observed",
+            "note": null
+          },
+          "c2019_part": {
+            "raw": "0,2",
+            "value": 0.2,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "10",
+            "value": 10,
+            "status": "observed",
+            "note": null
+          },
+          "c2020_part": {
+            "raw": "0,2",
+            "value": 0.2,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r_total_steg",
+        "label": "Total STEG",
+        "parent_row_id": null,
+        "level": 0,
+        "role": "subtotal",
+        "section": null,
+        "cells": {
+          "c2019": {
+            "raw": "5 182",
+            "value": 5182,
+            "status": "observed",
+            "note": null
+          },
+          "c2019_part": {
+            "raw": "91,7",
+            "value": 91.7,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "5 463",
+            "value": 5463,
+            "status": "observed",
+            "note": null
+          },
+          "c2020_part": {
+            "raw": "92,1",
+            "value": 92.1,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r_cpc",
+        "label": "CPC*",
+        "parent_row_id": null,
+        "level": 0,
+        "role": "component",
+        "section": null,
+        "cells": {
+          "c2019": {
+            "raw": "471",
+            "value": 471,
+            "status": "observed",
+            "note": null
+          },
+          "c2019_part": {
+            "raw": "8,3",
+            "value": 8.3,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "471",
+            "value": 471,
+            "status": "observed",
+            "note": null
+          },
+          "c2020_part": {
+            "raw": "7,9",
+            "value": 7.9,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r_global",
+        "label": "PUISSANCE GLOBALE",
+        "parent_row_id": null,
+        "level": 0,
+        "role": "total",
+        "section": null,
+        "cells": {
+          "c2019": {
+            "raw": "5 653",
+            "value": 5653,
+            "status": "observed",
+            "note": null
+          },
+          "c2019_part": {
+            "raw": "100",
+            "value": 100,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "5 934",
+            "value": 5934,
+            "status": "observed",
+            "note": null
+          },
+          "c2020_part": {
+            "raw": "100",
+            "value": 100,
+            "status": "observed",
+            "note": null
+          }
+        }
+      }
+    ],
+    "footnotes": [
+      "* CPC: Carthage Power Company"
+    ],
+    "uncertainties": [],
+    "confidence": "high"
+  },
+  "raw_model_response": null,
+  "validation_errors": [],
+  "usage": {
+    "prompt_tokens": 1241,
+    "completion_tokens": 2884,
+    "total_tokens": 4125,
+    "cost": 0.00109225,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00109225,
+      "upstream_inference_prompt_cost": 0.00011169,
+      "upstream_inference_completions_cost": 0.00098056
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "error": null,
+  "duration_seconds": 118.29,
+  "image_sha256": "32934728e6574e321b997996f56a3b66bc4f8a5c93c603446f0fe734e7f12eb0"
+}

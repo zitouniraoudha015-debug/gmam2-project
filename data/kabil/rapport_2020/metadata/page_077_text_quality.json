@@ -1,0 +1,1936 @@
+{
+  "method": "native_lines",
+  "native_quality": {
+    "status": "usable",
+    "characters": 859,
+    "replacement_ratio": 0.0,
+    "private_use_ratio": 0.0,
+    "odd_glyph_ratio": 0.0,
+    "french_word_ratio": 0.1571,
+    "shifted_word_ratio": 0.1143,
+    "suspicion_score": 0.0,
+    "reason": "none"
+  },
+  "line_count": 66,
+  "suspicious_lines": 0,
+  "ocr_attempted_lines": 0,
+  "repaired_lines": 0,
+  "unrecovered_lines": 0,
+  "ocr_errors": [],
+  "lines": [
+    {
+      "block_index": 0,
+      "line_index": 0,
+      "native_text": "FINANCES",
+      "bbox": [
+        80.31490325927734,
+        97.15304565429688,
+        130.42449951171875,
+        110.97704315185547
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 8,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "FINANCES"
+    },
+    {
+      "block_index": 3,
+      "line_index": 0,
+      "native_text": "ETATS FINANCIERS",
+      "bbox": [
+        219.4530029296875,
+        121.24401092529297,
+        376.2850036621094,
+        144.72401428222656
+      ],
+      "fonts": [
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 15,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "ETATS FINANCIERS"
+    },
+    {
+      "block_index": 4,
+      "line_index": 0,
+      "native_text": "BILAN AU 31 DECEMBRE ",
+      "bbox": [
+        71.08809661865234,
+        165.25201416015625,
+        228.22413635253906,
+        183.6840057373047
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 17,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.3333,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "BILAN AU 31 DECEMBRE "
+    },
+    {
+      "block_index": 5,
+      "line_index": 0,
+      "native_text": "En DT",
+      "bbox": [
+        486.2590026855469,
+        188.92001342773438,
+        513.9046020507812,
+        202.7320098876953
+      ],
+      "fonts": [
+        "Agenda-RegularItalic"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.5,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "En DT"
+    },
+    {
+      "block_index": 6,
+      "line_index": 0,
+      "native_text": "Actifs\t",
+      "bbox": [
+        79.1624984741211,
+        217.22003173828125,
+        111.22289276123047,
+        231.30804443359375
+      ],
+      "fonts": [
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 6,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "Actifs\t"
+    },
+    {
+      "block_index": 6,
+      "line_index": 1,
+      "native_text": "2019*\t",
+      "bbox": [
+        346.45050048828125,
+        217.22003173828125,
+        376.57049560546875,
+        231.30804443359375
+      ],
+      "fonts": [
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 5,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "2019*\t"
+    },
+    {
+      "block_index": 6,
+      "line_index": 2,
+      "native_text": "2020\t",
+      "bbox": [
+        455.1629943847656,
+        217.22003173828125,
+        481.5780029296875,
+        231.30804443359375
+      ],
+      "fonts": [
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "2020\t"
+    },
+    {
+      "block_index": 8,
+      "line_index": 0,
+      "native_text": "ACTIFS NON COURANTS\t",
+      "bbox": [
+        76.32779693603516,
+        241.22003173828125,
+        204.06182861328125,
+        255.30804443359375
+      ],
+      "fonts": [
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 17,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "ACTIFS NON COURANTS\t"
+    },
+    {
+      "block_index": 9,
+      "line_index": 0,
+      "native_text": "Immobilisations incorporelles\t",
+      "bbox": [
+        76.92780303955078,
+        265.4240417480469,
+        220.11660766601562,
+        279.248046875
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 28,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "Immobilisations incorporelles\t"
+    },
+    {
+      "block_index": 9,
+      "line_index": 1,
+      "native_text": "7 119 575\t",
+      "bbox": [
+        352.21978759765625,
+        265.4240417480469,
+        393.6798095703125,
+        279.248046875
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 7,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "7 119 575\t"
+    },
+    {
+      "block_index": 9,
+      "line_index": 2,
+      "native_text": "7 612 131",
+      "bbox": [
+        464.8878173828125,
+        265.4240417480469,
+        501.87066650390625,
+        279.248046875
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 7,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "7 612 131"
+    },
+    {
+      "block_index": 10,
+      "line_index": 0,
+      "native_text": "Moins : Amortissements\t",
+      "bbox": [
+        76.90019989013672,
+        289.4240417480469,
+        195.28741455078125,
+        303.248046875
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 20,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "Moins : Amortissements\t"
+    },
+    {
+      "block_index": 10,
+      "line_index": 1,
+      "native_text": "-6 749 827\t",
+      "bbox": [
+        342.6641845703125,
+        289.4240417480469,
+        393.6641845703125,
+        303.248046875
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 8,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "-6 749 827\t"
+    },
+    {
+      "block_index": 10,
+      "line_index": 2,
+      "native_text": "-6 914 012",
+      "bbox": [
+        456.712158203125,
+        289.4240417480469,
+        501.8561706542969,
+        303.248046875
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 8,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "-6 914 012"
+    },
+    {
+      "block_index": 11,
+      "line_index": 0,
+      "native_text": "Immobilisations corporelles achevées \t",
+      "bbox": [
+        76.92780303955078,
+        313.4240417480469,
+        261.1770324707031,
+        327.248046875
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 34,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "Immobilisations corporelles achevées \t"
+    },
+    {
+      "block_index": 11,
+      "line_index": 1,
+      "native_text": "12 835 928 483\t",
+      "bbox": [
+        323.69580078125,
+        313.4240417480469,
+        393.6678161621094,
+        327.248046875
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 11,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "12 835 928 483\t"
+    },
+    {
+      "block_index": 11,
+      "line_index": 2,
+      "native_text": "13 784 710 841",
+      "bbox": [
+        438.4757995605469,
+        313.4240417480469,
+        501.85870361328125,
+        327.248046875
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 11,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "13 784 710 841"
+    },
+    {
+      "block_index": 12,
+      "line_index": 0,
+      "native_text": "Moins: amortissements\t",
+      "bbox": [
+        76.90019989013672,
+        337.42401123046875,
+        190.43942260742188,
+        351.2480163574219
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 20,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "Moins: amortissements\t"
+    },
+    {
+      "block_index": 12,
+      "line_index": 1,
+      "native_text": "-6 704 457 706\t",
+      "bbox": [
+        322.1322021484375,
+        337.42401123046875,
+        393.67620849609375,
+        351.2480163574219
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 11,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "-6 704 457 706\t"
+    },
+    {
+      "block_index": 12,
+      "line_index": 2,
+      "native_text": "-7 180 150 361",
+      "bbox": [
+        439.86419677734375,
+        337.42401123046875,
+        501.8658447265625,
+        351.2480163574219
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 11,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "-7 180 150 361"
+    },
+    {
+      "block_index": 13,
+      "line_index": 0,
+      "native_text": "Immobilisations corporelles en cours \t",
+      "bbox": [
+        76.92780303955078,
+        361.42401123046875,
+        257.9250183105469,
+        375.2480163574219
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 33,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.5,
+        "shifted_word_ratio": 0.5,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "Immobilisations corporelles en cours \t"
+    },
+    {
+      "block_index": 13,
+      "line_index": 1,
+      "native_text": "1 615 946 160\t",
+      "bbox": [
+        332.3117980957031,
+        361.42401123046875,
+        393.6678161621094,
+        375.2480163574219
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 10,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "1 615 946 160\t"
+    },
+    {
+      "block_index": 13,
+      "line_index": 2,
+      "native_text": "1 172 727 108",
+      "bbox": [
+        445.6037902832031,
+        361.42401123046875,
+        501.8550720214844,
+        375.2480163574219
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 10,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "1 172 727 108"
+    },
+    {
+      "block_index": 14,
+      "line_index": 0,
+      "native_text": "Immobilisations financières\t",
+      "bbox": [
+        76.92780303955078,
+        385.42401123046875,
+        209.19781494140625,
+        399.2480163574219
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 26,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "Immobilisations financières\t"
+    },
+    {
+      "block_index": 14,
+      "line_index": 1,
+      "native_text": "114 831 058\t",
+      "bbox": [
+        341.7077941894531,
+        385.42401123046875,
+        393.6678161621094,
+        399.2480163574219
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 9,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "114 831 058\t"
+    },
+    {
+      "block_index": 14,
+      "line_index": 2,
+      "native_text": "124 442 606",
+      "bbox": [
+        447.27178955078125,
+        385.42401123046875,
+        501.8562316894531,
+        399.2480163574219
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 9,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "124 442 606"
+    },
+    {
+      "block_index": 15,
+      "line_index": 0,
+      "native_text": "Moins : provisions\t",
+      "bbox": [
+        76.90019989013672,
+        409.42401123046875,
+        165.2298126220703,
+        423.2480163574219
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 16,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "Moins : provisions\t"
+    },
+    {
+      "block_index": 15,
+      "line_index": 1,
+      "native_text": "-7 053 148\t",
+      "bbox": [
+        344.7162170410156,
+        409.42401123046875,
+        393.6642150878906,
+        423.2480163574219
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 8,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "-7 053 148\t"
+    },
+    {
+      "block_index": 15,
+      "line_index": 2,
+      "native_text": "-13 020 344",
+      "bbox": [
+        449.9442138671875,
+        409.42401123046875,
+        501.8538513183594,
+        423.2480163574219
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 9,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "-13 020 344"
+    },
+    {
+      "block_index": 16,
+      "line_index": 0,
+      "native_text": "Total des actifs non courants\t",
+      "bbox": [
+        76.36380004882812,
+        433.2200012207031,
+        222.06661987304688,
+        447.3080139160156
+      ],
+      "fonts": [
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 25,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.2,
+        "shifted_word_ratio": 0.2,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "Total des actifs non courants\t"
+    },
+    {
+      "block_index": 16,
+      "line_index": 1,
+      "native_text": "7 855 564 595\t",
+      "bbox": [
+        323.94781494140625,
+        433.2200012207031,
+        393.5838317871094,
+        447.3080139160156
+      ],
+      "fonts": [
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 10,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "7 855 564 595\t"
+    },
+    {
+      "block_index": 16,
+      "line_index": 2,
+      "native_text": "7 889 407 969",
+      "bbox": [
+        432.9198303222656,
+        433.2200012207031,
+        501.86712646484375,
+        447.3080139160156
+      ],
+      "fonts": [
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 10,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "7 889 407 969"
+    },
+    {
+      "block_index": 17,
+      "line_index": 0,
+      "native_text": "ACTIFS COURANTS",
+      "bbox": [
+        76.32779693603516,
+        457.2200012207031,
+        172.77899169921875,
+        471.3080139160156
+      ],
+      "fonts": [
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 14,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "ACTIFS COURANTS"
+    },
+    {
+      "block_index": 18,
+      "line_index": 0,
+      "native_text": "Stocks\t",
+      "bbox": [
+        76.63379669189453,
+        481.42401123046875,
+        111.02578735351562,
+        495.2480163574219
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 6,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "Stocks\t"
+    },
+    {
+      "block_index": 18,
+      "line_index": 1,
+      "native_text": "318 561 190\t",
+      "bbox": [
+        341.2218017578125,
+        481.42401123046875,
+        393.673828125,
+        495.2480163574219
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 9,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "318 561 190\t"
+    },
+    {
+      "block_index": 18,
+      "line_index": 2,
+      "native_text": "354 345 096",
+      "bbox": [
+        445.4418029785156,
+        481.42401123046875,
+        501.8658142089844,
+        495.2480163574219
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 9,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "354 345 096"
+    },
+    {
+      "block_index": 19,
+      "line_index": 0,
+      "native_text": "Moins : provisions\t",
+      "bbox": [
+        76.90019989013672,
+        505.4239807128906,
+        165.2298126220703,
+        519.2479858398438
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 16,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "Moins : provisions\t"
+    },
+    {
+      "block_index": 19,
+      "line_index": 1,
+      "native_text": "-23 887 743\t",
+      "bbox": [
+        338.4642333984375,
+        505.4239807128906,
+        393.6762390136719,
+        519.2479858398438
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 9,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "-23 887 743\t"
+    },
+    {
+      "block_index": 19,
+      "line_index": 2,
+      "native_text": "-28 657 055",
+      "bbox": [
+        447.1242370605469,
+        505.4239807128906,
+        501.8670349121094,
+        519.2479858398438
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 9,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "-28 657 055"
+    },
+    {
+      "block_index": 20,
+      "line_index": 0,
+      "native_text": "Clients et comptes rattachés\t",
+      "bbox": [
+        76.69380187988281,
+        529.4239501953125,
+        216.88861083984375,
+        543.2479858398438
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 25,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.25,
+        "shifted_word_ratio": 0.25,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "Clients et comptes rattachés\t"
+    },
+    {
+      "block_index": 20,
+      "line_index": 1,
+      "native_text": "2 606 946 498\t",
+      "bbox": [
+        323.74981689453125,
+        529.4239501953125,
+        393.673828125,
+        543.2479858398438
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 10,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "2 606 946 498\t"
+    },
+    {
+      "block_index": 20,
+      "line_index": 2,
+      "native_text": "2 894 213 708",
+      "bbox": [
+        439.24981689453125,
+        529.4239501953125,
+        501.861083984375,
+        543.2479858398438
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 10,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "2 894 213 708"
+    },
+    {
+      "block_index": 21,
+      "line_index": 0,
+      "native_text": "Moins : provisions\t",
+      "bbox": [
+        76.90019989013672,
+        553.4239501953125,
+        165.2298126220703,
+        567.2479858398438
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 16,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "Moins : provisions\t"
+    },
+    {
+      "block_index": 21,
+      "line_index": 1,
+      "native_text": "-893 832 392\t",
+      "bbox": [
+        332.5841979980469,
+        553.4239501953125,
+        393.67620849609375,
+        567.2479858398438
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 10,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "-893 832 392\t"
+    },
+    {
+      "block_index": 21,
+      "line_index": 2,
+      "native_text": "-862 786 882",
+      "bbox": [
+        440.9441833496094,
+        553.4239501953125,
+        501.8658447265625,
+        567.2479858398438
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 10,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "-862 786 882"
+    },
+    {
+      "block_index": 22,
+      "line_index": 0,
+      "native_text": "Autres actifs courants\t",
+      "bbox": [
+        76.01699829101562,
+        577.4239501953125,
+        182.67660522460938,
+        591.2479858398438
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 20,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "Autres actifs courants\t"
+    },
+    {
+      "block_index": 22,
+      "line_index": 1,
+      "native_text": "152 426 643\t",
+      "bbox": [
+        337.7729797363281,
+        577.4239501953125,
+        393.6809997558594,
+        591.2479858398438
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 9,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "152 426 643\t"
+    },
+    {
+      "block_index": 22,
+      "line_index": 2,
+      "native_text": "195 651 159",
+      "bbox": [
+        452.76898193359375,
+        577.4239501953125,
+        501.869384765625,
+        591.2479858398438
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 9,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "195 651 159"
+    },
+    {
+      "block_index": 23,
+      "line_index": 0,
+      "native_text": "Moins : provisions\t",
+      "bbox": [
+        76.90019989013672,
+        601.4239501953125,
+        165.2298126220703,
+        615.2479858398438
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 16,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "Moins : provisions\t"
+    },
+    {
+      "block_index": 23,
+      "line_index": 1,
+      "native_text": "-12 398 564\t",
+      "bbox": [
+        338.80023193359375,
+        601.4239501953125,
+        393.6762390136719,
+        615.2479858398438
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 9,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "-12 398 564\t"
+    },
+    {
+      "block_index": 23,
+      "line_index": 2,
+      "native_text": "-9 854 409",
+      "bbox": [
+        451.2762145996094,
+        601.4239501953125,
+        501.86822509765625,
+        615.2479858398438
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 8,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "-9 854 409"
+    },
+    {
+      "block_index": 24,
+      "line_index": 0,
+      "native_text": "Autres actifs financiers\t",
+      "bbox": [
+        76.01699829101562,
+        625.4239501953125,
+        187.0446014404297,
+        639.2479858398438
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 22,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "Autres actifs financiers\t"
+    },
+    {
+      "block_index": 24,
+      "line_index": 1,
+      "native_text": "13 741 629\t",
+      "bbox": [
+        345.66900634765625,
+        625.4239501953125,
+        393.6690368652344,
+        639.2479858398438
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 8,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "13 741 629\t"
+    },
+    {
+      "block_index": 24,
+      "line_index": 2,
+      "native_text": "15 723 076",
+      "bbox": [
+        455.14501953125,
+        625.4239501953125,
+        501.8658447265625,
+        639.2479858398438
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 8,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "15 723 076"
+    },
+    {
+      "block_index": 25,
+      "line_index": 0,
+      "native_text": "Liquidités et équivalents de liquidités\t",
+      "bbox": [
+        76.92900085449219,
+        649.4239501953125,
+        257.4894104003906,
+        663.2479858398438
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 35,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.4,
+        "shifted_word_ratio": 0.4,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "Liquidités et équivalents de liquidités\t"
+    },
+    {
+      "block_index": 25,
+      "line_index": 1,
+      "native_text": "342 907 780\t",
+      "bbox": [
+        334.9169921875,
+        649.4239501953125,
+        393.6809997558594,
+        663.2479858398438
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 9,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "342 907 780\t"
+    },
+    {
+      "block_index": 25,
+      "line_index": 2,
+      "native_text": "447 091 122",
+      "bbox": [
+        450.63299560546875,
+        649.4239501953125,
+        501.871826171875,
+        663.2479858398438
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 9,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "447 091 122"
+    },
+    {
+      "block_index": 26,
+      "line_index": 0,
+      "native_text": "Total des actifs courants\t",
+      "bbox": [
+        76.36380004882812,
+        673.219970703125,
+        200.2746124267578,
+        687.3079833984375
+      ],
+      "fonts": [
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 22,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.25,
+        "shifted_word_ratio": 0.25,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "Total des actifs courants\t"
+    },
+    {
+      "block_index": 26,
+      "line_index": 1,
+      "native_text": "2 504 465 041\t",
+      "bbox": [
+        324.46380615234375,
+        673.219970703125,
+        393.5718078613281,
+        687.3079833984375
+      ],
+      "fonts": [
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 10,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "2 504 465 041\t"
+    },
+    {
+      "block_index": 26,
+      "line_index": 2,
+      "native_text": "3 005 725 815",
+      "bbox": [
+        437.7677917480469,
+        673.219970703125,
+        501.8586730957031,
+        687.3079833984375
+      ],
+      "fonts": [
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 10,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "3 005 725 815"
+    },
+    {
+      "block_index": 31,
+      "line_index": 0,
+      "native_text": "TOTAL DES ACTIFS\t",
+      "bbox": [
+        76.36380004882812,
+        697.219970703125,
+        171.83462524414062,
+        711.3079833984375
+      ],
+      "fonts": [
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 14,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.3333,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "TOTAL DES ACTIFS\t"
+    },
+    {
+      "block_index": 31,
+      "line_index": 1,
+      "native_text": "10 360 029 636\t",
+      "bbox": [
+        319.11181640625,
+        697.219970703125,
+        393.5718078613281,
+        711.3079833984375
+      ],
+      "fonts": [
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 11,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "10 360 029 636\t"
+    },
+    {
+      "block_index": 31,
+      "line_index": 2,
+      "native_text": "10 895 133 784",
+      "bbox": [
+        433.90380859375,
+        697.219970703125,
+        501.8538818359375,
+        711.3079833984375
+      ],
+      "fonts": [
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 11,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "10 895 133 784"
+    },
+    {
+      "block_index": 38,
+      "line_index": 0,
+      "native_text": "* Bilan retraité en 2020",
+      "bbox": [
+        73.19339752197266,
+        723.258056640625,
+        165.7083740234375,
+        734.76806640625
+      ],
+      "fonts": [
+        "Agenda-RegularItalic"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 20,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.3333,
+        "shifted_word_ratio": 0.3333,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "* Bilan retraité en 2020"
+    },
+    {
+      "block_index": 40,
+      "line_index": 0,
+      "native_text": "76",
+      "bbox": [
+        504.2850036621094,
+        762.7374267578125,
+        524.125,
+        783.6654052734375
+      ],
+      "fonts": [
+        "Futura-Light"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 2,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "76"
+    },
+    {
+      "block_index": 41,
+      "line_index": 0,
+      "native_text": "RAPPORT ANNUEL 2020",
+      "bbox": [
+        407.239990234375,
+        784.482421875,
+        504.1339416503906,
+        796.2544555664062
+      ],
+      "fonts": [
+        "Futura-Light"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 17,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "RAPPORT ANNUEL 2020"
+    }
+  ]
+}

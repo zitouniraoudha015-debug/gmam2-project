@@ -1,0 +1,15 @@
+{
+  "method": "ocr_page_fallback",
+  "ocr_language": "eng",
+  "native_quality": {
+    "status": "empty",
+    "characters": 0,
+    "replacement_ratio": 0.0,
+    "private_use_ratio": 0.0,
+    "suspicion_score": 0.0,
+    "reason": "empty"
+  },
+  "repaired_lines": 0,
+  "line_count": 0,
+  "lines": []
+}

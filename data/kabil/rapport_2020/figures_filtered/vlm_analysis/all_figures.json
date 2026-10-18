@@ -1,0 +1,5781 @@
+[
+  {
+    "schema_version": "teip.chart_vision.test.v2",
+    "report": "Rapport_Annuel_steg_2020_fr",
+    "source_image": "Rapport_Annuel_steg_2020_fr_p013_fig001_Repartition de la puissance installee steg & cpc par type de centrale.png",
+    "source_image_path": "C:\\Users\\Adam\\Desktop\\energy\\reports_parsed\\Rapport_Annuel_steg_2020_fr\\figures_filtered\\charts_for_extraction\\Rapport_Annuel_steg_2020_fr_p013_fig001_Repartition de la puissance installee steg & cpc par type de centrale.png",
+    "page": 13,
+    "title_from_filename": "Repartition de la puissance installee steg & cpc par type de centrale",
+    "model_requested": "google/gemma-4-31b-it",
+    "model_used": "google/gemma-4-31b-it",
+    "analyzed_at": "2026-10-13T14:52:36.150865+00:00",
+    "status": "success",
+    "analysis": {
+      "title": "Repartition de la puissance installee steg & cpc par type de centrale",
+      "figure_type": "pie_chart",
+      "language": "French",
+      "description": "A 3D donut chart showing the distribution of installed power capacity by power plant type, with percentage labels and leader lines pointing to each segment.",
+      "subject": "Installed power capacity distribution by plant type",
+      "x_axis": {
+        "label": null,
+        "unit": null,
+        "categories_or_range": null,
+        "scale": null
+      },
+      "y_axis": {
+        "label": null,
+        "unit": null,
+        "range": null,
+        "scale": null
+      },
+      "legend": [
+        {
+          "label": "Turbines à combustion",
+          "color": "blue",
+          "description": "Largest segment"
+        },
+        {
+          "label": "Cycles combinés (y compris CPC)",
+          "color": "yellow",
+          "description": "Second largest segment"
+        },
+        {
+          "label": "Turbines à vapeur",
+          "color": "grey/brown",
+          "description": "Third largest segment"
+        },
+        {
+          "label": "Eolienne",
+          "color": "green",
+          "description": "Small segment"
+        },
+        {
+          "label": "Hydraulique",
+          "color": "orange/yellow",
+          "description": "Small segment"
+        },
+        {
+          "label": "Solaire photovoltaïque",
+          "color": "light blue/green",
+          "description": "Smallest segment"
+        }
+      ],
+      "time_period": {
+        "start": null,
+        "end": null,
+        "granularity": null
+      },
+      "units": [
+        "MW",
+        "%"
+      ],
+      "data_points": [
+        {
+          "series": "Turbines à combustion",
+          "category_or_time": "Installed Power",
+          "value": 48.5,
+          "unit": "%",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Cycles combinés (y compris CPC)",
+          "category_or_time": "Installed Power",
+          "value": 35.1,
+          "unit": "%",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Turbines à vapeur",
+          "category_or_time": "Installed Power",
+          "value": 11.2,
+          "unit": "%",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Eolienne",
+          "category_or_time": "Installed Power",
+          "value": 4,
+          "unit": "%",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Hydraulique",
+          "category_or_time": "Installed Power",
+          "value": 1,
+          "unit": "%",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Solaire photovoltaïque",
+          "category_or_time": "Installed Power",
+          "value": 0.2,
+          "unit": "%",
+          "value_kind": "explicit_label",
+          "notes": null
+        }
+      ],
+      "visible_text": [
+        "MW",
+        "Turbines à combustion 48,5%",
+        "Cycles combinés (y compris CPC) 35,1%",
+        "Turbines à vapeur 11,2%",
+        "Eolienne 4%",
+        "Hydraulique 1%",
+        "Solaire photovoltaïque 0,2%"
+      ],
+      "trends": [],
+      "key_observations": [
+        "Combustion turbines represent nearly half of the installed capacity (48.5%).",
+        "Combined cycles (including CPC) are the second largest contributor at 35.1%.",
+        "Renewable energy sources (Wind, Hydro, Solar) represent a very small fraction of the total capacity."
+      ],
+      "comparisons": [
+        "Combustion turbines (48.5%) have significantly more capacity than steam turbines (11.2%).",
+        "The combined capacity of combustion turbines and combined cycles accounts for 83.6% of the total."
+      ],
+      "uncertainties": [],
+      "data_extraction_feasibility": "high",
+      "confidence": "high"
+    },
+    "raw_model_response": null,
+    "usage": {
+      "prompt_tokens": 845,
+      "completion_tokens": 1110,
+      "total_tokens": 1955,
+      "cost": 0.00045345,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00045345,
+        "upstream_inference_prompt_cost": 7.605e-05,
+        "upstream_inference_completions_cost": 0.0003774
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "error": null,
+    "duration_seconds": 100.34
+  },
+  {
+    "schema_version": "teip.chart_vision.test.v2",
+    "report": "Rapport_Annuel_steg_2020_fr",
+    "source_image": "Rapport_Annuel_steg_2020_fr_p013_fig002_Evolution de la pointe.png",
+    "source_image_path": "C:\\Users\\Adam\\Desktop\\energy\\reports_parsed\\Rapport_Annuel_steg_2020_fr\\figures_filtered\\charts_for_extraction\\Rapport_Annuel_steg_2020_fr_p013_fig002_Evolution de la pointe.png",
+    "page": 13,
+    "title_from_filename": "Evolution de la pointe",
+    "model_requested": "google/gemma-4-31b-it",
+    "model_used": "google/gemma-4-31b-it",
+    "analyzed_at": "2026-10-13T14:52:59.652596+00:00",
+    "status": "success",
+    "analysis": {
+      "title": "Evolution de la pointe",
+      "figure_type": "bar_chart",
+      "language": "French",
+      "description": "A 3D bar chart showing the evolution of peak power demand from 2016 to 2020. The bars for 2016-2019 are blue, and the bar for 2020 is yellow.",
+      "subject": "Peak power demand (la pointe)",
+      "x_axis": {
+        "label": "Années",
+        "unit": "Year",
+        "categories_or_range": [
+          "2016",
+          "2017",
+          "2018",
+          "2019",
+          "2020"
+        ],
+        "scale": "categorical"
+      },
+      "y_axis": {
+        "label": "MW",
+        "unit": "Megawatts",
+        "range": [
+          0,
+          5000
+        ],
+        "scale": "linear"
+      },
+      "legend": [],
+      "time_period": {
+        "start": "2016",
+        "end": "2020",
+        "granularity": "yearly"
+      },
+      "units": [
+        "MW"
+      ],
+      "data_points": [
+        {
+          "series": "Peak Power",
+          "category_or_time": "2016",
+          "value": 3400,
+          "unit": "MW",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Peak Power",
+          "category_or_time": "2017",
+          "value": 4025,
+          "unit": "MW",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Peak Power",
+          "category_or_time": "2018",
+          "value": 3916,
+          "unit": "MW",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Peak Power",
+          "category_or_time": "2019",
+          "value": 4247,
+          "unit": "MW",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Peak Power",
+          "category_or_time": "2020",
+          "value": 4030,
+          "unit": "MW",
+          "value_kind": "explicit_label",
+          "notes": null
+        }
+      ],
+      "visible_text": [
+        "MW",
+        "0",
+        "1 000",
+        "2 000",
+        "3 000",
+        "4 000",
+        "5 000",
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "Années",
+        "3 400",
+        "4 025",
+        "3 916",
+        "4 247",
+        "4 030"
+      ],
+      "trends": [
+        "General upward trend from 2016 to 2019, followed by a slight decrease in 2020."
+      ],
+      "key_observations": [
+        "The peak power reached its maximum in 2019 at 4,247 MW.",
+        "The value for 2020 (4,030 MW) is highlighted in yellow and bold text."
+      ],
+      "comparisons": [
+        "The 2020 peak (4,030 MW) is lower than the 2019 peak (4,247 MW) but higher than the 2016 peak (3,400 MW)."
+      ],
+      "uncertainties": [],
+      "data_extraction_feasibility": "high",
+      "confidence": "high"
+    },
+    "raw_model_response": null,
+    "usage": {
+      "prompt_tokens": 847,
+      "completion_tokens": 1011,
+      "total_tokens": 1858,
+      "cost": 0.00052298,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00052298,
+        "upstream_inference_prompt_cost": 0.00011858,
+        "upstream_inference_completions_cost": 0.0004044
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "error": null,
+    "duration_seconds": 21.5
+  },
+  {
+    "schema_version": "teip.chart_vision.test.v2",
+    "report": "Rapport_Annuel_steg_2020_fr",
+    "source_image": "Rapport_Annuel_steg_2020_fr_p013_fig003_Evolution de la production par type d’equipement.png",
+    "source_image_path": "C:\\Users\\Adam\\Desktop\\energy\\reports_parsed\\Rapport_Annuel_steg_2020_fr\\figures_filtered\\charts_for_extraction\\Rapport_Annuel_steg_2020_fr_p013_fig003_Evolution de la production par type d’equipement.png",
+    "page": 13,
+    "title_from_filename": "Evolution de la production par type d’equipement",
+    "model_requested": "google/gemma-4-31b-it",
+    "model_used": "google/gemma-4-31b-it",
+    "analyzed_at": "2026-10-13T14:54:46.321637+00:00",
+    "status": "success",
+    "analysis": {
+      "title": "Evolution de la production par type d’equipement",
+      "figure_type": "stacked_bar_chart",
+      "language": "French",
+      "description": "A 3D stacked bar chart showing energy production in GWh from 2016 to 2020, broken down by equipment type.",
+      "subject": "Energy production by equipment type",
+      "x_axis": {
+        "label": "Années",
+        "unit": "Year",
+        "categories_or_range": [
+          "2016",
+          "2017",
+          "2018",
+          "2019",
+          "2020"
+        ],
+        "scale": "categorical"
+      },
+      "y_axis": {
+        "label": "GWh",
+        "unit": "GWh",
+        "range": [
+          0,
+          20000
+        ],
+        "scale": "linear"
+      },
+      "legend": [
+        {
+          "label": "CPC Radès+PTT (en 2018)",
+          "color": "blue",
+          "description": "Combined Cycle Power plant"
+        },
+        {
+          "label": "Turbines à vapeur",
+          "color": "orange",
+          "description": "Steam turbines"
+        },
+        {
+          "label": "Cycles Combinés",
+          "color": "yellow",
+          "description": "Combined cycles"
+        },
+        {
+          "label": "Turbines à combustion",
+          "color": "purple",
+          "description": "Gas turbines"
+        },
+        {
+          "label": "Energies renouvelables",
+          "color": "light yellow/gold",
+          "description": "Renewable energies"
+        }
+      ],
+      "time_period": {
+        "start": "2016",
+        "end": "2020",
+        "granularity": "yearly"
+      },
+      "units": [
+        "GWh"
+      ],
+      "data_points": [
+        {
+          "series": "CPC Radès+PTT (en 2018)",
+          "category_or_time": "2016",
+          "value": 3337,
+          "unit": "GWh",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Turbines à vapeur",
+          "category_or_time": "2016",
+          "value": 3660,
+          "unit": "GWh",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Cycles Combinés",
+          "category_or_time": "2016",
+          "value": 8396,
+          "unit": "GWh",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Turbines à combustion",
+          "category_or_time": "2016",
+          "value": 2231,
+          "unit": "GWh",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Energies renouvelables",
+          "category_or_time": "2016",
+          "value": 519,
+          "unit": "GWh",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "CPC Radès+PTT (en 2018)",
+          "category_or_time": "2017",
+          "value": 3543,
+          "unit": "GWh",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Turbines à vapeur",
+          "category_or_time": "2017",
+          "value": 2348,
+          "unit": "GWh",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Cycles Combinés",
+          "category_or_time": "2017",
+          "value": 9726,
+          "unit": "GWh",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Turbines à combustion",
+          "category_or_time": "2017",
+          "value": 2890,
+          "unit": "GWh",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Energies renouvelables",
+          "category_or_time": "2017",
+          "value": 467,
+          "unit": "GWh",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "CPC Radès+PTT (en 2018)",
+          "category_or_time": "2018",
+          "value": 3374,
+          "unit": "GWh",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Turbines à vapeur",
+          "category_or_time": "2018",
+          "value": 2770,
+          "unit": "GWh",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Cycles Combinés",
+          "category_or_time": "2018",
+          "value": 9664,
+          "unit": "GWh",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Turbines à combustion",
+          "category_or_time": "2018",
+          "value": 2812,
+          "unit": "GWh",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Energies renouvelables",
+          "category_or_time": "2018",
+          "value": 470,
+          "unit": "GWh",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "CPC Radès+PTT (en 2018)",
+          "category_or_time": "2019",
+          "value": 3071,
+          "unit": "GWh",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Turbines à vapeur",
+          "category_or_time": "2019",
+          "value": 2819,
+          "unit": "GWh",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Cycles Combinés",
+          "category_or_time": "2019",
+          "value": 10260,
+          "unit": "GWh",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Turbines à combustion",
+          "category_or_time": "2019",
+          "value": 3362,
+          "unit": "GWh",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Energies renouvelables",
+          "category_or_time": "2019",
+          "value": 566,
+          "unit": "GWh",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "CPC Radès+PTT (en 2018)",
+          "category_or_time": "2020",
+          "value": 3415,
+          "unit": "GWh",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Turbines à vapeur",
+          "category_or_time": "2020",
+          "value": 2183,
+          "unit": "GWh",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Cycles Combinés",
+          "category_or_time": "2020",
+          "value": 9513,
+          "unit": "GWh",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Turbines à combustion",
+          "category_or_time": "2020",
+          "value": 3956,
+          "unit": "GWh",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Energies renouvelables",
+          "category_or_time": "2020",
+          "value": 511,
+          "unit": "GWh",
+          "value_kind": "explicit_label",
+          "notes": null
+        }
+      ],
+      "visible_text": [
+        "GWh",
+        "Années",
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "CPC Radès+PTT (en 2018)",
+        "Turbines à vapeur",
+        "Cycles Combinés",
+        "Turbines à combustion",
+        "Energies renouvelables"
+      ],
+      "trends": [
+        "Cycles Combinés consistently represent the largest share of production across all years.",
+        "Turbines à combustion show a general upward trend from 2016 to 2020."
+      ],
+      "key_observations": [
+        "The highest production from Cycles Combinés occurred in 2019 (10,260 GWh).",
+        "Renewable energy (Energies renouvelables) remains the smallest contributor, peaking in 2019 at 566 GWh."
+      ],
+      "comparisons": [
+        "In 2020, Turbines à combustion (3,956 GWh) significantly increased compared to 2016 (2,231 GWh)."
+      ],
+      "uncertainties": [],
+      "data_extraction_feasibility": "high",
+      "confidence": "high"
+    },
+    "raw_model_response": null,
+    "usage": {
+      "prompt_tokens": 864,
+      "completion_tokens": 2598,
+      "total_tokens": 3462,
+      "cost": 0.00096108,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00096108,
+        "upstream_inference_prompt_cost": 7.776e-05,
+        "upstream_inference_completions_cost": 0.00088332
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "error": null,
+    "duration_seconds": 104.66
+  },
+  {
+    "schema_version": "teip.chart_vision.test.v2",
+    "report": "Rapport_Annuel_steg_2020_fr",
+    "source_image": "Rapport_Annuel_steg_2020_fr_p014_fig001_Evolution des ventes d’electricite haute tension.png",
+    "source_image_path": "C:\\Users\\Adam\\Desktop\\energy\\reports_parsed\\Rapport_Annuel_steg_2020_fr\\figures_filtered\\charts_for_extraction\\Rapport_Annuel_steg_2020_fr_p014_fig001_Evolution des ventes d’electricite haute tension.png",
+    "page": 14,
+    "title_from_filename": "Evolution des ventes d’electricite haute tension",
+    "model_requested": "google/gemma-4-31b-it",
+    "model_used": "google/gemma-4-31b-it",
+    "analyzed_at": "2026-10-13T14:55:08.097582+00:00",
+    "status": "success",
+    "analysis": {
+      "title": "Evolution des ventes d’electricite haute tension",
+      "figure_type": "bar_chart",
+      "language": "French",
+      "description": "A 3D bar chart showing a downward trend in electricity sales over a five-year period from 2016 to 2020. The first four bars are blue and the final bar for 2020 is yellow.",
+      "subject": "High voltage electricity sales",
+      "x_axis": {
+        "label": "Années",
+        "unit": "Year",
+        "categories_or_range": [
+          "2016",
+          "2017",
+          "2018",
+          "2019",
+          "2020"
+        ],
+        "scale": null
+      },
+      "y_axis": {
+        "label": "GWh",
+        "unit": "GWh",
+        "range": "1100 to 1500",
+        "scale": "Linear"
+      },
+      "legend": [],
+      "time_period": {
+        "start": "2016",
+        "end": "2020",
+        "granularity": "Yearly"
+      },
+      "units": [
+        "GWh"
+      ],
+      "data_points": [
+        {
+          "series": "Sales",
+          "category_or_time": "2016",
+          "value": 1377,
+          "unit": "GWh",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Sales",
+          "category_or_time": "2017",
+          "value": 1358,
+          "unit": "GWh",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Sales",
+          "category_or_time": "2018",
+          "value": 1302,
+          "unit": "GWh",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Sales",
+          "category_or_time": "2019",
+          "value": 1262,
+          "unit": "GWh",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Sales",
+          "category_or_time": "2020",
+          "value": 1178,
+          "unit": "GWh",
+          "value_kind": "explicit_label",
+          "notes": null
+        }
+      ],
+      "visible_text": [
+        "GWh",
+        "1100",
+        "1200",
+        "1300",
+        "1400",
+        "1500",
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "Années",
+        "1 377",
+        "1 358",
+        "1 302",
+        "1 262",
+        "1 178"
+      ],
+      "trends": [
+        "Consistent decrease in electricity sales from 2016 to 2020"
+      ],
+      "key_observations": [
+        "The lowest value recorded in the period is 1178 GWh in 2020",
+        "The highest value recorded in the period is 1377 GWh in 2016",
+        "The bar for 2020 is highlighted in yellow, whereas previous years are blue"
+      ],
+      "comparisons": [
+        "Sales decreased by 199 GWh between 2016 and 2020"
+      ],
+      "uncertainties": [],
+      "data_extraction_feasibility": "high",
+      "confidence": "high"
+    },
+    "raw_model_response": null,
+    "usage": {
+      "prompt_tokens": 853,
+      "completion_tokens": 983,
+      "total_tokens": 1836,
+      "cost": 0.00041952,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00041952,
+        "upstream_inference_prompt_cost": 8.53e-05,
+        "upstream_inference_completions_cost": 0.00033422
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "error": null,
+    "duration_seconds": 19.77
+  },
+  {
+    "schema_version": "teip.chart_vision.test.v2",
+    "report": "Rapport_Annuel_steg_2020_fr",
+    "source_image": "Rapport_Annuel_steg_2020_fr_p014_fig002_Evolution des ventes d’electricite moyenne tension.png",
+    "source_image_path": "C:\\Users\\Adam\\Desktop\\energy\\reports_parsed\\Rapport_Annuel_steg_2020_fr\\figures_filtered\\charts_for_extraction\\Rapport_Annuel_steg_2020_fr_p014_fig002_Evolution des ventes d’electricite moyenne tension.png",
+    "page": 14,
+    "title_from_filename": "Evolution des ventes d’electricite moyenne tension",
+    "model_requested": "google/gemma-4-31b-it",
+    "model_used": "google/gemma-4-31b-it",
+    "analyzed_at": "2026-10-13T14:56:13.355085+00:00",
+    "status": "success",
+    "analysis": {
+      "title": "Evolution des ventes d’electricite moyenne tension",
+      "figure_type": "bar_chart",
+      "language": "French",
+      "description": "A 3D bar chart showing electricity sales in GWh over a five-year period from 2016 to 2020. The bars for 2016-2019 are blue, while the bar for 2020 is yellow.",
+      "subject": "Electricity sales (medium voltage)",
+      "x_axis": {
+        "label": "Années",
+        "unit": "Year",
+        "categories_or_range": [
+          "2016",
+          "2017",
+          "2018",
+          "2019",
+          "2020"
+        ],
+        "scale": "categorical"
+      },
+      "y_axis": {
+        "label": "GWh",
+        "unit": "GWh",
+        "range": {
+          "min": 6000,
+          "max": 7200
+        },
+        "scale": "linear"
+      },
+      "legend": [],
+      "time_period": {
+        "start": "2016",
+        "end": "2020",
+        "granularity": "annual"
+      },
+      "units": [
+        "GWh"
+      ],
+      "data_points": [
+        {
+          "series": "Electricity Sales",
+          "category_or_time": "2016",
+          "value": 6489,
+          "unit": "GWh",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Electricity Sales",
+          "category_or_time": "2017",
+          "value": 6666,
+          "unit": "GWh",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Electricity Sales",
+          "category_or_time": "2018",
+          "value": 6856,
+          "unit": "GWh",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Electricity Sales",
+          "category_or_time": "2019",
+          "value": 6956,
+          "unit": "GWh",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Electricity Sales",
+          "category_or_time": "2020",
+          "value": 6359,
+          "unit": "GWh",
+          "value_kind": "explicit_label",
+          "notes": null
+        }
+      ],
+      "visible_text": [
+        "GWh",
+        "Années",
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "6 489",
+        "6 666",
+        "6 856",
+        "6 956",
+        "6 359",
+        "6 000",
+        "6 200",
+        "6 400",
+        "6 600",
+        "6 800",
+        "7 000",
+        "7 200"
+      ],
+      "trends": [
+        "Steady increase in sales from 2016 to 2019",
+        "Significant decrease in sales in 2020"
+      ],
+      "key_observations": [
+        "The peak sales occurred in 2019 at 6,956 GWh",
+        "The lowest sales in the period shown occurred in 2020 at 6,359 GWh",
+        "The 2020 bar is highlighted in yellow, contrasting with the blue bars of previous years"
+      ],
+      "comparisons": [
+        "Sales in 2020 (6,359 GWh) are lower than the sales in 2016 (6,489 GWh)"
+      ],
+      "uncertainties": [],
+      "data_extraction_feasibility": "high",
+      "confidence": "high"
+    },
+    "raw_model_response": null,
+    "usage": {
+      "prompt_tokens": 841,
+      "completion_tokens": 1063,
+      "total_tokens": 1904,
+      "cost": 0.00043711,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00043711,
+        "upstream_inference_prompt_cost": 7.569e-05,
+        "upstream_inference_completions_cost": 0.00036142
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "error": null,
+    "duration_seconds": 63.24
+  },
+  {
+    "schema_version": "teip.chart_vision.test.v2",
+    "report": "Rapport_Annuel_steg_2020_fr",
+    "source_image": "Rapport_Annuel_steg_2020_fr_p014_fig003_Evolution des ventes d’electricite basse tension.png",
+    "source_image_path": "C:\\Users\\Adam\\Desktop\\energy\\reports_parsed\\Rapport_Annuel_steg_2020_fr\\figures_filtered\\charts_for_extraction\\Rapport_Annuel_steg_2020_fr_p014_fig003_Evolution des ventes d’electricite basse tension.png",
+    "page": 14,
+    "title_from_filename": "Evolution des ventes d’electricite basse tension",
+    "model_requested": "google/gemma-4-31b-it",
+    "model_used": "google/gemma-4-31b-it",
+    "analyzed_at": "2026-10-13T14:56:48.387788+00:00",
+    "status": "success",
+    "analysis": {
+      "title": "Evolution des ventes d’electricite basse tension",
+      "figure_type": "bar_chart",
+      "language": "French",
+      "description": "A 3D bar chart showing electricity sales in GWh from 2016 to 2020. The bars for 2016-2019 are blue, and the bar for 2020 is yellow.",
+      "subject": "Low voltage electricity sales",
+      "x_axis": {
+        "label": "Années",
+        "unit": "Year",
+        "categories_or_range": [
+          "2016",
+          "2017",
+          "2018",
+          "2019",
+          "2020"
+        ],
+        "scale": "categorical"
+      },
+      "y_axis": {
+        "label": "GWh",
+        "unit": "GWh",
+        "range": {
+          "min": 5000,
+          "max": 9000
+        },
+        "scale": "linear"
+      },
+      "legend": [],
+      "time_period": {
+        "start": "2016",
+        "end": "2020",
+        "granularity": "yearly"
+      },
+      "units": [
+        "GWh"
+      ],
+      "data_points": [
+        {
+          "series": "Electricity Sales",
+          "category_or_time": "2016",
+          "value": 7171,
+          "unit": "GWh",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Electricity Sales",
+          "category_or_time": "2017",
+          "value": 7466,
+          "unit": "GWh",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Electricity Sales",
+          "category_or_time": "2018",
+          "value": 7390,
+          "unit": "GWh",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Electricity Sales",
+          "category_or_time": "2019",
+          "value": 8169,
+          "unit": "GWh",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Electricity Sales",
+          "category_or_time": "2020",
+          "value": 7835,
+          "unit": "GWh",
+          "value_kind": "explicit_label",
+          "notes": null
+        }
+      ],
+      "visible_text": [
+        "GWh",
+        "Années",
+        "5 000",
+        "6 000",
+        "7 000",
+        "8 000",
+        "9 000",
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "7 171",
+        "7 466",
+        "7 390",
+        "8 169",
+        "7 835"
+      ],
+      "trends": [
+        "General upward trend from 2016 to 2019, followed by a slight decrease in 2020."
+      ],
+      "key_observations": [
+        "Peak sales occurred in 2019 at 8,169 GWh.",
+        "The year 2020 is highlighted in yellow, indicating a different status or the current reporting year."
+      ],
+      "comparisons": [
+        "Sales in 2020 (7,835 GWh) are lower than in 2019 (8,169 GWh) but higher than in 2016, 2017, and 2018."
+      ],
+      "uncertainties": [],
+      "data_extraction_feasibility": "high",
+      "confidence": "high"
+    },
+    "raw_model_response": null,
+    "usage": {
+      "prompt_tokens": 852,
+      "completion_tokens": 1029,
+      "total_tokens": 1881,
+      "cost": 0.00042654,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00042654,
+        "upstream_inference_prompt_cost": 7.668e-05,
+        "upstream_inference_completions_cost": 0.00034986
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "error": null,
+    "duration_seconds": 33.02
+  },
+  {
+    "schema_version": "teip.chart_vision.test.v2",
+    "report": "Rapport_Annuel_steg_2020_fr",
+    "source_image": "Rapport_Annuel_steg_2020_fr_p015_fig001_Evolution des ventes gaz haute pression.png",
+    "source_image_path": "C:\\Users\\Adam\\Desktop\\energy\\reports_parsed\\Rapport_Annuel_steg_2020_fr\\figures_filtered\\charts_for_extraction\\Rapport_Annuel_steg_2020_fr_p015_fig001_Evolution des ventes gaz haute pression.png",
+    "page": 15,
+    "title_from_filename": "Evolution des ventes gaz haute pression",
+    "model_requested": "google/gemma-4-31b-it",
+    "model_used": "google/gemma-4-31b-it",
+    "analyzed_at": "2026-10-13T14:57:07.311107+00:00",
+    "status": "success",
+    "analysis": {
+      "title": "Evolution des ventes gaz haute pression",
+      "figure_type": "bar_chart",
+      "language": "French",
+      "description": "A 3D bar chart showing the evolution of high-pressure gas sales from 2016 to 2020. The bars are blue for 2016-2019 and yellow for 2020. Each bar has a numerical value label on top.",
+      "subject": "High-pressure gas sales",
+      "x_axis": {
+        "label": "Années",
+        "unit": "Year",
+        "categories_or_range": [
+          "2016",
+          "2017",
+          "2018",
+          "2019",
+          "2020"
+        ],
+        "scale": null
+      },
+      "y_axis": {
+        "label": "ktep",
+        "unit": "ktep",
+        "range": "0 to 500",
+        "scale": "linear"
+      },
+      "legend": [],
+      "time_period": {
+        "start": "2016",
+        "end": "2020",
+        "granularity": "annual"
+      },
+      "units": [
+        "ktep"
+      ],
+      "data_points": [
+        {
+          "series": "Ventes gaz haute pression",
+          "category_or_time": "2016",
+          "value": 290,
+          "unit": "ktep",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Ventes gaz haute pression",
+          "category_or_time": "2017",
+          "value": 349,
+          "unit": "ktep",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Ventes gaz haute pression",
+          "category_or_time": "2018",
+          "value": 442,
+          "unit": "ktep",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Ventes gaz haute pression",
+          "category_or_time": "2019",
+          "value": 367,
+          "unit": "ktep",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Ventes gaz haute pression",
+          "category_or_time": "2020",
+          "value": 257,
+          "unit": "ktep",
+          "value_kind": "explicit_label",
+          "notes": null
+        }
+      ],
+      "visible_text": [
+        "ktep",
+        "Années",
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "290",
+        "349",
+        "442",
+        "367",
+        "257",
+        "0",
+        "50",
+        "100",
+        "150",
+        "200",
+        "250",
+        "300",
+        "350",
+        "400",
+        "450",
+        "500"
+      ],
+      "trends": [
+        "Sales increased from 2016 to a peak in 2018, followed by a decline through 2020."
+      ],
+      "key_observations": [
+        "The peak sales occurred in 2018 at 442 ktep.",
+        "The lowest sales in the period shown occurred in 2020 at 257 ktep.",
+        "The year 2020 is highlighted with a different color (yellow) compared to previous years (blue)."
+      ],
+      "comparisons": [
+        "Sales in 2020 (257 ktep) are lower than the starting point in 2016 (290 ktep)."
+      ],
+      "uncertainties": [],
+      "data_extraction_feasibility": "high",
+      "confidence": "high"
+    },
+    "raw_model_response": null,
+    "usage": {
+      "prompt_tokens": 839,
+      "completion_tokens": 1048,
+      "total_tokens": 1887,
+      "cost": 0.00044022,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00044022,
+        "upstream_inference_prompt_cost": 8.39e-05,
+        "upstream_inference_completions_cost": 0.00035632
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "error": null,
+    "duration_seconds": 16.91
+  },
+  {
+    "schema_version": "teip.chart_vision.test.v2",
+    "report": "Rapport_Annuel_steg_2020_fr",
+    "source_image": "Rapport_Annuel_steg_2020_fr_p015_fig002_Evolution des ventes gaz moyenne pression.png",
+    "source_image_path": "C:\\Users\\Adam\\Desktop\\energy\\reports_parsed\\Rapport_Annuel_steg_2020_fr\\figures_filtered\\charts_for_extraction\\Rapport_Annuel_steg_2020_fr_p015_fig002_Evolution des ventes gaz moyenne pression.png",
+    "page": 15,
+    "title_from_filename": "Evolution des ventes gaz moyenne pression",
+    "model_requested": "google/gemma-4-31b-it",
+    "model_used": "google/gemma-4-31b-it",
+    "analyzed_at": "2026-10-13T14:57:24.637671+00:00",
+    "status": "success",
+    "analysis": {
+      "title": "Evolution des ventes gaz moyenne pression",
+      "figure_type": "bar_chart",
+      "language": "French",
+      "description": "A 3D bar chart showing the evolution of gas sales over a five-year period from 2016 to 2020. The bars are blue for 2016-2019 and yellow for 2020. Values are explicitly labeled above each bar.",
+      "subject": "Gas sales (medium pressure)",
+      "x_axis": {
+        "label": "Années",
+        "unit": "Year",
+        "categories_or_range": [
+          "2016",
+          "2017",
+          "2018",
+          "2019",
+          "2020"
+        ],
+        "scale": null
+      },
+      "y_axis": {
+        "label": "ktep",
+        "unit": "ktep",
+        "range": "420 to 580",
+        "scale": "linear"
+      },
+      "legend": [],
+      "time_period": {
+        "start": "2016",
+        "end": "2020",
+        "granularity": "yearly"
+      },
+      "units": [
+        "ktep"
+      ],
+      "data_points": [
+        {
+          "series": "Ventes gaz",
+          "category_or_time": "2016",
+          "value": 553,
+          "unit": "ktep",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Ventes gaz",
+          "category_or_time": "2017",
+          "value": 563,
+          "unit": "ktep",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Ventes gaz",
+          "category_or_time": "2018",
+          "value": 549,
+          "unit": "ktep",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Ventes gaz",
+          "category_or_time": "2019",
+          "value": 510,
+          "unit": "ktep",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Ventes gaz",
+          "category_or_time": "2020",
+          "value": 477,
+          "unit": "ktep",
+          "value_kind": "explicit_label",
+          "notes": null
+        }
+      ],
+      "visible_text": [
+        "ktep",
+        "Années",
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "553",
+        "563",
+        "549",
+        "510",
+        "477",
+        "420",
+        "440",
+        "460",
+        "480",
+        "500",
+        "520",
+        "540",
+        "560",
+        "580"
+      ],
+      "trends": [
+        "The sales peaked in 2017 and showed a continuous decline from 2018 through 2020."
+      ],
+      "key_observations": [
+        "The lowest value in the period is recorded in 2020 (477 ktep).",
+        "The highest value is recorded in 2017 (563 ktep)."
+      ],
+      "comparisons": [
+        "Sales in 2020 (477) are significantly lower than the peak in 2017 (563)."
+      ],
+      "uncertainties": [],
+      "data_extraction_feasibility": "high",
+      "confidence": "high"
+    },
+    "raw_model_response": null,
+    "usage": {
+      "prompt_tokens": 839,
+      "completion_tokens": 998,
+      "total_tokens": 1837,
+      "cost": 0.00042322,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00042322,
+        "upstream_inference_prompt_cost": 8.39e-05,
+        "upstream_inference_completions_cost": 0.00033932
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "error": null,
+    "duration_seconds": 15.32
+  },
+  {
+    "schema_version": "teip.chart_vision.test.v2",
+    "report": "Rapport_Annuel_steg_2020_fr",
+    "source_image": "Rapport_Annuel_steg_2020_fr_p015_fig003_Evolution des ventes gaz basse pression.png",
+    "source_image_path": "C:\\Users\\Adam\\Desktop\\energy\\reports_parsed\\Rapport_Annuel_steg_2020_fr\\figures_filtered\\charts_for_extraction\\Rapport_Annuel_steg_2020_fr_p015_fig003_Evolution des ventes gaz basse pression.png",
+    "page": 15,
+    "title_from_filename": "Evolution des ventes gaz basse pression",
+    "model_requested": "google/gemma-4-31b-it",
+    "model_used": "google/gemma-4-31b-it",
+    "analyzed_at": "2026-10-13T14:58:05.416600+00:00",
+    "status": "success",
+    "analysis": {
+      "title": "Evolution des ventes gaz basse pression",
+      "figure_type": "bar_chart",
+      "language": "French",
+      "description": "A 3D bar chart showing the evolution of gas sales over five years. The bars for 2016-2019 are blue, and the bar for 2020 is yellow. Each bar has a numerical value printed above it.",
+      "subject": "Low pressure gas sales",
+      "x_axis": {
+        "label": "Années",
+        "unit": "Year",
+        "categories_or_range": [
+          "2016",
+          "2017",
+          "2018",
+          "2019",
+          "2020"
+        ],
+        "scale": "categorical"
+      },
+      "y_axis": {
+        "label": "ktep",
+        "unit": "ktep",
+        "range": {
+          "min": 460,
+          "max": 640
+        },
+        "scale": "linear"
+      },
+      "legend": [
+        {
+          "label": "Historical data",
+          "color": "blue",
+          "description": "Sales from 2016 to 2019"
+        },
+        {
+          "label": "Current/Latest year",
+          "color": "yellow",
+          "description": "Sales for 2020"
+        }
+      ],
+      "time_period": {
+        "start": "2016",
+        "end": "2020",
+        "granularity": "yearly"
+      },
+      "units": [
+        "ktep"
+      ],
+      "data_points": [
+        {
+          "series": "Sales",
+          "category_or_time": "2016",
+          "value": 515,
+          "unit": "ktep",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Sales",
+          "category_or_time": "2017",
+          "value": 545,
+          "unit": "ktep",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Sales",
+          "category_or_time": "2018",
+          "value": 593,
+          "unit": "ktep",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Sales",
+          "category_or_time": "2019",
+          "value": 614,
+          "unit": "ktep",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Sales",
+          "category_or_time": "2020",
+          "value": 557,
+          "unit": "ktep",
+          "value_kind": "explicit_label",
+          "notes": null
+        }
+      ],
+      "visible_text": [
+        "ktep",
+        "Années",
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "515",
+        "545",
+        "593",
+        "614",
+        "557",
+        "460",
+        "480",
+        "500",
+        "520",
+        "540",
+        "560",
+        "580",
+        "600",
+        "620",
+        "640"
+      ],
+      "trends": [
+        "Steady increase in sales from 2016 to 2019",
+        "Decrease in sales in 2020 compared to 2019"
+      ],
+      "key_observations": [
+        "Peak sales occurred in 2019 at 614 ktep",
+        "The 2020 value (557 ktep) represents a drop from the previous year but remains higher than the 2016 and 2017 levels"
+      ],
+      "comparisons": [
+        "2020 sales (557) are lower than 2019 (614) and 2018 (593), but higher than 2017 (545) and 2016 (515)"
+      ],
+      "uncertainties": [],
+      "data_extraction_feasibility": "high",
+      "confidence": "high"
+    },
+    "raw_model_response": null,
+    "usage": {
+      "prompt_tokens": 849,
+      "completion_tokens": 1140,
+      "total_tokens": 1989,
+      "cost": 0.00046401,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00046401,
+        "upstream_inference_prompt_cost": 7.641e-05,
+        "upstream_inference_completions_cost": 0.0003876
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "error": null,
+    "duration_seconds": 38.77
+  },
+  {
+    "schema_version": "teip.chart_vision.test.v2",
+    "report": "Rapport_Annuel_steg_2020_fr",
+    "source_image": "Rapport_Annuel_steg_2020_fr_p016_fig001_Evolution du nombre de clients basse tension.png",
+    "source_image_path": "C:\\Users\\Adam\\Desktop\\energy\\reports_parsed\\Rapport_Annuel_steg_2020_fr\\figures_filtered\\charts_for_extraction\\Rapport_Annuel_steg_2020_fr_p016_fig001_Evolution du nombre de clients basse tension.png",
+    "page": 16,
+    "title_from_filename": "Evolution du nombre de clients basse tension",
+    "model_requested": "google/gemma-4-31b-it",
+    "model_used": "google/gemma-4-31b-it",
+    "analyzed_at": "2026-10-13T14:59:32.862795+00:00",
+    "status": "success",
+    "analysis": {
+      "title": "Evolution du nombre de clients basse tension",
+      "figure_type": "bar_chart",
+      "language": "French",
+      "description": "A 3D bar chart showing the growth of low-voltage customers from 2016 to 2020. The bars are blue for 2016-2019 and yellow for 2020. Each bar has a numerical value label on top.",
+      "subject": "Number of low-voltage customers",
+      "x_axis": {
+        "label": "Années",
+        "unit": "Year",
+        "categories_or_range": [
+          "2016",
+          "2017",
+          "2018",
+          "2019",
+          "2020"
+        ],
+        "scale": null
+      },
+      "y_axis": {
+        "label": "Nombre en Millions",
+        "unit": "Millions",
+        "range": "3,6 to 4,3",
+        "scale": "Linear"
+      },
+      "legend": [],
+      "time_period": {
+        "start": "2016",
+        "end": "2020",
+        "granularity": "Yearly"
+      },
+      "units": [
+        "Millions"
+      ],
+      "data_points": [
+        {
+          "series": "Low-voltage customers",
+          "category_or_time": "2016",
+          "value": 3.82,
+          "unit": "Millions",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Low-voltage customers",
+          "category_or_time": "2017",
+          "value": 3.91,
+          "unit": "Millions",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Low-voltage customers",
+          "category_or_time": "2018",
+          "value": 4.03,
+          "unit": "Millions",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Low-voltage customers",
+          "category_or_time": "2019",
+          "value": 4.12,
+          "unit": "Millions",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Low-voltage customers",
+          "category_or_time": "2020",
+          "value": 4.21,
+          "unit": "Millions",
+          "value_kind": "explicit_label",
+          "notes": null
+        }
+      ],
+      "visible_text": [
+        "Nombre en Millions",
+        "Années",
+        "3,6",
+        "3,7",
+        "3,8",
+        "3,9",
+        "4,0",
+        "4,1",
+        "4,2",
+        "4,3",
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "3,82",
+        "3,91",
+        "4,03",
+        "4,12",
+        "4,21"
+      ],
+      "trends": [
+        "Steady increase in the number of low-voltage customers from 2016 to 2020"
+      ],
+      "key_observations": [
+        "The number of customers grew from 3.82 million in 2016 to 4.21 million in 2020."
+      ],
+      "comparisons": [
+        "The 2020 value (4.21M) is the highest in the observed period."
+      ],
+      "uncertainties": [],
+      "data_extraction_feasibility": "high",
+      "confidence": "high"
+    },
+    "raw_model_response": null,
+    "usage": {
+      "prompt_tokens": 838,
+      "completion_tokens": 980,
+      "total_tokens": 1818,
+      "cost": 0.000462404,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 7,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000462404,
+        "upstream_inference_prompt_cost": 9.9804e-05,
+        "upstream_inference_completions_cost": 0.0003626
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "error": null,
+    "duration_seconds": 85.44
+  },
+  {
+    "schema_version": "teip.chart_vision.test.v2",
+    "report": "Rapport_Annuel_steg_2020_fr",
+    "source_image": "Rapport_Annuel_steg_2020_fr_p016_fig002_Evolution du nombre de clients basse pression.png",
+    "source_image_path": "C:\\Users\\Adam\\Desktop\\energy\\reports_parsed\\Rapport_Annuel_steg_2020_fr\\figures_filtered\\charts_for_extraction\\Rapport_Annuel_steg_2020_fr_p016_fig002_Evolution du nombre de clients basse pression.png",
+    "page": 16,
+    "title_from_filename": "Evolution du nombre de clients basse pression",
+    "model_requested": "google/gemma-4-31b-it",
+    "model_used": "google/gemma-4-31b-it",
+    "analyzed_at": "2026-10-13T15:00:10.635406+00:00",
+    "status": "success",
+    "analysis": {
+      "title": "Evolution du nombre de clients basse pression",
+      "figure_type": "bar_chart",
+      "language": "French",
+      "description": "A 3D bar chart showing the number of low-pressure customers from 2016 to 2020. The bars are blue for 2016-2019 and yellow for 2020. Each bar has an explicit value label on top.",
+      "subject": "Number of low-pressure customers",
+      "x_axis": {
+        "label": "Années",
+        "unit": "Year",
+        "categories_or_range": [
+          "2016",
+          "2017",
+          "2018",
+          "2019",
+          "2020"
+        ],
+        "scale": "categorical"
+      },
+      "y_axis": {
+        "label": "Nombre en Millions",
+        "unit": "Millions",
+        "range": {
+          "min": 0.6,
+          "max": 1.0
+        },
+        "scale": "linear"
+      },
+      "legend": [],
+      "time_period": {
+        "start": "2016",
+        "end": "2020",
+        "granularity": "yearly"
+      },
+      "units": [
+        "Millions"
+      ],
+      "data_points": [
+        {
+          "series": "Clients basse pression",
+          "category_or_time": "2016",
+          "value": 0.82,
+          "unit": "Millions",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Clients basse pression",
+          "category_or_time": "2017",
+          "value": 0.85,
+          "unit": "Millions",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Clients basse pression",
+          "category_or_time": "2018",
+          "value": 0.89,
+          "unit": "Millions",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Clients basse pression",
+          "category_or_time": "2019",
+          "value": 0.93,
+          "unit": "Millions",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Clients basse pression",
+          "category_or_time": "2020",
+          "value": 0.95,
+          "unit": "Millions",
+          "value_kind": "explicit_label",
+          "notes": null
+        }
+      ],
+      "visible_text": [
+        "Nombre en Millions",
+        "0,6",
+        "0,7",
+        "0,8",
+        "0,9",
+        "1,0",
+        "0,82",
+        "0,85",
+        "0,89",
+        "0,93",
+        "0,95",
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "Années"
+      ],
+      "trends": [
+        "Steady increase in the number of low-pressure customers from 2016 to 2020."
+      ],
+      "key_observations": [
+        "The number of customers grew from 0.82 million in 2016 to 0.95 million in 2020.",
+        "The year 2020 is highlighted with a yellow bar, whereas previous years are blue."
+      ],
+      "comparisons": [
+        "The 2020 value (0.95M) is approximately 15.8% higher than the 2016 value (0.82M)."
+      ],
+      "uncertainties": [],
+      "data_extraction_feasibility": "high",
+      "confidence": "high"
+    },
+    "raw_model_response": null,
+    "usage": {
+      "prompt_tokens": 839,
+      "completion_tokens": 1007,
+      "total_tokens": 1846,
+      "cost": 0.00041789,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00041789,
+        "upstream_inference_prompt_cost": 7.551e-05,
+        "upstream_inference_completions_cost": 0.00034238
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "error": null,
+    "duration_seconds": 35.75
+  },
+  {
+    "schema_version": "teip.chart_vision.test.v2",
+    "report": "Rapport_Annuel_steg_2020_fr",
+    "source_image": "Rapport_Annuel_steg_2020_fr_p016_fig003_Evolution de l’effectif en activite.png",
+    "source_image_path": "C:\\Users\\Adam\\Desktop\\energy\\reports_parsed\\Rapport_Annuel_steg_2020_fr\\figures_filtered\\charts_for_extraction\\Rapport_Annuel_steg_2020_fr_p016_fig003_Evolution de l’effectif en activite.png",
+    "page": 16,
+    "title_from_filename": "Evolution de l’effectif en activite",
+    "model_requested": "google/gemma-4-31b-it",
+    "model_used": "google/gemma-4-31b-it",
+    "analyzed_at": "2026-10-13T15:00:55.589157+00:00",
+    "status": "success",
+    "analysis": {
+      "title": "Evolution de l’effectif en activite",
+      "figure_type": "bar_chart",
+      "language": "French",
+      "description": "A 3D bar chart showing the number of active personnel over a five-year period from 2016 to 2020. The bars for 2016-2019 are blue, while the bar for 2020 is yellow.",
+      "subject": "Active workforce size (Effectif en activité)",
+      "x_axis": {
+        "label": "Années",
+        "unit": "Year",
+        "categories_or_range": [
+          "2016",
+          "2017",
+          "2018",
+          "2019",
+          "2020"
+        ],
+        "scale": "categorical"
+      },
+      "y_axis": {
+        "label": "Nombre",
+        "unit": "count",
+        "range": {
+          "min": 11000,
+          "max": 14000
+        },
+        "scale": "linear"
+      },
+      "legend": [],
+      "time_period": {
+        "start": "2016",
+        "end": "2020",
+        "granularity": "yearly"
+      },
+      "units": [
+        "Nombre"
+      ],
+      "data_points": [
+        {
+          "series": "Effectif",
+          "category_or_time": "2016",
+          "value": 12524,
+          "unit": "personnel",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Effectif",
+          "category_or_time": "2017",
+          "value": 12388,
+          "unit": "personnel",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Effectif",
+          "category_or_time": "2018",
+          "value": 12031,
+          "unit": "personnel",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Effectif",
+          "category_or_time": "2019",
+          "value": 13063,
+          "unit": "personnel",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Effectif",
+          "category_or_time": "2020",
+          "value": 13501,
+          "unit": "personnel",
+          "value_kind": "explicit_label",
+          "notes": null
+        }
+      ],
+      "visible_text": [
+        "Nombre",
+        "Années",
+        "11 000",
+        "12 000",
+        "13 000",
+        "14 000",
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "12 524",
+        "12 388",
+        "12 031",
+        "13 063",
+        "13 501"
+      ],
+      "trends": [
+        "The workforce decreased slightly from 2016 to 2018.",
+        "There was a significant increase in workforce size from 2018 to 2020."
+      ],
+      "key_observations": [
+        "The highest workforce count was recorded in 2020 with 13,501 employees.",
+        "The lowest workforce count was recorded in 2018 with 12,031 employees."
+      ],
+      "comparisons": [
+        "The 2020 workforce (13,501) is higher than the 2016 workforce (12,524)."
+      ],
+      "uncertainties": [],
+      "data_extraction_feasibility": "high",
+      "confidence": "high"
+    },
+    "raw_model_response": null,
+    "usage": {
+      "prompt_tokens": 852,
+      "completion_tokens": 1034,
+      "total_tokens": 1886,
+      "cost": 0.00042312,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00042312,
+        "upstream_inference_prompt_cost": 7.156e-05,
+        "upstream_inference_completions_cost": 0.00035156
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "error": null,
+    "duration_seconds": 42.94
+  },
+  {
+    "schema_version": "teip.chart_vision.test.v2",
+    "report": "Rapport_Annuel_steg_2020_fr",
+    "source_image": "Rapport_Annuel_steg_2020_fr_p017_fig001_Chiffre d’affaires.png",
+    "source_image_path": "C:\\Users\\Adam\\Desktop\\energy\\reports_parsed\\Rapport_Annuel_steg_2020_fr\\figures_filtered\\charts_for_extraction\\Rapport_Annuel_steg_2020_fr_p017_fig001_Chiffre d’affaires.png",
+    "page": 17,
+    "title_from_filename": "Chiffre d’affaires",
+    "model_requested": "google/gemma-4-31b-it",
+    "model_used": "google/gemma-4-31b-it",
+    "analyzed_at": "2026-10-13T15:01:28.576827+00:00",
+    "status": "success",
+    "analysis": {
+      "title": "Chiffre d’affaires",
+      "figure_type": "bar_chart",
+      "language": "French",
+      "description": "A 3D bar chart showing the revenue (Chiffre d'affaires) over a five-year period from 2016 to 2020. The bars for 2016-2019 are blue, and the bar for 2020 is yellow.",
+      "subject": "Revenue (Chiffre d'affaires)",
+      "x_axis": {
+        "label": "Années",
+        "unit": "Year",
+        "categories_or_range": [
+          "2016",
+          "2017",
+          "2018",
+          "2019",
+          "2020"
+        ],
+        "scale": null
+      },
+      "y_axis": {
+        "label": "MDT",
+        "unit": "Million Dinars Tunisiens",
+        "range": [
+          0,
+          6000
+        ],
+        "scale": "Linear"
+      },
+      "legend": [],
+      "time_period": {
+        "start": "2016",
+        "end": "2020",
+        "granularity": "Yearly"
+      },
+      "units": [
+        "MDT"
+      ],
+      "data_points": [
+        {
+          "series": "Revenue",
+          "category_or_time": "2016",
+          "value": 3752,
+          "unit": "MDT",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Revenue",
+          "category_or_time": "2017",
+          "value": 4068,
+          "unit": "MDT",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Revenue",
+          "category_or_time": "2018",
+          "value": 4534,
+          "unit": "MDT",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Revenue",
+          "category_or_time": "2019",
+          "value": 5474,
+          "unit": "MDT",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Revenue",
+          "category_or_time": "2020",
+          "value": 5282,
+          "unit": "MDT",
+          "value_kind": "explicit_label",
+          "notes": null
+        }
+      ],
+      "visible_text": [
+        "MDT",
+        "0",
+        "1 000",
+        "2 000",
+        "3 000",
+        "4 000",
+        "5 000",
+        "6 000",
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "Années",
+        "3 752",
+        "4 068",
+        "4 534",
+        "5 474",
+        "5 282"
+      ],
+      "trends": [
+        "Steady increase in revenue from 2016 to 2019",
+        "Slight decrease in revenue in 2020 compared to 2019"
+      ],
+      "key_observations": [
+        "The peak revenue occurred in 2019 at 5,474 MDT",
+        "The year 2020 is highlighted in yellow, distinguishing it from previous years"
+      ],
+      "comparisons": [
+        "Revenue in 2020 (5,282 MDT) is higher than in 2018 (4,534 MDT) but lower than in 2019 (5,474 MDT)"
+      ],
+      "uncertainties": [],
+      "data_extraction_feasibility": "high",
+      "confidence": "high"
+    },
+    "raw_model_response": null,
+    "usage": {
+      "prompt_tokens": 849,
+      "completion_tokens": 1045,
+      "total_tokens": 1894,
+      "cost": 0.00042659,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00042659,
+        "upstream_inference_prompt_cost": 7.129e-05,
+        "upstream_inference_completions_cost": 0.0003553
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "error": null,
+    "duration_seconds": 30.97
+  },
+  {
+    "schema_version": "teip.chart_vision.test.v2",
+    "report": "Rapport_Annuel_steg_2020_fr",
+    "source_image": "Rapport_Annuel_steg_2020_fr_p017_fig002_Evolution des investissements.png",
+    "source_image_path": "C:\\Users\\Adam\\Desktop\\energy\\reports_parsed\\Rapport_Annuel_steg_2020_fr\\figures_filtered\\charts_for_extraction\\Rapport_Annuel_steg_2020_fr_p017_fig002_Evolution des investissements.png",
+    "page": 17,
+    "title_from_filename": "Evolution des investissements",
+    "model_requested": "google/gemma-4-31b-it",
+    "model_used": "google/gemma-4-31b-it",
+    "analyzed_at": "2026-10-13T15:03:07.216179+00:00",
+    "status": "success",
+    "analysis": {
+      "title": "Evolution des investissements",
+      "figure_type": "stacked_bar_chart",
+      "language": "French",
+      "description": "A horizontal stacked bar chart showing investments across five categories from 2016 to 2020. Each bar is segmented by color representing different investment sectors, with explicit numerical values printed above each segment.",
+      "subject": "Investment evolution by sector",
+      "x_axis": {
+        "label": "MDT",
+        "unit": "MDT",
+        "categories_or_range": [
+          0,
+          200,
+          400,
+          600,
+          800,
+          1000,
+          1200
+        ],
+        "scale": "linear"
+      },
+      "y_axis": {
+        "label": "Années",
+        "unit": "Year",
+        "range": [
+          "2016",
+          "2020"
+        ],
+        "scale": "categorical"
+      },
+      "legend": [
+        {
+          "label": "Production Electricité",
+          "color": "blue",
+          "description": "Electricity Production"
+        },
+        {
+          "label": "Transport Electricité",
+          "color": "yellow",
+          "description": "Electricity Transport"
+        },
+        {
+          "label": "Distribution Electricité",
+          "color": "grey",
+          "description": "Electricity Distribution"
+        },
+        {
+          "label": "Gaz",
+          "color": "magenta",
+          "description": "Gas"
+        },
+        {
+          "label": "Divers",
+          "color": "green",
+          "description": "Miscellaneous"
+        }
+      ],
+      "time_period": {
+        "start": "2016",
+        "end": "2020",
+        "granularity": "yearly"
+      },
+      "units": [
+        "MDT"
+      ],
+      "data_points": [
+        {
+          "series": "Production Electricité",
+          "category_or_time": "2020",
+          "value": 185,
+          "unit": "MDT",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Transport Electricité",
+          "category_or_time": "2020",
+          "value": 28,
+          "unit": "MDT",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Distribution Electricité",
+          "category_or_time": "2020",
+          "value": 128,
+          "unit": "MDT",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Gaz",
+          "category_or_time": "2020",
+          "value": 77,
+          "unit": "MDT",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Divers",
+          "category_or_time": "2020",
+          "value": 23,
+          "unit": "MDT",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Production Electricité",
+          "category_or_time": "2019",
+          "value": 614,
+          "unit": "MDT",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Transport Electricité",
+          "category_or_time": "2019",
+          "value": 88,
+          "unit": "MDT",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Distribution Electricité",
+          "category_or_time": "2019",
+          "value": 157,
+          "unit": "MDT",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Gaz",
+          "category_or_time": "2019",
+          "value": 101,
+          "unit": "MDT",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Divers",
+          "category_or_time": "2019",
+          "value": 44,
+          "unit": "MDT",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Production Electricité",
+          "category_or_time": "2018",
+          "value": 698,
+          "unit": "MDT",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Transport Electricité",
+          "category_or_time": "2018",
+          "value": 203,
+          "unit": "MDT",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Distribution Electricité",
+          "category_or_time": "2018",
+          "value": 150,
+          "unit": "MDT",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Gaz",
+          "category_or_time": "2018",
+          "value": 95,
+          "unit": "MDT",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Divers",
+          "category_or_time": "2018",
+          "value": 15,
+          "unit": "MDT",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Production Electricité",
+          "category_or_time": "2017",
+          "value": 115,
+          "unit": "MDT",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Transport Electricité",
+          "category_or_time": "2017",
+          "value": 203,
+          "unit": "MDT",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Distribution Electricité",
+          "category_or_time": "2017",
+          "value": 137,
+          "unit": "MDT",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Gaz",
+          "category_or_time": "2017",
+          "value": 86,
+          "unit": "MDT",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Divers",
+          "category_or_time": "2017",
+          "value": 12,
+          "unit": "MDT",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Production Electricité",
+          "category_or_time": "2016",
+          "value": 335,
+          "unit": "MDT",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Transport Electricité",
+          "category_or_time": "2016",
+          "value": 55,
+          "unit": "MDT",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Distribution Electricité",
+          "category_or_time": "2016",
+          "value": 121,
+          "unit": "MDT",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Gaz",
+          "category_or_time": "2016",
+          "value": 79,
+          "unit": "MDT",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Divers",
+          "category_or_time": "2016",
+          "value": 33,
+          "unit": "MDT",
+          "value_kind": "explicit_label",
+          "notes": null
+        }
+      ],
+      "visible_text": [
+        "Années",
+        "MDT",
+        "2020",
+        "2019",
+        "2018",
+        "2017",
+        "2016",
+        "Production Electricité",
+        "Transport Electricité",
+        "Distribution Electricité",
+        "Gaz",
+        "Divers"
+      ],
+      "trends": [
+        "Total investment peaked in 2018 and significantly decreased in 2020.",
+        "Production Electricité showed a massive increase in 2018 and 2019 compared to 2017."
+      ],
+      "key_observations": [
+        "The highest single investment segment was Production Electricité in 2018 (698 MDT).",
+        "The year 2020 shows the lowest total investment among the years with data labels."
+      ],
+      "comparisons": [
+        "Production Electricité is the dominant investment category in 2018 and 2019, but not in 2017."
+      ],
+      "uncertainties": [],
+      "data_extraction_feasibility": "high",
+      "confidence": "high"
+    },
+    "raw_model_response": null,
+    "usage": {
+      "prompt_tokens": 847,
+      "completion_tokens": 2438,
+      "total_tokens": 3285,
+      "cost": 0.00090515,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00090515,
+        "upstream_inference_prompt_cost": 7.623e-05,
+        "upstream_inference_completions_cost": 0.00082892
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "error": null,
+    "duration_seconds": 96.62
+  },
+  {
+    "schema_version": "teip.chart_vision.test.v2",
+    "report": "Rapport_Annuel_steg_2020_fr",
+    "source_image": "Rapport_Annuel_steg_2020_fr_p021_fig001_Repartition de la production nationale par type d’equipement.png",
+    "source_image_path": "C:\\Users\\Adam\\Desktop\\energy\\reports_parsed\\Rapport_Annuel_steg_2020_fr\\figures_filtered\\charts_for_extraction\\Rapport_Annuel_steg_2020_fr_p021_fig001_Repartition de la production nationale par type d’equipement.png",
+    "page": 21,
+    "title_from_filename": "Repartition de la production nationale par type d’equipement",
+    "model_requested": "google/gemma-4-31b-it",
+    "model_used": "google/gemma-4-31b-it",
+    "analyzed_at": "2026-10-13T15:03:39.997449+00:00",
+    "status": "success",
+    "analysis": {
+      "title": "Repartition de la production nationale par type d’equipement",
+      "figure_type": "pie_chart",
+      "language": "French",
+      "description": "A 3D donut chart showing the distribution of national energy production by equipment type, with four distinct colored segments and corresponding labels with percentages.",
+      "subject": "National energy production distribution by equipment type",
+      "x_axis": {
+        "label": null,
+        "unit": null,
+        "categories_or_range": null,
+        "scale": null
+      },
+      "y_axis": {
+        "label": null,
+        "unit": null,
+        "range": null,
+        "scale": null
+      },
+      "legend": [
+        {
+          "label": "Cycles Combinés (STEG + CPC Radès 2)",
+          "color": "blue",
+          "description": "Largest segment"
+        },
+        {
+          "label": "Turbines à Gaz",
+          "color": "orange",
+          "description": "Second largest segment"
+        },
+        {
+          "label": "Thermique Vapeur",
+          "color": "yellow",
+          "description": "Third largest segment"
+        },
+        {
+          "label": "Hydraulique & Eolienne",
+          "color": "red",
+          "description": "Smallest segment"
+        }
+      ],
+      "time_period": {
+        "start": null,
+        "end": null,
+        "granularity": null
+      },
+      "units": [
+        "percentage"
+      ],
+      "data_points": [
+        {
+          "series": "Cycles Combinés (STEG + CPC Radès 2)",
+          "category_or_time": null,
+          "value": 66,
+          "unit": "%",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Turbines à Gaz",
+          "category_or_time": null,
+          "value": 20.2,
+          "unit": "%",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Thermique Vapeur",
+          "category_or_time": null,
+          "value": 11.2,
+          "unit": "%",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Hydraulique & Eolienne",
+          "category_or_time": null,
+          "value": 2.6,
+          "unit": "%",
+          "value_kind": "explicit_label",
+          "notes": null
+        }
+      ],
+      "visible_text": [
+        "Thermique Vapeur 11,2 %",
+        "Hydraulique & Eolienne 2,6 %",
+        "Turbines à Gaz 20,2 %",
+        "Cycles Combinés (STEG + CPC Radès 2) 66 %"
+      ],
+      "trends": [],
+      "key_observations": [
+        "Combined cycles (Cycles Combinés) represent the vast majority of national production at 66%.",
+        "Hydraulic and Wind (Hydraulique & Eolienne) represent the smallest share at 2.6%."
+      ],
+      "comparisons": [
+        "Combined cycles production is more than three times that of Gas Turbines (20.2%)."
+      ],
+      "uncertainties": [],
+      "data_extraction_feasibility": "high",
+      "confidence": "high"
+    },
+    "raw_model_response": null,
+    "usage": {
+      "prompt_tokens": 857,
+      "completion_tokens": 854,
+      "total_tokens": 1711,
+      "cost": 0.00036749,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00036749,
+        "upstream_inference_prompt_cost": 7.713e-05,
+        "upstream_inference_completions_cost": 0.00029036
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "error": null,
+    "duration_seconds": 30.77
+  },
+  {
+    "schema_version": "teip.chart_vision.test.v2",
+    "report": "Rapport_Annuel_steg_2020_fr",
+    "source_image": "Rapport_Annuel_steg_2020_fr_p023_fig001_Courbes des charges des journees de pointes 2019-2020.png",
+    "source_image_path": "C:\\Users\\Adam\\Desktop\\energy\\reports_parsed\\Rapport_Annuel_steg_2020_fr\\figures_filtered\\charts_for_extraction\\Rapport_Annuel_steg_2020_fr_p023_fig001_Courbes des charges des journees de pointes 2019-2020.png",
+    "page": 23,
+    "title_from_filename": "Courbes des charges des journees de pointes 2019-2020",
+    "model_requested": "google/gemma-4-31b-it",
+    "model_used": "google/gemma-4-31b-it",
+    "analyzed_at": "2026-10-13T15:04:38.188234+00:00",
+    "status": "success",
+    "analysis": {
+      "title": "Courbes des charges des journees de pointes 2019-2020",
+      "figure_type": "line_chart",
+      "language": "French",
+      "description": "A line chart showing two load curves (red and blue) over a 24-hour period, with two circular call-out boxes providing specific data for the peak days of 2019 and 2020.",
+      "subject": "Peak electrical load curves",
+      "x_axis": {
+        "label": "Heures",
+        "unit": "hours",
+        "categories_or_range": "0 to 24",
+        "scale": "linear"
+      },
+      "y_axis": {
+        "label": "MW",
+        "unit": "Megawatts",
+        "range": "0 to 4500",
+        "scale": "linear"
+      },
+      "legend": [
+        {
+          "label": "2019 Peak Day",
+          "color": "red",
+          "description": "Load curve for the peak day of 2019"
+        },
+        {
+          "label": "2020 Peak Day",
+          "color": "blue",
+          "description": "Load curve for the peak day of 2020"
+        }
+      ],
+      "time_period": {
+        "start": "2019",
+        "end": "2020",
+        "granularity": "hourly"
+      },
+      "units": [
+        "MW",
+        "MWh",
+        "°C",
+        "%"
+      ],
+      "data_points": [
+        {
+          "series": "2019 (red)",
+          "category_or_time": "peak",
+          "value": 4247,
+          "unit": "MW",
+          "value_kind": "explicit_label",
+          "notes": "Maximum peak"
+        },
+        {
+          "series": "2020 (blue)",
+          "category_or_time": "peak",
+          "value": 4030,
+          "unit": "MW",
+          "value_kind": "explicit_label",
+          "notes": "Maximum peak"
+        },
+        {
+          "series": "2019 (red)",
+          "category_or_time": "trough",
+          "value": 2927,
+          "unit": "MW",
+          "value_kind": "explicit_label",
+          "notes": "Minimum point on curve"
+        },
+        {
+          "series": "2020 (blue)",
+          "category_or_time": "trough",
+          "value": 2753,
+          "unit": "MW",
+          "value_kind": "explicit_label",
+          "notes": "Minimum point on curve"
+        },
+        {
+          "series": "2019 (red)",
+          "category_or_time": "secondary peak",
+          "value": 3654,
+          "unit": "MW",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "2020 (blue)",
+          "category_or_time": "secondary peak",
+          "value": 3427,
+          "unit": "MW",
+          "value_kind": "explicit_label",
+          "notes": null
+        }
+      ],
+      "visible_text": [
+        "Journée de puissance maximale appelée le 17/08/2020 Energie = 81 374 MWh Temp Max / Min : 33/26 °C Humidité Max = 61%",
+        "Journée de puissance maximale appelée le 09/07/2019 Energie = 87 030 MWh Temp Max / Min : 44/28 °C Humidité Max = 63%"
+      ],
+      "trends": [
+        "Both curves show a similar diurnal pattern with a minimum around hour 5 and a maximum around hour 12-13."
+      ],
+      "key_observations": [
+        "The 2019 peak day (July 9) had a higher maximum power (4247 MW) and higher energy consumption (87,030 MWh) compared to the 2020 peak day (August 17)."
+      ],
+      "comparisons": [
+        "2019 peak temperature (44/28 °C) was significantly higher than 2020 peak temperature (33/26 °C)."
+      ],
+      "uncertainties": [],
+      "data_extraction_feasibility": "high",
+      "confidence": "high"
+    },
+    "raw_model_response": null,
+    "usage": {
+      "prompt_tokens": 871,
+      "completion_tokens": 1132,
+      "total_tokens": 2003,
+      "cost": 0.00046327,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00046327,
+        "upstream_inference_prompt_cost": 7.839e-05,
+        "upstream_inference_completions_cost": 0.00038488
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "error": null,
+    "duration_seconds": 56.18
+  },
+  {
+    "schema_version": "teip.chart_vision.test.v2",
+    "report": "Rapport_Annuel_steg_2020_fr",
+    "source_image": "Rapport_Annuel_steg_2020_fr_p027_fig001_Evolution de la longueur du reseau de transport electricite.png",
+    "source_image_path": "C:\\Users\\Adam\\Desktop\\energy\\reports_parsed\\Rapport_Annuel_steg_2020_fr\\figures_filtered\\charts_for_extraction\\Rapport_Annuel_steg_2020_fr_p027_fig001_Evolution de la longueur du reseau de transport electricite.png",
+    "page": 27,
+    "title_from_filename": "Evolution de la longueur du reseau de transport electricite",
+    "model_requested": "google/gemma-4-31b-it",
+    "model_used": "google/gemma-4-31b-it",
+    "analyzed_at": "2026-10-13T15:05:24.148926+00:00",
+    "status": "success",
+    "analysis": {
+      "title": "Evolution de la longueur du reseau de transport electricite",
+      "figure_type": "bar_chart",
+      "language": "French",
+      "description": "A horizontal grouped bar chart showing the length of the electricity transmission network in kilometers for different voltage levels (KV) comparing the years 2019 and 2020.",
+      "subject": "Length of electricity transmission network by voltage level",
+      "x_axis": {
+        "label": "km",
+        "unit": "km",
+        "categories_or_range": [
+          0,
+          500,
+          1000,
+          1500,
+          2000,
+          2500,
+          3000
+        ],
+        "scale": "linear"
+      },
+      "y_axis": {
+        "label": "KV",
+        "unit": "kilovolts",
+        "range": [
+          90,
+          150,
+          225,
+          400
+        ],
+        "scale": "categorical"
+      },
+      "legend": [
+        {
+          "label": "2020",
+          "color": "orange",
+          "description": "Data for the year 2020"
+        },
+        {
+          "label": "2019",
+          "color": "blue",
+          "description": "Data for the year 2019"
+        }
+      ],
+      "time_period": {
+        "start": "2019",
+        "end": "2020",
+        "granularity": "yearly"
+      },
+      "units": [
+        "km",
+        "KV"
+      ],
+      "data_points": [
+        {
+          "series": "2020",
+          "category_or_time": "400 KV",
+          "value": 210,
+          "unit": "km",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "2019",
+          "category_or_time": "400 KV",
+          "value": 208,
+          "unit": "km",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "2020",
+          "category_or_time": "225 KV",
+          "value": 2902,
+          "unit": "km",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "2019",
+          "category_or_time": "225 KV",
+          "value": 2921,
+          "unit": "km",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "2020",
+          "category_or_time": "150 KV",
+          "value": 2331,
+          "unit": "km",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "2019",
+          "category_or_time": "150 KV",
+          "value": 2377,
+          "unit": "km",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "2020",
+          "category_or_time": "90 KV",
+          "value": 1360,
+          "unit": "km",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "2019",
+          "category_or_time": "90 KV",
+          "value": 1479,
+          "unit": "km",
+          "value_kind": "explicit_label",
+          "notes": null
+        }
+      ],
+      "visible_text": [
+        "KV",
+        "400",
+        "225",
+        "150",
+        "90",
+        "0",
+        "500",
+        "1000",
+        "1500",
+        "2000",
+        "2500",
+        "3000",
+        "km",
+        "2020",
+        "2019",
+        "210",
+        "208",
+        "2 902",
+        "2 921",
+        "2 331",
+        "2 377",
+        "1 360",
+        "1 479"
+      ],
+      "trends": [
+        "The network length for 225KV, 150KV, and 90KV decreased slightly between 2019 and 2020.",
+        "The network length for 400KV increased slightly between 2019 and 2020."
+      ],
+      "key_observations": [
+        "The 225 KV network is the longest segment of the transmission network.",
+        "The 400 KV network is the shortest segment."
+      ],
+      "comparisons": [
+        "225 KV is significantly longer than all other voltage levels.",
+        "The decrease in length is most pronounced in the 90 KV category (1479 to 1360 km)."
+      ],
+      "uncertainties": [],
+      "data_extraction_feasibility": "high",
+      "confidence": "high"
+    },
+    "raw_model_response": null,
+    "usage": {
+      "prompt_tokens": 863,
+      "completion_tokens": 1359,
+      "total_tokens": 2222,
+      "cost": 0.00053973,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00053973,
+        "upstream_inference_prompt_cost": 7.767e-05,
+        "upstream_inference_completions_cost": 0.00046206
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "error": null,
+    "duration_seconds": 43.94
+  },
+  {
+    "schema_version": "teip.chart_vision.test.v2",
+    "report": "Rapport_Annuel_steg_2020_fr",
+    "source_image": "Rapport_Annuel_steg_2020_fr_p030_fig001_Drr aux 100 km.png",
+    "source_image_path": "C:\\Users\\Adam\\Desktop\\energy\\reports_parsed\\Rapport_Annuel_steg_2020_fr\\figures_filtered\\charts_for_extraction\\Rapport_Annuel_steg_2020_fr_p030_fig001_Drr aux 100 km.png",
+    "page": 30,
+    "title_from_filename": "Drr aux 100 km",
+    "model_requested": "google/gemma-4-31b-it",
+    "model_used": "google/gemma-4-31b-it",
+    "analyzed_at": "2026-10-13T15:06:03.537097+00:00",
+    "status": "success",
+    "analysis": {
+      "title": "DRR/100 km",
+      "figure_type": "line_chart",
+      "language": "French",
+      "description": "A line chart showing the evolution of DRR per 100 km from 2015 to 2020. The chart features a blue line with red markers at each data point, with explicit numerical values printed above each marker.",
+      "subject": "DRR per 100 km",
+      "x_axis": {
+        "label": "Années",
+        "unit": "Year",
+        "categories_or_range": [
+          "2015",
+          "2016",
+          "2017",
+          "2018",
+          "2019",
+          "2020"
+        ],
+        "scale": "linear"
+      },
+      "y_axis": {
+        "label": null,
+        "unit": null,
+        "range": "4 to 12",
+        "scale": "linear"
+      },
+      "legend": [],
+      "time_period": {
+        "start": "2015",
+        "end": "2020",
+        "granularity": "yearly"
+      },
+      "units": [
+        "DRR/100 km"
+      ],
+      "data_points": [
+        {
+          "series": "DRR/100 km",
+          "category_or_time": "2015",
+          "value": 6.19,
+          "unit": null,
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "DRR/100 km",
+          "category_or_time": "2016",
+          "value": 5.74,
+          "unit": null,
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "DRR/100 km",
+          "category_or_time": "2017",
+          "value": 6.99,
+          "unit": null,
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "DRR/100 km",
+          "category_or_time": "2018",
+          "value": 7.58,
+          "unit": null,
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "DRR/100 km",
+          "category_or_time": "2019",
+          "value": 9.0,
+          "unit": null,
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "DRR/100 km",
+          "category_or_time": "2020",
+          "value": 8.49,
+          "unit": null,
+          "value_kind": "explicit_label",
+          "notes": "Value is in bold"
+        }
+      ],
+      "visible_text": [
+        "DRR/100 km",
+        "Années",
+        "12",
+        "10",
+        "8",
+        "6",
+        "4",
+        "2015",
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "6,19",
+        "5,74",
+        "6,99",
+        "7,58",
+        "9,00",
+        "8,49"
+      ],
+      "trends": [
+        "General upward trend from 2016 to 2019",
+        "Slight decrease between 2015 and 2016",
+        "Decrease between 2019 and 2020"
+      ],
+      "key_observations": [
+        "The peak value occurred in 2019 at 9.00",
+        "The lowest value occurred in 2016 at 5.74"
+      ],
+      "comparisons": [
+        "The 2020 value (8.49) is higher than the 2015 starting value (6.19)"
+      ],
+      "uncertainties": [],
+      "data_extraction_feasibility": "high",
+      "confidence": "high"
+    },
+    "raw_model_response": null,
+    "usage": {
+      "prompt_tokens": 851,
+      "completion_tokens": 1099,
+      "total_tokens": 1950,
+      "cost": 0.00044513,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00044513,
+        "upstream_inference_prompt_cost": 7.147e-05,
+        "upstream_inference_completions_cost": 0.00037366
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "error": null,
+    "duration_seconds": 37.38
+  },
+  {
+    "schema_version": "teip.chart_vision.test.v2",
+    "report": "Rapport_Annuel_steg_2020_fr",
+    "source_image": "Rapport_Annuel_steg_2020_fr_p030_fig002_Dd aux 100 km.png",
+    "source_image_path": "C:\\Users\\Adam\\Desktop\\energy\\reports_parsed\\Rapport_Annuel_steg_2020_fr\\figures_filtered\\charts_for_extraction\\Rapport_Annuel_steg_2020_fr_p030_fig002_Dd aux 100 km.png",
+    "page": 30,
+    "title_from_filename": "Dd aux 100 km",
+    "model_requested": "google/gemma-4-31b-it",
+    "model_used": "google/gemma-4-31b-it",
+    "analyzed_at": "2026-10-13T15:06:50.577552+00:00",
+    "status": "success",
+    "analysis": {
+      "title": "DD/100 km",
+      "figure_type": "line_chart",
+      "language": "French",
+      "description": "A line chart showing the evolution of DD/100 km from 2015 to 2020. The chart features a yellow line with blue circular markers at each data point, with explicit numerical values printed above each marker.",
+      "subject": "DD/100 km",
+      "x_axis": {
+        "label": "Années",
+        "unit": "Year",
+        "categories_or_range": [
+          "2015",
+          "2016",
+          "2017",
+          "2018",
+          "2019",
+          "2020"
+        ],
+        "scale": "linear"
+      },
+      "y_axis": {
+        "label": null,
+        "unit": null,
+        "range": {
+          "min": 1.7,
+          "max": 2.9
+        },
+        "scale": "linear"
+      },
+      "legend": [],
+      "time_period": {
+        "start": "2015",
+        "end": "2020",
+        "granularity": "yearly"
+      },
+      "units": [
+        "DD/100 km"
+      ],
+      "data_points": [
+        {
+          "series": "DD/100 km",
+          "category_or_time": "2015",
+          "value": 1.99,
+          "unit": null,
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "DD/100 km",
+          "category_or_time": "2016",
+          "value": 2.1,
+          "unit": null,
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "DD/100 km",
+          "category_or_time": "2017",
+          "value": 2.24,
+          "unit": null,
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "DD/100 km",
+          "category_or_time": "2018",
+          "value": 2.15,
+          "unit": null,
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "DD/100 km",
+          "category_or_time": "2019",
+          "value": 2.47,
+          "unit": null,
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "DD/100 km",
+          "category_or_time": "2020",
+          "value": 2.25,
+          "unit": null,
+          "value_kind": "explicit_label",
+          "notes": null
+        }
+      ],
+      "visible_text": [
+        "DD/100 km",
+        "Années",
+        "1,7",
+        "2,1",
+        "2,5",
+        "2,9",
+        "2015",
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "1,99",
+        "2,10",
+        "2,24",
+        "2,15",
+        "2,47",
+        "2,25"
+      ],
+      "trends": [
+        "General upward trend from 2015 to 2019, followed by a decrease in 2020."
+      ],
+      "key_observations": [
+        "The peak value occurred in 2019 at 2.47.",
+        "The lowest value in the period was in 2015 at 1.99."
+      ],
+      "comparisons": [
+        "The value in 2020 (2.25) is higher than the starting value in 2015 (1.99)."
+      ],
+      "uncertainties": [],
+      "data_extraction_feasibility": "high",
+      "confidence": "high"
+    },
+    "raw_model_response": null,
+    "usage": {
+      "prompt_tokens": 847,
+      "completion_tokens": 1078,
+      "total_tokens": 1925,
+      "cost": 0.00043763,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00043763,
+        "upstream_inference_prompt_cost": 7.111e-05,
+        "upstream_inference_completions_cost": 0.00036652
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "error": null,
+    "duration_seconds": 45.02
+  },
+  {
+    "schema_version": "teip.chart_vision.test.v2",
+    "report": "Rapport_Annuel_steg_2020_fr",
+    "source_image": "Rapport_Annuel_steg_2020_fr_p034_fig001_Repartition des ventes ht–mt par secteur economique.png",
+    "source_image_path": "C:\\Users\\Adam\\Desktop\\energy\\reports_parsed\\Rapport_Annuel_steg_2020_fr\\figures_filtered\\charts_for_extraction\\Rapport_Annuel_steg_2020_fr_p034_fig001_Repartition des ventes ht–mt par secteur economique.png",
+    "page": 34,
+    "title_from_filename": "Repartition des ventes ht–mt par secteur economique",
+    "model_requested": "google/gemma-4-31b-it",
+    "model_used": "google/gemma-4-31b-it",
+    "analyzed_at": "2026-10-13T15:09:01.079415+00:00",
+    "status": "success",
+    "analysis": {
+      "title": "Repartition des ventes ht–mt par secteur economique",
+      "figure_type": "pie_chart",
+      "language": "French",
+      "description": "A donut chart showing the distribution of HT-MT sales across various economic sectors, with each slice labeled with the sector name and its corresponding percentage.",
+      "subject": "Distribution of HT-MT sales by economic sector",
+      "x_axis": {
+        "label": null,
+        "unit": null,
+        "categories_or_range": null,
+        "scale": null
+      },
+      "y_axis": {
+        "label": null,
+        "unit": null,
+        "range": null,
+        "scale": null
+      },
+      "legend": [],
+      "time_period": {
+        "start": null,
+        "end": null,
+        "granularity": null
+      },
+      "units": [
+        "percentage"
+      ],
+      "data_points": [
+        {
+          "series": "Industries diverses",
+          "category_or_time": "Sector",
+          "value": 15,
+          "unit": "%",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Industries métallurgiques",
+          "category_or_time": "Sector",
+          "value": 4,
+          "unit": "%",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Industries des matériaux de construction",
+          "category_or_time": "Sector",
+          "value": 17,
+          "unit": "%",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Industries chimiques",
+          "category_or_time": "Sector",
+          "value": 7,
+          "unit": "%",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Industries du papier & de l'édition",
+          "category_or_time": "Sector",
+          "value": 1,
+          "unit": "%",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Industries du textile",
+          "category_or_time": "Sector",
+          "value": 6,
+          "unit": "%",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Industries alimentaires & du tabac",
+          "category_or_time": "Sector",
+          "value": 9,
+          "unit": "%",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Industries extractives",
+          "category_or_time": "Sector",
+          "value": 4,
+          "unit": "%",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Services",
+          "category_or_time": "Sector",
+          "value": 13,
+          "unit": "%",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Tourisme",
+          "category_or_time": "Sector",
+          "value": 4,
+          "unit": "%",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Transport",
+          "category_or_time": "Sector",
+          "value": 3,
+          "unit": "%",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Pompage (eaux & services sanitaires)",
+          "category_or_time": "Sector",
+          "value": 12,
+          "unit": "%",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Agriculture",
+          "category_or_time": "Sector",
+          "value": 5,
+          "unit": "%",
+          "value_kind": "explicit_label",
+          "notes": null
+        }
+      ],
+      "visible_text": [
+        "Agriculture 5 %",
+        "Industries diverses 15 %",
+        "Industries métallurgiques 4 %",
+        "Industries des matériaux de construction 17 %",
+        "Industries chimiques 7 %",
+        "Industries du papier & de l'édition 1 %",
+        "Industries du textile 6 %",
+        "Industries alimentaires & du tabac 9 %",
+        "Industries extractives 4 %",
+        "Services 13 %",
+        "Tourisme 4 %",
+        "Transport 3 %",
+        "Pompage (eaux & services sanitaires) 12 %"
+      ],
+      "trends": [],
+      "key_observations": [
+        "The largest sector is 'Industries des matériaux de construction' at 17%.",
+        "The smallest sector is 'Industries du papier & de l'édition' at 1%."
+      ],
+      "comparisons": [
+        "Construction materials (17%) and diverse industries (15%) are the primary drivers of sales."
+      ],
+      "uncertainties": [],
+      "data_extraction_feasibility": "high",
+      "confidence": "high"
+    },
+    "raw_model_response": null,
+    "usage": {
+      "prompt_tokens": 856,
+      "completion_tokens": 1332,
+      "total_tokens": 2188,
+      "cost": 0.00052992,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00052992,
+        "upstream_inference_prompt_cost": 7.704e-05,
+        "upstream_inference_completions_cost": 0.00045288
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "error": null,
+    "duration_seconds": 128.48
+  },
+  {
+    "schema_version": "teip.chart_vision.test.v2",
+    "report": "Rapport_Annuel_steg_2020_fr",
+    "source_image": "Rapport_Annuel_steg_2020_fr_p042_fig001_Consommations gaz par secteur economique.png",
+    "source_image_path": "C:\\Users\\Adam\\Desktop\\energy\\reports_parsed\\Rapport_Annuel_steg_2020_fr\\figures_filtered\\charts_for_extraction\\Rapport_Annuel_steg_2020_fr_p042_fig001_Consommations gaz par secteur economique.png",
+    "page": 42,
+    "title_from_filename": "Consommations gaz par secteur economique",
+    "model_requested": "google/gemma-4-31b-it",
+    "model_used": "google/gemma-4-31b-it",
+    "analyzed_at": "2026-10-13T15:10:07.272928+00:00",
+    "status": "success",
+    "analysis": {
+      "title": "Consommations gaz par secteur economique",
+      "figure_type": "pie_chart",
+      "language": "French",
+      "description": "A 3D donut chart showing the distribution of gas consumption across various economic sectors, with each slice labeled with the sector name and its corresponding percentage share.",
+      "subject": "Gas consumption by economic sector",
+      "x_axis": {
+        "label": null,
+        "unit": null,
+        "categories_or_range": null,
+        "scale": null
+      },
+      "y_axis": {
+        "label": null,
+        "unit": null,
+        "range": null,
+        "scale": null
+      },
+      "legend": [],
+      "time_period": {
+        "start": null,
+        "end": null,
+        "granularity": null
+      },
+      "units": [
+        "percentage"
+      ],
+      "data_points": [
+        {
+          "series": "Gas Consumption",
+          "category_or_time": "Industries des matériaux de construction",
+          "value": 48,
+          "unit": "%",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Gas Consumption",
+          "category_or_time": "Industries chimiques",
+          "value": 12,
+          "unit": "%",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Gas Consumption",
+          "category_or_time": "Industries du papier & de l'édition",
+          "value": 6,
+          "unit": "%",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Gas Consumption",
+          "category_or_time": "Industries du textile",
+          "value": 6,
+          "unit": "%",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Gas Consumption",
+          "category_or_time": "Industries alimentaires et du tabac",
+          "value": 11,
+          "unit": "%",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Gas Consumption",
+          "category_or_time": "Industries extractives",
+          "value": 1,
+          "unit": "%",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Gas Consumption",
+          "category_or_time": "Services",
+          "value": 2,
+          "unit": "%",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Gas Consumption",
+          "category_or_time": "Tourisme",
+          "value": 4.5,
+          "unit": "%",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Gas Consumption",
+          "category_or_time": "Transport",
+          "value": 0.5,
+          "unit": "%",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Gas Consumption",
+          "category_or_time": "Agriculture et pompage",
+          "value": 3,
+          "unit": "%",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Gas Consumption",
+          "category_or_time": "Industries diverses",
+          "value": 5,
+          "unit": "%",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Gas Consumption",
+          "category_or_time": "Industries métallurgiques de base",
+          "value": 1,
+          "unit": "%",
+          "value_kind": "explicit_label",
+          "notes": null
+        }
+      ],
+      "visible_text": [
+        "Industries chimiques 12 %",
+        "Industries du papier & de l'édition 6 %",
+        "Industries du textile 6 %",
+        "Industries alimentaires et du tabac 11 %",
+        "Industries extractives 1 %",
+        "Services 2 %",
+        "Tourisme 4,5 %",
+        "Transport 0,5 %",
+        "Agriculture et pompage 3 %",
+        "Industries diverses 5 %",
+        "Industries métallurgiques de base 1 %",
+        "Industries des matériaux de construction 48 %"
+      ],
+      "trends": [],
+      "key_observations": [
+        "The construction materials industry is the dominant consumer of gas, accounting for nearly half of the total consumption (48%).",
+        "Chemical industries are the second largest consumer at 12%."
+      ],
+      "comparisons": [
+        "Construction materials (48%) consume significantly more than all other sectors combined.",
+        "Transport is the smallest consumer at 0.5%."
+      ],
+      "uncertainties": [],
+      "data_extraction_feasibility": "high",
+      "confidence": "high"
+    },
+    "raw_model_response": null,
+    "usage": {
+      "prompt_tokens": 847,
+      "completion_tokens": 1281,
+      "total_tokens": 2128,
+      "cost": 0.00051177,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00051177,
+        "upstream_inference_prompt_cost": 7.623e-05,
+        "upstream_inference_completions_cost": 0.00043554
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "error": null,
+    "duration_seconds": 64.18
+  },
+  {
+    "schema_version": "teip.chart_vision.test.v2",
+    "report": "Rapport_Annuel_steg_2020_fr",
+    "source_image": "Rapport_Annuel_steg_2020_fr_p043_fig001_Evolution des reseaux gaz (km).png",
+    "source_image_path": "C:\\Users\\Adam\\Desktop\\energy\\reports_parsed\\Rapport_Annuel_steg_2020_fr\\figures_filtered\\charts_for_extraction\\Rapport_Annuel_steg_2020_fr_p043_fig001_Evolution des reseaux gaz (km).png",
+    "page": 43,
+    "title_from_filename": "Evolution des reseaux gaz (km)",
+    "model_requested": "google/gemma-4-31b-it",
+    "model_used": "google/gemma-4-31b-it",
+    "analyzed_at": "2026-10-13T15:11:53.876843+00:00",
+    "status": "success",
+    "analysis": {
+      "title": "Evolution des reseaux gaz (km)",
+      "figure_type": "line_chart",
+      "language": "French",
+      "description": "A line chart showing the evolution of gas network lengths for two categories: Distribution and Transport et Répartition, from 2016 to 2020.",
+      "subject": "Gas network length (km)",
+      "x_axis": {
+        "label": "Années",
+        "unit": "Year",
+        "categories_or_range": [
+          "2016",
+          "2017",
+          "2018",
+          "2019",
+          "2020"
+        ],
+        "scale": "linear"
+      },
+      "y_axis": {
+        "label": null,
+        "unit": "km",
+        "range": null,
+        "scale": null
+      },
+      "legend": [
+        {
+          "label": "Distribution",
+          "color": "red",
+          "description": "Upper line representing distribution network length"
+        },
+        {
+          "label": "Transport et Répartition",
+          "color": "blue",
+          "description": "Lower line representing transport and distribution network length"
+        }
+      ],
+      "time_period": {
+        "start": "2016",
+        "end": "2020",
+        "granularity": "yearly"
+      },
+      "units": [
+        "km"
+      ],
+      "data_points": [
+        {
+          "series": "Distribution",
+          "category_or_time": "2016",
+          "value": 15267,
+          "unit": "km",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Distribution",
+          "category_or_time": "2017",
+          "value": 15728,
+          "unit": "km",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Distribution",
+          "category_or_time": "2018",
+          "value": 16198,
+          "unit": "km",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Distribution",
+          "category_or_time": "2019",
+          "value": 16668,
+          "unit": "km",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Distribution",
+          "category_or_time": "2020",
+          "value": 17077,
+          "unit": "km",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Transport et Répartition",
+          "category_or_time": "2016",
+          "value": 2804,
+          "unit": "km",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Transport et Répartition",
+          "category_or_time": "2017",
+          "value": 2854,
+          "unit": "km",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Transport et Répartition",
+          "category_or_time": "2018",
+          "value": 2895,
+          "unit": "km",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Transport et Répartition",
+          "category_or_time": "2019",
+          "value": 2932,
+          "unit": "km",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Transport et Répartition",
+          "category_or_time": "2020",
+          "value": 2998,
+          "unit": "km",
+          "value_kind": "explicit_label",
+          "notes": null
+        }
+      ],
+      "visible_text": [
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "Années",
+        "Distribution",
+        "Transport et Répartition",
+        "15 267",
+        "15 728",
+        "16 198",
+        "16 668",
+        "17 077",
+        "2 804",
+        "2 854",
+        "2 895",
+        "2 932",
+        "2 998"
+      ],
+      "trends": [
+        "Both Distribution and Transport et Répartition networks show a steady increase in length from 2016 to 2020."
+      ],
+      "key_observations": [
+        "The Distribution network is significantly larger than the Transport et Répartition network.",
+        "The Distribution network grew from 15,267 km to 17,077 km.",
+        "The Transport et Répartition network grew from 2,804 km to 2,998 km."
+      ],
+      "comparisons": [
+        "The Distribution network is approximately 5.7 times larger than the Transport et Répartition network in 2020."
+      ],
+      "uncertainties": [],
+      "data_extraction_feasibility": "high",
+      "confidence": "high"
+    },
+    "raw_model_response": null,
+    "usage": {
+      "prompt_tokens": 851,
+      "completion_tokens": 1400,
+      "total_tokens": 2251,
+      "cost": 0.00055259,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00055259,
+        "upstream_inference_prompt_cost": 7.659e-05,
+        "upstream_inference_completions_cost": 0.000476
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "error": null,
+    "duration_seconds": 104.59
+  },
+  {
+    "schema_version": "teip.chart_vision.test.v2",
+    "report": "Rapport_Annuel_steg_2020_fr",
+    "source_image": "Rapport_Annuel_steg_2020_fr_p047_fig001_Evolution des effectifs.png",
+    "source_image_path": "C:\\Users\\Adam\\Desktop\\energy\\reports_parsed\\Rapport_Annuel_steg_2020_fr\\figures_filtered\\charts_for_extraction\\Rapport_Annuel_steg_2020_fr_p047_fig001_Evolution des effectifs.png",
+    "page": 47,
+    "title_from_filename": "Evolution des effectifs",
+    "model_requested": "google/gemma-4-31b-it",
+    "model_used": "google/gemma-4-31b-it",
+    "analyzed_at": "2026-10-13T15:12:25.098224+00:00",
+    "status": "success",
+    "analysis": {
+      "title": "Evolution des effectifs",
+      "figure_type": "bar_chart",
+      "language": "French",
+      "description": "A 3D grouped bar chart comparing two types of workforce counts ('Effectif inscrit' and 'Effectif en activité') for the years 2019 and 2020.",
+      "subject": "Workforce numbers (Effectifs)",
+      "x_axis": {
+        "label": "Années",
+        "unit": "Year",
+        "categories_or_range": [
+          "2019",
+          "2020"
+        ],
+        "scale": null
+      },
+      "y_axis": {
+        "label": "Nombre",
+        "unit": "Count",
+        "range": {
+          "min": 12600,
+          "max": 14000
+        },
+        "scale": "Linear"
+      },
+      "legend": [
+        {
+          "label": "Effectif inscrit",
+          "color": "Blue",
+          "description": "Registered workforce"
+        },
+        {
+          "label": "Effectif en activité",
+          "color": "Yellow",
+          "description": "Active workforce"
+        }
+      ],
+      "time_period": {
+        "start": "2019",
+        "end": "2020",
+        "granularity": "Yearly"
+      },
+      "units": [
+        "Nombre"
+      ],
+      "data_points": [
+        {
+          "series": "Effectif inscrit",
+          "category_or_time": "2019",
+          "value": 13467,
+          "unit": "personnes",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Effectif en activité",
+          "category_or_time": "2019",
+          "value": 13063,
+          "unit": "personnes",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Effectif inscrit",
+          "category_or_time": "2020",
+          "value": 13891,
+          "unit": "personnes",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Effectif en activité",
+          "category_or_time": "2020",
+          "value": 13501,
+          "unit": "personnes",
+          "value_kind": "explicit_label",
+          "notes": null
+        }
+      ],
+      "visible_text": [
+        "Nombre",
+        "Années",
+        "2019",
+        "2020",
+        "13 467",
+        "13 063",
+        "13 891",
+        "13 501",
+        "Effectif inscrit",
+        "Effectif en activité"
+      ],
+      "trends": [
+        "Both registered and active workforce increased from 2019 to 2020."
+      ],
+      "key_observations": [
+        "The registered workforce (Effectif inscrit) is consistently higher than the active workforce (Effectif en activité) in both years."
+      ],
+      "comparisons": [
+        "Registered workforce grew from 13,467 to 13,891.",
+        "Active workforce grew from 13,063 to 13,501."
+      ],
+      "uncertainties": [],
+      "data_extraction_feasibility": "high",
+      "confidence": "high"
+    },
+    "raw_model_response": null,
+    "usage": {
+      "prompt_tokens": 847,
+      "completion_tokens": 897,
+      "total_tokens": 1744,
+      "cost": 0.00038121,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00038121,
+        "upstream_inference_prompt_cost": 7.623e-05,
+        "upstream_inference_completions_cost": 0.00030498
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "error": null,
+    "duration_seconds": 29.2
+  },
+  {
+    "schema_version": "teip.chart_vision.test.v2",
+    "report": "Rapport_Annuel_steg_2020_fr",
+    "source_image": "Rapport_Annuel_steg_2020_fr_p048_fig001_Effectif en activite par college.png",
+    "source_image_path": "C:\\Users\\Adam\\Desktop\\energy\\reports_parsed\\Rapport_Annuel_steg_2020_fr\\figures_filtered\\charts_for_extraction\\Rapport_Annuel_steg_2020_fr_p048_fig001_Effectif en activite par college.png",
+    "page": 48,
+    "title_from_filename": "Effectif en activite par college",
+    "model_requested": "google/gemma-4-31b-it",
+    "model_used": "google/gemma-4-31b-it",
+    "analyzed_at": "2026-10-13T15:13:01.865372+00:00",
+    "status": "success",
+    "analysis": {
+      "title": "EFFECTIF EN ACTIVITE PAR COLLEGE",
+      "figure_type": "pie_chart",
+      "language": "French",
+      "description": "A 3D pie chart divided into three colored segments representing different employee categories (colleges) with associated percentage labels.",
+      "subject": "Active workforce distribution by category",
+      "x_axis": {
+        "label": null,
+        "unit": null,
+        "categories_or_range": null,
+        "scale": null
+      },
+      "y_axis": {
+        "label": null,
+        "unit": null,
+        "range": null,
+        "scale": null
+      },
+      "legend": [
+        {
+          "label": "Exécution",
+          "color": "orange",
+          "description": "Execution staff"
+        },
+        {
+          "label": "Maîtrise",
+          "color": "yellow",
+          "description": "Supervisory staff"
+        },
+        {
+          "label": "Cadre",
+          "color": "blue",
+          "description": "Executive/Management staff"
+        }
+      ],
+      "time_period": {
+        "start": null,
+        "end": null,
+        "granularity": null
+      },
+      "units": [
+        "percentage"
+      ],
+      "data_points": [
+        {
+          "series": "Exécution",
+          "category_or_time": "College",
+          "value": 31.1,
+          "unit": "%",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Maîtrise",
+          "category_or_time": "College",
+          "value": 34,
+          "unit": "%",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Cadre",
+          "category_or_time": "College",
+          "value": 34.9,
+          "unit": "%",
+          "value_kind": "explicit_label",
+          "notes": null
+        }
+      ],
+      "visible_text": [
+        "EFFECTIF EN ACTIVITE PAR COLLEGE",
+        "Exécution 31,1 %",
+        "Maîtrise 34 %",
+        "Cadre 34,9 %"
+      ],
+      "trends": [],
+      "key_observations": [
+        "The workforce is distributed relatively evenly across the three categories.",
+        "The 'Cadre' category represents the largest share at 34.9%."
+      ],
+      "comparisons": [
+        "Cadre (34.9%) is slightly larger than Maîtrise (34%) and larger than Exécution (31.1%)."
+      ],
+      "uncertainties": [],
+      "data_extraction_feasibility": "high",
+      "confidence": "high"
+    },
+    "raw_model_response": null,
+    "usage": {
+      "prompt_tokens": 862,
+      "completion_tokens": 699,
+      "total_tokens": 1561,
+      "cost": 0.00031524,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00031524,
+        "upstream_inference_prompt_cost": 7.758e-05,
+        "upstream_inference_completions_cost": 0.00023766
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "error": null,
+    "duration_seconds": 34.75
+  },
+  {
+    "schema_version": "teip.chart_vision.test.v2",
+    "report": "Rapport_Annuel_steg_2020_fr",
+    "source_image": "Rapport_Annuel_steg_2020_fr_p049_fig001_Evolution de la remuneration du personel (en mdt).png",
+    "source_image_path": "C:\\Users\\Adam\\Desktop\\energy\\reports_parsed\\Rapport_Annuel_steg_2020_fr\\figures_filtered\\charts_for_extraction\\Rapport_Annuel_steg_2020_fr_p049_fig001_Evolution de la remuneration du personel (en mdt).png",
+    "page": 49,
+    "title_from_filename": "Evolution de la remuneration du personel (en mdt)",
+    "model_requested": "google/gemma-4-31b-it",
+    "model_used": "google/gemma-4-31b-it",
+    "analyzed_at": "2026-10-13T15:13:53.708123+00:00",
+    "status": "success",
+    "analysis": {
+      "title": "Evolution de la remuneration du personel (en mdt)",
+      "figure_type": "bar_chart",
+      "language": "French",
+      "description": "A 3D bar chart showing the evolution of personnel remuneration over three years. Each bar is a different color (yellow, blue, orange) with a numerical value printed above it.",
+      "subject": "Personnel remuneration",
+      "x_axis": {
+        "label": "Années",
+        "unit": "Year",
+        "categories_or_range": [
+          "2018",
+          "2019",
+          "2020"
+        ],
+        "scale": null
+      },
+      "y_axis": {
+        "label": null,
+        "unit": "mdt",
+        "range": null,
+        "scale": null
+      },
+      "legend": [],
+      "time_period": {
+        "start": "2018",
+        "end": "2020",
+        "granularity": "Yearly"
+      },
+      "units": [
+        "mdt"
+      ],
+      "data_points": [
+        {
+          "series": "Remuneration",
+          "category_or_time": "2018",
+          "value": 399.3,
+          "unit": "mdt",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Remuneration",
+          "category_or_time": "2019",
+          "value": 449.4,
+          "unit": "mdt",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Remuneration",
+          "category_or_time": "2020",
+          "value": 505.4,
+          "unit": "mdt",
+          "value_kind": "explicit_label",
+          "notes": null
+        }
+      ],
+      "visible_text": [
+        "2018",
+        "2019",
+        "2020",
+        "Années",
+        "399,3",
+        "449,4",
+        "505,4"
+      ],
+      "trends": [
+        "Steady increase in personnel remuneration from 2018 to 2020"
+      ],
+      "key_observations": [
+        "The remuneration increased from 399.3 mdt in 2018 to 505.4 mdt in 2020."
+      ],
+      "comparisons": [
+        "The value in 2020 is approximately 26.6% higher than in 2018."
+      ],
+      "uncertainties": [],
+      "data_extraction_feasibility": "high",
+      "confidence": "high"
+    },
+    "raw_model_response": null,
+    "usage": {
+      "prompt_tokens": 850,
+      "completion_tokens": 701,
+      "total_tokens": 1551,
+      "cost": 0.00030972,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00030972,
+        "upstream_inference_prompt_cost": 7.138e-05,
+        "upstream_inference_completions_cost": 0.00023834
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "error": null,
+    "duration_seconds": 49.83
+  },
+  {
+    "schema_version": "teip.chart_vision.test.v2",
+    "report": "Rapport_Annuel_steg_2020_fr",
+    "source_image": "Rapport_Annuel_steg_2020_fr_p054_fig001_Evolution du taux de frequence.png",
+    "source_image_path": "C:\\Users\\Adam\\Desktop\\energy\\reports_parsed\\Rapport_Annuel_steg_2020_fr\\figures_filtered\\charts_for_extraction\\Rapport_Annuel_steg_2020_fr_p054_fig001_Evolution du taux de frequence.png",
+    "page": 54,
+    "title_from_filename": "Evolution du taux de frequence",
+    "model_requested": "google/gemma-4-31b-it",
+    "model_used": "google/gemma-4-31b-it",
+    "analyzed_at": "2026-10-13T15:14:33.999130+00:00",
+    "status": "success",
+    "analysis": {
+      "title": "Evolution du taux de frequence",
+      "figure_type": "line_chart",
+      "language": "French",
+      "description": "A line chart showing a downward trend of a frequency rate over a five-year period from 2016 to 2020. The line is yellow with red circular markers at each data point, and explicit values are printed above each marker.",
+      "subject": "Taux de fréquence",
+      "x_axis": {
+        "label": "Années",
+        "unit": "Year",
+        "categories_or_range": [
+          "2016",
+          "2017",
+          "2018",
+          "2019",
+          "2020"
+        ],
+        "scale": "categorical"
+      },
+      "y_axis": {
+        "label": null,
+        "unit": null,
+        "range": {
+          "min": 5.0,
+          "max": 9.0
+        },
+        "scale": "linear"
+      },
+      "legend": [],
+      "time_period": {
+        "start": "2016",
+        "end": "2020",
+        "granularity": "yearly"
+      },
+      "units": [],
+      "data_points": [
+        {
+          "series": "Taux de fréquence",
+          "category_or_time": "2016",
+          "value": 8.42,
+          "unit": null,
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Taux de fréquence",
+          "category_or_time": "2017",
+          "value": 8.36,
+          "unit": null,
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Taux de fréquence",
+          "category_or_time": "2018",
+          "value": 7.42,
+          "unit": null,
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Taux de fréquence",
+          "category_or_time": "2019",
+          "value": 6.32,
+          "unit": null,
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Taux de fréquence",
+          "category_or_time": "2020",
+          "value": 6.3,
+          "unit": null,
+          "value_kind": "explicit_label",
+          "notes": "Value is in bold"
+        }
+      ],
+      "visible_text": [
+        "9,00",
+        "8,00",
+        "7,00",
+        "6,00",
+        "5,00",
+        "8,42",
+        "8,36",
+        "7,42",
+        "6,32",
+        "6,30",
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "Années"
+      ],
+      "trends": [
+        "Overall decrease in the frequency rate from 2016 to 2020."
+      ],
+      "key_observations": [
+        "The highest value was recorded in 2016 (8.42).",
+        "The lowest value was recorded in 2020 (6.30).",
+        "The most significant drop occurred between 2017 and 2019."
+      ],
+      "comparisons": [
+        "The value in 2020 (6.30) is significantly lower than the value in 2016 (8.42)."
+      ],
+      "uncertainties": [],
+      "data_extraction_feasibility": "high",
+      "confidence": "high"
+    },
+    "raw_model_response": null,
+    "usage": {
+      "prompt_tokens": 855,
+      "completion_tokens": 983,
+      "total_tokens": 1838,
+      "cost": 0.00041117,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00041117,
+        "upstream_inference_prompt_cost": 7.695e-05,
+        "upstream_inference_completions_cost": 0.00033422
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "error": null,
+    "duration_seconds": 38.28
+  },
+  {
+    "schema_version": "teip.chart_vision.test.v2",
+    "report": "Rapport_Annuel_steg_2020_fr",
+    "source_image": "Rapport_Annuel_steg_2020_fr_p054_fig002_Evolution du taux de gravite.png",
+    "source_image_path": "C:\\Users\\Adam\\Desktop\\energy\\reports_parsed\\Rapport_Annuel_steg_2020_fr\\figures_filtered\\charts_for_extraction\\Rapport_Annuel_steg_2020_fr_p054_fig002_Evolution du taux de gravite.png",
+    "page": 54,
+    "title_from_filename": "Evolution du taux de gravite",
+    "model_requested": "google/gemma-4-31b-it",
+    "model_used": "google/gemma-4-31b-it",
+    "analyzed_at": "2026-10-13T15:15:53.112226+00:00",
+    "status": "success",
+    "analysis": {
+      "title": "Evolution du taux de gravite",
+      "figure_type": "line_chart",
+      "language": "French",
+      "description": "A line chart showing the evolution of a rate over five years from 2016 to 2020, with data points marked by blue circles and explicit numerical labels above each point.",
+      "subject": "Taux de gravité",
+      "x_axis": {
+        "label": "Années",
+        "unit": "Year",
+        "categories_or_range": [
+          "2016",
+          "2017",
+          "2018",
+          "2019",
+          "2020"
+        ],
+        "scale": "categorical"
+      },
+      "y_axis": {
+        "label": null,
+        "unit": null,
+        "range": "0,15 to 0,40",
+        "scale": "linear"
+      },
+      "legend": [],
+      "time_period": {
+        "start": "2016",
+        "end": "2020",
+        "granularity": "yearly"
+      },
+      "units": [],
+      "data_points": [
+        {
+          "series": "Taux de gravité",
+          "category_or_time": "2016",
+          "value": 0.27,
+          "unit": null,
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Taux de gravité",
+          "category_or_time": "2017",
+          "value": 0.22,
+          "unit": null,
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Taux de gravité",
+          "category_or_time": "2018",
+          "value": 0.26,
+          "unit": null,
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Taux de gravité",
+          "category_or_time": "2019",
+          "value": 0.25,
+          "unit": null,
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Taux de gravité",
+          "category_or_time": "2020",
+          "value": 0.27,
+          "unit": null,
+          "value_kind": "explicit_label",
+          "notes": "Value is bolded"
+        }
+      ],
+      "visible_text": [
+        "0,40",
+        "0,35",
+        "0,30",
+        "0,25",
+        "0,20",
+        "0,15",
+        "0,27",
+        "0,22",
+        "0,26",
+        "0,25",
+        "0,27",
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "Années"
+      ],
+      "trends": [
+        "The rate decreased from 2016 to 2017, increased in 2018, slightly decreased in 2019, and returned to the 2016 level in 2020."
+      ],
+      "key_observations": [
+        "The value for 2020 (0,27) is identical to the value for 2016 (0,27).",
+        "The lowest point occurred in 2017 (0,22)."
+      ],
+      "comparisons": [
+        "2020 vs 2016: No change (0,27)."
+      ],
+      "uncertainties": [],
+      "data_extraction_feasibility": "high",
+      "confidence": "high"
+    },
+    "raw_model_response": null,
+    "usage": {
+      "prompt_tokens": 855,
+      "completion_tokens": 975,
+      "total_tokens": 1830,
+      "cost": 0.00040845,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00040845,
+        "upstream_inference_prompt_cost": 7.695e-05,
+        "upstream_inference_completions_cost": 0.0003315
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "error": null,
+    "duration_seconds": 77.1
+  },
+  {
+    "schema_version": "teip.chart_vision.test.v2",
+    "report": "Rapport_Annuel_steg_2020_fr",
+    "source_image": "Rapport_Annuel_steg_2020_fr_p073_fig001_Investissements par domaine d’activite.png",
+    "source_image_path": "C:\\Users\\Adam\\Desktop\\energy\\reports_parsed\\Rapport_Annuel_steg_2020_fr\\figures_filtered\\charts_for_extraction\\Rapport_Annuel_steg_2020_fr_p073_fig001_Investissements par domaine d’activite.png",
+    "page": 73,
+    "title_from_filename": "Investissements par domaine d’activite",
+    "model_requested": "google/gemma-4-31b-it",
+    "model_used": "google/gemma-4-31b-it",
+    "analyzed_at": "2026-10-13T15:18:25.014116+00:00",
+    "status": "success",
+    "analysis": {
+      "title": "Investissements par domaine d’activite",
+      "figure_type": "bar_chart",
+      "language": "French",
+      "description": "A grouped bar chart showing investments across five different activity domains from 2016 to 2020. Each year has a cluster of five colored bars representing different sectors.",
+      "subject": "Investments by activity domain",
+      "x_axis": {
+        "label": "Années",
+        "unit": "Year",
+        "categories_or_range": [
+          "2016",
+          "2017",
+          "2018",
+          "2019",
+          "2020"
+        ],
+        "scale": "categorical"
+      },
+      "y_axis": {
+        "label": "(MDT)",
+        "unit": "Million Tunisian Dinars",
+        "range": [
+          0,
+          800
+        ],
+        "scale": "linear"
+      },
+      "legend": [
+        {
+          "label": "Production Electricité",
+          "color": "yellow",
+          "description": "Electricity Production"
+        },
+        {
+          "label": "Transport Electricité",
+          "color": "green",
+          "description": "Electricity Transmission"
+        },
+        {
+          "label": "Distribution Electricité",
+          "color": "red",
+          "description": "Electricity Distribution"
+        },
+        {
+          "label": "Gaz",
+          "color": "blue",
+          "description": "Gas"
+        },
+        {
+          "label": "Divers",
+          "color": "grey",
+          "description": "Miscellaneous"
+        }
+      ],
+      "time_period": {
+        "start": "2016",
+        "end": "2020",
+        "granularity": "yearly"
+      },
+      "units": [
+        "MDT"
+      ],
+      "data_points": [
+        {
+          "series": "Production Electricité",
+          "category_or_time": "2016",
+          "value": 335,
+          "unit": "MDT",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Transport Electricité",
+          "category_or_time": "2016",
+          "value": 55,
+          "unit": "MDT",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Distribution Electricité",
+          "category_or_time": "2016",
+          "value": 121,
+          "unit": "MDT",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Gaz",
+          "category_or_time": "2016",
+          "value": 79,
+          "unit": "MDT",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Divers",
+          "category_or_time": "2016",
+          "value": 33,
+          "unit": "MDT",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Production Electricité",
+          "category_or_time": "2017",
+          "value": 115,
+          "unit": "MDT",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Transport Electricité",
+          "category_or_time": "2017",
+          "value": 203,
+          "unit": "MDT",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Distribution Electricité",
+          "category_or_time": "2017",
+          "value": 137,
+          "unit": "MDT",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Gaz",
+          "category_or_time": "2017",
+          "value": 79,
+          "unit": "MDT",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Divers",
+          "category_or_time": "2017",
+          "value": 12,
+          "unit": "MDT",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Production Electricité",
+          "category_or_time": "2018",
+          "value": 698,
+          "unit": "MDT",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Transport Electricité",
+          "category_or_time": "2018",
+          "value": 203,
+          "unit": "MDT",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Distribution Electricité",
+          "category_or_time": "2018",
+          "value": 150,
+          "unit": "MDT",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Gaz",
+          "category_or_time": "2018",
+          "value": 95,
+          "unit": "MDT",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Divers",
+          "category_or_time": "2018",
+          "value": 15,
+          "unit": "MDT",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Production Electricité",
+          "category_or_time": "2019",
+          "value": 614,
+          "unit": "MDT",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Transport Electricité",
+          "category_or_time": "2019",
+          "value": 88,
+          "unit": "MDT",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Distribution Electricité",
+          "category_or_time": "2019",
+          "value": 157,
+          "unit": "MDT",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Gaz",
+          "category_or_time": "2019",
+          "value": 101,
+          "unit": "MDT",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Divers",
+          "category_or_time": "2019",
+          "value": 44,
+          "unit": "MDT",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Production Electricité",
+          "category_or_time": "2020",
+          "value": 185,
+          "unit": "MDT",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Transport Electricité",
+          "category_or_time": "2020",
+          "value": 28,
+          "unit": "MDT",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Distribution Electricité",
+          "category_or_time": "2020",
+          "value": 128,
+          "unit": "MDT",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Gaz",
+          "category_or_time": "2020",
+          "value": 77,
+          "unit": "MDT",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Divers",
+          "category_or_time": "2020",
+          "value": 23,
+          "unit": "MDT",
+          "value_kind": "explicit_label",
+          "notes": null
+        }
+      ],
+      "visible_text": [
+        "(MDT)",
+        "800",
+        "600",
+        "400",
+        "200",
+        "0",
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "Années",
+        "Production Electricité",
+        "Transport Electricité",
+        "Distribution Electricité",
+        "Gaz",
+        "Divers"
+      ],
+      "trends": [
+        {
+          "series": "Production Electricité",
+          "observation": "Peaked in 2018 (698 MDT) and 2019 (614 MDT) before dropping significantly in 2020 (185 MDT)."
+        }
+      ],
+      "key_observations": [
+        "Production Electricité is the dominant investment area in most years, especially 2018 and 2019.",
+        "Investments in 2018 were the highest overall across the observed period."
+      ],
+      "comparisons": [
+        {
+          "comparison": "Production Electricité vs others in 2018",
+          "observation": "Production Electricité (698 MDT) was more than 3 times the next highest category (Transport Electricité at 203 MDT)."
+        }
+      ],
+      "uncertainties": [],
+      "data_extraction_feasibility": "high",
+      "confidence": "high"
+    },
+    "raw_model_response": null,
+    "usage": {
+      "prompt_tokens": 851,
+      "completion_tokens": 2505,
+      "total_tokens": 3356,
+      "cost": 0.00092829,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00092829,
+        "upstream_inference_prompt_cost": 7.659e-05,
+        "upstream_inference_completions_cost": 0.0008517
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "error": null,
+    "duration_seconds": 149.9
+  },
+  {
+    "schema_version": "teip.chart_vision.test.v2",
+    "report": "Rapport_Annuel_steg_2020_fr",
+    "source_image": "Rapport_Annuel_steg_2020_fr_p073_fig002_Ventilation des revenus par produit.png",
+    "source_image_path": "C:\\Users\\Adam\\Desktop\\energy\\reports_parsed\\Rapport_Annuel_steg_2020_fr\\figures_filtered\\charts_for_extraction\\Rapport_Annuel_steg_2020_fr_p073_fig002_Ventilation des revenus par produit.png",
+    "page": 73,
+    "title_from_filename": "Ventilation des revenus par produit",
+    "model_requested": "google/gemma-4-31b-it",
+    "model_used": "google/gemma-4-31b-it",
+    "analyzed_at": "2026-10-13T15:19:04.247693+00:00",
+    "status": "success",
+    "analysis": {
+      "title": "VENTILATION DES REVENUS PAR PRODUIT",
+      "figure_type": "pie_chart",
+      "language": "French",
+      "description": "A 3D donut chart showing the distribution of revenues by product, with four distinct colored segments and corresponding percentage labels connected by red lines.",
+      "subject": "Revenue distribution by product",
+      "x_axis": {
+        "label": null,
+        "unit": null,
+        "categories_or_range": null,
+        "scale": null
+      },
+      "y_axis": {
+        "label": null,
+        "unit": null,
+        "range": null,
+        "scale": null
+      },
+      "legend": [
+        {
+          "label": "ELECTRICITE",
+          "color": "blue",
+          "description": "Largest segment"
+        },
+        {
+          "label": "GAZ",
+          "color": "yellow",
+          "description": "Second largest segment"
+        },
+        {
+          "label": "GPL",
+          "color": "green",
+          "description": "Small segment"
+        },
+        {
+          "label": "AUTRES",
+          "color": "red",
+          "description": "Smallest segment"
+        }
+      ],
+      "time_period": {
+        "start": null,
+        "end": null,
+        "granularity": null
+      },
+      "units": [
+        "percentage"
+      ],
+      "data_points": [
+        {
+          "series": "ELECTRICITE",
+          "category_or_time": null,
+          "value": 75.5,
+          "unit": "%",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "GAZ",
+          "category_or_time": null,
+          "value": 23.1,
+          "unit": "%",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "GPL",
+          "category_or_time": null,
+          "value": 1.2,
+          "unit": "%",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "AUTRES",
+          "category_or_time": null,
+          "value": 0.2,
+          "unit": "%",
+          "value_kind": "explicit_label",
+          "notes": null
+        }
+      ],
+      "visible_text": [
+        "VENTILATION DES REVENUS PAR PRODUIT",
+        "ELECTRICITE 75,5%",
+        "GAZ 23,1%",
+        "GPL 1,2%",
+        "AUTRES 0,2%"
+      ],
+      "trends": [],
+      "key_observations": [
+        "Electricity is the primary source of revenue, accounting for over three-quarters of the total (75.5%).",
+        "Gas is the second largest contributor at 23.1%.",
+        "GPL and Other products contribute minimally to the total revenue (1.4% combined)."
+      ],
+      "comparisons": [
+        "Electricity revenue is more than three times that of Gas revenue."
+      ],
+      "uncertainties": [],
+      "data_extraction_feasibility": "high",
+      "confidence": "high"
+    },
+    "raw_model_response": null,
+    "usage": {
+      "prompt_tokens": 854,
+      "completion_tokens": 810,
+      "total_tokens": 1664,
+      "cost": 0.00035226,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00035226,
+        "upstream_inference_prompt_cost": 7.686e-05,
+        "upstream_inference_completions_cost": 0.0002754
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "error": null,
+    "duration_seconds": 37.22
+  },
+  {
+    "schema_version": "teip.chart_vision.test.v2",
+    "report": "Rapport_Annuel_steg_2020_fr",
+    "source_image": "Rapport_Annuel_steg_2020_fr_p075_fig001_Evolution des indices de prix ht-mt et industriels (base 100 = 2010).png",
+    "source_image_path": "C:\\Users\\Adam\\Desktop\\energy\\reports_parsed\\Rapport_Annuel_steg_2020_fr\\figures_filtered\\charts_for_extraction\\Rapport_Annuel_steg_2020_fr_p075_fig001_Evolution des indices de prix ht-mt et industriels (base 100 = 2010).png",
+    "page": 75,
+    "title_from_filename": "Evolution des indices de prix ht-mt et industriels (base 100 = 2010)",
+    "model_requested": "google/gemma-4-31b-it",
+    "model_used": "google/gemma-4-31b-it",
+    "analyzed_at": "2026-10-13T15:20:00.911608+00:00",
+    "status": "success",
+    "analysis": {
+      "title": "Evolution des indices de prix ht-mt et industriels (base 100 = 2010)",
+      "figure_type": "line_chart",
+      "language": "French",
+      "description": "Line chart showing the evolution of three price indices from 2010 to 2020. The chart features three colored lines (green, blue, red) with data points marked by circles and explicit numeric labels.",
+      "subject": "Price indices for HT-MT sales and industrial products",
+      "x_axis": {
+        "label": "Années",
+        "unit": "Year",
+        "categories_or_range": "2010 to 2020",
+        "scale": "Linear"
+      },
+      "y_axis": {
+        "label": null,
+        "unit": "Index points",
+        "range": null,
+        "scale": "Linear"
+      },
+      "legend": [
+        {
+          "label": "Indice du prix de vente moyen HT-MT en monnaie courante",
+          "color": "green",
+          "description": "Current currency price index"
+        },
+        {
+          "label": "Indice du prix de vente moyen HT-MT en monnaie constante",
+          "color": "blue",
+          "description": "Constant currency price index"
+        },
+        {
+          "label": "Indice des prix de vente des produits industriels",
+          "color": "red",
+          "description": "Industrial products price index"
+        }
+      ],
+      "time_period": {
+        "start": "2010",
+        "end": "2020",
+        "granularity": "Yearly"
+      },
+      "units": [
+        "index"
+      ],
+      "data_points": [
+        {
+          "series": "Indice du prix de vente moyen HT-MT en monnaie courante",
+          "category_or_time": "2010",
+          "value": 100,
+          "unit": "index",
+          "value_kind": "explicit_label",
+          "notes": "Base year"
+        },
+        {
+          "series": "Indice du prix de vente moyen HT-MT en monnaie courante",
+          "category_or_time": "2011",
+          "value": 104,
+          "unit": "index",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Indice du prix de vente moyen HT-MT en monnaie courante",
+          "category_or_time": "2012",
+          "value": 107,
+          "unit": "index",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Indice du prix de vente moyen HT-MT en monnaie courante",
+          "category_or_time": "2013",
+          "value": 124,
+          "unit": "index",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Indice du prix de vente moyen HT-MT en monnaie courante",
+          "category_or_time": "2014",
+          "value": 154,
+          "unit": "index",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Indice du prix de vente moyen HT-MT en monnaie courante",
+          "category_or_time": "2015",
+          "value": 160,
+          "unit": "index",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Indice du prix de vente moyen HT-MT en monnaie courante",
+          "category_or_time": "2016",
+          "value": 155,
+          "unit": "index",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Indice du prix de vente moyen HT-MT en monnaie courante",
+          "category_or_time": "2017",
+          "value": 157,
+          "unit": "index",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Indice du prix de vente moyen HT-MT en monnaie courante",
+          "category_or_time": "2018",
+          "value": 179,
+          "unit": "index",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Indice du prix de vente moyen HT-MT en monnaie courante",
+          "category_or_time": "2019",
+          "value": 225,
+          "unit": "index",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Indice du prix de vente moyen HT-MT en monnaie courante",
+          "category_or_time": "2020",
+          "value": 235,
+          "unit": "index",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Indice du prix de vente moyen HT-MT en monnaie constante",
+          "category_or_time": "2010",
+          "value": 100,
+          "unit": "index",
+          "value_kind": "explicit_label",
+          "notes": "Base year"
+        },
+        {
+          "series": "Indice du prix de vente moyen HT-MT en monnaie constante",
+          "category_or_time": "2011",
+          "value": 98,
+          "unit": "index",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Indice du prix de vente moyen HT-MT en monnaie constante",
+          "category_or_time": "2012",
+          "value": 97,
+          "unit": "index",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Indice du prix de vente moyen HT-MT en monnaie constante",
+          "category_or_time": "2013",
+          "value": 109,
+          "unit": "index",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Indice du prix de vente moyen HT-MT en monnaie constante",
+          "category_or_time": "2014",
+          "value": 133,
+          "unit": "index",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Indice du prix de vente moyen HT-MT en monnaie constante",
+          "category_or_time": "2015",
+          "value": 132,
+          "unit": "index",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Indice du prix de vente moyen HT-MT en monnaie constante",
+          "category_or_time": "2016",
+          "value": 126,
+          "unit": "index",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Indice du prix de vente moyen HT-MT en monnaie constante",
+          "category_or_time": "2017",
+          "value": 169,
+          "unit": "index",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Indice du prix de vente moyen HT-MT en monnaie constante",
+          "category_or_time": "2018",
+          "value": 130,
+          "unit": "index",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Indice du prix de vente moyen HT-MT en monnaie constante",
+          "category_or_time": "2019",
+          "value": 153,
+          "unit": "index",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Indice du prix de vente moyen HT-MT en monnaie constante",
+          "category_or_time": "2020",
+          "value": 157,
+          "unit": "index",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Indice des prix de vente des produits industriels",
+          "category_or_time": "2010",
+          "value": 100,
+          "unit": "index",
+          "value_kind": "explicit_label",
+          "notes": "Base year"
+        },
+        {
+          "series": "Indice des prix de vente des produits industriels",
+          "category_or_time": "2011",
+          "value": 106,
+          "unit": "index",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Indice des prix de vente des produits industriels",
+          "category_or_time": "2012",
+          "value": 111,
+          "unit": "index",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Indice des prix de vente des produits industriels",
+          "category_or_time": "2013",
+          "value": 113,
+          "unit": "index",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Indice des prix de vente des produits industriels",
+          "category_or_time": "2014",
+          "value": 116,
+          "unit": "index",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Indice des prix de vente des produits industriels",
+          "category_or_time": "2015",
+          "value": 121,
+          "unit": "index",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Indice des prix de vente des produits industriels",
+          "category_or_time": "2016",
+          "value": 123,
+          "unit": "index",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Indice des prix de vente des produits industriels",
+          "category_or_time": "2017",
+          "value": 93,
+          "unit": "index",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Indice des prix de vente des produits industriels",
+          "category_or_time": "2018",
+          "value": 138,
+          "unit": "index",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Indice des prix de vente des produits industriels",
+          "category_or_time": "2019",
+          "value": 147,
+          "unit": "index",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Indice des prix de vente des produits industriels",
+          "category_or_time": "2020",
+          "value": 150,
+          "unit": "index",
+          "value_kind": "explicit_label",
+          "notes": null
+        }
+      ],
+      "visible_text": [
+        "Indice du prix de vente moyen HT-MT en monnaie courante",
+        "Indice du prix de vente moyen HT-MT en monnaie constante",
+        "Indice des prix de vente des produits industriels",
+        "Années"
+      ],
+      "trends": [
+        "The current currency index (green) shows a strong upward trend, especially after 2017.",
+        "The constant currency index (blue) is volatile with a peak in 2017.",
+        "The industrial products index (red) shows a steady increase until 2016, a sharp drop in 2017, and a recovery thereafter."
+      ],
+      "key_observations": [
+        "The highest index value is 235 for the current currency HT-MT index in 2020.",
+        "The lowest value recorded after the base year is 93 for industrial products in 2017."
+      ],
+      "comparisons": [
+        "By 2020, the current currency index (235) is significantly higher than both the constant currency index (157) and the industrial products index (150)."
+      ],
+      "uncertainties": [],
+      "data_extraction_feasibility": "high",
+      "confidence": "high"
+    },
+    "raw_model_response": null,
+    "usage": {
+      "prompt_tokens": 1064,
+      "completion_tokens": 3284,
+      "total_tokens": 4348,
+      "cost": 0.00122296,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00122296,
+        "upstream_inference_prompt_cost": 0.0001064,
+        "upstream_inference_completions_cost": 0.00111656
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "error": null,
+    "duration_seconds": 54.65
+  },
+  {
+    "schema_version": "teip.chart_vision.test.v2",
+    "report": "Rapport_Annuel_steg_2020_fr",
+    "source_image": "Rapport_Annuel_steg_2020_fr_p076_fig001_Evolution des indices de prix bt et de consommation familiale (base 100 = 2010).png",
+    "source_image_path": "C:\\Users\\Adam\\Desktop\\energy\\reports_parsed\\Rapport_Annuel_steg_2020_fr\\figures_filtered\\charts_for_extraction\\Rapport_Annuel_steg_2020_fr_p076_fig001_Evolution des indices de prix bt et de consommation familiale (base 100 = 2010).png",
+    "page": 76,
+    "title_from_filename": "Evolution des indices de prix bt et de consommation familiale (base 100 = 2010)",
+    "model_requested": "google/gemma-4-31b-it",
+    "model_used": "google/gemma-4-31b-it",
+    "analyzed_at": "2026-10-13T15:21:35.391737+00:00",
+    "status": "success",
+    "analysis": {
+      "title": "Evolution des indices de prix bt et de consommation familiale (base 100 = 2010)",
+      "figure_type": "line_chart",
+      "language": "French",
+      "description": "A line chart showing three index trends from 2010 to 2020. The lines are colored green, red, and blue, with explicit numeric labels for most data points.",
+      "subject": "Comparison of BT sales price indices (current and constant currency) and the general family consumption price index.",
+      "x_axis": {
+        "label": "Années",
+        "unit": "Year",
+        "categories_or_range": "2010 to 2020",
+        "scale": "Linear"
+      },
+      "y_axis": {
+        "label": null,
+        "unit": "Index points",
+        "range": null,
+        "scale": null
+      },
+      "legend": [
+        {
+          "label": "Indice du prix de vente moyen BT en monnaie courante",
+          "color": "green",
+          "description": "Average BT sales price index in current currency"
+        },
+        {
+          "label": "Indice général des prix à la consommation familiale",
+          "color": "red",
+          "description": "General family consumption price index"
+        },
+        {
+          "label": "Indice du prix de vente moyen BT en monnaie constante",
+          "color": "blue",
+          "description": "Average BT sales price index in constant currency"
+        }
+      ],
+      "time_period": {
+        "start": "2010",
+        "end": "2020",
+        "granularity": "Yearly"
+      },
+      "units": [
+        "index"
+      ],
+      "data_points": [
+        {
+          "series": "Indice du prix de vente moyen BT en monnaie courante",
+          "category_or_time": "2010",
+          "value": 100,
+          "unit": "index",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Indice du prix de vente moyen BT en monnaie courante",
+          "category_or_time": "2011",
+          "value": 102,
+          "unit": "index",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Indice du prix de vente moyen BT en monnaie courante",
+          "category_or_time": "2012",
+          "value": 104,
+          "unit": "index",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Indice du prix de vente moyen BT en monnaie courante",
+          "category_or_time": "2013",
+          "value": 110,
+          "unit": "index",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Indice du prix de vente moyen BT en monnaie courante",
+          "category_or_time": "2014",
+          "value": 131,
+          "unit": "index",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Indice du prix de vente moyen BT en monnaie courante",
+          "category_or_time": "2015",
+          "value": 135,
+          "unit": "index",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Indice du prix de vente moyen BT en monnaie courante",
+          "category_or_time": "2016",
+          "value": 134,
+          "unit": "index",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Indice du prix de vente moyen BT en monnaie courante",
+          "category_or_time": "2017",
+          "value": 144,
+          "unit": "index",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Indice du prix de vente moyen BT en monnaie courante",
+          "category_or_time": "2018",
+          "value": 148,
+          "unit": "index",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Indice du prix de vente moyen BT en monnaie courante",
+          "category_or_time": "2019",
+          "value": 164,
+          "unit": "index",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Indice du prix de vente moyen BT en monnaie courante",
+          "category_or_time": "2020",
+          "value": 163,
+          "unit": "index",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Indice général des prix à la consommation familiale",
+          "category_or_time": "2010",
+          "value": 100,
+          "unit": "index",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Indice général des prix à la consommation familiale",
+          "category_or_time": "2011",
+          "value": 104,
+          "unit": "index",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Indice général des prix à la consommation familiale",
+          "category_or_time": "2012",
+          "value": 109,
+          "unit": "index",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Indice général des prix à la consommation familiale",
+          "category_or_time": "2013",
+          "value": 115,
+          "unit": "index",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Indice général des prix à la consommation familiale",
+          "category_or_time": "2014",
+          "value": 121,
+          "unit": "index",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Indice général des prix à la consommation familiale",
+          "category_or_time": "2015",
+          "value": 127,
+          "unit": "index",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Indice général des prix à la consommation familiale",
+          "category_or_time": "2016",
+          "value": 131,
+          "unit": "index",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Indice général des prix à la consommation familiale",
+          "category_or_time": "2017",
+          "value": 138,
+          "unit": "index",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Indice général des prix à la consommation familiale",
+          "category_or_time": "2018",
+          "value": 149,
+          "unit": "index",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Indice général des prix à la consommation familiale",
+          "category_or_time": "2019",
+          "value": 159,
+          "unit": "index",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Indice général des prix à la consommation familiale",
+          "category_or_time": "2020",
+          "value": 168,
+          "unit": "index",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Indice du prix de vente moyen BT en monnaie constante",
+          "category_or_time": "2010",
+          "value": 100,
+          "unit": "index",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Indice du prix de vente moyen BT en monnaie constante",
+          "category_or_time": "2011",
+          "value": 99,
+          "unit": "index",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Indice du prix de vente moyen BT en monnaie constante",
+          "category_or_time": "2012",
+          "value": 95,
+          "unit": "index",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Indice du prix de vente moyen BT en monnaie constante",
+          "category_or_time": "2013",
+          "value": 96,
+          "unit": "index",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Indice du prix de vente moyen BT en monnaie constante",
+          "category_or_time": "2014",
+          "value": 110,
+          "unit": "index",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Indice du prix de vente moyen BT en monnaie constante",
+          "category_or_time": "2015",
+          "value": 107,
+          "unit": "index",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Indice du prix de vente moyen BT en monnaie constante",
+          "category_or_time": "2016",
+          "value": 102,
+          "unit": "index",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Indice du prix de vente moyen BT en monnaie constante",
+          "category_or_time": "2017",
+          "value": 104,
+          "unit": "index",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Indice du prix de vente moyen BT en monnaie constante",
+          "category_or_time": "2018",
+          "value": 99,
+          "unit": "index",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Indice du prix de vente moyen BT en monnaie constante",
+          "category_or_time": "2019",
+          "value": 104,
+          "unit": "index",
+          "value_kind": "explicit_label",
+          "notes": null
+        },
+        {
+          "series": "Indice du prix de vente moyen BT en monnaie constante",
+          "category_or_time": "2020",
+          "value": 97,
+          "unit": "index",
+          "value_kind": "explicit_label",
+          "notes": null
+        }
+      ],
+      "visible_text": [
+        "Indice du prix de vente moyen BT en monnaie courante",
+        "Indice général des prix à la consommation familiale",
+        "Indice du prix de vente moyen BT en monnaie constante",
+        "Années"
+      ],
+      "trends": [
+        "The current currency BT price index and the family consumption index show strong upward trends from 2010 to 2020.",
+        "The constant currency BT price index remains relatively stable, fluctuating around the base value of 100."
+      ],
+      "key_observations": [
+        "By 2020, the family consumption index reached the highest value of 168.",
+        "The current currency BT price index peaked in 2019 at 164 before slightly dipping to 163 in 2020."
+      ],
+      "comparisons": [
+        "The current currency BT price index (green) tracked closely with the family consumption index (red) until 2018, after which the consumption index grew faster."
+      ],
+      "uncertainties": [],
+      "data_extraction_feasibility": "high",
+      "confidence": "high"
+    },
+    "raw_model_response": null,
+    "usage": {
+      "prompt_tokens": 1047,
+      "completion_tokens": 2697,
+      "total_tokens": 3744,
+      "cost": 0.00101121,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00101121,
+        "upstream_inference_prompt_cost": 9.423e-05,
+        "upstream_inference_completions_cost": 0.00091698
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "error": null,
+    "duration_seconds": 92.47
+  }
+]

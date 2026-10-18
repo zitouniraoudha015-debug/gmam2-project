@@ -1,0 +1,414 @@
+{
+  "schema_version": "teip.table_vision.v1",
+  "report": "Rapport_Annuel_steg_2020_fr",
+  "source_image": "Rapport_Annuel_steg_2020_fr_p022_table002_Production steg par source.png",
+  "source_image_path": "C:\\Users\\Adam\\Desktop\\energy\\reports_parsed\\Rapport_Annuel_steg_2020_fr\\tables\\Rapport_Annuel_steg_2020_fr_p022_table002_Production steg par source.png",
+  "page": 22,
+  "title_from_filename": "Production steg par source",
+  "model_requested": "google/gemma-4-31b-it",
+  "model_used": "google/gemma-4-31b-it",
+  "analyzed_at": "2026-10-13T15:31:56.705888+00:00",
+  "status": "success",
+  "analysis": {
+    "title": "Production steg par source",
+    "table_type": "multi_year_comparison",
+    "unit_context": "GWh",
+    "language": "French",
+    "year_context": null,
+    "columns": [
+      {
+        "column_id": "c2018",
+        "label": "2018",
+        "kind": "year",
+        "year": 2018,
+        "unit": "GWh",
+        "base_year": null
+      },
+      {
+        "column_id": "c2019",
+        "label": "2019",
+        "kind": "year",
+        "year": 2019,
+        "unit": "GWh",
+        "base_year": null
+      },
+      {
+        "column_id": "c2020",
+        "label": "2020",
+        "kind": "year",
+        "year": 2020,
+        "unit": "GWh",
+        "base_year": null
+      },
+      {
+        "column_id": "cvar_pct",
+        "label": "Var %",
+        "kind": "percentage_variation",
+        "year": null,
+        "unit": "%",
+        "base_year": null
+      },
+      {
+        "column_id": "cpart_2020",
+        "label": "Part % 2020",
+        "kind": "share",
+        "year": null,
+        "unit": "%",
+        "base_year": null
+      }
+    ],
+    "rows": [
+      {
+        "row_id": "r001",
+        "label": "Gaz Naturel",
+        "parent_row_id": null,
+        "level": 0,
+        "role": "component",
+        "section": null,
+        "cells": {
+          "c2018": {
+            "raw": "15 245",
+            "value": 15245,
+            "status": "observed",
+            "note": null
+          },
+          "c2019": {
+            "raw": "16 441",
+            "value": 16441,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "15 632",
+            "value": 15632,
+            "status": "observed",
+            "note": null
+          },
+          "cvar_pct": {
+            "raw": "-4,9",
+            "value": -4.9,
+            "status": "observed",
+            "note": null
+          },
+          "cpart_2020": {
+            "raw": "96,7",
+            "value": 96.7,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r002",
+        "label": "Gas-Oil",
+        "parent_row_id": null,
+        "level": 0,
+        "role": "component",
+        "section": null,
+        "cells": {
+          "c2018": {
+            "raw": "1,0",
+            "value": 1.0,
+            "status": "observed",
+            "note": null
+          },
+          "c2019": {
+            "raw": "0,4",
+            "value": 0.4,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "20,0",
+            "value": 20.0,
+            "status": "observed",
+            "note": null
+          },
+          "cvar_pct": {
+            "raw": "-",
+            "value": null,
+            "status": "dash",
+            "note": null
+          },
+          "cpart_2020": {
+            "raw": "0,1",
+            "value": 0.1,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r003",
+        "label": "Sous-Total",
+        "parent_row_id": null,
+        "level": 0,
+        "role": "subtotal",
+        "section": null,
+        "cells": {
+          "c2018": {
+            "raw": "15 246",
+            "value": 15246,
+            "status": "observed",
+            "note": null
+          },
+          "c2019": {
+            "raw": "16 442",
+            "value": 16442,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "15 652",
+            "value": 15652,
+            "status": "observed",
+            "note": null
+          },
+          "cvar_pct": {
+            "raw": "-4,8",
+            "value": -4.8,
+            "status": "observed",
+            "note": null
+          },
+          "cpart_2020": {
+            "raw": "96,8",
+            "value": 96.8,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r004",
+        "label": "Energies renouvelables",
+        "parent_row_id": null,
+        "level": 0,
+        "role": "subtotal",
+        "section": null,
+        "cells": {
+          "c2018": {
+            "raw": "470",
+            "value": 470,
+            "status": "observed",
+            "note": null
+          },
+          "c2019": {
+            "raw": "566",
+            "value": 566,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "511",
+            "value": 511,
+            "status": "observed",
+            "note": null
+          },
+          "cvar_pct": {
+            "raw": "-9,7",
+            "value": -9.7,
+            "status": "observed",
+            "note": null
+          },
+          "cpart_2020": {
+            "raw": "3,2",
+            "value": 3.2,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r005",
+        "label": "Hydraulique",
+        "parent_row_id": "r004",
+        "level": 1,
+        "role": "component",
+        "section": "Energies renouvelables",
+        "cells": {
+          "c2018": {
+            "raw": "17",
+            "value": 17,
+            "status": "observed",
+            "note": null
+          },
+          "c2019": {
+            "raw": "66",
+            "value": 66,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "46",
+            "value": 46,
+            "status": "observed",
+            "note": null
+          },
+          "cvar_pct": {
+            "raw": "-30,2",
+            "value": -30.2,
+            "status": "observed",
+            "note": null
+          },
+          "cpart_2020": {
+            "raw": "0,3",
+            "value": 0.3,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r006",
+        "label": "Eolienne",
+        "parent_row_id": "r004",
+        "level": 1,
+        "role": "component",
+        "section": "Energies renouvelables",
+        "cells": {
+          "c2018": {
+            "raw": "453",
+            "value": 453,
+            "status": "observed",
+            "note": null
+          },
+          "c2019": {
+            "raw": "500",
+            "value": 500,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "465",
+            "value": 465,
+            "status": "observed",
+            "note": null
+          },
+          "cvar_pct": {
+            "raw": "-6,9",
+            "value": -6.9,
+            "status": "observed",
+            "note": null
+          },
+          "cpart_2020": {
+            "raw": "2,9",
+            "value": 2.9,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r007",
+        "label": "Solaire",
+        "parent_row_id": "r004",
+        "level": 1,
+        "role": "component",
+        "section": "Energies renouvelables",
+        "cells": {
+          "c2018": {
+            "raw": "0,0",
+            "value": 0.0,
+            "status": "observed",
+            "note": null
+          },
+          "c2019": {
+            "raw": "0,15",
+            "value": 0.15,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "0,20",
+            "value": 0.2,
+            "status": "observed",
+            "note": null
+          },
+          "cvar_pct": {
+            "raw": "33,3",
+            "value": 33.3,
+            "status": "observed",
+            "note": null
+          },
+          "cpart_2020": {
+            "raw": "-",
+            "value": null,
+            "status": "dash",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r008",
+        "label": "Total Général",
+        "parent_row_id": null,
+        "level": 0,
+        "role": "total",
+        "section": null,
+        "cells": {
+          "c2018": {
+            "raw": "15 716",
+            "value": 15716,
+            "status": "observed",
+            "note": null
+          },
+          "c2019": {
+            "raw": "17 007",
+            "value": 17007,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "16 163",
+            "value": 16163,
+            "status": "observed",
+            "note": null
+          },
+          "cvar_pct": {
+            "raw": "-5,0",
+            "value": -5.0,
+            "status": "observed",
+            "note": null
+          },
+          "cpart_2020": {
+            "raw": "100",
+            "value": 100,
+            "status": "observed",
+            "note": null
+          }
+        }
+      }
+    ],
+    "footnotes": [],
+    "uncertainties": [],
+    "confidence": "high"
+  },
+  "raw_model_response": null,
+  "validation_errors": [],
+  "usage": {
+    "prompt_tokens": 1237,
+    "completion_tokens": 2938,
+    "total_tokens": 4175,
+    "cost": 0.00111025,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00111025,
+      "upstream_inference_prompt_cost": 0.00011133,
+      "upstream_inference_completions_cost": 0.00099892
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "error": null,
+  "duration_seconds": 103.86,
+  "image_sha256": "e4b441a4923c89be043eabd913d5c412ac02f50c1bc9f79a099d8d10fc1d23b8"
+}

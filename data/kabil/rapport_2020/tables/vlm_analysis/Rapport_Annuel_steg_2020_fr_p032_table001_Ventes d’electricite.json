@@ -1,0 +1,330 @@
+{
+  "schema_version": "teip.table_vision.v1",
+  "report": "Rapport_Annuel_steg_2020_fr",
+  "source_image": "Rapport_Annuel_steg_2020_fr_p032_table001_Ventes d’electricite.png",
+  "source_image_path": "C:\\Users\\Adam\\Desktop\\energy\\reports_parsed\\Rapport_Annuel_steg_2020_fr\\tables\\Rapport_Annuel_steg_2020_fr_p032_table001_Ventes d’electricite.png",
+  "page": 32,
+  "title_from_filename": "Ventes d’electricite",
+  "model_requested": "google/gemma-4-31b-it",
+  "model_used": "google/gemma-4-31b-it",
+  "analyzed_at": "2026-10-13T15:39:23.972778+00:00",
+  "status": "success",
+  "analysis": {
+    "title": "Ventes d’electricite",
+    "table_type": "multi_year_comparison",
+    "unit_context": "GWh",
+    "language": "French",
+    "year_context": null,
+    "columns": [
+      {
+        "column_id": "c2019",
+        "label": "2019",
+        "kind": "year",
+        "year": 2019,
+        "unit": "GWh",
+        "base_year": null
+      },
+      {
+        "column_id": "c2020",
+        "label": "2020",
+        "kind": "year",
+        "year": 2020,
+        "unit": "GWh",
+        "base_year": null
+      },
+      {
+        "column_id": "cvar",
+        "label": "Var 2020/2019 en %",
+        "kind": "percentage_variation",
+        "year": null,
+        "unit": "%",
+        "base_year": null
+      }
+    ],
+    "rows": [
+      {
+        "row_id": "r001",
+        "label": "Haute Tension",
+        "parent_row_id": null,
+        "level": 0,
+        "role": "component",
+        "section": null,
+        "cells": {
+          "c2019": {
+            "raw": "1 262",
+            "value": 1262,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "1 178",
+            "value": 1178,
+            "status": "observed",
+            "note": null
+          },
+          "cvar": {
+            "raw": "-6,7",
+            "value": -6.7,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r002",
+        "label": "Moyenne Tension",
+        "parent_row_id": null,
+        "level": 0,
+        "role": "component",
+        "section": null,
+        "cells": {
+          "c2019": {
+            "raw": "6 956",
+            "value": 6956,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "6 359",
+            "value": 6359,
+            "status": "observed",
+            "note": null
+          },
+          "cvar": {
+            "raw": "-8,6",
+            "value": -8.6,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r003",
+        "label": "SOUS-TOTAL HT-MT",
+        "parent_row_id": null,
+        "level": 0,
+        "role": "subtotal",
+        "section": null,
+        "cells": {
+          "c2019": {
+            "raw": "8 218",
+            "value": 8218,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "7 537",
+            "value": 7537,
+            "status": "observed",
+            "note": null
+          },
+          "cvar": {
+            "raw": "-8,2",
+            "value": -8.2,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r004",
+        "label": "Basse Tension",
+        "parent_row_id": null,
+        "level": 0,
+        "role": "component",
+        "section": null,
+        "cells": {
+          "c2019": {
+            "raw": "8 169",
+            "value": 8169,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "7 835",
+            "value": 7835,
+            "status": "observed",
+            "note": null
+          },
+          "cvar": {
+            "raw": "-4,1",
+            "value": -4.1,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r005",
+        "label": "TOTAL HT-MT-BT",
+        "parent_row_id": null,
+        "level": 0,
+        "role": "total",
+        "section": null,
+        "cells": {
+          "c2019": {
+            "raw": "16 387",
+            "value": 16387,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "15 372",
+            "value": 15372,
+            "status": "observed",
+            "note": null
+          },
+          "cvar": {
+            "raw": "-6,2",
+            "value": -6.2,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r006",
+        "label": "Fraudes et proratas",
+        "parent_row_id": null,
+        "level": 0,
+        "role": "component",
+        "section": null,
+        "cells": {
+          "c2019": {
+            "raw": "129",
+            "value": 129,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "123",
+            "value": 123,
+            "status": "observed",
+            "note": null
+          },
+          "cvar": {
+            "raw": "-4,7",
+            "value": -4.7,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r007",
+        "label": "SOUS-TOTAL GENERAL",
+        "parent_row_id": null,
+        "level": 0,
+        "role": "subtotal",
+        "section": null,
+        "cells": {
+          "c2019": {
+            "raw": "16 516",
+            "value": 16516,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "15 495",
+            "value": 15495,
+            "status": "observed",
+            "note": null
+          },
+          "cvar": {
+            "raw": "-6,2",
+            "value": -6.2,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r008",
+        "label": "Ventes Externes (GECOL)",
+        "parent_row_id": null,
+        "level": 0,
+        "role": "component",
+        "section": null,
+        "cells": {
+          "c2019": {
+            "raw": "294",
+            "value": 294,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "649",
+            "value": 649,
+            "status": "observed",
+            "note": null
+          },
+          "cvar": {
+            "raw": "120,7",
+            "value": 120.7,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r009",
+        "label": "TOTAL GENERAL",
+        "parent_row_id": null,
+        "level": 0,
+        "role": "total",
+        "section": null,
+        "cells": {
+          "c2019": {
+            "raw": "16 810",
+            "value": 16810,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "16 144",
+            "value": 16144,
+            "status": "observed",
+            "note": null
+          },
+          "cvar": {
+            "raw": "-4,0",
+            "value": -4.0,
+            "status": "observed",
+            "note": null
+          }
+        }
+      }
+    ],
+    "footnotes": [],
+    "uncertainties": [],
+    "confidence": "high"
+  },
+  "raw_model_response": null,
+  "validation_errors": [],
+  "usage": {
+    "prompt_tokens": 1238,
+    "completion_tokens": 2254,
+    "total_tokens": 3492,
+    "cost": 0.00087778,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00087778,
+      "upstream_inference_prompt_cost": 0.00011142,
+      "upstream_inference_completions_cost": 0.00076636
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "error": null,
+  "duration_seconds": 84.49,
+  "image_sha256": "b15a4e0ee6d4e7af34a9cc97bdbaf990f0bf0f99b02334295c6549af41f03123"
+}

@@ -1,0 +1,428 @@
+{
+  "method": "native_lines",
+  "native_quality": {
+    "status": "usable",
+    "characters": 598,
+    "replacement_ratio": 0.0,
+    "private_use_ratio": 0.0,
+    "odd_glyph_ratio": 0.0,
+    "french_word_ratio": 0.4545,
+    "shifted_word_ratio": 0.3455,
+    "suspicion_score": 0.0,
+    "reason": "none"
+  },
+  "line_count": 14,
+  "suspicious_lines": 0,
+  "ocr_attempted_lines": 0,
+  "repaired_lines": 0,
+  "unrecovered_lines": 0,
+  "ocr_errors": [],
+  "lines": [
+    {
+      "block_index": 0,
+      "line_index": 0,
+      "native_text": "GAZ NATUREL ET GPL",
+      "bbox": [
+        75.96849822998047,
+        86.05001831054688,
+        182.64730834960938,
+        99.87401580810547
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 15,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.75,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "GAZ NATUREL ET GPL"
+    },
+    {
+      "block_index": 2,
+      "line_index": 0,
+      "native_text": "• L’alimentation en gaz naturel des communes de Tataouine, Sidi Bouzid et Sbeitla;",
+      "bbox": [
+        83.90840148925781,
+        114.09303283691406,
+        524.7035522460938,
+        130.2210235595703
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 70,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.4615,
+        "shifted_word_ratio": 0.4615,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "• L’alimentation en gaz naturel des communes de Tataouine, Sidi Bouzid et Sbeitla;"
+    },
+    {
+      "block_index": 2,
+      "line_index": 1,
+      "native_text": "• L’alimentation du Technopole de Monastir.",
+      "bbox": [
+        83.90840148925781,
+        130.09303283691406,
+        327.3177185058594,
+        146.2210235595703
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 38,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.3333,
+        "shifted_word_ratio": 0.3333,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "• L’alimentation du Technopole de Monastir."
+    },
+    {
+      "block_index": 2,
+      "line_index": 2,
+      "native_text": "• La signature de quatre contrats, le 20/11/2020 relatifs aux travaux de pose pour ",
+      "bbox": [
+        83.90840148925781,
+        146.09303283691406,
+        528.5924682617188,
+        162.2210235595703
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 69,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.5,
+        "shifted_word_ratio": 0.4167,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "• La signature de quatre contrats, le 20/11/2020 relatifs aux travaux de pose pour "
+    },
+    {
+      "block_index": 2,
+      "line_index": 3,
+      "native_text": "l’alimentation en gaz naturel de 11 communes du Nord-Ouest ;",
+      "bbox": [
+        93.85810089111328,
+        162.09303283691406,
+        436.5854797363281,
+        178.2210235595703
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 51,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.5,
+        "shifted_word_ratio": 0.5,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "l’alimentation en gaz naturel de 11 communes du Nord-Ouest ;"
+    },
+    {
+      "block_index": 2,
+      "line_index": 4,
+      "native_text": "• La signature d’un contrat, le 24/11/2020 relatif au Contrôle Non Destructif de ",
+      "bbox": [
+        83.90840148925781,
+        178.09303283691406,
+        527.2953491210938,
+        194.2210235595703
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 68,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.4167,
+        "shifted_word_ratio": 0.3333,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "• La signature d’un contrat, le 24/11/2020 relatif au Contrôle Non Destructif de "
+    },
+    {
+      "block_index": 2,
+      "line_index": 5,
+      "native_text": "renforcement du réseau gaz.",
+      "bbox": [
+        94.06719970703125,
+        194.09303283691406,
+        254.55079650878906,
+        210.2210235595703
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 24,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.5,
+        "shifted_word_ratio": 0.5,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "renforcement du réseau gaz."
+    },
+    {
+      "block_index": 3,
+      "line_index": 0,
+      "native_text": "PERSPECTIVES DE DEVELOPPEMENT DU RESEAU GAZ",
+      "bbox": [
+        71.08809661865234,
+        225.259033203125,
+        413.0113220214844,
+        243.69102478027344
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 38,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.5,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "PERSPECTIVES DE DEVELOPPEMENT DU RESEAU GAZ"
+    },
+    {
+      "block_index": 4,
+      "line_index": 0,
+      "native_text": "Les projets Gaz programmés pour les prochaines années consistent en :",
+      "bbox": [
+        71.24720001220703,
+        251.5970001220703,
+        459.90069580078125,
+        267.7250061035156
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 59,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.5,
+        "shifted_word_ratio": 0.3,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "Les projets Gaz programmés pour les prochaines années consistent en :"
+    },
+    {
+      "block_index": 4,
+      "line_index": 1,
+      "native_text": "• L’alimentation des communes de Siliana, d’El Hamma et de Kébili ;",
+      "bbox": [
+        69.74659729003906,
+        267.59698486328125,
+        436.27655029296875,
+        283.7250061035156
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 56,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.3333,
+        "shifted_word_ratio": 0.3333,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "• L’alimentation des communes de Siliana, d’El Hamma et de Kébili ;"
+    },
+    {
+      "block_index": 4,
+      "line_index": 2,
+      "native_text": "• Le projet de renforcement du gazoduc Mourouj-Zriba-Msaken ;",
+      "bbox": [
+        69.74659729003906,
+        283.59698486328125,
+        423.9024353027344,
+        299.7250061035156
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 53,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.3333,
+        "shifted_word_ratio": 0.2222,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "• Le projet de renforcement du gazoduc Mourouj-Zriba-Msaken ;"
+    },
+    {
+      "block_index": 4,
+      "line_index": 3,
+      "native_text": "• Et le projet de secours de la région du Sahel.",
+      "bbox": [
+        69.74659729003906,
+        299.59698486328125,
+        320.0282897949219,
+        315.7250061035156
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 38,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.6,
+        "shifted_word_ratio": 0.5,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "• Et le projet de secours de la région du Sahel."
+    },
+    {
+      "block_index": 5,
+      "line_index": 0,
+      "native_text": "43",
+      "bbox": [
+        504.427001953125,
+        762.02880859375,
+        524.2669677734375,
+        782.956787109375
+      ],
+      "fonts": [
+        "Futura-Light"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 2,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "43"
+    },
+    {
+      "block_index": 6,
+      "line_index": 0,
+      "native_text": "RAPPORT ANNUEL 2020",
+      "bbox": [
+        407.85400390625,
+        784.482421875,
+        504.7489318847656,
+        796.2544555664062
+      ],
+      "fonts": [
+        "Futura-Light"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 17,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "RAPPORT ANNUEL 2020"
+    }
+  ]
+}

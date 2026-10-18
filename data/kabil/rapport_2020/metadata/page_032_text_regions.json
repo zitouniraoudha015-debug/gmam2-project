@@ -1,0 +1,871 @@
+{
+  "page": 32,
+  "page_width": 595.2760009765625,
+  "page_height": 841.8900146484375,
+  "lines": [
+    {
+      "text": "ELECTRICITE",
+      "native_text": "ELECTRICITE",
+      "bbox": [
+        82.67720031738281,
+        86.52304077148438,
+        142.85720825195312,
+        100.34703826904297
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 0,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "VENTES D’ELECTRICITE",
+      "native_text": "VENTES D’ELECTRICITE",
+      "bbox": [
+        70.52359771728516,
+        115.51002502441406,
+        199.6973876953125,
+        131.6380157470703
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 2,
+      "line_index": 0,
+      "heading_level": 3
+    },
+    {
+      "text": "En GWh",
+      "native_text": "En GWh",
+      "bbox": [
+        484.80499267578125,
+        131.01303100585938,
+        524.72900390625,
+        144.8250274658203
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 3,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "Tension\t",
+      "native_text": "Tension\t",
+      "bbox": [
+        88.40670013427734,
+        158.47900390625,
+        128.27310180664062,
+        172.5670166015625
+      ],
+      "font_size": 11.879393577575684,
+      "bold": true,
+      "method": "native",
+      "block_index": 4,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "2019\t",
+      "native_text": "2019\t",
+      "bbox": [
+        262.67816162109375,
+        158.47900390625,
+        286.9625549316406,
+        172.5670166015625
+      ],
+      "font_size": 11.879393577575684,
+      "bold": true,
+      "method": "native",
+      "block_index": 4,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "2020\t",
+      "native_text": "2020\t",
+      "bbox": [
+        363.8940124511719,
+        158.47900390625,
+        389.7424621582031,
+        172.5670166015625
+      ],
+      "font_size": 11.879393577575684,
+      "bold": true,
+      "method": "native",
+      "block_index": 4,
+      "line_index": 2,
+      "heading_level": 0
+    },
+    {
+      "text": " Var 2020/2019 en %",
+      "native_text": " Var 2020/2019 en %",
+      "bbox": [
+        426.3631286621094,
+        158.47900390625,
+        518.78173828125,
+        172.5670166015625
+      ],
+      "font_size": 11.879393577575684,
+      "bold": true,
+      "method": "native",
+      "block_index": 4,
+      "line_index": 3,
+      "heading_level": 0
+    },
+    {
+      "text": "Haute Tension\t",
+      "native_text": "Haute Tension\t",
+      "bbox": [
+        88.94439697265625,
+        185.7790069580078,
+        159.90879821777344,
+        199.48301696777344
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 7,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "1 262\t",
+      "native_text": "1 262\t",
+      "bbox": [
+        262.7763977050781,
+        185.7790069580078,
+        287.5923767089844,
+        199.48301696777344
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 7,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "1 178\t",
+      "native_text": "1 178\t",
+      "bbox": [
+        365.92840576171875,
+        185.7790069580078,
+        388.452392578125,
+        199.48301696777344
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 7,
+      "line_index": 2,
+      "heading_level": 0
+    },
+    {
+      "text": "-6,7",
+      "native_text": "-6,7",
+      "bbox": [
+        463.90838623046875,
+        185.7790069580078,
+        481.2471923828125,
+        199.48301696777344
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 7,
+      "line_index": 3,
+      "heading_level": 0
+    },
+    {
+      "text": "Moyenne Tension\t",
+      "native_text": "Moyenne Tension\t",
+      "bbox": [
+        88.91560363769531,
+        209.7790069580078,
+        176.2216033935547,
+        223.48301696777344
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 8,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "6 956\t",
+      "native_text": "6 956\t",
+      "bbox": [
+        260.9476318359375,
+        209.7790069580078,
+        289.41162109375,
+        223.48301696777344
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 8,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "6 359\t",
+      "native_text": "6 359\t",
+      "bbox": [
+        363.3436279296875,
+        209.7790069580078,
+        391.0276184082031,
+        223.48301696777344
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 8,
+      "line_index": 2,
+      "heading_level": 0
+    },
+    {
+      "text": "-8,6",
+      "native_text": "-8,6",
+      "bbox": [
+        463.54364013671875,
+        209.7790069580078,
+        481.6372375488281,
+        223.48301696777344
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 8,
+      "line_index": 3,
+      "heading_level": 0
+    },
+    {
+      "text": "SOUS-TOTAL HT-MT\t",
+      "native_text": "SOUS-TOTAL HT-MT\t",
+      "bbox": [
+        89.03559875488281,
+        233.47900390625,
+        193.86639404296875,
+        247.5670166015625
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 9,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "8 218\t",
+      "native_text": "8 218\t",
+      "bbox": [
+        261.6676025390625,
+        233.47900390625,
+        288.6556091308594,
+        247.5670166015625
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 9,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "7 537\t",
+      "native_text": "7 537\t",
+      "bbox": [
+        363.81158447265625,
+        233.47900390625,
+        390.5115966796875,
+        247.5670166015625
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 9,
+      "line_index": 2,
+      "heading_level": 0
+    },
+    {
+      "text": "-8,2",
+      "native_text": "-8,2",
+      "bbox": [
+        463.27960205078125,
+        233.47900390625,
+        481.8556213378906,
+        247.5670166015625
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 9,
+      "line_index": 3,
+      "heading_level": 0
+    },
+    {
+      "text": "Basse Tension\t",
+      "native_text": "Basse Tension\t",
+      "bbox": [
+        88.94439697265625,
+        257.7790222167969,
+        156.84759521484375,
+        271.4830017089844
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 10,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "8 169\t",
+      "native_text": "8 169\t",
+      "bbox": [
+        262.20037841796875,
+        257.7790222167969,
+        288.1683654785156,
+        271.4830017089844
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 10,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "7 835\t",
+      "native_text": "7 835\t",
+      "bbox": [
+        363.5523681640625,
+        257.7790222167969,
+        390.8043518066406,
+        271.4830017089844
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 10,
+      "line_index": 2,
+      "heading_level": 0
+    },
+    {
+      "text": "-4,1",
+      "native_text": "-4,1",
+      "bbox": [
+        465.1923522949219,
+        257.7790222167969,
+        479.9487609863281,
+        271.4830017089844
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 10,
+      "line_index": 3,
+      "heading_level": 0
+    },
+    {
+      "text": "TOTAL HT-MT-BT\t",
+      "native_text": "TOTAL HT-MT-BT\t",
+      "bbox": [
+        88.4031982421875,
+        281.47900390625,
+        176.3883819580078,
+        295.5670166015625
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 11,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "16 387\t",
+      "native_text": "16 387\t",
+      "bbox": [
+        258.4552001953125,
+        281.47900390625,
+        291.2272033691406,
+        295.5670166015625
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 11,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "15 372\t",
+      "native_text": "15 372\t",
+      "bbox": [
+        361.3311767578125,
+        281.47900390625,
+        392.3511657714844,
+        295.5670166015625
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 11,
+      "line_index": 2,
+      "heading_level": 0
+    },
+    {
+      "text": "-6,2",
+      "native_text": "-6,2",
+      "bbox": [
+        463.31915283203125,
+        281.47900390625,
+        481.82318115234375,
+        295.5670166015625
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 11,
+      "line_index": 3,
+      "heading_level": 0
+    },
+    {
+      "text": "Fraudes et proratas\t",
+      "native_text": "Fraudes et proratas\t",
+      "bbox": [
+        88.94439697265625,
+        305.7790222167969,
+        182.22161865234375,
+        319.4830017089844
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 12,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "129\t",
+      "native_text": "129\t",
+      "bbox": [
+        266.77239990234375,
+        305.7790222167969,
+        283.59637451171875,
+        319.4830017089844
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 12,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "123\t",
+      "native_text": "123\t",
+      "bbox": [
+        369.1083984375,
+        305.7790222167969,
+        385.2603759765625,
+        319.4830017089844
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 12,
+      "line_index": 2,
+      "heading_level": 0
+    },
+    {
+      "text": "-4,7",
+      "native_text": "-4,7",
+      "bbox": [
+        463.932373046875,
+        305.7790222167969,
+        481.2099914550781,
+        319.4830017089844
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 12,
+      "line_index": 3,
+      "heading_level": 0
+    },
+    {
+      "text": "SOUS-TOTAL GENERAL\t",
+      "native_text": "SOUS-TOTAL GENERAL\t",
+      "bbox": [
+        89.03559875488281,
+        329.47900390625,
+        207.06761169433594,
+        343.5670166015625
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 13,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "16 516\t",
+      "native_text": "16 516\t",
+      "bbox": [
+        259.98760986328125,
+        329.47900390625,
+        290.3356018066406,
+        343.5670166015625
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 13,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "15 495\t",
+      "native_text": "15 495\t",
+      "bbox": [
+        360.9555969238281,
+        329.47900390625,
+        393.3555908203125,
+        343.5670166015625
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 13,
+      "line_index": 2,
+      "heading_level": 0
+    },
+    {
+      "text": "-6,2",
+      "native_text": "-6,2",
+      "bbox": [
+        463.3155822753906,
+        329.47900390625,
+        481.8196105957031,
+        343.5670166015625
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 13,
+      "line_index": 3,
+      "heading_level": 0
+    },
+    {
+      "text": "Ventes Externes (GECOL)\t",
+      "native_text": "Ventes Externes (GECOL)\t",
+      "bbox": [
+        88.02040100097656,
+        353.7790222167969,
+        209.8744354248047,
+        367.4830017089844
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 14,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "294\t",
+      "native_text": "294\t",
+      "bbox": [
+        264.56439208984375,
+        353.7790222167969,
+        284.8923645019531,
+        367.4830017089844
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 14,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "649\t",
+      "native_text": "649\t",
+      "bbox": [
+        366.3243713378906,
+        353.7790222167969,
+        387.1323547363281,
+        367.4830017089844
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 14,
+      "line_index": 2,
+      "heading_level": 0
+    },
+    {
+      "text": "120,7",
+      "native_text": "120,7",
+      "bbox": [
+        461.6163635253906,
+        353.7790222167969,
+        483.52716064453125,
+        367.4830017089844
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 14,
+      "line_index": 3,
+      "heading_level": 0
+    },
+    {
+      "text": "TOTAL GENERAL\t",
+      "native_text": "TOTAL GENERAL\t",
+      "bbox": [
+        88.4031982421875,
+        378.47900390625,
+        174.0988006591797,
+        392.5670166015625
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 15,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "16 810\t",
+      "native_text": "16 810\t",
+      "bbox": [
+        258.8992004394531,
+        378.47900390625,
+        290.783203125,
+        392.5670166015625
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 15,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "16 144\t",
+      "native_text": "16 144\t",
+      "bbox": [
+        361.0191955566406,
+        378.47900390625,
+        392.6632080078125,
+        392.5670166015625
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 15,
+      "line_index": 2,
+      "heading_level": 0
+    },
+    {
+      "text": "-4,0",
+      "native_text": "-4,0",
+      "bbox": [
+        462.86322021484375,
+        378.47900390625,
+        482.26483154296875,
+        392.5670166015625
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 15,
+      "line_index": 3,
+      "heading_level": 0
+    },
+    {
+      "text": "LES VENTES D’ELECTRICITE HT- MT PAR SECTEUR ECONOMIQUE ",
+      "native_text": "LES VENTES D’ELECTRICITE HT- MT PAR SECTEUR ECONOMIQUE ",
+      "bbox": [
+        71.78569793701172,
+        424.35302734375,
+        471.7781677246094,
+        442.7850341796875
+      ],
+      "font_size": 15.594870567321777,
+      "bold": false,
+      "method": "native",
+      "block_index": 17,
+      "line_index": 0,
+      "heading_level": 3
+    },
+    {
+      "text": "En comparaison à 2019, les ventes d’électricité HT et MT par activité économique",
+      "native_text": "En comparaison à 2019, les ventes d’électricité HT et MT par activité économique",
+      "bbox": [
+        71.9636001586914,
+        453.28802490234375,
+        524.5758056640625,
+        469.7239990234375
+      ],
+      "font_size": 14.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 18,
+      "line_index": 0,
+      "heading_level": 3
+    },
+    {
+      "text": "en 2020, se sont caractérisées principalement par :",
+      "native_text": "en 2020, se sont caractérisées principalement par :",
+      "bbox": [
+        72.1052017211914,
+        472.1220397949219,
+        352.8025817871094,
+        488.5580139160156
+      ],
+      "font_size": 14.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 18,
+      "line_index": 1,
+      "heading_level": 3
+    },
+    {
+      "text": "• Une hausse pour les activités pompage et services sanitaires (+13 %) et des industries ",
+      "native_text": "• Une hausse pour les activités pompage et services sanitaires (+13 %) et des industries ",
+      "bbox": [
+        76.13600158691406,
+        496.864013671875,
+        528.1370239257812,
+        512.9920043945312
+      ],
+      "font_size": 13.788400650024414,
+      "bold": false,
+      "method": "native",
+      "block_index": 19,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "chimiques (+8 %);",
+      "native_text": "chimiques (+8 %);",
+      "bbox": [
+        86.12640380859375,
+        512.864013671875,
+        176.22018432617188,
+        528.9920043945312
+      ],
+      "font_size": 13.788400650024414,
+      "bold": false,
+      "method": "native",
+      "block_index": 19,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "• et une baisse pour tous les autres secteurs, notamment le tourisme (-50 %), ",
+      "native_text": "• et une baisse pour tous les autres secteurs, notamment le tourisme (-50 %), ",
+      "bbox": [
+        76.07890319824219,
+        537.3680419921875,
+        530.2028198242188,
+        553.4960327148438
+      ],
+      "font_size": 14.139307022094727,
+      "bold": false,
+      "method": "native",
+      "block_index": 20,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "les industries du papier et de l’édition (-24 %), des matériaux de construction ",
+      "native_text": "les industries du papier et de l’édition (-24 %), des matériaux de construction ",
+      "bbox": [
+        86.07240295410156,
+        553.3680419921875,
+        527.9197998046875,
+        569.4960327148438
+      ],
+      "font_size": 14.139307022094727,
+      "bold": false,
+      "method": "native",
+      "block_index": 20,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "(-14 %), les industries textiles et le transport (-11 %),et ce suite à la crise sanitaire ",
+      "native_text": "(-14 %), les industries textiles et le transport (-11 %),et ce suite à la crise sanitaire ",
+      "bbox": [
+        86.07489776611328,
+        569.3680419921875,
+        528.0906982421875,
+        585.4960327148438
+      ],
+      "font_size": 14.139307022094727,
+      "bold": false,
+      "method": "native",
+      "block_index": 20,
+      "line_index": 2,
+      "heading_level": 0
+    },
+    {
+      "text": "vécue en 2020 et qui s’est répercutée sur la demande de l’électricité.",
+      "native_text": "vécue en 2020 et qui s’est répercutée sur la demande de l’électricité.",
+      "bbox": [
+        85.20220184326172,
+        585.3679809570312,
+        478.4862365722656,
+        601.4959716796875
+      ],
+      "font_size": 14.139307022094727,
+      "bold": false,
+      "method": "native",
+      "block_index": 20,
+      "line_index": 3,
+      "heading_level": 0
+    },
+    {
+      "text": "31",
+      "native_text": "31",
+      "bbox": [
+        504.427001953125,
+        762.02880859375,
+        524.2669677734375,
+        782.956787109375
+      ],
+      "font_size": 16.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 21,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "RAPPORT ANNUEL 2020",
+      "native_text": "RAPPORT ANNUEL 2020",
+      "bbox": [
+        409.5069885253906,
+        784.482421875,
+        506.4019470214844,
+        796.2544555664062
+      ],
+      "font_size": 9.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 22,
+      "line_index": 0,
+      "heading_level": 0
+    }
+  ]
+}

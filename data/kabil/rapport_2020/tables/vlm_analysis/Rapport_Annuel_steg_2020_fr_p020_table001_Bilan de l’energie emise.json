@@ -1,0 +1,292 @@
+{
+  "schema_version": "teip.table_vision.v1",
+  "report": "Rapport_Annuel_steg_2020_fr",
+  "source_image": "Rapport_Annuel_steg_2020_fr_p020_table001_Bilan de l’energie emise.png",
+  "source_image_path": "C:\\Users\\Adam\\Desktop\\energy\\reports_parsed\\Rapport_Annuel_steg_2020_fr\\tables\\Rapport_Annuel_steg_2020_fr_p020_table001_Bilan de l’energie emise.png",
+  "page": 20,
+  "title_from_filename": "Bilan de l’energie emise",
+  "model_requested": "google/gemma-4-31b-it",
+  "model_used": "google/gemma-4-31b-it",
+  "analyzed_at": "2026-10-13T15:28:42.061193+00:00",
+  "status": "success",
+  "analysis": {
+    "title": "Bilan de l’energie emise",
+    "table_type": "multi_year_comparison",
+    "unit_context": "GWh",
+    "language": "French",
+    "year_context": "2020",
+    "columns": [
+      {
+        "column_id": "c2019",
+        "label": "2019",
+        "kind": "year",
+        "year": 2019,
+        "unit": "GWh",
+        "base_year": null
+      },
+      {
+        "column_id": "c2020",
+        "label": "2020",
+        "kind": "year",
+        "year": 2020,
+        "unit": "GWh",
+        "base_year": null
+      },
+      {
+        "column_id": "c_var_gwh",
+        "label": "Variations en GWh",
+        "kind": "absolute_variation",
+        "year": null,
+        "unit": "GWh",
+        "base_year": null
+      },
+      {
+        "column_id": "c_var_pct",
+        "label": "Variations en %",
+        "kind": "percentage_variation",
+        "year": null,
+        "unit": "%",
+        "base_year": null
+      }
+    ],
+    "rows": [
+      {
+        "row_id": "r001",
+        "label": "Production nationale",
+        "parent_row_id": null,
+        "level": 0,
+        "role": "subtotal",
+        "section": null,
+        "cells": {
+          "c2019": {
+            "raw": "20 217",
+            "value": 20217,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "19 742",
+            "value": 19742,
+            "status": "observed",
+            "note": null
+          },
+          "c_var_gwh": {
+            "raw": "- 475",
+            "value": -475,
+            "status": "observed",
+            "note": null
+          },
+          "c_var_pct": {
+            "raw": "- 2,3",
+            "value": -2.3,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r002",
+        "label": "STEG",
+        "parent_row_id": "r001",
+        "level": 1,
+        "role": "component",
+        "section": null,
+        "cells": {
+          "c2019": {
+            "raw": "17 007",
+            "value": 17007,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "16 163",
+            "value": 16163,
+            "status": "observed",
+            "note": null
+          },
+          "c_var_gwh": {
+            "raw": "- 844",
+            "value": -844,
+            "status": "observed",
+            "note": null
+          },
+          "c_var_pct": {
+            "raw": "- 5,0",
+            "value": -5.0,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r003",
+        "label": "CPC*",
+        "parent_row_id": "r001",
+        "level": 1,
+        "role": "component",
+        "section": null,
+        "cells": {
+          "c2019": {
+            "raw": "3 071",
+            "value": 3071,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "3 415",
+            "value": 3415,
+            "status": "observed",
+            "note": null
+          },
+          "c_var_gwh": {
+            "raw": "344",
+            "value": 344,
+            "status": "observed",
+            "note": null
+          },
+          "c_var_pct": {
+            "raw": "11,2",
+            "value": 11.2,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r004",
+        "label": "Achats tiers",
+        "parent_row_id": "r001",
+        "level": 1,
+        "role": "component",
+        "section": null,
+        "cells": {
+          "c2019": {
+            "raw": "139",
+            "value": 139,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "164",
+            "value": 164,
+            "status": "observed",
+            "note": null
+          },
+          "c_var_gwh": {
+            "raw": "25",
+            "value": 25,
+            "status": "observed",
+            "note": null
+          },
+          "c_var_pct": {
+            "raw": "18,0",
+            "value": 18.0,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r005",
+        "label": "Echanges + Achats SONELGAZ",
+        "parent_row_id": null,
+        "level": 0,
+        "role": "component",
+        "section": null,
+        "cells": {
+          "c2019": {
+            "raw": "135",
+            "value": 135,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "49",
+            "value": 49,
+            "status": "observed",
+            "note": null
+          },
+          "c_var_gwh": {
+            "raw": "- 86",
+            "value": -86,
+            "status": "observed",
+            "note": null
+          },
+          "c_var_pct": {
+            "raw": "- 63,7",
+            "value": -63.7,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r006",
+        "label": "L’énergie nationale injectée dans le réseau HT",
+        "parent_row_id": null,
+        "level": 0,
+        "role": "total",
+        "section": null,
+        "cells": {
+          "c2019": {
+            "raw": "20 352",
+            "value": 20352,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "19 791",
+            "value": 19791,
+            "status": "observed",
+            "note": null
+          },
+          "c_var_gwh": {
+            "raw": "- 561",
+            "value": -561,
+            "status": "observed",
+            "note": null
+          },
+          "c_var_pct": {
+            "raw": "- 2,8",
+            "value": -2.8,
+            "status": "observed",
+            "note": null
+          }
+        }
+      }
+    ],
+    "footnotes": [
+      "* CPC: Carthage Power Company"
+    ],
+    "uncertainties": [],
+    "confidence": "high"
+  },
+  "raw_model_response": null,
+  "validation_errors": [],
+  "usage": {
+    "prompt_tokens": 1241,
+    "completion_tokens": 1999,
+    "total_tokens": 3240,
+    "cost": 0.00079135,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00079135,
+      "upstream_inference_prompt_cost": 0.00011169,
+      "upstream_inference_completions_cost": 0.00067966
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "error": null,
+  "duration_seconds": 95.24,
+  "image_sha256": "6b9ca2e6136c376844c217238be18712dd6c8f750876af4727e61e70d2549bbf"
+}

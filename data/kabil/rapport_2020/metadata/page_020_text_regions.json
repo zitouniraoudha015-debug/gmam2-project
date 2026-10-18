@@ -1,0 +1,839 @@
+{
+  "page": 20,
+  "page_width": 595.2760009765625,
+  "page_height": 841.8900146484375,
+  "lines": [
+    {
+      "text": "ELECTRICITE",
+      "native_text": "ELECTRICITE",
+      "bbox": [
+        82.67720031738281,
+        86.52304077148438,
+        142.85720825195312,
+        100.34703826904297
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 0,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "BILAN DE L’ENERGIE EMISE",
+      "native_text": "BILAN DE L’ENERGIE EMISE",
+      "bbox": [
+        71.68009948730469,
+        114.09303283691406,
+        222.0344696044922,
+        130.2210235595703
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 2,
+      "line_index": 0,
+      "heading_level": 3
+    },
+    {
+      "text": "En GWh",
+      "native_text": "En GWh",
+      "bbox": [
+        484.52099609375,
+        134.92703247070312,
+        524.4450073242188,
+        148.73902893066406
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 3,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "    Sources d’énergie\t",
+      "native_text": "    Sources d’énergie\t",
+      "bbox": [
+        76.96060180664062,
+        165.7230224609375,
+        177.7779998779297,
+        186.81103515625
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 7,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "Variations",
+      "native_text": "Variations",
+      "bbox": [
+        430.9930114746094,
+        159.7230224609375,
+        481.2922058105469,
+        173.81103515625
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 7,
+      "line_index": 2,
+      "heading_level": 0
+    },
+    {
+      "text": "2019\t",
+      "native_text": "2019\t",
+      "bbox": [
+        284.3919982910156,
+        172.7230224609375,
+        309.0040283203125,
+        186.81103515625
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 7,
+      "line_index": 5,
+      "heading_level": 0
+    },
+    {
+      "text": "2020\t",
+      "native_text": "2020\t",
+      "bbox": [
+        343.7959899902344,
+        172.7230224609375,
+        370.00299072265625,
+        191.81103515625
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 7,
+      "line_index": 6,
+      "heading_level": 0
+    },
+    {
+      "text": "en GWh\t",
+      "native_text": "en GWh\t",
+      "bbox": [
+        407.19097900390625,
+        177.7230224609375,
+        450.0069885253906,
+        191.81103515625
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 7,
+      "line_index": 7,
+      "heading_level": 0
+    },
+    {
+      "text": "en %",
+      "native_text": "en %",
+      "bbox": [
+        475.91497802734375,
+        177.7230224609375,
+        499.291015625,
+        191.81103515625
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 7,
+      "line_index": 8,
+      "heading_level": 0
+    },
+    {
+      "text": "Production nationale\t",
+      "native_text": "Production nationale\t",
+      "bbox": [
+        88.872802734375,
+        200.7230224609375,
+        196.43360900878906,
+        214.81103515625
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 13,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "20 217\t",
+      "native_text": "20 217\t",
+      "bbox": [
+        279.288818359375,
+        200.7230224609375,
+        311.00482177734375,
+        214.81103515625
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 13,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "19 742\t",
+      "native_text": "19 742\t",
+      "bbox": [
+        341.82080078125,
+        200.7230224609375,
+        373.0088195800781,
+        214.81103515625
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 13,
+      "line_index": 2,
+      "heading_level": 0
+    },
+    {
+      "text": "- 475\t",
+      "native_text": "- 475\t",
+      "bbox": [
+        411.5648193359375,
+        200.7230224609375,
+        437.00482177734375,
+        214.81103515625
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 13,
+      "line_index": 3,
+      "heading_level": 0
+    },
+    {
+      "text": "- 2,3",
+      "native_text": "- 2,3",
+      "bbox": [
+        478.6688232421875,
+        200.7230224609375,
+        499.2944641113281,
+        214.81103515625
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 13,
+      "line_index": 4,
+      "heading_level": 0
+    },
+    {
+      "text": "           STEG\t",
+      "native_text": "           STEG\t",
+      "bbox": [
+        88.29920196533203,
+        224.92703247070312,
+        147.0835723876953,
+        238.75103759765625
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 14,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "17 007\t",
+      "native_text": "17 007\t",
+      "bbox": [
+        279.3752136230469,
+        224.92703247070312,
+        311.1008605957031,
+        238.75103759765625
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 14,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "16 163\t",
+      "native_text": "16 163\t",
+      "bbox": [
+        344.4031982421875,
+        224.92703247070312,
+        373.10601806640625,
+        238.75103759765625
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 14,
+      "line_index": 2,
+      "heading_level": 0
+    },
+    {
+      "text": "- 844\t",
+      "native_text": "- 844\t",
+      "bbox": [
+        410.0191955566406,
+        224.92703247070312,
+        437.1032409667969,
+        238.75103759765625
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 14,
+      "line_index": 3,
+      "heading_level": 0
+    },
+    {
+      "text": "- 5,0",
+      "native_text": "- 5,0",
+      "bbox": [
+        478.59918212890625,
+        224.92703247070312,
+        499.2991638183594,
+        238.75103759765625
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 14,
+      "line_index": 4,
+      "heading_level": 0
+    },
+    {
+      "text": "           CPC* \t",
+      "native_text": "           CPC* \t",
+      "bbox": [
+        88.29920196533203,
+        248.92703247070312,
+        150.08718872070312,
+        262.75103759765625
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 15,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "3 071\t",
+      "native_text": "3 071\t",
+      "bbox": [
+        285.38720703125,
+        248.92703247070312,
+        311.1008605957031,
+        262.75103759765625
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 15,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "3 415\t",
+      "native_text": "3 415\t",
+      "bbox": [
+        347.9432067871094,
+        248.92703247070312,
+        373.0952453613281,
+        262.75103759765625
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 15,
+      "line_index": 2,
+      "heading_level": 0
+    },
+    {
+      "text": "344\t",
+      "native_text": "344\t",
+      "bbox": [
+        417.6512145996094,
+        248.92703247070312,
+        437.09124755859375,
+        262.75103759765625
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 15,
+      "line_index": 3,
+      "heading_level": 0
+    },
+    {
+      "text": "11,2",
+      "native_text": "11,2",
+      "bbox": [
+        485.22320556640625,
+        248.92703247070312,
+        499.2872009277344,
+        262.75103759765625
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 15,
+      "line_index": 4,
+      "heading_level": 0
+    },
+    {
+      "text": "           Achats tiers\t",
+      "native_text": "           Achats tiers\t",
+      "bbox": [
+        88.29920196533203,
+        272.9270324707031,
+        178.23558044433594,
+        286.75103759765625
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 16,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "139\t",
+      "native_text": "139\t",
+      "bbox": [
+        294.09918212890625,
+        272.9270324707031,
+        311.099609375,
+        286.75103759765625
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 16,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "164\t",
+      "native_text": "164\t",
+      "bbox": [
+        355.4551696777344,
+        272.9270324707031,
+        373.0951843261719,
+        286.75103759765625
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 16,
+      "line_index": 2,
+      "heading_level": 0
+    },
+    {
+      "text": "25\t",
+      "native_text": "25\t",
+      "bbox": [
+        423.37518310546875,
+        272.9270324707031,
+        437.0911865234375,
+        286.75103759765625
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 16,
+      "line_index": 3,
+      "heading_level": 0
+    },
+    {
+      "text": "18,0",
+      "native_text": "18,0",
+      "bbox": [
+        481.6711730957031,
+        272.9270324707031,
+        499.28717041015625,
+        286.75103759765625
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 16,
+      "line_index": 4,
+      "heading_level": 0
+    },
+    {
+      "text": " Echanges + Achats SONELGAZ\t",
+      "native_text": " Echanges + Achats SONELGAZ\t",
+      "bbox": [
+        88.29920196533203,
+        296.7230224609375,
+        242.38400268554688,
+        310.81103515625
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 17,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "135\t",
+      "native_text": "135\t",
+      "bbox": [
+        293.5111999511719,
+        296.7230224609375,
+        311.0072326660156,
+        310.81103515625
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 17,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "49\t",
+      "native_text": "49\t",
+      "bbox": [
+        357.8671875,
+        296.7230224609375,
+        373.0111999511719,
+        310.81103515625
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 17,
+      "line_index": 2,
+      "heading_level": 0
+    },
+    {
+      "text": "- 86\t",
+      "native_text": "- 86\t",
+      "bbox": [
+        415.0711975097656,
+        296.7230224609375,
+        437.0072326660156,
+        310.81103515625
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 17,
+      "line_index": 3,
+      "heading_level": 0
+    },
+    {
+      "text": "- 63,7",
+      "native_text": "- 63,7",
+      "bbox": [
+        473.15118408203125,
+        296.7230224609375,
+        499.29681396484375,
+        310.81103515625
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 17,
+      "line_index": 4,
+      "heading_level": 0
+    },
+    {
+      "text": "L’énergie nationale injectée\t",
+      "native_text": "L’énergie nationale injectée\t",
+      "bbox": [
+        88.872802734375,
+        321.7229919433594,
+        227.4296417236328,
+        335.8110046386719
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 18,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "20 352\t",
+      "native_text": "20 352\t",
+      "bbox": [
+        277.8349914550781,
+        326.7229919433594,
+        311.00299072265625,
+        340.8110046386719
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 18,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "19 791\t",
+      "native_text": "19 791\t",
+      "bbox": [
+        342.8869934082031,
+        326.7229919433594,
+        372.9949951171875,
+        340.8110046386719
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 18,
+      "line_index": 2,
+      "heading_level": 0
+    },
+    {
+      "text": "- 561\t",
+      "native_text": "- 561\t",
+      "bbox": [
+        412.8710021972656,
+        326.7229919433594,
+        436.9909973144531,
+        340.8110046386719
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 18,
+      "line_index": 3,
+      "heading_level": 0
+    },
+    {
+      "text": "- 2,8",
+      "native_text": "- 2,8",
+      "bbox": [
+        477.7550048828125,
+        326.7229919433594,
+        499.2806396484375,
+        340.8110046386719
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 18,
+      "line_index": 4,
+      "heading_level": 0
+    },
+    {
+      "text": "dans le réseau HT",
+      "native_text": "dans le réseau HT",
+      "bbox": [
+        88.76599884033203,
+        335.7229919433594,
+        176.21841430664062,
+        349.8110046386719
+      ],
+      "font_size": 12.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 18,
+      "line_index": 5,
+      "heading_level": 0
+    },
+    {
+      "text": "* CPC: Carthage Power Company",
+      "native_text": "* CPC: Carthage Power Company",
+      "bbox": [
+        84.95719909667969,
+        361.760986328125,
+        219.80517578125,
+        373.27099609375
+      ],
+      "font_size": 10.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 20,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "Production des centrales STEG : ",
+      "native_text": "Production des centrales STEG : ",
+      "bbox": [
+        71.89009857177734,
+        389.8550109863281,
+        258.13494873046875,
+        406.2909851074219
+      ],
+      "font_size": 14.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 21,
+      "line_index": 0,
+      "heading_level": 3
+    },
+    {
+      "text": "La production des centrales STEG a atteint 16 163 GWh en 2020 contre 17 007 ",
+      "native_text": "La production des centrales STEG a atteint 16 163 GWh en 2020 contre 17 007 ",
+      "bbox": [
+        71.8781967163086,
+        417.1930236816406,
+        528.6477661132812,
+        433.6289978027344
+      ],
+      "font_size": 13.859292984008789,
+      "bold": true,
+      "method": "native",
+      "block_index": 22,
+      "line_index": 0,
+      "heading_level": 3
+    },
+    {
+      "text": "GWh en 2019, soit une diminution relative de 5%, suite à la baisse de la demande ",
+      "native_text": "GWh en 2019, soit une diminution relative de 5%, suite à la baisse de la demande ",
+      "bbox": [
+        71.58180236816406,
+        433.1930236816406,
+        527.749267578125,
+        449.6289978027344
+      ],
+      "font_size": 14.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 22,
+      "line_index": 1,
+      "heading_level": 3
+    },
+    {
+      "text": "de l’électricité de 4,1% du fait de la pandémie COVID 19. ",
+      "native_text": "de l’électricité de 4,1% du fait de la pandémie COVID 19. ",
+      "bbox": [
+        71.681396484375,
+        449.4309997558594,
+        395.06182861328125,
+        465.55902099609375
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 22,
+      "line_index": 2,
+      "heading_level": 0
+    },
+    {
+      "text": "Production Privée : ",
+      "native_text": "Production Privée : ",
+      "bbox": [
+        71.89019775390625,
+        476.5320129394531,
+        185.76202392578125,
+        492.9679870605469
+      ],
+      "font_size": 14.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 23,
+      "line_index": 0,
+      "heading_level": 3
+    },
+    {
+      "text": "La production privée de la centrale Carthage Power Company de Radès a ",
+      "native_text": "La production privée de la centrale Carthage Power Company de Radès a ",
+      "bbox": [
+        71.89019775390625,
+        503.87005615234375,
+        527.7307739257812,
+        520.3060302734375
+      ],
+      "font_size": 14.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 24,
+      "line_index": 0,
+      "heading_level": 3
+    },
+    {
+      "text": "augmenté de 11,2 % par rapport à l’année 2019, passant de 3 071 GWh en 2019 à ",
+      "native_text": "augmenté de 11,2 % par rapport à l’année 2019, passant de 3 071 GWh en 2019 à ",
+      "bbox": [
+        71.37899780273438,
+        519.8700561523438,
+        527.6019897460938,
+        536.3060302734375
+      ],
+      "font_size": 14.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 24,
+      "line_index": 1,
+      "heading_level": 3
+    },
+    {
+      "text": "3 415 GWh en 2020, soit une reprise après arrêts programmés et non programmés ",
+      "native_text": "3 415 GWh en 2020, soit une reprise après arrêts programmés et non programmés ",
+      "bbox": [
+        71.2240982055664,
+        535.8700561523438,
+        527.9420166015625,
+        552.3060302734375
+      ],
+      "font_size": 14.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 24,
+      "line_index": 2,
+      "heading_level": 3
+    },
+    {
+      "text": "de la TG1 A et de la TVCC durant l’année 2019. ",
+      "native_text": "de la TG1 A et de la TVCC durant l’année 2019. ",
+      "bbox": [
+        71.6812973022461,
+        552.1080322265625,
+        337.7415466308594,
+        568.2360229492188
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 24,
+      "line_index": 3,
+      "heading_level": 0
+    },
+    {
+      "text": "19",
+      "native_text": "19",
+      "bbox": [
+        504.427001953125,
+        762.02880859375,
+        524.2669677734375,
+        782.956787109375
+      ],
+      "font_size": 16.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 25,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "RAPPORT ANNUEL 2020",
+      "native_text": "RAPPORT ANNUEL 2020",
+      "bbox": [
+        409.5069885253906,
+        784.482421875,
+        506.4019470214844,
+        796.2544555664062
+      ],
+      "font_size": 9.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 26,
+      "line_index": 0,
+      "heading_level": 0
+    }
+  ]
+}

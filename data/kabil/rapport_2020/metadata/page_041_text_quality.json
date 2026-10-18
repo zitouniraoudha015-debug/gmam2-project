@@ -1,0 +1,2315 @@
+{
+  "method": "native_lines",
+  "native_quality": {
+    "status": "usable",
+    "characters": 993,
+    "replacement_ratio": 0.0,
+    "private_use_ratio": 0.0,
+    "odd_glyph_ratio": 0.0,
+    "french_word_ratio": 0.3869,
+    "shifted_word_ratio": 0.3285,
+    "suspicion_score": 0.0,
+    "reason": "none"
+  },
+  "line_count": 79,
+  "suspicious_lines": 0,
+  "ocr_attempted_lines": 0,
+  "repaired_lines": 0,
+  "unrecovered_lines": 0,
+  "ocr_errors": [],
+  "lines": [
+    {
+      "block_index": 0,
+      "line_index": 0,
+      "native_text": "GAZ NATUREL ET GPL",
+      "bbox": [
+        73.70079803466797,
+        86.05001831054688,
+        180.37960815429688,
+        99.87401580810547
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 15,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.75,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "GAZ NATUREL ET GPL"
+    },
+    {
+      "block_index": 2,
+      "line_index": 0,
+      "native_text": "CONSOMMATION GAZ PAR SECTEUR ECONOMIQUE",
+      "bbox": [
+        70.87570190429688,
+        113.78900146484375,
+        417.8677062988281,
+        132.2209930419922
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 35,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.6,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "CONSOMMATION GAZ PAR SECTEUR ECONOMIQUE"
+    },
+    {
+      "block_index": 3,
+      "line_index": 0,
+      "native_text": "Pour l’année 2020, les ventes de gaz par secteur économique (HP-MP-BP2) ont subi ",
+      "bbox": [
+        71.44100189208984,
+        139.88902282714844,
+        525.8169555664062,
+        156.3250274658203
+      ],
+      "fonts": [
+        "Agenda-Bold",
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 68,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.4667,
+        "shifted_word_ratio": 0.4,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "Pour l’année 2020, les ventes de gaz par secteur économique (HP-MP-BP2) ont subi "
+    },
+    {
+      "block_index": 3,
+      "line_index": 1,
+      "native_text": "une baisse de 17 % par rapport à l’année 2019 (878 ktep en 2020 contre 1 058 Ktep en ",
+      "bbox": [
+        71.41339874267578,
+        155.88902282714844,
+        525.626708984375,
+        172.3250274658203
+      ],
+      "fonts": [
+        "Agenda-Bold",
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 66,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.4615,
+        "shifted_word_ratio": 0.4615,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "une baisse de 17 % par rapport à l’année 2019 (878 ktep en 2020 contre 1 058 Ktep en "
+    },
+    {
+      "block_index": 3,
+      "line_index": 2,
+      "native_text": "2019), soit une baisse globale de 180 ktep.",
+      "bbox": [
+        69.51139831542969,
+        172.1270294189453,
+        287.9221496582031,
+        188.25502014160156
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 36,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.3333,
+        "shifted_word_ratio": 0.3333,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "2019), soit une baisse globale de 180 ktep."
+    },
+    {
+      "block_index": 4,
+      "line_index": 0,
+      "native_text": "Il est à noter une hausse du secteur agricole (+10%) et des industries alimentaires ",
+      "bbox": [
+        71.10140228271484,
+        193.79603576660156,
+        526.0986328125,
+        209.9240264892578
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 70,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.3846,
+        "shifted_word_ratio": 0.3846,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "Il est à noter une hausse du secteur agricole (+10%) et des industries alimentaires "
+    },
+    {
+      "block_index": 4,
+      "line_index": 1,
+      "native_text": "et du tabac (+8,8%) et une baisse des ventes pour tous les autres secteurs, ",
+      "bbox": [
+        71.2562026977539,
+        209.79603576660156,
+        527.9754638671875,
+        225.9240264892578
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 62,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.5385,
+        "shifted_word_ratio": 0.5385,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "et du tabac (+8,8%) et une baisse des ventes pour tous les autres secteurs, "
+    },
+    {
+      "block_index": 4,
+      "line_index": 2,
+      "native_text": "notamment le tourisme (-52%), le transport (-40%) et les industries des matériaux ",
+      "bbox": [
+        71.39540100097656,
+        225.79603576660156,
+        526.4639892578125,
+        241.9240264892578
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 70,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.5,
+        "shifted_word_ratio": 0.5,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "notamment le tourisme (-52%), le transport (-40%) et les industries des matériaux "
+    },
+    {
+      "block_index": 4,
+      "line_index": 3,
+      "native_text": "de construction (-25%), les industries extractives (-22 %) et les services (-21%).",
+      "bbox": [
+        71.2562026977539,
+        241.79603576660156,
+        513.594482421875,
+        257.9240417480469
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 71,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.5,
+        "shifted_word_ratio": 0.5,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "de construction (-25%), les industries extractives (-22 %) et les services (-21%)."
+    },
+    {
+      "block_index": 5,
+      "line_index": 4,
+      "native_text": "En ktep",
+      "bbox": [
+        486.7406005859375,
+        277.6300354003906,
+        522.6409912109375,
+        291.4420471191406
+      ],
+      "fonts": [
+        "Agenda-RegularItalic"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 6,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.5,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "En ktep"
+    },
+    {
+      "block_index": 6,
+      "line_index": 0,
+      "native_text": "Secteurs économiques",
+      "bbox": [
+        82.29930114746094,
+        313.426025390625,
+        187.62857055664062,
+        327.5140380859375
+      ],
+      "fonts": [
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 19,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "Secteurs économiques"
+    },
+    {
+      "block_index": 7,
+      "line_index": 2,
+      "native_text": "Var 2020/2019",
+      "bbox": [
+        455.0929870605469,
+        301.426025390625,
+        520.6400146484375,
+        315.5140380859375
+      ],
+      "fonts": [
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 12,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "Var 2020/2019"
+    },
+    {
+      "block_index": 7,
+      "line_index": 4,
+      "native_text": "2019\t",
+      "bbox": [
+        333.572998046875,
+        311.426025390625,
+        356.7082824707031,
+        325.5140380859375
+      ],
+      "fonts": [
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "2019\t"
+    },
+    {
+      "block_index": 7,
+      "line_index": 5,
+      "native_text": "2020\t",
+      "bbox": [
+        400.822998046875,
+        311.426025390625,
+        425.4582824707031,
+        331.5140380859375
+      ],
+      "fonts": [
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "2020\t"
+    },
+    {
+      "block_index": 7,
+      "line_index": 6,
+      "native_text": " en %",
+      "bbox": [
+        475.6091613769531,
+        317.426025390625,
+        500.12744140625,
+        331.5140380859375
+      ],
+      "fonts": [
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 3,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 1.0,
+        "shifted_word_ratio": 1.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": " en %"
+    },
+    {
+      "block_index": 10,
+      "line_index": 0,
+      "native_text": "Industries extractives\t",
+      "bbox": [
+        105.27400207519531,
+        343.6300048828125,
+        209.30677795410156,
+        357.4540100097656
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 21,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "Industries extractives\t"
+    },
+    {
+      "block_index": 10,
+      "line_index": 1,
+      "native_text": "9\t",
+      "bbox": [
+        349.29400634765625,
+        343.6300048828125,
+        357.6700134277344,
+        357.4540100097656
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 1,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "9\t"
+    },
+    {
+      "block_index": 10,
+      "line_index": 2,
+      "native_text": "7\t",
+      "bbox": [
+        417.8739929199219,
+        343.6300048828125,
+        425.6620178222656,
+        357.4540100097656
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 1,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "7\t"
+    },
+    {
+      "block_index": 10,
+      "line_index": 3,
+      "native_text": "-22,2",
+      "bbox": [
+        470.9980163574219,
+        343.6300048828125,
+        493.8555908203125,
+        357.4540100097656
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 5,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "-22,2"
+    },
+    {
+      "block_index": 11,
+      "line_index": 0,
+      "native_text": "Industries alimentaires et du tabac\t",
+      "bbox": [
+        105.27400207519531,
+        367.6300048828125,
+        272.3271789550781,
+        381.4540100097656
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 31,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.4,
+        "shifted_word_ratio": 0.4,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "Industries alimentaires et du tabac\t"
+    },
+    {
+      "block_index": 11,
+      "line_index": 1,
+      "native_text": "114\t",
+      "bbox": [
+        343.2340087890625,
+        367.6300048828125,
+        357.6700134277344,
+        381.4540100097656
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 3,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "114\t"
+    },
+    {
+      "block_index": 11,
+      "line_index": 2,
+      "native_text": "124\t",
+      "bbox": [
+        408.98199462890625,
+        367.6300048828125,
+        425.67401123046875,
+        381.4540100097656
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 3,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "124\t"
+    },
+    {
+      "block_index": 11,
+      "line_index": 3,
+      "native_text": "8,8",
+      "bbox": [
+        479.4939880371094,
+        367.6300048828125,
+        493.8699951171875,
+        381.4540100097656
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 3,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "8,8"
+    },
+    {
+      "block_index": 12,
+      "line_index": 0,
+      "native_text": "Industries du textile\t",
+      "bbox": [
+        105.27400207519531,
+        391.6300048828125,
+        203.202392578125,
+        405.4540100097656
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 19,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.3333,
+        "shifted_word_ratio": 0.3333,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "Industries du textile\t"
+    },
+    {
+      "block_index": 12,
+      "line_index": 1,
+      "native_text": "68\t",
+      "bbox": [
+        343.25799560546875,
+        391.6300048828125,
+        357.6700134277344,
+        405.4540100097656
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 2,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "68\t"
+    },
+    {
+      "block_index": 12,
+      "line_index": 2,
+      "native_text": "60\t",
+      "bbox": [
+        411.166015625,
+        391.6300048828125,
+        425.6620178222656,
+        405.4540100097656
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 2,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "60\t"
+    },
+    {
+      "block_index": 12,
+      "line_index": 3,
+      "native_text": "-11,8",
+      "bbox": [
+        475.197998046875,
+        391.6300048828125,
+        493.8580017089844,
+        405.4540100097656
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 5,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "-11,8"
+    },
+    {
+      "block_index": 13,
+      "line_index": 0,
+      "native_text": "Industries du papier & de l’édition\t",
+      "bbox": [
+        105.27400207519531,
+        415.6300048828125,
+        270.26202392578125,
+        429.4540100097656
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 30,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.3333,
+        "shifted_word_ratio": 0.3333,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "Industries du papier & de l’édition\t"
+    },
+    {
+      "block_index": 13,
+      "line_index": 1,
+      "native_text": "62\t",
+      "bbox": [
+        344.1820068359375,
+        415.6300048828125,
+        357.6700134277344,
+        429.4540100097656
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 2,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "62\t"
+    },
+    {
+      "block_index": 13,
+      "line_index": 2,
+      "native_text": "60\t",
+      "bbox": [
+        411.166015625,
+        415.6300048828125,
+        425.6620178222656,
+        429.4540100097656
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 2,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "60\t"
+    },
+    {
+      "block_index": 13,
+      "line_index": 3,
+      "native_text": "-3,2",
+      "bbox": [
+        476.8900146484375,
+        415.6300048828125,
+        493.8580017089844,
+        429.4540100097656
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "-3,2"
+    },
+    {
+      "block_index": 14,
+      "line_index": 0,
+      "native_text": "Industries chimiques\t",
+      "bbox": [
+        105.27400207519531,
+        439.6300048828125,
+        206.07398986816406,
+        453.4540100097656
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 19,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "Industries chimiques\t"
+    },
+    {
+      "block_index": 14,
+      "line_index": 1,
+      "native_text": "124\t",
+      "bbox": [
+        340.97802734375,
+        439.6300048828125,
+        357.6700439453125,
+        453.4540100097656
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 3,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "124\t"
+    },
+    {
+      "block_index": 14,
+      "line_index": 2,
+      "native_text": "104\t",
+      "bbox": [
+        408.2140197753906,
+        439.6300048828125,
+        425.6740417480469,
+        453.4540100097656
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 3,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "104\t"
+    },
+    {
+      "block_index": 14,
+      "line_index": 3,
+      "native_text": "-16,1",
+      "bbox": [
+        475.7740173339844,
+        439.6300048828125,
+        493.8688049316406,
+        453.4540100097656
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 5,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "-16,1"
+    },
+    {
+      "block_index": 15,
+      "line_index": 0,
+      "native_text": "Industries des matériaux de construction\t",
+      "bbox": [
+        105.27400207519531,
+        463.6300048828125,
+        303.6748046875,
+        477.4540100097656
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 36,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.4,
+        "shifted_word_ratio": 0.4,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "Industries des matériaux de construction\t"
+    },
+    {
+      "block_index": 15,
+      "line_index": 1,
+      "native_text": "507\t",
+      "bbox": [
+        338.3380126953125,
+        463.6300048828125,
+        357.6700134277344,
+        477.4540100097656
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 3,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "507\t"
+    },
+    {
+      "block_index": 15,
+      "line_index": 2,
+      "native_text": "381\t",
+      "bbox": [
+        408.8500061035156,
+        463.6300048828125,
+        425.6620178222656,
+        477.4540100097656
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 3,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "381\t"
+    },
+    {
+      "block_index": 15,
+      "line_index": 3,
+      "native_text": "-24,9",
+      "bbox": [
+        470.83001708984375,
+        463.6300048828125,
+        493.8555908203125,
+        477.4540100097656
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 5,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "-24,9"
+    },
+    {
+      "block_index": 16,
+      "line_index": 0,
+      "native_text": "Industries métallurgiques de base\t",
+      "bbox": [
+        105.27400207519531,
+        487.6300048828125,
+        267.32440185546875,
+        501.4540100097656
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 30,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.25,
+        "shifted_word_ratio": 0.25,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "Industries métallurgiques de base\t"
+    },
+    {
+      "block_index": 16,
+      "line_index": 1,
+      "native_text": "11\t",
+      "bbox": [
+        348.94598388671875,
+        487.6300048828125,
+        357.66998291015625,
+        501.4540100097656
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 2,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "11\t"
+    },
+    {
+      "block_index": 16,
+      "line_index": 2,
+      "native_text": "9\t",
+      "bbox": [
+        417.2859802246094,
+        487.6300048828125,
+        425.6619873046875,
+        501.4540100097656
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 1,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "9\t"
+    },
+    {
+      "block_index": 16,
+      "line_index": 3,
+      "native_text": "-18,2",
+      "bbox": [
+        472.9059753417969,
+        487.6300048828125,
+        493.85797119140625,
+        501.4540100097656
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 5,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "-18,2"
+    },
+    {
+      "block_index": 17,
+      "line_index": 0,
+      "native_text": "Industries diverses\t",
+      "bbox": [
+        105.27400207519531,
+        511.6300354003906,
+        196.03720092773438,
+        525.4540405273438
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 18,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "Industries diverses\t"
+    },
+    {
+      "block_index": 17,
+      "line_index": 1,
+      "native_text": "56\t",
+      "bbox": [
+        343.833984375,
+        511.6300354003906,
+        357.6700134277344,
+        525.4540405273438
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 2,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "56\t"
+    },
+    {
+      "block_index": 17,
+      "line_index": 2,
+      "native_text": "55\t",
+      "bbox": [
+        412.33001708984375,
+        511.6300354003906,
+        425.6620178222656,
+        525.4540405273438
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 2,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "55\t"
+    },
+    {
+      "block_index": 17,
+      "line_index": 3,
+      "native_text": "-1,8",
+      "bbox": [
+        478.35400390625,
+        511.6300354003906,
+        493.8580017089844,
+        525.4540405273438
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "-1,8"
+    },
+    {
+      "block_index": 18,
+      "line_index": 0,
+      "native_text": "SOUS - TOTAL (1)\t",
+      "bbox": [
+        105.34300231933594,
+        535.426025390625,
+        193.0294189453125,
+        549.5140380859375
+      ],
+      "fonts": [
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 13,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "SOUS - TOTAL (1)\t"
+    },
+    {
+      "block_index": 18,
+      "line_index": 1,
+      "native_text": "951\t",
+      "bbox": [
+        339.9070129394531,
+        535.426025390625,
+        357.5710144042969,
+        549.5140380859375
+      ],
+      "fonts": [
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 3,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "951\t"
+    },
+    {
+      "block_index": 18,
+      "line_index": 2,
+      "native_text": "800\t",
+      "bbox": [
+        404.4429931640625,
+        535.426025390625,
+        425.57501220703125,
+        549.5140380859375
+      ],
+      "fonts": [
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 3,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "800\t"
+    },
+    {
+      "block_index": 18,
+      "line_index": 3,
+      "native_text": "-15,9",
+      "bbox": [
+        472.0989990234375,
+        535.426025390625,
+        493.8646240234375,
+        549.5140380859375
+      ],
+      "fonts": [
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 5,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "-15,9"
+    },
+    {
+      "block_index": 19,
+      "line_index": 0,
+      "native_text": "Agriculture et pompage\t",
+      "bbox": [
+        104.36399841308594,
+        559.6300048828125,
+        220.8563995361328,
+        573.4540405273438
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 20,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.3333,
+        "shifted_word_ratio": 0.3333,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "Agriculture et pompage\t"
+    },
+    {
+      "block_index": 19,
+      "line_index": 1,
+      "native_text": "30\t",
+      "bbox": [
+        343.02001953125,
+        559.6300048828125,
+        357.6720275878906,
+        573.4540405273438
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 2,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "30\t"
+    },
+    {
+      "block_index": 19,
+      "line_index": 2,
+      "native_text": "33\t",
+      "bbox": [
+        412.44000244140625,
+        559.6300048828125,
+        425.676025390625,
+        573.4540405273438
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 2,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "33\t"
+    },
+    {
+      "block_index": 19,
+      "line_index": 3,
+      "native_text": "10,0",
+      "bbox": [
+        476.1719970703125,
+        559.6300048828125,
+        493.8719787597656,
+        573.4540405273438
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "10,0"
+    },
+    {
+      "block_index": 20,
+      "line_index": 0,
+      "native_text": "Transport \t",
+      "bbox": [
+        103.92400360107422,
+        583.6300048828125,
+        155.31521606445312,
+        597.4540405273438
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 9,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "Transport \t"
+    },
+    {
+      "block_index": 20,
+      "line_index": 1,
+      "native_text": "5\t",
+      "bbox": [
+        348.4480285644531,
+        583.6300048828125,
+        357.6760559082031,
+        597.4540405273438
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 1,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "5\t"
+    },
+    {
+      "block_index": 20,
+      "line_index": 2,
+      "native_text": "3\t",
+      "bbox": [
+        416.70404052734375,
+        583.6300048828125,
+        425.6800537109375,
+        597.4540405273438
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 1,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "3\t"
+    },
+    {
+      "block_index": 20,
+      "line_index": 3,
+      "native_text": "-40,0",
+      "bbox": [
+        469.4320373535156,
+        583.6300048828125,
+        493.87481689453125,
+        597.4540405273438
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 5,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "-40,0"
+    },
+    {
+      "block_index": 21,
+      "line_index": 0,
+      "native_text": "Tourisme\t",
+      "bbox": [
+        103.92400360107422,
+        607.6300048828125,
+        150.47080993652344,
+        621.4540405273438
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 8,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "Tourisme\t"
+    },
+    {
+      "block_index": 21,
+      "line_index": 1,
+      "native_text": "48\t",
+      "bbox": [
+        342.1600036621094,
+        607.6300048828125,
+        357.676025390625,
+        621.4540405273438
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 2,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "48\t"
+    },
+    {
+      "block_index": 21,
+      "line_index": 2,
+      "native_text": "23\t",
+      "bbox": [
+        411.2560119628906,
+        607.6300048828125,
+        425.6800231933594,
+        621.4540405273438
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 2,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "23\t"
+    },
+    {
+      "block_index": 21,
+      "line_index": 3,
+      "native_text": "-52,1",
+      "bbox": [
+        474.0639953613281,
+        607.6300048828125,
+        493.87115478515625,
+        621.4540405273438
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 5,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "-52,1"
+    },
+    {
+      "block_index": 22,
+      "line_index": 0,
+      "native_text": "INDUSTRIES",
+      "bbox": [
+        78.46309661865234,
+        405.5406188964844,
+        92.55109405517578,
+        466.34100341796875
+      ],
+      "fonts": [
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 10,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "INDUSTRIES"
+    },
+    {
+      "block_index": 22,
+      "line_index": 1,
+      "native_text": "AUTRES",
+      "bbox": [
+        78.46309661865234,
+        585.2194213867188,
+        92.55109405517578,
+        625.2369995117188
+      ],
+      "fonts": [
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 6,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "AUTRES"
+    },
+    {
+      "block_index": 23,
+      "line_index": 0,
+      "native_text": "Services\t",
+      "bbox": [
+        104.9800033569336,
+        631.6300048828125,
+        146.726806640625,
+        645.4540405273438
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 8,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "Services\t"
+    },
+    {
+      "block_index": 23,
+      "line_index": 1,
+      "native_text": "24\t",
+      "bbox": [
+        343.84002685546875,
+        631.6300048828125,
+        357.6760559082031,
+        645.4540405273438
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 2,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "24\t"
+    },
+    {
+      "block_index": 23,
+      "line_index": 2,
+      "native_text": "19\t",
+      "bbox": [
+        413.8480529785156,
+        631.6300048828125,
+        425.6800537109375,
+        645.4540405273438
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 2,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "19\t"
+    },
+    {
+      "block_index": 23,
+      "line_index": 3,
+      "native_text": "-20,8",
+      "bbox": [
+        469.9600524902344,
+        631.6300048828125,
+        493.87603759765625,
+        645.4540405273438
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 5,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "-20,8"
+    },
+    {
+      "block_index": 24,
+      "line_index": 0,
+      "native_text": "SOUS - TOTAL (2)\t",
+      "bbox": [
+        105.34300231933594,
+        656.426025390625,
+        194.7094268798828,
+        670.5140380859375
+      ],
+      "fonts": [
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 13,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "SOUS - TOTAL (2)\t"
+    },
+    {
+      "block_index": 24,
+      "line_index": 1,
+      "native_text": "107\t",
+      "bbox": [
+        339.79901123046875,
+        656.426025390625,
+        357.5710144042969,
+        670.5140380859375
+      ],
+      "fonts": [
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 3,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "107\t"
+    },
+    {
+      "block_index": 24,
+      "line_index": 2,
+      "native_text": "78\t",
+      "bbox": [
+        411.9309997558594,
+        656.426025390625,
+        425.5630187988281,
+        670.5140380859375
+      ],
+      "fonts": [
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 2,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "78\t"
+    },
+    {
+      "block_index": 24,
+      "line_index": 3,
+      "native_text": "-27,1",
+      "bbox": [
+        473.7550048828125,
+        656.426025390625,
+        493.85260009765625,
+        670.5140380859375
+      ],
+      "fonts": [
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 5,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "-27,1"
+    },
+    {
+      "block_index": 25,
+      "line_index": 0,
+      "native_text": "TOTAL\t",
+      "bbox": [
+        104.70999908447266,
+        679.426025390625,
+        140.59359741210938,
+        693.5140380859375
+      ],
+      "fonts": [
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 5,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "TOTAL\t"
+    },
+    {
+      "block_index": 25,
+      "line_index": 1,
+      "native_text": "1 058\t",
+      "bbox": [
+        330.02197265625,
+        679.426025390625,
+        357.573974609375,
+        693.5140380859375
+      ],
+      "fonts": [
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "1 058\t"
+    },
+    {
+      "block_index": 25,
+      "line_index": 2,
+      "native_text": "878\t",
+      "bbox": [
+        405.0939636230469,
+        679.426025390625,
+        425.5779724121094,
+        693.5140380859375
+      ],
+      "fonts": [
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 3,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "878\t"
+    },
+    {
+      "block_index": 25,
+      "line_index": 3,
+      "native_text": "-17,0",
+      "bbox": [
+        472.58197021484375,
+        679.426025390625,
+        493.8699645996094,
+        693.5140380859375
+      ],
+      "fonts": [
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 5,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "-17,0"
+    },
+    {
+      "block_index": 27,
+      "line_index": 0,
+      "native_text": "40",
+      "bbox": [
+        504.427001953125,
+        762.02880859375,
+        524.2669677734375,
+        782.956787109375
+      ],
+      "fonts": [
+        "Futura-Light"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 2,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "40"
+    },
+    {
+      "block_index": 28,
+      "line_index": 0,
+      "native_text": "RAPPORT ANNUEL 2020",
+      "bbox": [
+        407.7120056152344,
+        784.482421875,
+        504.60693359375,
+        796.2544555664062
+      ],
+      "fonts": [
+        "Futura-Light"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 17,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "RAPPORT ANNUEL 2020"
+    }
+  ]
+}

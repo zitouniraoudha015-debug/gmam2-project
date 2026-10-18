@@ -1,0 +1,270 @@
+{
+  "schema_version": "teip.table_vision.v1",
+  "report": "Rapport_Annuel_steg_2020_fr",
+  "source_image": "Rapport_Annuel_steg_2020_fr_p031_table001_Evolution de l'energie non distribuee.png",
+  "source_image_path": "C:\\Users\\Adam\\Desktop\\energy\\reports_parsed\\Rapport_Annuel_steg_2020_fr\\tables\\Rapport_Annuel_steg_2020_fr_p031_table001_Evolution de l'energie non distribuee.png",
+  "page": 31,
+  "title_from_filename": "Evolution de l'energie non distribuee",
+  "model_requested": "google/gemma-4-31b-it",
+  "model_used": "google/gemma-4-31b-it",
+  "analyzed_at": "2026-10-13T15:36:56.223043+00:00",
+  "status": "success",
+  "analysis": {
+    "title": "Evolution de l'energie non distribuee",
+    "table_type": "operational_indicators",
+    "unit_context": "GWh",
+    "language": "French",
+    "year_context": null,
+    "columns": [
+      {
+        "column_id": "c_year",
+        "label": "Années",
+        "kind": "year",
+        "year": null,
+        "unit": null,
+        "base_year": null
+      },
+      {
+        "column_id": "c_critere_m",
+        "label": "Critère M(1)",
+        "kind": "value",
+        "year": null,
+        "unit": "mn",
+        "base_year": null
+      },
+      {
+        "column_id": "c_critere_b",
+        "label": "Critère B(2)",
+        "kind": "value",
+        "year": null,
+        "unit": "mn",
+        "base_year": null
+      },
+      {
+        "column_id": "c_incidents",
+        "label": "Incidents",
+        "kind": "value",
+        "year": null,
+        "unit": "GWh",
+        "base_year": null
+      },
+      {
+        "column_id": "c_travaux",
+        "label": "Travaux",
+        "kind": "value",
+        "year": null,
+        "unit": "GWh",
+        "base_year": null
+      },
+      {
+        "column_id": "c_total",
+        "label": "Total",
+        "kind": "value",
+        "year": null,
+        "unit": "GWh",
+        "base_year": null
+      },
+      {
+        "column_id": "c_end_ed",
+        "label": "END/ED(3) ‰",
+        "kind": "share",
+        "year": null,
+        "unit": "‰",
+        "base_year": null
+      }
+    ],
+    "rows": [
+      {
+        "row_id": "r2018",
+        "label": "2018",
+        "parent_row_id": null,
+        "level": 0,
+        "role": "component",
+        "section": null,
+        "cells": {
+          "c_year": {
+            "raw": "2018",
+            "value": 2018,
+            "status": "observed",
+            "note": null
+          },
+          "c_critere_m": {
+            "raw": "128 mn",
+            "value": 128,
+            "status": "observed",
+            "note": null
+          },
+          "c_critere_b": {
+            "raw": "172 mn",
+            "value": 172,
+            "status": "observed",
+            "note": null
+          },
+          "c_incidents": {
+            "raw": "6,298",
+            "value": 6.298,
+            "status": "observed",
+            "note": null
+          },
+          "c_travaux": {
+            "raw": "3,052",
+            "value": 3.052,
+            "status": "observed",
+            "note": null
+          },
+          "c_total": {
+            "raw": "9,350",
+            "value": 9.35,
+            "status": "observed",
+            "note": null
+          },
+          "c_end_ed": {
+            "raw": "0,65",
+            "value": 0.65,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r2019",
+        "label": "2019",
+        "parent_row_id": null,
+        "level": 0,
+        "role": "component",
+        "section": null,
+        "cells": {
+          "c_year": {
+            "raw": "2019",
+            "value": 2019,
+            "status": "observed",
+            "note": null
+          },
+          "c_critere_m": {
+            "raw": "170 mn",
+            "value": 170,
+            "status": "observed",
+            "note": null
+          },
+          "c_critere_b": {
+            "raw": "214 mn",
+            "value": 214,
+            "status": "observed",
+            "note": null
+          },
+          "c_incidents": {
+            "raw": "10,046",
+            "value": 10.046,
+            "status": "observed",
+            "note": null
+          },
+          "c_travaux": {
+            "raw": "4,101",
+            "value": 4.101,
+            "status": "observed",
+            "note": null
+          },
+          "c_total": {
+            "raw": "14,147",
+            "value": 14.147,
+            "status": "observed",
+            "note": null
+          },
+          "c_end_ed": {
+            "raw": "0,93",
+            "value": 0.93,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r2020",
+        "label": "2020",
+        "parent_row_id": null,
+        "level": 0,
+        "role": "component",
+        "section": null,
+        "cells": {
+          "c_year": {
+            "raw": "2020",
+            "value": 2020,
+            "status": "observed",
+            "note": null
+          },
+          "c_critere_m": {
+            "raw": "138 mn",
+            "value": 138,
+            "status": "observed",
+            "note": null
+          },
+          "c_critere_b": {
+            "raw": "176 mn",
+            "value": 176,
+            "status": "observed",
+            "note": null
+          },
+          "c_incidents": {
+            "raw": "9,939",
+            "value": 9.939,
+            "status": "observed",
+            "note": null
+          },
+          "c_travaux": {
+            "raw": "2,567",
+            "value": 2.567,
+            "status": "observed",
+            "note": null
+          },
+          "c_total": {
+            "raw": "12,506",
+            "value": 12.506,
+            "status": "observed",
+            "note": null
+          },
+          "c_end_ed": {
+            "raw": "0,88",
+            "value": 0.88,
+            "status": "observed",
+            "note": null
+          }
+        }
+      }
+    ],
+    "footnotes": [
+      "(1) Critère M : rapport de l'énergie non distribuée aux clients MT par rapport à la puissance totale installée des clients MT",
+      "(2) Critère B : rapport de l'énergie non distribuée aux clients BT par rapport à la puissance totale installée des clients BT",
+      "(3) END/ED : Energie Non Distribuée/Energie Distribuée"
+    ],
+    "uncertainties": [],
+    "confidence": "high"
+  },
+  "raw_model_response": null,
+  "validation_errors": [],
+  "usage": {
+    "prompt_tokens": 1264,
+    "completion_tokens": 1858,
+    "total_tokens": 3122,
+    "cost": 0.00074548,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00074548,
+      "upstream_inference_prompt_cost": 0.00011376,
+      "upstream_inference_completions_cost": 0.00063172
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "error": null,
+  "duration_seconds": 88.44,
+  "image_sha256": "69bcb08aed19b2315115ba4f4a2b3957049b0c6985b40331efa480a76104b68d"
+}

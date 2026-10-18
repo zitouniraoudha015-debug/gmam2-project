@@ -1,0 +1,823 @@
+{
+  "page": 16,
+  "page_width": 595.2760009765625,
+  "page_height": 841.8900146484375,
+  "lines": [
+    {
+      "text": "BILANS ET CHIFFRES CLES",
+      "native_text": "BILANS ET CHIFFRES CLES",
+      "bbox": [
+        88.11019897460938,
+        80.85299682617188,
+        212.43621826171875,
+        94.67699432373047
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 0,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "EVOLUTION DU NOMBRE DE CLIENTS BASSE TENSION",
+      "native_text": "EVOLUTION DU NOMBRE DE CLIENTS BASSE TENSION",
+      "bbox": [
+        71.25489807128906,
+        113.38398742675781,
+        383.454833984375,
+        129.51197814941406
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 2,
+      "line_index": 0,
+      "heading_level": 3
+    },
+    {
+      "text": "4,21",
+      "native_text": "4,21",
+      "bbox": [
+        320.34503173828125,
+        145.0628662109375,
+        337.04302978515625,
+        157.03765869140625
+      ],
+      "font_size": 10.592450141906738,
+      "bold": true,
+      "method": "native",
+      "block_index": 3,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "4,3",
+      "native_text": "4,3",
+      "bbox": [
+        183.2332305908203,
+        139.36618041992188,
+        195.29782104492188,
+        151.0146484375
+      ],
+      "font_size": 10.062775611877441,
+      "bold": false,
+      "method": "native",
+      "block_index": 3,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "4,2",
+      "native_text": "4,2",
+      "bbox": [
+        183.92431640625,
+        157.24404907226562,
+        196.1976776123047,
+        168.90155029296875
+      ],
+      "font_size": 10.062775611877441,
+      "bold": false,
+      "method": "native",
+      "block_index": 4,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "4,1",
+      "native_text": "4,1",
+      "bbox": [
+        187.2459259033203,
+        175.12196350097656,
+        197.09751892089844,
+        186.67462158203125
+      ],
+      "font_size": 10.062775611877441,
+      "bold": false,
+      "method": "native",
+      "block_index": 5,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "4,03",
+      "native_text": "4,03",
+      "bbox": [
+        268.1830139160156,
+        181.47686767578125,
+        285.60699462890625,
+        193.22726440429688
+      ],
+      "font_size": 10.592450141906738,
+      "bold": false,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "4,12",
+      "native_text": "4,12",
+      "bbox": [
+        296.1670227050781,
+        167.70684814453125,
+        310.9510192871094,
+        179.45724487304688
+      ],
+      "font_size": 10.592450141906738,
+      "bold": false,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "4,0",
+      "native_text": "4,0",
+      "bbox": [
+        185.13946533203125,
+        192.99977111816406,
+        197.9973907470703,
+        204.68255615234375
+      ],
+      "font_size": 10.062775611877441,
+      "bold": false,
+      "method": "native",
+      "block_index": 7,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "3,91",
+      "native_text": "3,91",
+      "bbox": [
+        240.9140167236328,
+        199.500244140625,
+        255.8190155029297,
+        211.25064086914062
+      ],
+      "font_size": 10.592450141906738,
+      "bold": false,
+      "method": "native",
+      "block_index": 8,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "3,9",
+      "native_text": "3,9",
+      "bbox": [
+        186.93704223632812,
+        210.87765502929688,
+        198.89724731445312,
+        222.52154541015625
+      ],
+      "font_size": 10.062775611877441,
+      "bold": false,
+      "method": "native",
+      "block_index": 9,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "3,82",
+      "native_text": "3,82",
+      "bbox": [
+        211.5330047607422,
+        219.51263427734375,
+        228.62701416015625,
+        231.26303100585938
+      ],
+      "font_size": 10.592450141906738,
+      "bold": false,
+      "method": "native",
+      "block_index": 10,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "3,8",
+      "native_text": "3,8",
+      "bbox": [
+        187.45066833496094,
+        228.7554931640625,
+        199.79708862304688,
+        240.4161376953125
+      ],
+      "font_size": 10.062775611877441,
+      "bold": false,
+      "method": "native",
+      "block_index": 11,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "3,7",
+      "native_text": "3,7",
+      "bbox": [
+        189.19606018066406,
+        246.63336181640625,
+        200.69696044921875,
+        258.25738525390625
+      ],
+      "font_size": 10.062775611877441,
+      "bold": false,
+      "method": "native",
+      "block_index": 13,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "3,6",
+      "native_text": "3,6",
+      "bbox": [
+        189.35476684570312,
+        264.5112609863281,
+        201.59681701660156,
+        276.1673583984375
+      ],
+      "font_size": 10.062775611877441,
+      "bold": false,
+      "method": "native",
+      "block_index": 17,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "2016 ",
+      "native_text": "2016 ",
+      "bbox": [
+        218.58094787597656,
+        272.9134521484375,
+        240.7154083251953,
+        286.9893798828125
+      ],
+      "font_size": 10.062877655029297,
+      "bold": false,
+      "method": "native",
+      "block_index": 18,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "2017 2018 2019 2020",
+      "native_text": "2017 2018 2019 2020",
+      "bbox": [
+        247.9429168701172,
+        256.62017822265625,
+        348.2728576660156,
+        282.54150390625
+      ],
+      "font_size": 10.062877655029297,
+      "bold": false,
+      "method": "native",
+      "block_index": 18,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "Années",
+      "native_text": "Années",
+      "bbox": [
+        383.62200927734375,
+        294.2380065917969,
+        413.2420349121094,
+        305.7480163574219
+      ],
+      "font_size": 10.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 42,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "EVOLUTION DU NOMBRE DE CLIENTS BASSE PRESSION",
+      "native_text": "EVOLUTION DU NOMBRE DE CLIENTS BASSE PRESSION",
+      "bbox": [
+        71.25489807128906,
+        334.4859924316406,
+        386.880615234375,
+        350.614013671875
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 62,
+      "line_index": 0,
+      "heading_level": 3
+    },
+    {
+      "text": "0,95",
+      "native_text": "0,95",
+      "bbox": [
+        321.25201416015625,
+        349.18603515625,
+        339.9410095214844,
+        360.926025390625
+      ],
+      "font_size": 10.488088607788086,
+      "bold": true,
+      "method": "native",
+      "block_index": 63,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "1,0",
+      "native_text": "1,0",
+      "bbox": [
+        186.7892303466797,
+        352.27056884765625,
+        197.42372131347656,
+        363.6300964355469
+      ],
+      "font_size": 9.963682174682617,
+      "bold": false,
+      "method": "native",
+      "block_index": 63,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "0,89",
+      "native_text": "0,89",
+      "bbox": [
+        268.9800109863281,
+        375.3059997558594,
+        287.5810241699219,
+        386.8260192871094
+      ],
+      "font_size": 10.488088607788086,
+      "bold": false,
+      "method": "native",
+      "block_index": 64,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "0,93",
+      "native_text": "0,93",
+      "bbox": [
+        297.1730041503906,
+        368.97601318359375,
+        314.3550109863281,
+        380.49603271484375
+      ],
+      "font_size": 10.488088607788086,
+      "bold": false,
+      "method": "native",
+      "block_index": 64,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "0,9",
+      "native_text": "0,9",
+      "bbox": [
+        186.25115966796875,
+        383.06463623046875,
+        199.00469970703125,
+        394.5140686035156
+      ],
+      "font_size": 9.963682174682617,
+      "bold": false,
+      "method": "native",
+      "block_index": 65,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "0,82",
+      "native_text": "0,82",
+      "bbox": [
+        211.62600708007812,
+        407.1759948730469,
+        229.55601501464844,
+        418.6960144042969
+      ],
+      "font_size": 10.488088607788086,
+      "bold": false,
+      "method": "native",
+      "block_index": 66,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "0,85",
+      "native_text": "0,85",
+      "bbox": [
+        242.22801208496094,
+        394.4360046386719,
+        260.4880065917969,
+        405.9560241699219
+      ],
+      "font_size": 10.488088607788086,
+      "bold": false,
+      "method": "native",
+      "block_index": 66,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "0,8",
+      "native_text": "0,8",
+      "bbox": [
+        187.44589233398438,
+        413.8587341308594,
+        200.5856475830078,
+        425.3245544433594
+      ],
+      "font_size": 9.963682174682617,
+      "bold": false,
+      "method": "native",
+      "block_index": 67,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "0,7",
+      "native_text": "0,7",
+      "bbox": [
+        189.87237548828125,
+        444.6528015136719,
+        202.16661071777344,
+        456.082763671875
+      ],
+      "font_size": 9.963682174682617,
+      "bold": false,
+      "method": "native",
+      "block_index": 68,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "Années",
+      "native_text": "Années",
+      "bbox": [
+        357.1650085449219,
+        469.01202392578125,
+        381.8718566894531,
+        486.0880126953125
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 73,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "0,6",
+      "native_text": "0,6",
+      "bbox": [
+        190.71218872070312,
+        475.4468994140625,
+        203.74757385253906,
+        486.9082946777344
+      ],
+      "font_size": 9.963682174682617,
+      "bold": false,
+      "method": "native",
+      "block_index": 74,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "2016 ",
+      "native_text": "2016 ",
+      "bbox": [
+        220.70693969726562,
+        483.200439453125,
+        242.84140014648438,
+        497.00030517578125
+      ],
+      "font_size": 9.963692665100098,
+      "bold": false,
+      "method": "native",
+      "block_index": 75,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "2017 2018 2019 2020",
+      "native_text": "2017 2018 2019 2020",
+      "bbox": [
+        250.06890869140625,
+        467.2263488769531,
+        350.3988342285156,
+        492.6395568847656
+      ],
+      "font_size": 9.963692665100098,
+      "bold": false,
+      "method": "native",
+      "block_index": 75,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "Années",
+      "native_text": "Années",
+      "bbox": [
+        389.2909851074219,
+        501.1669921875,
+        418.9110107421875,
+        512.677001953125
+      ],
+      "font_size": 10.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 87,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "EVOLUTION DE L’EFFECTIF EN ACTIVITE",
+      "native_text": "EVOLUTION DE L’EFFECTIF EN ACTIVITE",
+      "bbox": [
+        71.25489807128906,
+        539.2890014648438,
+        295.9450378417969,
+        555.4169921875
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 122,
+      "line_index": 0,
+      "heading_level": 3
+    },
+    {
+      "text": "13 501",
+      "native_text": "13 501",
+      "bbox": [
+        325.2324523925781,
+        569.8060302734375,
+        349.9752197265625,
+        580.3720092773438
+      ],
+      "font_size": 9.85900592803955,
+      "bold": true,
+      "method": "native",
+      "block_index": 123,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "14 000",
+      "native_text": "14 000",
+      "bbox": [
+        163.62828063964844,
+        562.4337768554688,
+        191.211181640625,
+        573.8406982421875
+      ],
+      "font_size": 9.858972549438477,
+      "bold": false,
+      "method": "native",
+      "block_index": 123,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "13 063",
+      "native_text": "13 063",
+      "bbox": [
+        296.7420349121094,
+        592.4769897460938,
+        322.03564453125,
+        602.844970703125
+      ],
+      "font_size": 9.85900592803955,
+      "bold": false,
+      "method": "native",
+      "block_index": 124,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "13 000",
+      "native_text": "13 000",
+      "bbox": [
+        166.372314453125,
+        603.3391723632812,
+        193.5021209716797,
+        614.728515625
+      ],
+      "font_size": 9.858972549438477,
+      "bold": false,
+      "method": "native",
+      "block_index": 125,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "12 524",
+      "native_text": "12 524",
+      "bbox": [
+        205.32000732421875,
+        614.3470458984375,
+        230.26800537109375,
+        624.7150268554688
+      ],
+      "font_size": 9.85900592803955,
+      "bold": false,
+      "method": "native",
+      "block_index": 126,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "12 388",
+      "native_text": "12 388",
+      "bbox": [
+        239.11322021484375,
+        619.6480102539062,
+        264.9360046386719,
+        630.0159912109375
+      ],
+      "font_size": 9.85900592803955,
+      "bold": false,
+      "method": "native",
+      "block_index": 126,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "12 031",
+      "native_text": "12 031",
+      "bbox": [
+        269.5044250488281,
+        629.5480346679688,
+        292.5084228515625,
+        639.916015625
+      ],
+      "font_size": 9.85900592803955,
+      "bold": false,
+      "method": "native",
+      "block_index": 126,
+      "line_index": 2,
+      "heading_level": 0
+    },
+    {
+      "text": "12 000",
+      "native_text": "12 000",
+      "bbox": [
+        168.44747924804688,
+        644.2445678710938,
+        195.7930450439453,
+        655.6422729492188
+      ],
+      "font_size": 9.858972549438477,
+      "bold": false,
+      "method": "native",
+      "block_index": 127,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "Nombre en Millions",
+      "native_text": "Nombre en Millions",
+      "bbox": [
+        87.00700378417969,
+        164.83534240722656,
+        100.81900024414062,
+        260.35302734375
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 130,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "Nombre en Millions",
+      "native_text": "Nombre en Millions",
+      "bbox": [
+        87.00700378417969,
+        388.7723388671875,
+        100.81900024414062,
+        484.2900085449219
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 130,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "Nombre",
+      "native_text": "Nombre",
+      "bbox": [
+        87.00700378417969,
+        642.3349609375,
+        100.81900024414062,
+        682.7150268554688
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 130,
+      "line_index": 2,
+      "heading_level": 0
+    },
+    {
+      "text": "11 000",
+      "native_text": "11 000",
+      "bbox": [
+        172.7989501953125,
+        685.1500244140625,
+        198.08396911621094,
+        696.467529296875
+      ],
+      "font_size": 9.858972549438477,
+      "bold": false,
+      "method": "native",
+      "block_index": 133,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "2016 ",
+      "native_text": "2016 ",
+      "bbox": [
+        216.6175537109375,
+        692.9074096679688,
+        240.76419067382812,
+        706.7073364257812
+      ],
+      "font_size": 10.406744956970215,
+      "bold": false,
+      "method": "native",
+      "block_index": 134,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "2017 2018 2019 2020",
+      "native_text": "2017 2018 2019 2020",
+      "bbox": [
+        248.64886474609375,
+        676.9332885742188,
+        358.09979248046875,
+        702.3465576171875
+      ],
+      "font_size": 10.406744956970215,
+      "bold": false,
+      "method": "native",
+      "block_index": 134,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "Années",
+      "native_text": "Années",
+      "bbox": [
+        377.9530029296875,
+        713.7660522460938,
+        407.5730285644531,
+        725.2760620117188
+      ],
+      "font_size": 10.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 159,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "15",
+      "native_text": "15",
+      "bbox": [
+        504.2850036621094,
+        761.3201293945312,
+        524.125,
+        782.2481079101562
+      ],
+      "font_size": 16.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 182,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "RAPPORT ANNUEL 2020",
+      "native_text": "RAPPORT ANNUEL 2020",
+      "bbox": [
+        409.5069885253906,
+        784.482421875,
+        506.4019470214844,
+        796.2544555664062
+      ],
+      "font_size": 9.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 183,
+      "line_index": 0,
+      "heading_level": 0
+    }
+  ]
+}

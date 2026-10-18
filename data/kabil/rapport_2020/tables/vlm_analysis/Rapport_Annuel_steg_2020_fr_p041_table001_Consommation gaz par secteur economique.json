@@ -1,0 +1,516 @@
+{
+  "schema_version": "teip.table_vision.v1",
+  "report": "Rapport_Annuel_steg_2020_fr",
+  "source_image": "Rapport_Annuel_steg_2020_fr_p041_table001_Consommation gaz par secteur economique.png",
+  "source_image_path": "C:\\Users\\Adam\\Desktop\\energy\\reports_parsed\\Rapport_Annuel_steg_2020_fr\\tables\\Rapport_Annuel_steg_2020_fr_p041_table001_Consommation gaz par secteur economique.png",
+  "page": 41,
+  "title_from_filename": "Consommation gaz par secteur economique",
+  "model_requested": "google/gemma-4-31b-it",
+  "model_used": "google/gemma-4-31b-it",
+  "analyzed_at": "2026-10-13T15:53:56.194860+00:00",
+  "status": "success",
+  "analysis": {
+    "title": "Consommation gaz par secteur economique",
+    "table_type": "category_breakdown",
+    "unit_context": "ktep",
+    "language": "French",
+    "year_context": "2020",
+    "columns": [
+      {
+        "column_id": "c2019",
+        "label": "2019",
+        "kind": "year",
+        "year": 2019,
+        "unit": "ktep",
+        "base_year": null
+      },
+      {
+        "column_id": "c2020",
+        "label": "2020",
+        "kind": "year",
+        "year": 2020,
+        "unit": "ktep",
+        "base_year": null
+      },
+      {
+        "column_id": "cvar_2020_2019",
+        "label": "Var 2020/2019 en %",
+        "kind": "percentage_variation",
+        "year": null,
+        "unit": "%",
+        "base_year": null
+      }
+    ],
+    "rows": [
+      {
+        "row_id": "r000",
+        "label": "INDUSTRIES",
+        "parent_row_id": null,
+        "level": 0,
+        "role": "heading",
+        "section": "INDUSTRIES",
+        "cells": {}
+      },
+      {
+        "row_id": "r001",
+        "label": "Industries extractives",
+        "parent_row_id": "r000",
+        "level": 1,
+        "role": "component",
+        "section": "INDUSTRIES",
+        "cells": {
+          "c2019": {
+            "raw": "9",
+            "value": 9.0,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "7",
+            "value": 7.0,
+            "status": "observed",
+            "note": null
+          },
+          "cvar_2020_2019": {
+            "raw": "-22,2",
+            "value": -22.2,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r002",
+        "label": "Industries alimentaires et du tabac",
+        "parent_row_id": "r000",
+        "level": 1,
+        "role": "component",
+        "section": "INDUSTRIES",
+        "cells": {
+          "c2019": {
+            "raw": "114",
+            "value": 114.0,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "124",
+            "value": 124.0,
+            "status": "observed",
+            "note": null
+          },
+          "cvar_2020_2019": {
+            "raw": "8,8",
+            "value": 8.8,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r003",
+        "label": "Industries du textile",
+        "parent_row_id": "r000",
+        "level": 1,
+        "role": "component",
+        "section": "INDUSTRIES",
+        "cells": {
+          "c2019": {
+            "raw": "68",
+            "value": 68.0,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "60",
+            "value": 60.0,
+            "status": "observed",
+            "note": null
+          },
+          "cvar_2020_2019": {
+            "raw": "-11,8",
+            "value": -11.8,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r004",
+        "label": "Industries du papier & de l'édition",
+        "parent_row_id": "r000",
+        "level": 1,
+        "role": "component",
+        "section": "INDUSTRIES",
+        "cells": {
+          "c2019": {
+            "raw": "62",
+            "value": 62.0,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "60",
+            "value": 60.0,
+            "status": "observed",
+            "note": null
+          },
+          "cvar_2020_2019": {
+            "raw": "-3,2",
+            "value": -3.2,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r005",
+        "label": "Industries chimiques",
+        "parent_row_id": "r000",
+        "level": 1,
+        "role": "component",
+        "section": "INDUSTRIES",
+        "cells": {
+          "c2019": {
+            "raw": "124",
+            "value": 124.0,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "104",
+            "value": 104.0,
+            "status": "observed",
+            "note": null
+          },
+          "cvar_2020_2019": {
+            "raw": "-16,1",
+            "value": -16.1,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r006",
+        "label": "Industries des matériaux de construction",
+        "parent_row_id": "r000",
+        "level": 1,
+        "role": "component",
+        "section": "INDUSTRIES",
+        "cells": {
+          "c2019": {
+            "raw": "507",
+            "value": 507.0,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "381",
+            "value": 381.0,
+            "status": "observed",
+            "note": null
+          },
+          "cvar_2020_2019": {
+            "raw": "-24,9",
+            "value": -24.9,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r007",
+        "label": "Industries métallurgiques de base",
+        "parent_row_id": "r000",
+        "level": 1,
+        "role": "component",
+        "section": "INDUSTRIES",
+        "cells": {
+          "c2019": {
+            "raw": "11",
+            "value": 11.0,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "9",
+            "value": 9.0,
+            "status": "observed",
+            "note": null
+          },
+          "cvar_2020_2019": {
+            "raw": "-18,2",
+            "value": -18.2,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r008",
+        "label": "Industries diverses",
+        "parent_row_id": "r000",
+        "level": 1,
+        "role": "component",
+        "section": "INDUSTRIES",
+        "cells": {
+          "c2019": {
+            "raw": "56",
+            "value": 56.0,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "55",
+            "value": 55.0,
+            "status": "observed",
+            "note": null
+          },
+          "cvar_2020_2019": {
+            "raw": "-1,8",
+            "value": -1.8,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r009",
+        "label": "SOUS - TOTAL (1)",
+        "parent_row_id": "r000",
+        "level": 1,
+        "role": "subtotal",
+        "section": "INDUSTRIES",
+        "cells": {
+          "c2019": {
+            "raw": "951",
+            "value": 951.0,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "800",
+            "value": 800.0,
+            "status": "observed",
+            "note": null
+          },
+          "cvar_2020_2019": {
+            "raw": "-15,9",
+            "value": -15.9,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r010",
+        "label": "AUTRES",
+        "parent_row_id": null,
+        "level": 0,
+        "role": "heading",
+        "section": "AUTRES",
+        "cells": {}
+      },
+      {
+        "row_id": "r011",
+        "label": "Agriculture et pompage",
+        "parent_row_id": "r010",
+        "level": 1,
+        "role": "component",
+        "section": "AUTRES",
+        "cells": {
+          "c2019": {
+            "raw": "30",
+            "value": 30.0,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "33",
+            "value": 33.0,
+            "status": "observed",
+            "note": null
+          },
+          "cvar_2020_2019": {
+            "raw": "10,0",
+            "value": 10.0,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r012",
+        "label": "Transport",
+        "parent_row_id": "r010",
+        "level": 1,
+        "role": "component",
+        "section": "AUTRES",
+        "cells": {
+          "c2019": {
+            "raw": "5",
+            "value": 5.0,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "3",
+            "value": 3.0,
+            "status": "observed",
+            "note": null
+          },
+          "cvar_2020_2019": {
+            "raw": "-40,0",
+            "value": -40.0,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r013",
+        "label": "Tourisme",
+        "parent_row_id": "r010",
+        "level": 1,
+        "role": "component",
+        "section": "AUTRES",
+        "cells": {
+          "c2019": {
+            "raw": "48",
+            "value": 48.0,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "23",
+            "value": 23.0,
+            "status": "observed",
+            "note": null
+          },
+          "cvar_2020_2019": {
+            "raw": "-52,1",
+            "value": -52.1,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r014",
+        "label": "Services",
+        "parent_row_id": "r010",
+        "level": 1,
+        "role": "component",
+        "section": "AUTRES",
+        "cells": {
+          "c2019": {
+            "raw": "24",
+            "value": 24.0,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "19",
+            "value": 19.0,
+            "status": "observed",
+            "note": null
+          },
+          "cvar_2020_2019": {
+            "raw": "-20,8",
+            "value": -20.8,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r015",
+        "label": "SOUS - TOTAL (2)",
+        "parent_row_id": "r010",
+        "level": 1,
+        "role": "subtotal",
+        "section": "AUTRES",
+        "cells": {
+          "c2019": {
+            "raw": "107",
+            "value": 107.0,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "78",
+            "value": 78.0,
+            "status": "observed",
+            "note": null
+          },
+          "cvar_2020_2019": {
+            "raw": "-27,1",
+            "value": -27.1,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r016",
+        "label": "TOTAL",
+        "parent_row_id": null,
+        "level": 0,
+        "role": "total",
+        "section": null,
+        "cells": {
+          "c2019": {
+            "raw": "1 058",
+            "value": 1058.0,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "878",
+            "value": 878.0,
+            "status": "observed",
+            "note": null
+          },
+          "cvar_2020_2019": {
+            "raw": "-17,0",
+            "value": -17.0,
+            "status": "observed",
+            "note": null
+          }
+        }
+      }
+    ],
+    "footnotes": [],
+    "uncertainties": [],
+    "confidence": "high"
+  },
+  "raw_model_response": null,
+  "validation_errors": [],
+  "usage": {
+    "prompt_tokens": 1261,
+    "completion_tokens": 3455,
+    "total_tokens": 4716,
+    "cost": 0.0013008,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0013008,
+      "upstream_inference_prompt_cost": 0.0001261,
+      "upstream_inference_completions_cost": 0.0011747
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "error": null,
+  "duration_seconds": 38.21,
+  "image_sha256": "6aedb58334d093cbf7e5b1a7a61334d90249c5cf39668e94fb802d0c7ad252fc"
+}

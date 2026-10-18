@@ -1,0 +1,333 @@
+{
+  "schema_version": "teip.chart_vision.test.v2",
+  "report": "Rapport_Annuel_steg_2020_fr",
+  "source_image": "Rapport_Annuel_steg_2020_fr_p017_fig002_Evolution des investissements.png",
+  "source_image_path": "C:\\Users\\Adam\\Desktop\\energy\\reports_parsed\\Rapport_Annuel_steg_2020_fr\\figures_filtered\\charts_for_extraction\\Rapport_Annuel_steg_2020_fr_p017_fig002_Evolution des investissements.png",
+  "page": 17,
+  "title_from_filename": "Evolution des investissements",
+  "model_requested": "google/gemma-4-31b-it",
+  "model_used": "google/gemma-4-31b-it",
+  "analyzed_at": "2026-10-13T15:03:07.216179+00:00",
+  "status": "success",
+  "analysis": {
+    "title": "Evolution des investissements",
+    "figure_type": "stacked_bar_chart",
+    "language": "French",
+    "description": "A horizontal stacked bar chart showing investments across five categories from 2016 to 2020. Each bar is segmented by color representing different investment sectors, with explicit numerical values printed above each segment.",
+    "subject": "Investment evolution by sector",
+    "x_axis": {
+      "label": "MDT",
+      "unit": "MDT",
+      "categories_or_range": [
+        0,
+        200,
+        400,
+        600,
+        800,
+        1000,
+        1200
+      ],
+      "scale": "linear"
+    },
+    "y_axis": {
+      "label": "Années",
+      "unit": "Year",
+      "range": [
+        "2016",
+        "2020"
+      ],
+      "scale": "categorical"
+    },
+    "legend": [
+      {
+        "label": "Production Electricité",
+        "color": "blue",
+        "description": "Electricity Production"
+      },
+      {
+        "label": "Transport Electricité",
+        "color": "yellow",
+        "description": "Electricity Transport"
+      },
+      {
+        "label": "Distribution Electricité",
+        "color": "grey",
+        "description": "Electricity Distribution"
+      },
+      {
+        "label": "Gaz",
+        "color": "magenta",
+        "description": "Gas"
+      },
+      {
+        "label": "Divers",
+        "color": "green",
+        "description": "Miscellaneous"
+      }
+    ],
+    "time_period": {
+      "start": "2016",
+      "end": "2020",
+      "granularity": "yearly"
+    },
+    "units": [
+      "MDT"
+    ],
+    "data_points": [
+      {
+        "series": "Production Electricité",
+        "category_or_time": "2020",
+        "value": 185,
+        "unit": "MDT",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Transport Electricité",
+        "category_or_time": "2020",
+        "value": 28,
+        "unit": "MDT",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Distribution Electricité",
+        "category_or_time": "2020",
+        "value": 128,
+        "unit": "MDT",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Gaz",
+        "category_or_time": "2020",
+        "value": 77,
+        "unit": "MDT",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Divers",
+        "category_or_time": "2020",
+        "value": 23,
+        "unit": "MDT",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Production Electricité",
+        "category_or_time": "2019",
+        "value": 614,
+        "unit": "MDT",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Transport Electricité",
+        "category_or_time": "2019",
+        "value": 88,
+        "unit": "MDT",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Distribution Electricité",
+        "category_or_time": "2019",
+        "value": 157,
+        "unit": "MDT",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Gaz",
+        "category_or_time": "2019",
+        "value": 101,
+        "unit": "MDT",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Divers",
+        "category_or_time": "2019",
+        "value": 44,
+        "unit": "MDT",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Production Electricité",
+        "category_or_time": "2018",
+        "value": 698,
+        "unit": "MDT",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Transport Electricité",
+        "category_or_time": "2018",
+        "value": 203,
+        "unit": "MDT",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Distribution Electricité",
+        "category_or_time": "2018",
+        "value": 150,
+        "unit": "MDT",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Gaz",
+        "category_or_time": "2018",
+        "value": 95,
+        "unit": "MDT",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Divers",
+        "category_or_time": "2018",
+        "value": 15,
+        "unit": "MDT",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Production Electricité",
+        "category_or_time": "2017",
+        "value": 115,
+        "unit": "MDT",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Transport Electricité",
+        "category_or_time": "2017",
+        "value": 203,
+        "unit": "MDT",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Distribution Electricité",
+        "category_or_time": "2017",
+        "value": 137,
+        "unit": "MDT",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Gaz",
+        "category_or_time": "2017",
+        "value": 86,
+        "unit": "MDT",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Divers",
+        "category_or_time": "2017",
+        "value": 12,
+        "unit": "MDT",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Production Electricité",
+        "category_or_time": "2016",
+        "value": 335,
+        "unit": "MDT",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Transport Electricité",
+        "category_or_time": "2016",
+        "value": 55,
+        "unit": "MDT",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Distribution Electricité",
+        "category_or_time": "2016",
+        "value": 121,
+        "unit": "MDT",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Gaz",
+        "category_or_time": "2016",
+        "value": 79,
+        "unit": "MDT",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Divers",
+        "category_or_time": "2016",
+        "value": 33,
+        "unit": "MDT",
+        "value_kind": "explicit_label",
+        "notes": null
+      }
+    ],
+    "visible_text": [
+      "Années",
+      "MDT",
+      "2020",
+      "2019",
+      "2018",
+      "2017",
+      "2016",
+      "Production Electricité",
+      "Transport Electricité",
+      "Distribution Electricité",
+      "Gaz",
+      "Divers"
+    ],
+    "trends": [
+      "Total investment peaked in 2018 and significantly decreased in 2020.",
+      "Production Electricité showed a massive increase in 2018 and 2019 compared to 2017."
+    ],
+    "key_observations": [
+      "The highest single investment segment was Production Electricité in 2018 (698 MDT).",
+      "The year 2020 shows the lowest total investment among the years with data labels."
+    ],
+    "comparisons": [
+      "Production Electricité is the dominant investment category in 2018 and 2019, but not in 2017."
+    ],
+    "uncertainties": [],
+    "data_extraction_feasibility": "high",
+    "confidence": "high"
+  },
+  "raw_model_response": null,
+  "usage": {
+    "prompt_tokens": 847,
+    "completion_tokens": 2438,
+    "total_tokens": 3285,
+    "cost": 0.00090515,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00090515,
+      "upstream_inference_prompt_cost": 7.623e-05,
+      "upstream_inference_completions_cost": 0.00082892
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "error": null,
+  "duration_seconds": 96.62
+}

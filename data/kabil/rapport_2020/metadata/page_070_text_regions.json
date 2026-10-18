@@ -1,0 +1,391 @@
+{
+  "page": 70,
+  "page_width": 595.2760009765625,
+  "page_height": 841.8900146484375,
+  "lines": [
+    {
+      "text": "MANAGEMENT",
+      "native_text": "MANAGEMENT",
+      "bbox": [
+        79.37010192871094,
+        98.57003784179688,
+        155.00369262695312,
+        112.39403533935547
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 0,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "COOPERATION NATIONALE ET INTERNATIONALE",
+      "native_text": "COOPERATION NATIONALE ET INTERNATIONALE",
+      "bbox": [
+        131.49899291992188,
+        121.94100952148438,
+        463.2813720703125,
+        140.72500610351562
+      ],
+      "font_size": 16.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 2,
+      "line_index": 0,
+      "heading_level": 3
+    },
+    {
+      "text": "En 2020, plusieurs actions ont été réalisées, à savoir :",
+      "native_text": "En 2020, plusieurs actions ont été réalisées, à savoir :",
+      "bbox": [
+        71.46489715576172,
+        151.1470184326172,
+        372.8037414550781,
+        167.58302307128906
+      ],
+      "font_size": 14.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 3,
+      "line_index": 0,
+      "heading_level": 3
+    },
+    {
+      "text": "• La STEG, en tant que Présidente du Comité Maghrébin de l’Electricité (COMELEC), ",
+      "native_text": "• La STEG, en tant que Présidente du Comité Maghrébin de l’Electricité (COMELEC), ",
+      "bbox": [
+        69.73519897460938,
+        178.4860076904297,
+        529.3458251953125,
+        194.92201232910156
+      ],
+      "font_size": 13.929823875427246,
+      "bold": true,
+      "method": "native",
+      "block_index": 4,
+      "line_index": 0,
+      "heading_level": 3
+    },
+    {
+      "text": "a accueilli le 18 février 2020 la réunion annuelle de son Comité Directeur, afin ",
+      "native_text": "a accueilli le 18 février 2020 la réunion annuelle de son Comité Directeur, afin ",
+      "bbox": [
+        79.45680236816406,
+        194.0240020751953,
+        527.1278686523438,
+        210.15199279785156
+      ],
+      "font_size": 13.929823875427246,
+      "bold": false,
+      "method": "native",
+      "block_index": 4,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "d’évaluer les travaux de l’exercice précédent.",
+      "native_text": "d’évaluer les travaux de l’exercice précédent.",
+      "bbox": [
+        79.7562026977539,
+        209.32398986816406,
+        330.71649169921875,
+        225.4519805908203
+      ],
+      "font_size": 13.929823875427246,
+      "bold": false,
+      "method": "native",
+      "block_index": 4,
+      "line_index": 2,
+      "heading_level": 0
+    },
+    {
+      "text": "Cette rencontre a abouti à la déclaration d’une initiative considérée comme la plus ",
+      "native_text": "Cette rencontre a abouti à la déclaration d’une initiative considérée comme la plus ",
+      "bbox": [
+        70.88379669189453,
+        230.05503845214844,
+        526.847412109375,
+        246.4910430908203
+      ],
+      "font_size": 13.859292984008789,
+      "bold": true,
+      "method": "native",
+      "block_index": 5,
+      "line_index": 0,
+      "heading_level": 3
+    },
+    {
+      "text": "importante de l’histoire du COMELEC et qui consiste à développer un plan d’action ",
+      "native_text": "importante de l’histoire du COMELEC et qui consiste à développer un plan d’action ",
+      "bbox": [
+        71.42479705810547,
+        245.3550262451172,
+        527.0962524414062,
+        261.791015625
+      ],
+      "font_size": 13.859292984008789,
+      "bold": true,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 0,
+      "heading_level": 3
+    },
+    {
+      "text": "visant à créer un marché maghrébin intégré pour l’échange d’électricité entre les ",
+      "native_text": "visant à créer un marché maghrébin intégré pour l’échange d’électricité entre les ",
+      "bbox": [
+        70.34159851074219,
+        260.655029296875,
+        526.8473510742188,
+        277.09100341796875
+      ],
+      "font_size": 13.859292984008789,
+      "bold": true,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 1,
+      "heading_level": 3
+    },
+    {
+      "text": "pays du Maghreb, en développant le réseau électrique interconnecté et aussi en ",
+      "native_text": "pays du Maghreb, en développant le réseau électrique interconnecté et aussi en ",
+      "bbox": [
+        71.5634994506836,
+        275.95501708984375,
+        527.1012573242188,
+        292.3909912109375
+      ],
+      "font_size": 13.859292984008789,
+      "bold": true,
+      "method": "native",
+      "block_index": 7,
+      "line_index": 0,
+      "heading_level": 3
+    },
+    {
+      "text": "envisageant la mise en place de grands projets communs de production d’électricité. ",
+      "native_text": "envisageant la mise en place de grands projets communs de production d’électricité. ",
+      "bbox": [
+        71.24829864501953,
+        291.49298095703125,
+        529.2975463867188,
+        307.6210021972656
+      ],
+      "font_size": 13.859292984008789,
+      "bold": false,
+      "method": "native",
+      "block_index": 7,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "• La signature, le 6 Janvier 2020, d’une convention de coopération avec l’Association ",
+      "native_text": "• La signature, le 6 Janvier 2020, d’une convention de coopération avec l’Association ",
+      "bbox": [
+        69.72370147705078,
+        312.2239990234375,
+        527.1499633789062,
+        328.65997314453125
+      ],
+      "font_size": 14.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 7,
+      "line_index": 2,
+      "heading_level": 3
+    },
+    {
+      "text": "Tunisienne de Traitement des Brûlures et des Plaies, ainsi qu’avec l’Institut de ",
+      "native_text": "Tunisienne de Traitement des Brûlures et des Plaies, ainsi qu’avec l’Institut de ",
+      "bbox": [
+        78.54209899902344,
+        327.5240173339844,
+        527.32275390625,
+        343.9599914550781
+      ],
+      "font_size": 14.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 7,
+      "line_index": 3,
+      "heading_level": 3
+    },
+    {
+      "text": "Santé et de Sécurité au Travail, et ce, afin de consolider le principe de la sécurité ",
+      "native_text": "Santé et de Sécurité au Travail, et ce, afin de consolider le principe de la sécurité ",
+      "bbox": [
+        79.71810150146484,
+        342.82403564453125,
+        527.3245849609375,
+        359.260009765625
+      ],
+      "font_size": 14.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 8,
+      "line_index": 0,
+      "heading_level": 3
+    },
+    {
+      "text": "et de la santé au travail pour en faire une culture et un style de vie permanents, ",
+      "native_text": "et de la santé au travail pour en faire une culture et un style de vie permanents, ",
+      "bbox": [
+        79.76010131835938,
+        358.36199951171875,
+        529.392578125,
+        374.4900207519531
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 8,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "de manière à contribuer à la protection sociale et économique de tous les ",
+      "native_text": "de manière à contribuer à la protection sociale et économique de tous les ",
+      "bbox": [
+        79.76010131835938,
+        373.6619873046875,
+        527.516357421875,
+        389.7900085449219
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 8,
+      "line_index": 2,
+      "heading_level": 0
+    },
+    {
+      "text": "employés et cadres de l’entreprise;",
+      "native_text": "employés et cadres de l’entreprise;",
+      "bbox": [
+        79.76010131835938,
+        388.9620056152344,
+        276.2557067871094,
+        405.09002685546875
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 8,
+      "line_index": 3,
+      "heading_level": 0
+    },
+    {
+      "text": "• La signature, le 19 Décembre 2020 ,d’un protocole d’entente entre la STEG et la ",
+      "native_text": "• La signature, le 19 Décembre 2020 ,d’un protocole d’entente entre la STEG et la ",
+      "bbox": [
+        69.72370147705078,
+        409.9309997558594,
+        527.3052978515625,
+        426.05902099609375
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 8,
+      "line_index": 4,
+      "heading_level": 0
+    },
+    {
+      "text": "Société Nationale de Distribution des Pétroles (SNDP) pour la mise en place des ",
+      "native_text": "Société Nationale de Distribution des Pétroles (SNDP) pour la mise en place des ",
+      "bbox": [
+        79.71810150146484,
+        424.9930114746094,
+        527.515869140625,
+        441.4289855957031
+      ],
+      "font_size": 14.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 8,
+      "line_index": 5,
+      "heading_level": 3
+    },
+    {
+      "text": "bornes de recharge des véhicules électriques au niveau des stations services AGIL ",
+      "native_text": "bornes de recharge des véhicules électriques au niveau des stations services AGIL ",
+      "bbox": [
+        79.68810272216797,
+        440.5320129394531,
+        529.845458984375,
+        456.6600341796875
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 8,
+      "line_index": 6,
+      "heading_level": 0
+    },
+    {
+      "text": "et ce, dans le cadre d’un projet pilote visant à tester et à intégrer les voitures ",
+      "native_text": "et ce, dans le cadre d’un projet pilote visant à tester et à intégrer les voitures ",
+      "bbox": [
+        79.76010131835938,
+        455.83099365234375,
+        527.516357421875,
+        471.9590148925781
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 8,
+      "line_index": 7,
+      "heading_level": 0
+    },
+    {
+      "text": "électriques dans le parc automobile national.",
+      "native_text": "électriques dans le parc automobile national.",
+      "bbox": [
+        79.76010131835938,
+        471.1319885253906,
+        332.4950866699219,
+        487.260009765625
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 8,
+      "line_index": 8,
+      "heading_level": 0
+    },
+    {
+      "text": "69",
+      "native_text": "69",
+      "bbox": [
+        504.14300537109375,
+        762.7374267578125,
+        523.9829711914062,
+        783.6654052734375
+      ],
+      "font_size": 16.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 9,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "RAPPORT ANNUEL 2020",
+      "native_text": "RAPPORT ANNUEL 2020",
+      "bbox": [
+        409.5069885253906,
+        784.482421875,
+        506.4019470214844,
+        796.2544555664062
+      ],
+      "font_size": 9.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 10,
+      "line_index": 0,
+      "heading_level": 0
+    }
+  ]
+}

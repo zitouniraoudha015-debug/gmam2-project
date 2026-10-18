@@ -1,0 +1,215 @@
+{
+  "page": 36,
+  "page_width": 595.2760009765625,
+  "page_height": 841.8900146484375,
+  "lines": [
+    {
+      "text": "GAZ NATUREL",
+      "native_text": "GAZ NATUREL",
+      "bbox": [
+        280.8330078125,
+        287.3380126953125,
+        494.59381103515625,
+        329.3860168457031
+      ],
+      "font_size": 36.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 0,
+      "line_index": 0,
+      "heading_level": 1
+    },
+    {
+      "text": "ET GPL",
+      "native_text": "ET GPL",
+      "bbox": [
+        281.4530029296875,
+        319.3380126953125,
+        383.6930236816406,
+        361.3860168457031
+      ],
+      "font_size": 36.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 1,
+      "line_index": 0,
+      "heading_level": 1
+    },
+    {
+      "text": "n PRELEVEMENTS ET ACHATS GAZ",
+      "native_text": "n PRELEVEMENTS ET ACHATS GAZ",
+      "bbox": [
+        321.0400085449219,
+        378.8420104980469,
+        518.1549682617188,
+        395.1940002441406
+      ],
+      "font_size": 14.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 4,
+      "line_index": 0,
+      "heading_level": 3
+    },
+    {
+      "text": "n PRODUCTION GAZ EL BORMA",
+      "native_text": "n PRODUCTION GAZ EL BORMA",
+      "bbox": [
+        321.0400085449219,
+        394.8420104980469,
+        507.9839172363281,
+        411.1940002441406
+      ],
+      "font_size": 14.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 5,
+      "line_index": 0,
+      "heading_level": 3
+    },
+    {
+      "text": "  ET USINE GPL",
+      "native_text": "  ET USINE GPL",
+      "bbox": [
+        320.31500244140625,
+        410.8420104980469,
+        405.46295166015625,
+        427.1940002441406
+      ],
+      "font_size": 14.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 5,
+      "line_index": 1,
+      "heading_level": 3
+    },
+    {
+      "text": "n CONSOMMATION GAZ NATUREL",
+      "native_text": "n CONSOMMATION GAZ NATUREL",
+      "bbox": [
+        321.0400085449219,
+        426.8420104980469,
+        525.5413818359375,
+        443.1940002441406
+      ],
+      "font_size": 14.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 8,
+      "line_index": 0,
+      "heading_level": 3
+    },
+    {
+      "text": "n NOMBRE DE CLIENTS GAZ NATUREL",
+      "native_text": "n NOMBRE DE CLIENTS GAZ NATUREL",
+      "bbox": [
+        321.0400085449219,
+        442.8420104980469,
+        541.2955932617188,
+        459.1940002441406
+      ],
+      "font_size": 14.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 9,
+      "line_index": 0,
+      "heading_level": 3
+    },
+    {
+      "text": "n RESEAU NATIONAL GAZ",
+      "native_text": "n RESEAU NATIONAL GAZ",
+      "bbox": [
+        321.0400085449219,
+        458.8420104980469,
+        472.5317077636719,
+        475.1940002441406
+      ],
+      "font_size": 14.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 10,
+      "line_index": 0,
+      "heading_level": 3
+    },
+    {
+      "text": "n PROGRAMME D’EQUIPEMENT GAZ",
+      "native_text": "n PROGRAMME D’EQUIPEMENT GAZ",
+      "bbox": [
+        321.0400085449219,
+        474.8420104980469,
+        533.6431884765625,
+        491.1940002441406
+      ],
+      "font_size": 14.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 11,
+      "line_index": 0,
+      "heading_level": 3
+    },
+    {
+      "text": "n PERSPECTIVES DE DEVELOPPEMENT",
+      "native_text": "n PERSPECTIVES DE DEVELOPPEMENT",
+      "bbox": [
+        321.0400085449219,
+        490.8420104980469,
+        537.560302734375,
+        507.1940002441406
+      ],
+      "font_size": 14.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 14,
+      "line_index": 0,
+      "heading_level": 3
+    },
+    {
+      "text": "  DU RESEAU GAZ",
+      "native_text": "  DU RESEAU GAZ",
+      "bbox": [
+        320.31500244140625,
+        506.8420104980469,
+        421.99407958984375,
+        523.1940307617188
+      ],
+      "font_size": 14.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 14,
+      "line_index": 1,
+      "heading_level": 3
+    },
+    {
+      "text": "35",
+      "native_text": "35",
+      "bbox": [
+        504.6520080566406,
+        761.3201293945312,
+        523.083984375,
+        782.2481079101562
+      ],
+      "font_size": 16.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 35,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "RAPPORT ANNUEL 2020",
+      "native_text": "RAPPORT ANNUEL 2020",
+      "bbox": [
+        408.56298828125,
+        784.482421875,
+        505.4569396972656,
+        796.2544555664062
+      ],
+      "font_size": 9.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 36,
+      "line_index": 0,
+      "heading_level": 0
+    }
+  ]
+}

@@ -1,0 +1,848 @@
+{
+  "method": "native_lines",
+  "native_quality": {
+    "status": "usable",
+    "characters": 1389,
+    "replacement_ratio": 0.0,
+    "private_use_ratio": 0.0,
+    "odd_glyph_ratio": 0.0,
+    "french_word_ratio": 0.4068,
+    "shifted_word_ratio": 0.3612,
+    "suspicion_score": 0.0,
+    "reason": "none"
+  },
+  "line_count": 28,
+  "suspicious_lines": 0,
+  "ocr_attempted_lines": 0,
+  "repaired_lines": 0,
+  "unrecovered_lines": 0,
+  "ocr_errors": [],
+  "lines": [
+    {
+      "block_index": 0,
+      "line_index": 0,
+      "native_text": "ELECTRICITE",
+      "bbox": [
+        81.96849822998047,
+        86.52304077148438,
+        142.14849853515625,
+        100.34703826904297
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 11,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "ELECTRICITE"
+    },
+    {
+      "block_index": 2,
+      "line_index": 0,
+      "native_text": "PROJETS D’EQUIPEMENT EN MOYENS DE PRODUCTION",
+      "bbox": [
+        71.08809661865234,
+        115.20599365234375,
+        433.7937316894531,
+        133.6379852294922
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 39,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.4286,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "PROJETS D’EQUIPEMENT EN MOYENS DE PRODUCTION"
+    },
+    {
+      "block_index": 3,
+      "line_index": 0,
+      "native_text": "En termes de projets d’équipement en moyens de production, l’année 2020 a ",
+      "bbox": [
+        71.46489715576172,
+        144.1410369873047,
+        527.3053588867188,
+        160.57704162597656
+      ],
+      "fonts": [
+        "Agenda-Bold",
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 62,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.4615,
+        "shifted_word_ratio": 0.3846,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "En termes de projets d’équipement en moyens de production, l’année 2020 a "
+    },
+    {
+      "block_index": 3,
+      "line_index": 1,
+      "native_text": "été caractérisée par:",
+      "bbox": [
+        71.256103515625,
+        160.37904357910156,
+        186.3305206298828,
+        176.5070343017578
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 19,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.6667,
+        "shifted_word_ratio": 0.6667,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "été caractérisée par:"
+    },
+    {
+      "block_index": 4,
+      "line_index": 0,
+      "native_text": "• La réalisation d’environ 98% de la Centrale à Cycle Combiné bi-arbres de Radès, ",
+      "bbox": [
+        75.39299774169922,
+        178.9750213623047,
+        529.3919677734375,
+        195.41102600097656
+      ],
+      "fonts": [
+        "Agenda-Regular",
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 68,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.2857,
+        "shifted_word_ratio": 0.2143,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "• La réalisation d’environ 98% de la Centrale à Cycle Combiné bi-arbres de Radès, "
+    },
+    {
+      "block_index": 4,
+      "line_index": 1,
+      "native_text": "de puissance nette de 457 MW, avec :",
+      "bbox": [
+        82.5947036743164,
+        194.9750213623047,
+        289.57257080078125,
+        211.41102600097656
+      ],
+      "fonts": [
+        "Agenda-Regular",
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 29,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.5,
+        "shifted_word_ratio": 0.5,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "de puissance nette de 457 MW, avec :"
+    },
+    {
+      "block_index": 5,
+      "line_index": 0,
+      "native_text": "• Le redémarrage de la centrale à cycle ouvert le 1er juin 2020;",
+      "bbox": [
+        117.91300201416016,
+        214.04798889160156,
+        454.8312072753906,
+        230.1759796142578
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 52,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.3636,
+        "shifted_word_ratio": 0.2727,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "• Le redémarrage de la centrale à cycle ouvert le 1er juin 2020;"
+    },
+    {
+      "block_index": 5,
+      "line_index": 1,
+      "native_text": "• Le suivi des points de réserve du cycle ouvert ;",
+      "bbox": [
+        117.91300201416016,
+        232.8830108642578,
+        386.2537536621094,
+        249.01100158691406
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 40,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.4444,
+        "shifted_word_ratio": 0.3333,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "• Le suivi des points de réserve du cycle ouvert ;"
+    },
+    {
+      "block_index": 5,
+      "line_index": 2,
+      "native_text": "• Les travaux de montage des équipements électromécaniques et les essais ",
+      "bbox": [
+        117.92400360107422,
+        251.7169952392578,
+        527.4869995117188,
+        267.8450012207031
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 62,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.5,
+        "shifted_word_ratio": 0.4,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "• Les travaux de montage des équipements électromécaniques et les essais "
+    },
+    {
+      "block_index": 5,
+      "line_index": 3,
+      "native_text": "du cycle-vapeur; ",
+      "bbox": [
+        127.94499969482422,
+        267.71697998046875,
+        220.66563415527344,
+        283.8450012207031
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 15,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.3333,
+        "shifted_word_ratio": 0.3333,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "du cycle-vapeur; "
+    },
+    {
+      "block_index": 5,
+      "line_index": 4,
+      "native_text": "• La mise en service industrielle de la totalité de la Centrale à turbines à gaz Borj ",
+      "bbox": [
+        72.55840301513672,
+        286.31402587890625,
+        526.8590087890625,
+        302.75
+      ],
+      "fonts": [
+        "Agenda-Regular",
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 69,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.4375,
+        "shifted_word_ratio": 0.375,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "• La mise en service industrielle de la totalité de la Centrale à turbines à gaz Borj "
+    },
+    {
+      "block_index": 5,
+      "line_index": 5,
+      "native_text": "El Amri/ Mornaguia de puissance nette de 2 x 312 MW le 26 juin 2020 et sa ",
+      "bbox": [
+        82.80349731445312,
+        302.31402587890625,
+        527.3040771484375,
+        318.75
+      ],
+      "fonts": [
+        "Agenda-Bold",
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 57,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.3846,
+        "shifted_word_ratio": 0.3846,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "El Amri/ Mornaguia de puissance nette de 2 x 312 MW le 26 juin 2020 et sa "
+    },
+    {
+      "block_index": 5,
+      "line_index": 6,
+      "native_text": "réception provisoire le 10 novembre 2020 ;",
+      "bbox": [
+        82.73390197753906,
+        318.552001953125,
+        323.4919128417969,
+        334.6800231933594
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 36,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.25,
+        "shifted_word_ratio": 0.25,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "réception provisoire le 10 novembre 2020 ;"
+    },
+    {
+      "block_index": 5,
+      "line_index": 7,
+      "native_text": "• La poursuite des travaux de réalisation de la Centrale Solaire Photovoltaïque à ",
+      "bbox": [
+        72.55840301513672,
+        337.1480407714844,
+        527.0632934570312,
+        353.5840148925781
+      ],
+      "fonts": [
+        "Agenda-Regular",
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 69,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.4167,
+        "shifted_word_ratio": 0.3333,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "• La poursuite des travaux de réalisation de la Centrale Solaire Photovoltaïque à "
+    },
+    {
+      "block_index": 5,
+      "line_index": 8,
+      "native_text": "Tozeur 1 (10 MW) avec la signature, le 4 février 2020, du 2ème avenant au contrat de ",
+      "bbox": [
+        81.37670135498047,
+        353.1480407714844,
+        527.322998046875,
+        369.5840148925781
+      ],
+      "fonts": [
+        "Agenda-Bold",
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 68,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.4615,
+        "shifted_word_ratio": 0.4615,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "Tozeur 1 (10 MW) avec la signature, le 4 février 2020, du 2ème avenant au contrat de "
+    },
+    {
+      "block_index": 6,
+      "line_index": 0,
+      "native_text": "réalisation ayant pour objet le règlement direct des sous-traitants et fournisseurs ",
+      "bbox": [
+        82.73390197753906,
+        369.3860168457031,
+        527.5167846679688,
+        385.5140380859375
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 73,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.3333,
+        "shifted_word_ratio": 0.3333,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "réalisation ayant pour objet le règlement direct des sous-traitants et fournisseurs "
+    },
+    {
+      "block_index": 6,
+      "line_index": 1,
+      "native_text": "stratégiques du Consortium titulaire du marché et la reprise des travaux de génie ",
+      "bbox": [
+        82.53829956054688,
+        385.3860168457031,
+        527.322509765625,
+        401.5140380859375
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 69,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.4615,
+        "shifted_word_ratio": 0.4615,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "stratégiques du Consortium titulaire du marché et la reprise des travaux de génie "
+    },
+    {
+      "block_index": 6,
+      "line_index": 2,
+      "native_text": "civil et de montage pour la mise en service industrielle;",
+      "bbox": [
+        82.5947036743164,
+        401.3860168457031,
+        383.1551208496094,
+        417.5140380859375
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 48,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.5,
+        "shifted_word_ratio": 0.5,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "civil et de montage pour la mise en service industrielle;"
+    },
+    {
+      "block_index": 6,
+      "line_index": 3,
+      "native_text": "• La réalisation d’environ 80% de la Centrale Solaire Photovoltaïque à Tozeur ",
+      "bbox": [
+        72.5698013305664,
+        419.9830322265625,
+        527.6168212890625,
+        436.41900634765625
+      ],
+      "fonts": [
+        "Agenda-Regular",
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 66,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.2727,
+        "shifted_word_ratio": 0.1818,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "• La réalisation d’environ 80% de la Centrale Solaire Photovoltaïque à Tozeur "
+    },
+    {
+      "block_index": 6,
+      "line_index": 4,
+      "native_text": "2 (10 MW), avec 90% du montage et des essais des équipements des champs ",
+      "bbox": [
+        81.89109802246094,
+        435.9830322265625,
+        527.5169677734375,
+        452.41900634765625
+      ],
+      "fonts": [
+        "Agenda-Bold",
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 58,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.5455,
+        "shifted_word_ratio": 0.5455,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "2 (10 MW), avec 90% du montage et des essais des équipements des champs "
+    },
+    {
+      "block_index": 6,
+      "line_index": 5,
+      "native_text": "photovoltaïques (modules, boîtes de jonctions et postes de transformation); ",
+      "bbox": [
+        82.73390197753906,
+        452.22100830078125,
+        527.97998046875,
+        468.3490295410156
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 67,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.3333,
+        "shifted_word_ratio": 0.3333,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "photovoltaïques (modules, boîtes de jonctions et postes de transformation); "
+    },
+    {
+      "block_index": 6,
+      "line_index": 6,
+      "native_text": "• L’attente de la décision finale de la Tutelle pour la réalisation par la STEG de la ",
+      "bbox": [
+        72.55840301513672,
+        470.8180236816406,
+        527.0626220703125,
+        487.2539978027344
+      ],
+      "fonts": [
+        "Agenda-Regular",
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 69,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.6471,
+        "shifted_word_ratio": 0.5882,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "• L’attente de la décision finale de la Tutelle pour la réalisation par la STEG de la "
+    },
+    {
+      "block_index": 6,
+      "line_index": 7,
+      "native_text": "Centrale à Cycle Combiné en bi-arbres de Skhi ra, de six centrales solaires ",
+      "bbox": [
+        82.5010986328125,
+        486.8180236816406,
+        526.889404296875,
+        503.2539978027344
+      ],
+      "fonts": [
+        "Agenda-Bold",
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 63,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.2143,
+        "shifted_word_ratio": 0.2143,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "Centrale à Cycle Combiné en bi-arbres de Skhi ra, de six centrales solaires "
+    },
+    {
+      "block_index": 6,
+      "line_index": 8,
+      "native_text": "photovoltaïques (300 MW) prévues dans les gouvernorats de Sfax, Kasserine, ",
+      "bbox": [
+        82.91629791259766,
+        502.81805419921875,
+        529.6873168945312,
+        519.2540283203125
+      ],
+      "fonts": [
+        "Agenda-Bold",
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 65,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.3333,
+        "shifted_word_ratio": 0.3333,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "photovoltaïques (300 MW) prévues dans les gouvernorats de Sfax, Kasserine, "
+    },
+    {
+      "block_index": 6,
+      "line_index": 9,
+      "native_text": "Sidi Bouzid, Kébili, Medenine et Tataouine et de la centrale éolienne à Jbel ",
+      "bbox": [
+        82.55269622802734,
+        518.8180541992188,
+        527.0779418945312,
+        535.2540283203125
+      ],
+      "fonts": [
+        "Agenda-Bold",
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 64,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.3077,
+        "shifted_word_ratio": 0.3077,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "Sidi Bouzid, Kébili, Medenine et Tataouine et de la centrale éolienne à Jbel "
+    },
+    {
+      "block_index": 6,
+      "line_index": 10,
+      "native_text": "Tbaga dans la région de Kébili (80 MW).",
+      "bbox": [
+        81.37670135498047,
+        534.8180541992188,
+        316.29498291015625,
+        551.2540283203125
+      ],
+      "fonts": [
+        "Agenda-Bold",
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 32,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.4286,
+        "shifted_word_ratio": 0.4286,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "Tbaga dans la région de Kébili (80 MW)."
+    },
+    {
+      "block_index": 7,
+      "line_index": 0,
+      "native_text": "24",
+      "bbox": [
+        504.427001953125,
+        762.02880859375,
+        524.2669677734375,
+        782.956787109375
+      ],
+      "fonts": [
+        "Futura-Light"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 2,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "24"
+    },
+    {
+      "block_index": 8,
+      "line_index": 0,
+      "native_text": "RAPPORT ANNUEL 2020",
+      "bbox": [
+        407.239990234375,
+        784.482421875,
+        504.1339416503906,
+        796.2544555664062
+      ],
+      "fonts": [
+        "Futura-Light"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 17,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "RAPPORT ANNUEL 2020"
+    }
+  ]
+}

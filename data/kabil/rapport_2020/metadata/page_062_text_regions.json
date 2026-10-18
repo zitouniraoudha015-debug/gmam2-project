@@ -1,0 +1,263 @@
+{
+  "page": 62,
+  "page_width": 595.2760009765625,
+  "page_height": 841.8900146484375,
+  "lines": [
+    {
+      "text": "MANAGEMENT",
+      "native_text": "MANAGEMENT",
+      "bbox": [
+        297.0,
+        285.0080261230469,
+        507.1770324707031,
+        323.5520324707031
+      ],
+      "font_size": 33.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 0,
+      "line_index": 0,
+      "heading_level": 1
+    },
+    {
+      "text": "• ACTIVITE COMMERCIALE",
+      "native_text": "• ACTIVITE COMMERCIALE",
+      "bbox": [
+        323.67999267578125,
+        329.385009765625,
+        477.43359375,
+        345.73699951171875
+      ],
+      "font_size": 14.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 7,
+      "line_index": 0,
+      "heading_level": 2
+    },
+    {
+      "text": " ET RELATION CLIENTELE",
+      "native_text": " ET RELATION CLIENTELE",
+      "bbox": [
+        324.5669860839844,
+        344.385009765625,
+        468.1481628417969,
+        360.73699951171875
+      ],
+      "font_size": 14.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 7,
+      "line_index": 1,
+      "heading_level": 2
+    },
+    {
+      "text": "• CONTRÔLE DE GESTION",
+      "native_text": "• CONTRÔLE DE GESTION",
+      "bbox": [
+        323.67999267578125,
+        359.385009765625,
+        474.1729736328125,
+        375.73699951171875
+      ],
+      "font_size": 14.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 7,
+      "line_index": 2,
+      "heading_level": 2
+    },
+    {
+      "text": "• AUDIT ET INSPECTION",
+      "native_text": "• AUDIT ET INSPECTION",
+      "bbox": [
+        323.67999267578125,
+        374.385009765625,
+        463.9739990234375,
+        390.73699951171875
+      ],
+      "font_size": 14.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 7,
+      "line_index": 3,
+      "heading_level": 2
+    },
+    {
+      "text": "• GOUVERNANCE",
+      "native_text": "• GOUVERNANCE",
+      "bbox": [
+        323.67999267578125,
+        389.385009765625,
+        426.803955078125,
+        405.73699951171875
+      ],
+      "font_size": 14.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 7,
+      "line_index": 4,
+      "heading_level": 2
+    },
+    {
+      "text": "• MANAGEMENT DES RISQUES",
+      "native_text": "• MANAGEMENT DES RISQUES",
+      "bbox": [
+        323.67999267578125,
+        404.385009765625,
+        500.84295654296875,
+        420.73699951171875
+      ],
+      "font_size": 14.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 7,
+      "line_index": 5,
+      "heading_level": 2
+    },
+    {
+      "text": "• QUALITE",
+      "native_text": "• QUALITE",
+      "bbox": [
+        323.67999267578125,
+        419.385009765625,
+        384.4960021972656,
+        435.73699951171875
+      ],
+      "font_size": 14.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 7,
+      "line_index": 6,
+      "heading_level": 2
+    },
+    {
+      "text": "• INFORMATIQUE ET ",
+      "native_text": "• INFORMATIQUE ET ",
+      "bbox": [
+        323.67999267578125,
+        434.385009765625,
+        446.3451843261719,
+        450.73699951171875
+      ],
+      "font_size": 14.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 7,
+      "line_index": 7,
+      "heading_level": 2
+    },
+    {
+      "text": " TELECOMMUNICATIONS",
+      "native_text": " TELECOMMUNICATIONS",
+      "bbox": [
+        324.5669860839844,
+        449.385009765625,
+        472.4938049316406,
+        465.73699951171875
+      ],
+      "font_size": 14.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 7,
+      "line_index": 8,
+      "heading_level": 2
+    },
+    {
+      "text": "• SYSTEME D’INFORMATION",
+      "native_text": "• SYSTEME D’INFORMATION",
+      "bbox": [
+        323.67999267578125,
+        464.385009765625,
+        488.3396301269531,
+        480.73699951171875
+      ],
+      "font_size": 14.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 7,
+      "line_index": 9,
+      "heading_level": 2
+    },
+    {
+      "text": "• ORGANISATION",
+      "native_text": "• ORGANISATION",
+      "bbox": [
+        323.67999267578125,
+        479.385009765625,
+        427.6831970214844,
+        495.73699951171875
+      ],
+      "font_size": 14.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 7,
+      "line_index": 10,
+      "heading_level": 2
+    },
+    {
+      "text": "• COOPERATION NATIONALE ",
+      "native_text": "• COOPERATION NATIONALE ",
+      "bbox": [
+        323.67999267578125,
+        494.385009765625,
+        498.3635559082031,
+        510.73699951171875
+      ],
+      "font_size": 14.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 7,
+      "line_index": 11,
+      "heading_level": 2
+    },
+    {
+      "text": " ET INTERNATIONALE",
+      "native_text": " ET INTERNATIONALE",
+      "bbox": [
+        324.5669860839844,
+        509.3849792480469,
+        449.752197265625,
+        525.7369995117188
+      ],
+      "font_size": 14.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 7,
+      "line_index": 12,
+      "heading_level": 2
+    },
+    {
+      "text": "61",
+      "native_text": "61",
+      "bbox": [
+        504.6520080566406,
+        761.3201293945312,
+        523.083984375,
+        782.2481079101562
+      ],
+      "font_size": 16.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 28,
+      "line_index": 0,
+      "heading_level": 1
+    },
+    {
+      "text": "RAPPORT ANNUEL 2020",
+      "native_text": "RAPPORT ANNUEL 2020",
+      "bbox": [
+        408.56298828125,
+        784.482421875,
+        505.4569396972656,
+        796.2544555664062
+      ],
+      "font_size": 9.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 29,
+      "line_index": 0,
+      "heading_level": 0
+    }
+  ]
+}

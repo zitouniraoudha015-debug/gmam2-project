@@ -1,0 +1,199 @@
+{
+  "schema_version": "teip.chart_vision.test.v2",
+  "report": "Rapport_Annuel_steg_2020_fr",
+  "source_image": "Rapport_Annuel_steg_2020_fr_p043_fig001_Evolution des reseaux gaz (km).png",
+  "source_image_path": "C:\\Users\\Adam\\Desktop\\energy\\reports_parsed\\Rapport_Annuel_steg_2020_fr\\figures_filtered\\charts_for_extraction\\Rapport_Annuel_steg_2020_fr_p043_fig001_Evolution des reseaux gaz (km).png",
+  "page": 43,
+  "title_from_filename": "Evolution des reseaux gaz (km)",
+  "model_requested": "google/gemma-4-31b-it",
+  "model_used": "google/gemma-4-31b-it",
+  "analyzed_at": "2026-10-13T15:11:53.876843+00:00",
+  "status": "success",
+  "analysis": {
+    "title": "Evolution des reseaux gaz (km)",
+    "figure_type": "line_chart",
+    "language": "French",
+    "description": "A line chart showing the evolution of gas network lengths for two categories: Distribution and Transport et Répartition, from 2016 to 2020.",
+    "subject": "Gas network length (km)",
+    "x_axis": {
+      "label": "Années",
+      "unit": "Year",
+      "categories_or_range": [
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020"
+      ],
+      "scale": "linear"
+    },
+    "y_axis": {
+      "label": null,
+      "unit": "km",
+      "range": null,
+      "scale": null
+    },
+    "legend": [
+      {
+        "label": "Distribution",
+        "color": "red",
+        "description": "Upper line representing distribution network length"
+      },
+      {
+        "label": "Transport et Répartition",
+        "color": "blue",
+        "description": "Lower line representing transport and distribution network length"
+      }
+    ],
+    "time_period": {
+      "start": "2016",
+      "end": "2020",
+      "granularity": "yearly"
+    },
+    "units": [
+      "km"
+    ],
+    "data_points": [
+      {
+        "series": "Distribution",
+        "category_or_time": "2016",
+        "value": 15267,
+        "unit": "km",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Distribution",
+        "category_or_time": "2017",
+        "value": 15728,
+        "unit": "km",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Distribution",
+        "category_or_time": "2018",
+        "value": 16198,
+        "unit": "km",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Distribution",
+        "category_or_time": "2019",
+        "value": 16668,
+        "unit": "km",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Distribution",
+        "category_or_time": "2020",
+        "value": 17077,
+        "unit": "km",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Transport et Répartition",
+        "category_or_time": "2016",
+        "value": 2804,
+        "unit": "km",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Transport et Répartition",
+        "category_or_time": "2017",
+        "value": 2854,
+        "unit": "km",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Transport et Répartition",
+        "category_or_time": "2018",
+        "value": 2895,
+        "unit": "km",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Transport et Répartition",
+        "category_or_time": "2019",
+        "value": 2932,
+        "unit": "km",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Transport et Répartition",
+        "category_or_time": "2020",
+        "value": 2998,
+        "unit": "km",
+        "value_kind": "explicit_label",
+        "notes": null
+      }
+    ],
+    "visible_text": [
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "Années",
+      "Distribution",
+      "Transport et Répartition",
+      "15 267",
+      "15 728",
+      "16 198",
+      "16 668",
+      "17 077",
+      "2 804",
+      "2 854",
+      "2 895",
+      "2 932",
+      "2 998"
+    ],
+    "trends": [
+      "Both Distribution and Transport et Répartition networks show a steady increase in length from 2016 to 2020."
+    ],
+    "key_observations": [
+      "The Distribution network is significantly larger than the Transport et Répartition network.",
+      "The Distribution network grew from 15,267 km to 17,077 km.",
+      "The Transport et Répartition network grew from 2,804 km to 2,998 km."
+    ],
+    "comparisons": [
+      "The Distribution network is approximately 5.7 times larger than the Transport et Répartition network in 2020."
+    ],
+    "uncertainties": [],
+    "data_extraction_feasibility": "high",
+    "confidence": "high"
+  },
+  "raw_model_response": null,
+  "usage": {
+    "prompt_tokens": 851,
+    "completion_tokens": 1400,
+    "total_tokens": 2251,
+    "cost": 0.00055259,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00055259,
+      "upstream_inference_prompt_cost": 7.659e-05,
+      "upstream_inference_completions_cost": 0.000476
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "error": null,
+  "duration_seconds": 104.59
+}

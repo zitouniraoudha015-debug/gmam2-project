@@ -1,0 +1,391 @@
+{
+  "page": 60,
+  "page_width": 595.2760009765625,
+  "page_height": 841.8900146484375,
+  "lines": [
+    {
+      "text": "MAÎTRISE DE LA TECHNOLOGIE",
+      "native_text": "MAÎTRISE DE LA TECHNOLOGIE",
+      "bbox": [
+        80.31490325927734,
+        99.98703002929688,
+        234.9661102294922,
+        113.81102752685547
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 0,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "• Un projet de fin d’études sur « la prédiction des productions photovoltaïques par ",
+      "native_text": "• Un projet de fin d’études sur « la prédiction des productions photovoltaïques par ",
+      "bbox": [
+        69.75800323486328,
+        124.01399230957031,
+        528.5108642578125,
+        140.14198303222656
+      ],
+      "font_size": 13.788400650024414,
+      "bold": false,
+      "method": "native",
+      "block_index": 2,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "l’intelligence artificielle et le Machine Learning », le site photovoltaïque retenu étant ",
+      "native_text": "l’intelligence artificielle et le Machine Learning », le site photovoltaïque retenu étant ",
+      "bbox": [
+        79.67849731445312,
+        140.0139923095703,
+        528.1488037109375,
+        156.14198303222656
+      ],
+      "font_size": 13.788400650024414,
+      "bold": false,
+      "method": "native",
+      "block_index": 2,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "celui d’un autoproducteur basé à Sfax. Les études ont été réalisées en collaboration ",
+      "native_text": "celui d’un autoproducteur basé à Sfax. Les études ont été réalisées en collaboration ",
+      "bbox": [
+        79.74839782714844,
+        156.0139923095703,
+        527.0696411132812,
+        172.14198303222656
+      ],
+      "font_size": 13.788400650024414,
+      "bold": false,
+      "method": "native",
+      "block_index": 2,
+      "line_index": 2,
+      "heading_level": 0
+    },
+    {
+      "text": "avec l’Institut National de Météorologie, entrant dans le cadre d’un partenariat ",
+      "native_text": "avec l’Institut National de Météorologie, entrant dans le cadre d’un partenariat ",
+      "bbox": [
+        79.45500183105469,
+        171.77598571777344,
+        528.1476440429688,
+        188.2119903564453
+      ],
+      "font_size": 13.788400650024414,
+      "bold": true,
+      "method": "native",
+      "block_index": 2,
+      "line_index": 3,
+      "heading_level": 3
+    },
+    {
+      "text": "entre la STEG et l’université privée ESPRIT;",
+      "native_text": "entre la STEG et l’université privée ESPRIT;",
+      "bbox": [
+        79.74839782714844,
+        188.0139923095703,
+        308.5877990722656,
+        204.14198303222656
+      ],
+      "font_size": 13.788400650024414,
+      "bold": false,
+      "method": "native",
+      "block_index": 2,
+      "line_index": 4,
+      "heading_level": 0
+    },
+    {
+      "text": "Par ailleurs, une convention de partenariat scientifique sur la thématique de l’impact ",
+      "native_text": "Par ailleurs, une convention de partenariat scientifique sur la thématique de l’impact ",
+      "bbox": [
+        71.25489807128906,
+        209.68299865722656,
+        528.2626342773438,
+        225.8109893798828
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 3,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "d’introduction massive des énergies renouvelables dans le réseau électrique a été ",
+      "native_text": "d’introduction massive des énergies renouvelables dans le réseau électrique a été ",
+      "bbox": [
+        71.256103515625,
+        225.68299865722656,
+        527.322998046875,
+        241.8109893798828
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 3,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "signée entre la STEG, l’Ecole Nationale d’Ingénieurs de Tunis (ENIT) et l’Université ",
+      "native_text": "signée entre la STEG, l’Ecole Nationale d’Ingénieurs de Tunis (ENIT) et l’Université ",
+      "bbox": [
+        71.19969940185547,
+        241.4449920654297,
+        527.3223876953125,
+        257.8809814453125
+      ],
+      "font_size": 14.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 3,
+      "line_index": 2,
+      "heading_level": 3
+    },
+    {
+      "text": "de Poitiers (France).",
+      "native_text": "de Poitiers (France).",
+      "bbox": [
+        71.256103515625,
+        257.6829833984375,
+        177.9193115234375,
+        273.8110046386719
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 3,
+      "line_index": 3,
+      "heading_level": 0
+    },
+    {
+      "text": "ACTIVITES DU CENTRE ESSAIS ET CONTRÔLE TECHNIQUE",
+      "native_text": "ACTIVITES DU CENTRE ESSAIS ET CONTRÔLE TECHNIQUE",
+      "bbox": [
+        105.15299987792969,
+        298.9159851074219,
+        489.12420654296875,
+        317.6999816894531
+      ],
+      "font_size": 16.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 4,
+      "line_index": 0,
+      "heading_level": 3
+    },
+    {
+      "text": "DU MATERIEL ELECTRIQUE ET GAZIER",
+      "native_text": "DU MATERIEL ELECTRIQUE ET GAZIER",
+      "bbox": [
+        172.67100524902344,
+        314.9159851074219,
+        422.7926025390625,
+        333.6999816894531
+      ],
+      "font_size": 16.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 5,
+      "line_index": 0,
+      "heading_level": 3
+    },
+    {
+      "text": "Les activités de ce Centre durant l’année 2020 ont consisté à :",
+      "native_text": "Les activités de ce Centre durant l’année 2020 ont consisté à :",
+      "bbox": [
+        71.46489715576172,
+        360.1220397949219,
+        423.14556884765625,
+        376.5580139160156
+      ],
+      "font_size": 14.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 0,
+      "heading_level": 3
+    },
+    {
+      "text": "• La réalisation de 810 réceptions techniques relatives à 170 commandes;",
+      "native_text": "• La réalisation de 810 réceptions techniques relatives à 170 commandes;",
+      "bbox": [
+        69.72370147705078,
+        382.0299987792969,
+        470.0998840332031,
+        398.15802001953125
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 7,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "• La réalisation de 86 programmes d’essais, dont 79 concernent les demandes «tiers» ",
+      "native_text": "• La réalisation de 86 programmes d’essais, dont 79 concernent les demandes «tiers» ",
+      "bbox": [
+        69.72370147705078,
+        403.6990051269531,
+        529.2196044921875,
+        419.8270263671875
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 8,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "et 7 pour le compte des unités STEG ;",
+      "native_text": "et 7 pour le compte des unités STEG ;",
+      "bbox": [
+        79.756103515625,
+        419.6990051269531,
+        284.3297424316406,
+        435.8270263671875
+      ],
+      "font_size": 13.929823875427246,
+      "bold": false,
+      "method": "native",
+      "block_index": 8,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "• La réalisation de 18 visites de contrôle de l’étalonnage des équipements de mesure ",
+      "native_text": "• La réalisation de 18 visites de contrôle de l’étalonnage des équipements de mesure ",
+      "bbox": [
+        69.73509979248047,
+        441.3680114746094,
+        527.29931640625,
+        457.49603271484375
+      ],
+      "font_size": 13.929823875427246,
+      "bold": false,
+      "method": "native",
+      "block_index": 9,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "et des systèmes de management de la qualité chez les fournisseurs de matériel ",
+      "native_text": "et des systèmes de management de la qualité chez les fournisseurs de matériel ",
+      "bbox": [
+        79.756103515625,
+        457.3680114746094,
+        527.2774047851562,
+        473.49603271484375
+      ],
+      "font_size": 13.929823875427246,
+      "bold": false,
+      "method": "native",
+      "block_index": 9,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "et le suivi de l’étalonnage de quelques équipements de laboratoire de la STEG ;",
+      "native_text": "et le suivi de l’étalonnage de quelques équipements de laboratoire de la STEG ;",
+      "bbox": [
+        79.756103515625,
+        473.3680114746094,
+        514.605224609375,
+        489.49603271484375
+      ],
+      "font_size": 13.929823875427246,
+      "bold": false,
+      "method": "native",
+      "block_index": 9,
+      "line_index": 2,
+      "heading_level": 0
+    },
+    {
+      "text": "• L’établissement et la mise à jour de 67 bases de données relatives aux équipements ",
+      "native_text": "• L’établissement et la mise à jour de 67 bases de données relatives aux équipements ",
+      "bbox": [
+        69.72370147705078,
+        495.0379943847656,
+        527.516845703125,
+        511.166015625
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 10,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "des fournisseurs. Ces équipements sont utilisés lors des essais de réception ",
+      "native_text": "des fournisseurs. Ces équipements sont utilisés lors des essais de réception ",
+      "bbox": [
+        79.76000213623047,
+        511.0379638671875,
+        527.151123046875,
+        527.1659545898438
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 10,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "technique de matériel. ",
+      "native_text": "technique de matériel. ",
+      "bbox": [
+        79.12760162353516,
+        527.0379638671875,
+        209.9394073486328,
+        543.1659545898438
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 10,
+      "line_index": 2,
+      "heading_level": 0
+    },
+    {
+      "text": "59",
+      "native_text": "59",
+      "bbox": [
+        504.6579895019531,
+        761.9893798828125,
+        524.4979858398438,
+        782.9173583984375
+      ],
+      "font_size": 16.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 11,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "RAPPORT ANNUEL 2020",
+      "native_text": "RAPPORT ANNUEL 2020",
+      "bbox": [
+        410.3580017089844,
+        784.482421875,
+        507.2529602050781,
+        796.2544555664062
+      ],
+      "font_size": 9.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 12,
+      "line_index": 0,
+      "heading_level": 0
+    }
+  ]
+}

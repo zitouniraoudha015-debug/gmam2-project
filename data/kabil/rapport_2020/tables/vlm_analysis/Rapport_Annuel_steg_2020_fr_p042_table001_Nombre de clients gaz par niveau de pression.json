@@ -1,0 +1,190 @@
+{
+  "schema_version": "teip.table_vision.v1",
+  "report": "Rapport_Annuel_steg_2020_fr",
+  "source_image": "Rapport_Annuel_steg_2020_fr_p042_table001_Nombre de clients gaz par niveau de pression.png",
+  "source_image_path": "C:\\Users\\Adam\\Desktop\\energy\\reports_parsed\\Rapport_Annuel_steg_2020_fr\\tables\\Rapport_Annuel_steg_2020_fr_p042_table001_Nombre de clients gaz par niveau de pression.png",
+  "page": 42,
+  "title_from_filename": "Nombre de clients gaz par niveau de pression",
+  "model_requested": "google/gemma-4-31b-it",
+  "model_used": "google/gemma-4-31b-it",
+  "analyzed_at": "2026-10-13T15:54:38.385528+00:00",
+  "status": "success",
+  "analysis": {
+    "title": "Nombre de clients gaz par niveau de pression",
+    "table_type": "operational_indicators",
+    "unit_context": "other",
+    "language": "French",
+    "year_context": null,
+    "columns": [
+      {
+        "column_id": "c2019",
+        "label": "2019",
+        "kind": "year",
+        "year": 2019,
+        "unit": "clients",
+        "base_year": null
+      },
+      {
+        "column_id": "c2020",
+        "label": "2020",
+        "kind": "year",
+        "year": 2020,
+        "unit": "clients",
+        "base_year": null
+      },
+      {
+        "column_id": "cvar_pct",
+        "label": "Var en %",
+        "kind": "percentage_variation",
+        "year": null,
+        "unit": "%",
+        "base_year": null
+      }
+    ],
+    "rows": [
+      {
+        "row_id": "r001",
+        "label": "Haute Pression",
+        "parent_row_id": null,
+        "level": 0,
+        "role": "component",
+        "section": null,
+        "cells": {
+          "c2019": {
+            "raw": "31",
+            "value": 31,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "30",
+            "value": 30,
+            "status": "observed",
+            "note": null
+          },
+          "cvar_pct": {
+            "raw": "-3,3",
+            "value": -3.3,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r002",
+        "label": "Moyenne Pression",
+        "parent_row_id": null,
+        "level": 0,
+        "role": "component",
+        "section": null,
+        "cells": {
+          "c2019": {
+            "raw": "163",
+            "value": 163,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "160",
+            "value": 160,
+            "status": "observed",
+            "note": null
+          },
+          "cvar_pct": {
+            "raw": "-1,8",
+            "value": -1.8,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r003",
+        "label": "Basse Pression",
+        "parent_row_id": null,
+        "level": 0,
+        "role": "component",
+        "section": null,
+        "cells": {
+          "c2019": {
+            "raw": "925 826",
+            "value": 925826,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "955 590",
+            "value": 955590,
+            "status": "observed",
+            "note": null
+          },
+          "cvar_pct": {
+            "raw": "3,2",
+            "value": 3.2,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r004",
+        "label": "TOTAL",
+        "parent_row_id": null,
+        "level": 0,
+        "role": "total",
+        "section": null,
+        "cells": {
+          "c2019": {
+            "raw": "926 020",
+            "value": 926020,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "955 780",
+            "value": 955780,
+            "status": "observed",
+            "note": null
+          },
+          "cvar_pct": {
+            "raw": "3,2",
+            "value": 3.2,
+            "status": "observed",
+            "note": null
+          }
+        }
+      }
+    ],
+    "footnotes": [],
+    "uncertainties": [],
+    "confidence": "high"
+  },
+  "raw_model_response": null,
+  "validation_errors": [],
+  "usage": {
+    "prompt_tokens": 1252,
+    "completion_tokens": 1152,
+    "total_tokens": 2404,
+    "cost": 0.00050436,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00050436,
+      "upstream_inference_prompt_cost": 0.00011268,
+      "upstream_inference_completions_cost": 0.00039168
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "error": null,
+  "duration_seconds": 40.16,
+  "image_sha256": "14afb48e874d3ffcb4da120f11d64802e1b74e12b87c812327ffb6ec3a810791"
+}

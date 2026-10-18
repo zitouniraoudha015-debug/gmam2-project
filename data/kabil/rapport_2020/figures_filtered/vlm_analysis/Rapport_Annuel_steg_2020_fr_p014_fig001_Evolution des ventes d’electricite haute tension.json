@@ -1,0 +1,147 @@
+{
+  "schema_version": "teip.chart_vision.test.v2",
+  "report": "Rapport_Annuel_steg_2020_fr",
+  "source_image": "Rapport_Annuel_steg_2020_fr_p014_fig001_Evolution des ventes d’electricite haute tension.png",
+  "source_image_path": "C:\\Users\\Adam\\Desktop\\energy\\reports_parsed\\Rapport_Annuel_steg_2020_fr\\figures_filtered\\charts_for_extraction\\Rapport_Annuel_steg_2020_fr_p014_fig001_Evolution des ventes d’electricite haute tension.png",
+  "page": 14,
+  "title_from_filename": "Evolution des ventes d’electricite haute tension",
+  "model_requested": "google/gemma-4-31b-it",
+  "model_used": "google/gemma-4-31b-it",
+  "analyzed_at": "2026-10-13T14:55:08.097582+00:00",
+  "status": "success",
+  "analysis": {
+    "title": "Evolution des ventes d’electricite haute tension",
+    "figure_type": "bar_chart",
+    "language": "French",
+    "description": "A 3D bar chart showing a downward trend in electricity sales over a five-year period from 2016 to 2020. The first four bars are blue and the final bar for 2020 is yellow.",
+    "subject": "High voltage electricity sales",
+    "x_axis": {
+      "label": "Années",
+      "unit": "Year",
+      "categories_or_range": [
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020"
+      ],
+      "scale": null
+    },
+    "y_axis": {
+      "label": "GWh",
+      "unit": "GWh",
+      "range": "1100 to 1500",
+      "scale": "Linear"
+    },
+    "legend": [],
+    "time_period": {
+      "start": "2016",
+      "end": "2020",
+      "granularity": "Yearly"
+    },
+    "units": [
+      "GWh"
+    ],
+    "data_points": [
+      {
+        "series": "Sales",
+        "category_or_time": "2016",
+        "value": 1377,
+        "unit": "GWh",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Sales",
+        "category_or_time": "2017",
+        "value": 1358,
+        "unit": "GWh",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Sales",
+        "category_or_time": "2018",
+        "value": 1302,
+        "unit": "GWh",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Sales",
+        "category_or_time": "2019",
+        "value": 1262,
+        "unit": "GWh",
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Sales",
+        "category_or_time": "2020",
+        "value": 1178,
+        "unit": "GWh",
+        "value_kind": "explicit_label",
+        "notes": null
+      }
+    ],
+    "visible_text": [
+      "GWh",
+      "1100",
+      "1200",
+      "1300",
+      "1400",
+      "1500",
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "Années",
+      "1 377",
+      "1 358",
+      "1 302",
+      "1 262",
+      "1 178"
+    ],
+    "trends": [
+      "Consistent decrease in electricity sales from 2016 to 2020"
+    ],
+    "key_observations": [
+      "The lowest value recorded in the period is 1178 GWh in 2020",
+      "The highest value recorded in the period is 1377 GWh in 2016",
+      "The bar for 2020 is highlighted in yellow, whereas previous years are blue"
+    ],
+    "comparisons": [
+      "Sales decreased by 199 GWh between 2016 and 2020"
+    ],
+    "uncertainties": [],
+    "data_extraction_feasibility": "high",
+    "confidence": "high"
+  },
+  "raw_model_response": null,
+  "usage": {
+    "prompt_tokens": 853,
+    "completion_tokens": 983,
+    "total_tokens": 1836,
+    "cost": 0.00041952,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00041952,
+      "upstream_inference_prompt_cost": 8.53e-05,
+      "upstream_inference_completions_cost": 0.00033422
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "error": null,
+  "duration_seconds": 19.77
+}

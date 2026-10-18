@@ -1,0 +1,834 @@
+{
+  "schema_version": "teip.table_vision.v1",
+  "report": "Rapport_Annuel_steg_2020_fr",
+  "source_image": "Rapport_Annuel_steg_2020_fr_p038_table001_Evolution des achats gaz par sources.png",
+  "source_image_path": "C:\\Users\\Adam\\Desktop\\energy\\reports_parsed\\Rapport_Annuel_steg_2020_fr\\tables\\Rapport_Annuel_steg_2020_fr_p038_table001_Evolution des achats gaz par sources.png",
+  "page": 38,
+  "title_from_filename": "Evolution des achats gaz par sources",
+  "model_requested": "google/gemma-4-31b-it",
+  "model_used": "google/gemma-4-31b-it",
+  "analyzed_at": "2026-10-13T15:49:35.729003+00:00",
+  "status": "success",
+  "analysis": {
+    "title": "Evolution des achats gaz par sources",
+    "table_type": "multi_year_comparison",
+    "unit_context": "ktep",
+    "language": "French",
+    "year_context": "2020",
+    "columns": [
+      {
+        "column_id": "c2019",
+        "label": "2019",
+        "kind": "year",
+        "year": 2019,
+        "unit": "ktep",
+        "base_year": null
+      },
+      {
+        "column_id": "c2020",
+        "label": "2020",
+        "kind": "year",
+        "year": 2020,
+        "unit": "ktep",
+        "base_year": null
+      },
+      {
+        "column_id": "c_var_qty",
+        "label": "en Qté",
+        "kind": "absolute_variation",
+        "year": null,
+        "unit": "ktep",
+        "base_year": null
+      },
+      {
+        "column_id": "c_var_pct",
+        "label": "en %",
+        "kind": "percentage_variation",
+        "year": null,
+        "unit": "%",
+        "base_year": null
+      }
+    ],
+    "rows": [
+      {
+        "row_id": "r001",
+        "label": "TOTAL GAZ ALGERIEN",
+        "parent_row_id": null,
+        "level": 0,
+        "role": "total",
+        "section": null,
+        "cells": {
+          "c2019": {
+            "raw": "3 923",
+            "value": 3923,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "3 589",
+            "value": 3589,
+            "status": "observed",
+            "note": null
+          },
+          "c_var_qty": {
+            "raw": "-334",
+            "value": -334,
+            "status": "observed",
+            "note": null
+          },
+          "c_var_pct": {
+            "raw": "-8,5",
+            "value": -8.5,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r002",
+        "label": "GAZ ALGERIEN",
+        "parent_row_id": "r001",
+        "level": 1,
+        "role": "component",
+        "section": null,
+        "cells": {
+          "c2019": {
+            "raw": "3 467",
+            "value": 3467,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "3 098",
+            "value": 3098,
+            "status": "observed",
+            "note": null
+          },
+          "c_var_qty": {
+            "raw": "-369",
+            "value": -369,
+            "status": "observed",
+            "note": null
+          },
+          "c_var_pct": {
+            "raw": "-10,6",
+            "value": -10.6,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r003",
+        "label": "REDEVANCES",
+        "parent_row_id": "r001",
+        "level": 1,
+        "role": "component",
+        "section": null,
+        "cells": {
+          "c2019": {
+            "raw": "456",
+            "value": 456,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "466",
+            "value": 466,
+            "status": "observed",
+            "note": null
+          },
+          "c_var_qty": {
+            "raw": "10",
+            "value": 10,
+            "status": "observed",
+            "note": null
+          },
+          "c_var_pct": {
+            "raw": "2,2",
+            "value": 2.2,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r004",
+        "label": "SONATRACH EL BORMA",
+        "parent_row_id": "r001",
+        "level": 1,
+        "role": "component",
+        "section": null,
+        "cells": {
+          "c2019": {
+            "raw": "31",
+            "value": 31,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "25",
+            "value": 25,
+            "status": "observed",
+            "note": null
+          },
+          "c_var_qty": {
+            "raw": "-6",
+            "value": -6,
+            "status": "observed",
+            "note": null
+          },
+          "c_var_pct": {
+            "raw": "-19,4",
+            "value": -19.4,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r005",
+        "label": "TOTAL GAZ NATIONAL",
+        "parent_row_id": null,
+        "level": 0,
+        "role": "total",
+        "section": null,
+        "cells": {
+          "c2019": {
+            "raw": "1 850",
+            "value": 1850,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "1 889",
+            "value": 1889,
+            "status": "observed",
+            "note": null
+          },
+          "c_var_qty": {
+            "raw": "39",
+            "value": 39,
+            "status": "observed",
+            "note": null
+          },
+          "c_var_pct": {
+            "raw": "2,1",
+            "value": 2.1,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r006",
+        "label": "GAZ MAAMOURA & BARAKA",
+        "parent_row_id": "r005",
+        "level": 1,
+        "role": "component",
+        "section": null,
+        "cells": {
+          "c2019": {
+            "raw": "11",
+            "value": 11,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "56",
+            "value": 56,
+            "status": "observed",
+            "note": null
+          },
+          "c_var_qty": {
+            "raw": "45",
+            "value": 45,
+            "status": "observed",
+            "note": null
+          },
+          "c_var_pct": {
+            "raw": "409,1",
+            "value": 409.1,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r007",
+        "label": "GAZ MISKAR",
+        "parent_row_id": "r005",
+        "level": 1,
+        "role": "component",
+        "section": null,
+        "cells": {
+          "c2019": {
+            "raw": "635",
+            "value": 635,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "579",
+            "value": 579,
+            "status": "observed",
+            "note": null
+          },
+          "c_var_qty": {
+            "raw": "-56",
+            "value": -56,
+            "status": "observed",
+            "note": null
+          },
+          "c_var_pct": {
+            "raw": "-8,8",
+            "value": -8.8,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r008",
+        "label": "GAZ HASDRUBAL",
+        "parent_row_id": "r005",
+        "level": 1,
+        "role": "component",
+        "section": null,
+        "cells": {
+          "c2019": {
+            "raw": "445",
+            "value": 445,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "389",
+            "value": 389,
+            "status": "observed",
+            "note": null
+          },
+          "c_var_qty": {
+            "raw": "-56",
+            "value": -56,
+            "status": "observed",
+            "note": null
+          },
+          "c_var_pct": {
+            "raw": "-12,6",
+            "value": -12.6,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r009",
+        "label": "GAZ CHERGUI",
+        "parent_row_id": "r005",
+        "level": 1,
+        "role": "component",
+        "section": null,
+        "cells": {
+          "c2019": {
+            "raw": "196",
+            "value": 196,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "182",
+            "value": 182,
+            "status": "observed",
+            "note": null
+          },
+          "c_var_qty": {
+            "raw": "-14",
+            "value": -14,
+            "status": "observed",
+            "note": null
+          },
+          "c_var_pct": {
+            "raw": "-7,1",
+            "value": -7.1,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r010",
+        "label": "GAZ FRANIG-BAGUEL & TARFA",
+        "parent_row_id": "r005",
+        "level": 1,
+        "role": "component",
+        "section": null,
+        "cells": {
+          "c2019": {
+            "raw": "11",
+            "value": 11,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "102",
+            "value": 102,
+            "status": "observed",
+            "note": null
+          },
+          "c_var_qty": {
+            "raw": "91",
+            "value": 91,
+            "status": "observed",
+            "note": null
+          },
+          "c_var_pct": {
+            "raw": "827,3",
+            "value": 827.3,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r011",
+        "label": "GAZ SABRIA",
+        "parent_row_id": "r005",
+        "level": 1,
+        "role": "component",
+        "section": null,
+        "cells": {
+          "c2019": {
+            "raw": "79",
+            "value": 79,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "13",
+            "value": 13,
+            "status": "observed",
+            "note": null
+          },
+          "c_var_qty": {
+            "raw": "-66",
+            "value": -66,
+            "status": "observed",
+            "note": null
+          },
+          "c_var_pct": {
+            "raw": "-83,5",
+            "value": -83.5,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r012",
+        "label": "GAZ GHRIB (MAZZARINE)",
+        "parent_row_id": "r005",
+        "level": 1,
+        "role": "component",
+        "section": null,
+        "cells": {
+          "c2019": {
+            "raw": "21",
+            "value": 21,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "19",
+            "value": 19,
+            "status": "observed",
+            "note": null
+          },
+          "c_var_qty": {
+            "raw": "-2",
+            "value": -2,
+            "status": "observed",
+            "note": null
+          },
+          "c_var_pct": {
+            "raw": "-9,5",
+            "value": -9.5,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r013",
+        "label": "GAZ NAWARA",
+        "parent_row_id": "r005",
+        "level": 1,
+        "role": "component",
+        "section": null,
+        "cells": {
+          "c2019": {
+            "raw": "0",
+            "value": 0,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "189",
+            "value": 189,
+            "status": "observed",
+            "note": null
+          },
+          "c_var_qty": {
+            "raw": "189",
+            "value": 189,
+            "status": "observed",
+            "note": null
+          },
+          "c_var_pct": {
+            "raw": "0,0",
+            "value": 0,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r014",
+        "label": "GAZ SITEP EB 407",
+        "parent_row_id": "r005",
+        "level": 1,
+        "role": "component",
+        "section": null,
+        "cells": {
+          "c2019": {
+            "raw": "13",
+            "value": 13,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "11",
+            "value": 11,
+            "status": "observed",
+            "note": null
+          },
+          "c_var_qty": {
+            "raw": "-2",
+            "value": -2,
+            "status": "observed",
+            "note": null
+          },
+          "c_var_pct": {
+            "raw": "-15,4",
+            "value": -15.4,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r015",
+        "label": "GAZ OUED ZAR",
+        "parent_row_id": "r005",
+        "level": 1,
+        "role": "component",
+        "section": null,
+        "cells": {
+          "c2019": {
+            "raw": "37",
+            "value": 37,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "23",
+            "value": 23,
+            "status": "observed",
+            "note": null
+          },
+          "c_var_qty": {
+            "raw": "-14",
+            "value": -14,
+            "status": "observed",
+            "note": null
+          },
+          "c_var_pct": {
+            "raw": "-37,8",
+            "value": -37.8,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r016",
+        "label": "GAZ ADAM",
+        "parent_row_id": "r005",
+        "level": 1,
+        "role": "component",
+        "section": null,
+        "cells": {
+          "c2019": {
+            "raw": "319",
+            "value": 319,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "245",
+            "value": 245,
+            "status": "observed",
+            "note": null
+          },
+          "c_var_qty": {
+            "raw": "-74",
+            "value": -74,
+            "status": "observed",
+            "note": null
+          },
+          "c_var_pct": {
+            "raw": "-23,2",
+            "value": -23.2,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r017",
+        "label": "GAZ CHOUECH ESSAIDA",
+        "parent_row_id": "r005",
+        "level": 1,
+        "role": "component",
+        "section": null,
+        "cells": {
+          "c2019": {
+            "raw": "1",
+            "value": 1,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "2",
+            "value": 2,
+            "status": "observed",
+            "note": null
+          },
+          "c_var_qty": {
+            "raw": "1",
+            "value": 1,
+            "status": "observed",
+            "note": null
+          },
+          "c_var_pct": {
+            "raw": "100,0",
+            "value": 100,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r018",
+        "label": "GAZ JEBEL GROUZ",
+        "parent_row_id": "r005",
+        "level": 1,
+        "role": "component",
+        "section": null,
+        "cells": {
+          "c2019": {
+            "raw": "13",
+            "value": 13,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "9",
+            "value": 9,
+            "status": "observed",
+            "note": null
+          },
+          "c_var_qty": {
+            "raw": "-4",
+            "value": -4,
+            "status": "observed",
+            "note": null
+          },
+          "c_var_pct": {
+            "raw": "-30,8",
+            "value": -30.8,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r019",
+        "label": "GAZ CHEROUQ-DORRA-ANAGUID",
+        "parent_row_id": "r005",
+        "level": 1,
+        "role": "component",
+        "section": null,
+        "cells": {
+          "c2019": {
+            "raw": "37",
+            "value": 37,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "34",
+            "value": 34,
+            "status": "observed",
+            "note": null
+          },
+          "c_var_qty": {
+            "raw": "-3",
+            "value": -3,
+            "status": "observed",
+            "note": null
+          },
+          "c_var_pct": {
+            "raw": "-8,1",
+            "value": -8.1,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r020",
+        "label": "GAZ MAKHROUGA-LAARICH-DEBBECH (MLD)",
+        "parent_row_id": "r005",
+        "level": 1,
+        "role": "component",
+        "section": null,
+        "cells": {
+          "c2019": {
+            "raw": "11",
+            "value": 11,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "15",
+            "value": 15,
+            "status": "observed",
+            "note": null
+          },
+          "c_var_qty": {
+            "raw": "4",
+            "value": 4,
+            "status": "observed",
+            "note": null
+          },
+          "c_var_pct": {
+            "raw": "36,4",
+            "value": 36.4,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r021",
+        "label": "CONDENSAT FRANIG ET GHRIB",
+        "parent_row_id": "r005",
+        "level": 1,
+        "role": "component",
+        "section": null,
+        "cells": {
+          "c2019": {
+            "raw": "19",
+            "value": 19,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "21",
+            "value": 21,
+            "status": "observed",
+            "note": null
+          },
+          "c_var_qty": {
+            "raw": "2",
+            "value": 2,
+            "status": "observed",
+            "note": null
+          },
+          "c_var_pct": {
+            "raw": "10,5",
+            "value": 10.5,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r022",
+        "label": "TOTAL DES ACHATS GAZ",
+        "parent_row_id": null,
+        "level": 0,
+        "role": "total",
+        "section": null,
+        "cells": {
+          "c2019": {
+            "raw": "5 804",
+            "value": 5804,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "5 478",
+            "value": 5478,
+            "status": "observed",
+            "note": null
+          },
+          "c_var_qty": {
+            "raw": "-295",
+            "value": -295,
+            "status": "observed",
+            "note": null
+          },
+          "c_var_pct": {
+            "raw": "-5,1",
+            "value": -5.1,
+            "status": "observed",
+            "note": null
+          }
+        }
+      }
+    ],
+    "footnotes": [],
+    "uncertainties": [],
+    "confidence": "high"
+  },
+  "raw_model_response": null,
+  "validation_errors": [],
+  "usage": {
+    "prompt_tokens": 1252,
+    "completion_tokens": 6181,
+    "total_tokens": 7433,
+    "cost": 0.00221422,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00221422,
+      "upstream_inference_prompt_cost": 0.00011268,
+      "upstream_inference_completions_cost": 0.00210154
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "error": null,
+  "duration_seconds": 281.27,
+  "image_sha256": "1f0af55b1dd0106c16eee3235eff2a3dd96695984bdcb9eec0b30418b3f870c4"
+}

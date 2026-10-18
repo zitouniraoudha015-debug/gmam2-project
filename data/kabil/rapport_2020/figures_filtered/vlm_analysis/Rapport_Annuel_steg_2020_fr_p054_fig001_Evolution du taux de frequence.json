@@ -1,0 +1,147 @@
+{
+  "schema_version": "teip.chart_vision.test.v2",
+  "report": "Rapport_Annuel_steg_2020_fr",
+  "source_image": "Rapport_Annuel_steg_2020_fr_p054_fig001_Evolution du taux de frequence.png",
+  "source_image_path": "C:\\Users\\Adam\\Desktop\\energy\\reports_parsed\\Rapport_Annuel_steg_2020_fr\\figures_filtered\\charts_for_extraction\\Rapport_Annuel_steg_2020_fr_p054_fig001_Evolution du taux de frequence.png",
+  "page": 54,
+  "title_from_filename": "Evolution du taux de frequence",
+  "model_requested": "google/gemma-4-31b-it",
+  "model_used": "google/gemma-4-31b-it",
+  "analyzed_at": "2026-10-13T15:14:33.999130+00:00",
+  "status": "success",
+  "analysis": {
+    "title": "Evolution du taux de frequence",
+    "figure_type": "line_chart",
+    "language": "French",
+    "description": "A line chart showing a downward trend of a frequency rate over a five-year period from 2016 to 2020. The line is yellow with red circular markers at each data point, and explicit values are printed above each marker.",
+    "subject": "Taux de fréquence",
+    "x_axis": {
+      "label": "Années",
+      "unit": "Year",
+      "categories_or_range": [
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020"
+      ],
+      "scale": "categorical"
+    },
+    "y_axis": {
+      "label": null,
+      "unit": null,
+      "range": {
+        "min": 5.0,
+        "max": 9.0
+      },
+      "scale": "linear"
+    },
+    "legend": [],
+    "time_period": {
+      "start": "2016",
+      "end": "2020",
+      "granularity": "yearly"
+    },
+    "units": [],
+    "data_points": [
+      {
+        "series": "Taux de fréquence",
+        "category_or_time": "2016",
+        "value": 8.42,
+        "unit": null,
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Taux de fréquence",
+        "category_or_time": "2017",
+        "value": 8.36,
+        "unit": null,
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Taux de fréquence",
+        "category_or_time": "2018",
+        "value": 7.42,
+        "unit": null,
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Taux de fréquence",
+        "category_or_time": "2019",
+        "value": 6.32,
+        "unit": null,
+        "value_kind": "explicit_label",
+        "notes": null
+      },
+      {
+        "series": "Taux de fréquence",
+        "category_or_time": "2020",
+        "value": 6.3,
+        "unit": null,
+        "value_kind": "explicit_label",
+        "notes": "Value is in bold"
+      }
+    ],
+    "visible_text": [
+      "9,00",
+      "8,00",
+      "7,00",
+      "6,00",
+      "5,00",
+      "8,42",
+      "8,36",
+      "7,42",
+      "6,32",
+      "6,30",
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "Années"
+    ],
+    "trends": [
+      "Overall decrease in the frequency rate from 2016 to 2020."
+    ],
+    "key_observations": [
+      "The highest value was recorded in 2016 (8.42).",
+      "The lowest value was recorded in 2020 (6.30).",
+      "The most significant drop occurred between 2017 and 2019."
+    ],
+    "comparisons": [
+      "The value in 2020 (6.30) is significantly lower than the value in 2016 (8.42)."
+    ],
+    "uncertainties": [],
+    "data_extraction_feasibility": "high",
+    "confidence": "high"
+  },
+  "raw_model_response": null,
+  "usage": {
+    "prompt_tokens": 855,
+    "completion_tokens": 983,
+    "total_tokens": 1838,
+    "cost": 0.00041117,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00041117,
+      "upstream_inference_prompt_cost": 7.695e-05,
+      "upstream_inference_completions_cost": 0.00033422
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "error": null,
+  "duration_seconds": 38.28
+}

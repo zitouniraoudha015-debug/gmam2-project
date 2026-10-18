@@ -1,0 +1,535 @@
+{
+  "page": 69,
+  "page_width": 595.2760009765625,
+  "page_height": 841.8900146484375,
+  "lines": [
+    {
+      "text": "MANAGEMENT",
+      "native_text": "MANAGEMENT",
+      "bbox": [
+        80.31490325927734,
+        98.57003784179688,
+        155.94850158691406,
+        112.39403533935547
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 0,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "SYSTEME D’INFORMATION",
+      "native_text": "SYSTEME D’INFORMATION",
+      "bbox": [
+        207.36300659179688,
+        121.94100952148438,
+        387.351806640625,
+        140.72500610351562
+      ],
+      "font_size": 16.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 3,
+      "line_index": 0,
+      "heading_level": 3
+    },
+    {
+      "text": "En 2020, les principales actions ont porté sur :",
+      "native_text": "En 2020, les principales actions ont porté sur :",
+      "bbox": [
+        71.46489715576172,
+        151.1470184326172,
+        333.5331726074219,
+        167.58302307128906
+      ],
+      "font_size": 14.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 4,
+      "line_index": 0,
+      "heading_level": 3
+    },
+    {
+      "text": "Le lancement d’une démarche de recherche de financement pour le projet ERP ",
+      "native_text": "Le lancement d’une démarche de recherche de financement pour le projet ERP ",
+      "bbox": [
+        71.25489807128906,
+        178.72401428222656,
+        528.4402465820312,
+        194.8520050048828
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 5,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "et l’élaboration des termes de référence pour le choix d’un consultant externe ",
+      "native_text": "et l’élaboration des termes de référence pour le choix d’un consultant externe ",
+      "bbox": [
+        71.256103515625,
+        194.72401428222656,
+        527.3228759765625,
+        210.8520050048828
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 5,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "d’accompagnement dans la mise en place dudit projet.",
+      "native_text": "d’accompagnement dans la mise en place dudit projet.",
+      "bbox": [
+        71.256103515625,
+        210.72401428222656,
+        385.1458740234375,
+        226.8520050048828
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 5,
+      "line_index": 2,
+      "heading_level": 0
+    },
+    {
+      "text": "ORGANISATION",
+      "native_text": "ORGANISATION",
+      "bbox": [
+        242.3090057373047,
+        246.28701782226562,
+        352.3537902832031,
+        265.0710144042969
+      ],
+      "font_size": 16.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 0,
+      "heading_level": 3
+    },
+    {
+      "text": "En matière d’organisation, l’année 2020 a été caractérisée par :",
+      "native_text": "En matière d’organisation, l’année 2020 a été caractérisée par :",
+      "bbox": [
+        71.46489715576172,
+        275.4940185546875,
+        423.8399353027344,
+        291.92999267578125
+      ],
+      "font_size": 14.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 7,
+      "line_index": 0,
+      "heading_level": 3
+    },
+    {
+      "text": "n Au niveau structurel:",
+      "native_text": "n Au niveau structurel:",
+      "bbox": [
+        71.59089660644531,
+        300.3280029296875,
+        202.79603576660156,
+        316.76397705078125
+      ],
+      "font_size": 14.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 8,
+      "line_index": 0,
+      "heading_level": 3
+    },
+    {
+      "text": "• La poursuite  de la mise en place des nouvelles structures conformément à la ",
+      "native_text": "• La poursuite  de la mise en place des nouvelles structures conformément à la ",
+      "bbox": [
+        69.72370147705078,
+        319.4010009765625,
+        527.2982177734375,
+        335.5290222167969
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 8,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "nouvelle organisation de la STEG fixée par le décret gouvernemental n° 2018-336 ",
+      "native_text": "nouvelle organisation de la STEG fixée par le décret gouvernemental n° 2018-336 ",
+      "bbox": [
+        79.89929962158203,
+        335.4010009765625,
+        527.8657836914062,
+        351.5290222167969
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 8,
+      "line_index": 2,
+      "heading_level": 0
+    },
+    {
+      "text": "du 10 avril 2018, notamment la transposition des sections des Directions et des ",
+      "native_text": "du 10 avril 2018, notamment la transposition des sections des Directions et des ",
+      "bbox": [
+        79.76010131835938,
+        351.4010009765625,
+        527.51806640625,
+        367.5290222167969
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 8,
+      "line_index": 3,
+      "heading_level": 0
+    },
+    {
+      "text": "unités; ",
+      "native_text": "unités; ",
+      "bbox": [
+        79.75769805908203,
+        367.4010009765625,
+        120.35770416259766,
+        383.5290222167969
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 8,
+      "line_index": 4,
+      "heading_level": 0
+    },
+    {
+      "text": "• La création du District de Gabès Nord, de 10 agences Services STEG à Sidi Alouane; ",
+      "native_text": "• La création du District de Gabès Nord, de 10 agences Services STEG à Sidi Alouane; ",
+      "bbox": [
+        69.72370147705078,
+        386.2350158691406,
+        527.97998046875,
+        402.363037109375
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 8,
+      "line_index": 5,
+      "heading_level": 0
+    },
+    {
+      "text": "Hassi Jerbi; Cité Ibn Sina; Hammam-Lif ; Chrarda; Sousse Riadh ; Belkhir; El Ksar; ",
+      "native_text": "Hassi Jerbi; Cité Ibn Sina; Hammam-Lif ; Chrarda; Sousse Riadh ; Belkhir; El Ksar; ",
+      "bbox": [
+        79.75890350341797,
+        402.2350158691406,
+        527.9814453125,
+        418.363037109375
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 8,
+      "line_index": 6,
+      "heading_level": 0
+    },
+    {
+      "text": "Tataouine Ville et Souk Lahad;",
+      "native_text": "Tataouine Ville et Souk Lahad;",
+      "bbox": [
+        77.63970184326172,
+        418.2350158691406,
+        244.1683349609375,
+        434.363037109375
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 8,
+      "line_index": 7,
+      "heading_level": 0
+    },
+    {
+      "text": "• L’élévation au rang de Direction du District El Mourouj ;",
+      "native_text": "• L’élévation au rang de Direction du District El Mourouj ;",
+      "bbox": [
+        69.72370147705078,
+        437.07000732421875,
+        385.4236755371094,
+        453.1980285644531
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 8,
+      "line_index": 8,
+      "heading_level": 0
+    },
+    {
+      "text": "• La réorganisation de l’activité Sécurité et Environnement dans les Districts.",
+      "native_text": "• La réorganisation de l’activité Sécurité et Environnement dans les Districts.",
+      "bbox": [
+        69.72370147705078,
+        455.9049987792969,
+        492.365478515625,
+        472.03302001953125
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 8,
+      "line_index": 9,
+      "heading_level": 0
+    },
+    {
+      "text": "n Au niveau procédural et réglementaire:",
+      "native_text": "n Au niveau procédural et réglementaire:",
+      "bbox": [
+        71.59089660644531,
+        493.3360290527344,
+        308.4582214355469,
+        509.7720031738281
+      ],
+      "font_size": 14.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 9,
+      "line_index": 0,
+      "heading_level": 3
+    },
+    {
+      "text": "• L’élaboration des fiches de fonction conformément au nouvel organigramme de ",
+      "native_text": "• L’élaboration des fiches de fonction conformément au nouvel organigramme de ",
+      "bbox": [
+        69.72370147705078,
+        512.4089965820312,
+        527.324951171875,
+        528.5369873046875
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 9,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "la STEG : Les travaux d’élaboration et de mise à jour ont enregistré un avancement ",
+      "native_text": "la STEG : Les travaux d’élaboration et de mise à jour ont enregistré un avancement ",
+      "bbox": [
+        79.68810272216797,
+        528.4089965820312,
+        528.2608032226562,
+        544.5369873046875
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 9,
+      "line_index": 2,
+      "heading_level": 0
+    },
+    {
+      "text": "considérable pour l’ensemble des Directions de l’Entreprise.",
+      "native_text": "considérable pour l’ensemble des Directions de l’Entreprise.",
+      "bbox": [
+        79.76010131835938,
+        544.4089965820312,
+        406.6643371582031,
+        560.5369873046875
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 9,
+      "line_index": 3,
+      "heading_level": 0
+    },
+    {
+      "text": "• La création de textes réglementaires internes conformément à la législation en ",
+      "native_text": "• La création de textes réglementaires internes conformément à la législation en ",
+      "bbox": [
+        69.72370147705078,
+        563.2430419921875,
+        527.1511840820312,
+        579.3710327148438
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 9,
+      "line_index": 4,
+      "heading_level": 0
+    },
+    {
+      "text": "vigueur, dont ceux ayant pour objet :",
+      "native_text": "vigueur, dont ceux ayant pour objet :",
+      "bbox": [
+        78.83489990234375,
+        579.2429809570312,
+        288.0830993652344,
+        595.3709716796875
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 9,
+      "line_index": 5,
+      "heading_level": 0
+    },
+    {
+      "text": "• La détermination les documents exigibles pour les demandes de branchement ",
+      "native_text": "• La détermination les documents exigibles pour les demandes de branchement ",
+      "bbox": [
+        92.44660186767578,
+        598.0780029296875,
+        522.2901000976562,
+        614.2059936523438
+      ],
+      "font_size": 13.717142105102539,
+      "bold": false,
+      "method": "native",
+      "block_index": 10,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "électricité et gaz ;",
+      "native_text": "électricité et gaz ;",
+      "bbox": [
+        102.4219970703125,
+        614.0780029296875,
+        197.82852172851562,
+        630.2059936523438
+      ],
+      "font_size": 13.717142105102539,
+      "bold": false,
+      "method": "native",
+      "block_index": 10,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "• La participation aux études réalisées relatives aux contrats tarif des travaux ",
+      "native_text": "• La participation aux études réalisées relatives aux contrats tarif des travaux ",
+      "bbox": [
+        92.44660186767578,
+        632.9129638671875,
+        502.5763244628906,
+        649.0409545898438
+      ],
+      "font_size": 13.717142105102539,
+      "bold": false,
+      "method": "native",
+      "block_index": 10,
+      "line_index": 2,
+      "heading_level": 0
+    },
+    {
+      "text": "électricité et gaz ;",
+      "native_text": "électricité et gaz ;",
+      "bbox": [
+        102.4219970703125,
+        648.9129638671875,
+        197.82852172851562,
+        665.0409545898438
+      ],
+      "font_size": 13.717142105102539,
+      "bold": false,
+      "method": "native",
+      "block_index": 10,
+      "line_index": 3,
+      "heading_level": 0
+    },
+    {
+      "text": "• La réorganisation de l’activité inventaire physique des immobilisations ; ",
+      "native_text": "• La réorganisation de l’activité inventaire physique des immobilisations ; ",
+      "bbox": [
+        92.44660186767578,
+        667.7470092773438,
+        481.8116149902344,
+        683.875
+      ],
+      "font_size": 13.717142105102539,
+      "bold": false,
+      "method": "native",
+      "block_index": 10,
+      "line_index": 4,
+      "heading_level": 0
+    },
+    {
+      "text": "• La création d’une Commission d’enquête des accidents de travail graves ou ",
+      "native_text": "• La création d’une Commission d’enquête des accidents de travail graves ou ",
+      "bbox": [
+        92.44660186767578,
+        686.58203125,
+        502.4136962890625,
+        702.7100219726562
+      ],
+      "font_size": 13.717142105102539,
+      "bold": false,
+      "method": "native",
+      "block_index": 10,
+      "line_index": 5,
+      "heading_level": 0
+    },
+    {
+      "text": "mortels et la mise en place des procédures y afférentes.",
+      "native_text": "mortels et la mise en place des procédures y afférentes.",
+      "bbox": [
+        102.55500030517578,
+        702.58203125,
+        400.8826599121094,
+        718.7100219726562
+      ],
+      "font_size": 13.717142105102539,
+      "bold": false,
+      "method": "native",
+      "block_index": 10,
+      "line_index": 6,
+      "heading_level": 0
+    },
+    {
+      "text": "68",
+      "native_text": "68",
+      "bbox": [
+        504.14300537109375,
+        762.7374267578125,
+        523.9829711914062,
+        783.6654052734375
+      ],
+      "font_size": 16.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 11,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "RAPPORT ANNUEL 2020",
+      "native_text": "RAPPORT ANNUEL 2020",
+      "bbox": [
+        407.239990234375,
+        784.482421875,
+        504.1339416503906,
+        796.2544555664062
+      ],
+      "font_size": 9.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 12,
+      "line_index": 0,
+      "heading_level": 0
+    }
+  ]
+}

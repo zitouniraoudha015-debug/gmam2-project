@@ -1,0 +1,1134 @@
+{
+  "method": "native_lines",
+  "native_quality": {
+    "status": "usable",
+    "characters": 1769,
+    "replacement_ratio": 0.0,
+    "private_use_ratio": 0.0,
+    "odd_glyph_ratio": 0.0,
+    "french_word_ratio": 0.3851,
+    "shifted_word_ratio": 0.3261,
+    "suspicion_score": 0.0,
+    "reason": "none"
+  },
+  "line_count": 38,
+  "suspicious_lines": 0,
+  "ocr_attempted_lines": 0,
+  "repaired_lines": 0,
+  "unrecovered_lines": 0,
+  "ocr_errors": [],
+  "lines": [
+    {
+      "block_index": 0,
+      "line_index": 0,
+      "native_text": "ELECTRICITE",
+      "bbox": [
+        82.67720031738281,
+        86.52304077148438,
+        142.85720825195312,
+        100.34703826904297
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 11,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "ELECTRICITE"
+    },
+    {
+      "block_index": 2,
+      "line_index": 0,
+      "native_text": "• Une diminution de 33,5% du nombre de déclenchements des lignes Haute ",
+      "bbox": [
+        73.97570037841797,
+        113.85502624511719,
+        528.447509765625,
+        130.29103088378906
+      ],
+      "fonts": [
+        "Agenda-Regular",
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 59,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.5,
+        "shifted_word_ratio": 0.4,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "• Une diminution de 33,5% du nombre de déclenchements des lignes Haute "
+    },
+    {
+      "block_index": 2,
+      "line_index": 1,
+      "native_text": "Tension (de 355 en 2019 à 236 en 2020) ;",
+      "bbox": [
+        82.79399871826172,
+        129.8550262451172,
+        319.6759948730469,
+        146.29103088378906
+      ],
+      "fonts": [
+        "Agenda-Bold",
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 31,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.6,
+        "shifted_word_ratio": 0.6,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "Tension (de 355 en 2019 à 236 en 2020) ;"
+    },
+    {
+      "block_index": 2,
+      "line_index": 2,
+      "native_text": "• Une diminution de 33% du nombre moyen de déclenchements des lignes ",
+      "bbox": [
+        73.97570037841797,
+        147.9810028076172,
+        528.307861328125,
+        164.41700744628906
+      ],
+      "fonts": [
+        "Agenda-Regular",
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 57,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.5,
+        "shifted_word_ratio": 0.4,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "• Une diminution de 33% du nombre moyen de déclenchements des lignes "
+    },
+    {
+      "block_index": 2,
+      "line_index": 3,
+      "native_text": "Haute Tension par 100 km de lignes Haute Tension, passant de 5,1 en 2019 ",
+      "bbox": [
+        84.22090148925781,
+        163.9810028076172,
+        528.9202270507812,
+        180.41700744628906
+      ],
+      "fonts": [
+        "Agenda-Bold",
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 59,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.3636,
+        "shifted_word_ratio": 0.3636,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "Haute Tension par 100 km de lignes Haute Tension, passant de 5,1 en 2019 "
+    },
+    {
+      "block_index": 2,
+      "line_index": 4,
+      "native_text": "à 3,4 en 2020;",
+      "bbox": [
+        84.15249633789062,
+        179.9810028076172,
+        160.96600341796875,
+        196.41700744628906
+      ],
+      "fonts": [
+        "Agenda-Bold",
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 11,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.5,
+        "shifted_word_ratio": 0.5,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "à 3,4 en 2020;"
+    },
+    {
+      "block_index": 2,
+      "line_index": 5,
+      "native_text": "• Une augmentation de 15,3 % du nombre de déclenchements des transformateurs ",
+      "bbox": [
+        73.97570037841797,
+        198.10704040527344,
+        528.3062133789062,
+        214.5430450439453
+      ],
+      "fonts": [
+        "Agenda-Regular",
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 65,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.5556,
+        "shifted_word_ratio": 0.4444,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "• Une augmentation de 15,3 % du nombre de déclenchements des transformateurs "
+    },
+    {
+      "block_index": 2,
+      "line_index": 6,
+      "native_text": "HTB/HTA et HTB/HTB (de 72 en 2019 à 83 en 2020;",
+      "bbox": [
+        84.2208023071289,
+        214.10704040527344,
+        362.35198974609375,
+        230.5430450439453
+      ],
+      "fonts": [
+        "Agenda-Bold",
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 37,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.4444,
+        "shifted_word_ratio": 0.4444,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "HTB/HTA et HTB/HTB (de 72 en 2019 à 83 en 2020;"
+    },
+    {
+      "block_index": 2,
+      "line_index": 7,
+      "native_text": "• Une augmentation de 39,6 % du taux de défaillance des transformateurs HTB/HTA ",
+      "bbox": [
+        74.03279876708984,
+        232.23301696777344,
+        529.3228759765625,
+        248.6690216064453
+      ],
+      "fonts": [
+        "Agenda-Regular",
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 67,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.4545,
+        "shifted_word_ratio": 0.3636,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "• Une augmentation de 39,6 % du taux de défaillance des transformateurs HTB/HTA "
+    },
+    {
+      "block_index": 2,
+      "line_index": 8,
+      "native_text": "et HTB/HTB (de 0,29 % en 2019 à 0,40% en 2020).",
+      "bbox": [
+        84.12590026855469,
+        248.23301696777344,
+        348.7966003417969,
+        264.66900634765625
+      ],
+      "fonts": [
+        "Agenda-Bold",
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 37,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.5714,
+        "shifted_word_ratio": 0.5714,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "et HTB/HTB (de 0,29 % en 2019 à 0,40% en 2020)."
+    },
+    {
+      "block_index": 3,
+      "line_index": 0,
+      "native_text": "PROJETS D’EQUIPEMENT EN MOYENS DE TRANSPORT",
+      "bbox": [
+        72.50550079345703,
+        276.76300048828125,
+        422.6671142578125,
+        295.19500732421875
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 38,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.2857,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "PROJETS D’EQUIPEMENT EN MOYENS DE TRANSPORT"
+    },
+    {
+      "block_index": 4,
+      "line_index": 0,
+      "native_text": "En termes de projets d’équipement en moyens de transport, l’année 2020 a connu ",
+      "bbox": [
+        72.87030029296875,
+        300.02801513671875,
+        528.3517456054688,
+        316.4639892578125
+      ],
+      "fonts": [
+        "Agenda-Bold",
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 66,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.3571,
+        "shifted_word_ratio": 0.2857,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "En termes de projets d’équipement en moyens de transport, l’année 2020 a connu "
+    },
+    {
+      "block_index": 4,
+      "line_index": 1,
+      "native_text": "les réalisations suivantes :",
+      "bbox": [
+        72.59510040283203,
+        316.2659912109375,
+        208.0115203857422,
+        332.3940124511719
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 25,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.3333,
+        "shifted_word_ratio": 0.3333,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "les réalisations suivantes :"
+    },
+    {
+      "block_index": 5,
+      "line_index": 0,
+      "native_text": "• La mise en service du poste blindé Haute Tension 225 kV / 33 kV et de deux ",
+      "bbox": [
+        73.97570037841797,
+        334.3919982910156,
+        529.300537109375,
+        350.52001953125
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 59,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.4286,
+        "shifted_word_ratio": 0.3571,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "• La mise en service du poste blindé Haute Tension 225 kV / 33 kV et de deux "
+    },
+    {
+      "block_index": 5,
+      "line_index": 1,
+      "native_text": "transformateurs de puissance de Chotrana en février 2020;",
+      "bbox": [
+        83.37969970703125,
+        350.3919982910156,
+        426.6526184082031,
+        366.52001953125
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 50,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.4286,
+        "shifted_word_ratio": 0.4286,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "transformateurs de puissance de Chotrana en février 2020;"
+    },
+    {
+      "block_index": 5,
+      "line_index": 2,
+      "native_text": "• La mise en service des lignes aériennes Haute Tension suivantes : Les lignes 225 kV ",
+      "bbox": [
+        73.97570037841797,
+        368.51800537109375,
+        529.8350219726562,
+        384.6460266113281
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 70,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.3077,
+        "shifted_word_ratio": 0.1538,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "• La mise en service des lignes aériennes Haute Tension suivantes : Les lignes 225 kV "
+    },
+    {
+      "block_index": 5,
+      "line_index": 3,
+      "native_text": "Mateur-Oued Zarga- Mornaguia le 17 Juin 2020 et Chotrana–Mnihla le 26 février ",
+      "bbox": [
+        83.8584976196289,
+        384.51800537109375,
+        530.0510864257812,
+        400.6460266113281
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 66,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.2727,
+        "shifted_word_ratio": 0.2727,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "Mateur-Oued Zarga- Mornaguia le 17 Juin 2020 et Chotrana–Mnihla le 26 février "
+    },
+    {
+      "block_index": 5,
+      "line_index": 4,
+      "native_text": "2020; ",
+      "bbox": [
+        82.21089935302734,
+        400.51800537109375,
+        114.58451080322266,
+        416.6460266113281
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 5,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "2020; "
+    },
+    {
+      "block_index": 5,
+      "line_index": 5,
+      "native_text": "• La mise en service de deux liaisons à l’intérieur du poste de Gobâa le 29 juin 2020 ",
+      "bbox": [
+        73.97570037841797,
+        418.6440124511719,
+        528.8218994140625,
+        434.77203369140625
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 68,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.4375,
+        "shifted_word_ratio": 0.375,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "• La mise en service de deux liaisons à l’intérieur du poste de Gobâa le 29 juin 2020 "
+    },
+    {
+      "block_index": 5,
+      "line_index": 6,
+      "native_text": "et de la liaison 90 kV inter-postes de Mateur le 26 décembre 2020.",
+      "bbox": [
+        84.01210021972656,
+        434.6440124511719,
+        446.2845153808594,
+        450.77203369140625
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 54,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.4545,
+        "shifted_word_ratio": 0.4545,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "et de la liaison 90 kV inter-postes de Mateur le 26 décembre 2020."
+    },
+    {
+      "block_index": 5,
+      "line_index": 7,
+      "native_text": " PERSPECTIVES DE DEVELOPPEMENT DU RESEAU DE TRANSPORT",
+      "bbox": [
+        72.28350067138672,
+        452.7699890136719,
+        470.5125732421875,
+        481.3680114746094
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 46,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.4286,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": " PERSPECTIVES DE DEVELOPPEMENT DU RESEAU DE TRANSPORT"
+    },
+    {
+      "block_index": 6,
+      "line_index": 0,
+      "native_text": "L’année 2020 a connu les réalisations suivantes :",
+      "bbox": [
+        72.8823013305664,
+        486.2010192871094,
+        347.448974609375,
+        502.6369934082031
+      ],
+      "fonts": [
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 42,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.2857,
+        "shifted_word_ratio": 0.2857,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "L’année 2020 a connu les réalisations suivantes :"
+    },
+    {
+      "block_index": 7,
+      "line_index": 0,
+      "native_text": "• La signature des contrats relatifs aux postes classiques inscrits dans le programme ",
+      "bbox": [
+        73.99859619140625,
+        505.27398681640625,
+        528.6864013671875,
+        521.4019775390625
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 73,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.4167,
+        "shifted_word_ratio": 0.3333,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "• La signature des contrats relatifs aux postes classiques inscrits dans le programme "
+    },
+    {
+      "block_index": 7,
+      "line_index": 1,
+      "native_text": "de transport du 13ème Plan;",
+      "bbox": [
+        84.00430297851562,
+        521.2739868164062,
+        224.88624572753906,
+        537.4019775390625
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 23,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.4,
+        "shifted_word_ratio": 0.4,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "de transport du 13ème Plan;"
+    },
+    {
+      "block_index": 7,
+      "line_index": 2,
+      "native_text": "• La poursuite des procédures d’appels d’offres pour les postes blindés, les ",
+      "bbox": [
+        73.97570037841797,
+        539.4000244140625,
+        528.9351806640625,
+        555.5280151367188
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 65,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.3846,
+        "shifted_word_ratio": 0.3077,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "• La poursuite des procédures d’appels d’offres pour les postes blindés, les "
+    },
+    {
+      "block_index": 7,
+      "line_index": 3,
+      "native_text": "transformateurs de puissance HT, les lignes aériennes et les câbles souterrains ",
+      "bbox": [
+        83.37969970703125,
+        555.4000244140625,
+        528.935302734375,
+        571.5280151367188
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 69,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.3636,
+        "shifted_word_ratio": 0.3636,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "transformateurs de puissance HT, les lignes aériennes et les câbles souterrains "
+    },
+    {
+      "block_index": 8,
+      "line_index": 0,
+      "native_text": "du 13ème Plan;  ",
+      "bbox": [
+        84.01210021972656,
+        571.4000244140625,
+        162.06019592285156,
+        587.5280151367188
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 12,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.3333,
+        "shifted_word_ratio": 0.3333,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "du 13ème Plan;  "
+    },
+    {
+      "block_index": 8,
+      "line_index": 1,
+      "native_text": "• Le démarrage de l’étude «Réseaux électriques» du projet ELMED : L’étude porte ",
+      "bbox": [
+        73.97570037841797,
+        589.5260009765625,
+        528.7392578125,
+        605.6539916992188
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 67,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.2308,
+        "shifted_word_ratio": 0.1538,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "• Le démarrage de l’étude «Réseaux électriques» du projet ELMED : L’étude porte "
+    },
+    {
+      "block_index": 8,
+      "line_index": 2,
+      "native_text": "sur l’impact de la nouvelle interconnexion électrique en courant continu (HVDC) ",
+      "bbox": [
+        83.95570373535156,
+        605.5260009765625,
+        528.67822265625,
+        621.6539916992188
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 69,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.3333,
+        "shifted_word_ratio": 0.3333,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "sur l’impact de la nouvelle interconnexion électrique en courant continu (HVDC) "
+    },
+    {
+      "block_index": 8,
+      "line_index": 3,
+      "native_text": "sur les réseaux tunisien et italien;",
+      "bbox": [
+        83.95570373535156,
+        621.5260009765625,
+        266.0074768066406,
+        637.6539916992188
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 31,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.5,
+        "shifted_word_ratio": 0.5,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "sur les réseaux tunisien et italien;"
+    },
+    {
+      "block_index": 8,
+      "line_index": 4,
+      "native_text": "• La poursuite des études d’opportunité technico-économique et de raccordement ",
+      "bbox": [
+        73.97570037841797,
+        639.6519775390625,
+        529.6784057617188,
+        655.7799682617188
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 69,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.3636,
+        "shifted_word_ratio": 0.2727,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "• La poursuite des études d’opportunité technico-économique et de raccordement "
+    },
+    {
+      "block_index": 8,
+      "line_index": 5,
+      "native_text": "à 400 MW de la Station de Transfert d’Énergie par Pompage (STEP) à Oued ",
+      "bbox": [
+        83.70970153808594,
+        655.6519775390625,
+        528.4841918945312,
+        671.7799682617188
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 58,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.3571,
+        "shifted_word_ratio": 0.3571,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "à 400 MW de la Station de Transfert d’Énergie par Pompage (STEP) à Oued "
+    },
+    {
+      "block_index": 8,
+      "line_index": 6,
+      "native_text": "El Melah (Zagua), et à 600 MW à l’horizon 2027, dans le cadre de l’intégration ",
+      "bbox": [
+        84.01090240478516,
+        671.6519775390625,
+        528.5684204101562,
+        687.7799682617188
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 64,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.2667,
+        "shifted_word_ratio": 0.2667,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "El Melah (Zagua), et à 600 MW à l’horizon 2027, dans le cadre de l’intégration "
+    },
+    {
+      "block_index": 8,
+      "line_index": 7,
+      "native_text": "massive des projets d’énergies renouvelables;",
+      "bbox": [
+        84.15129852294922,
+        687.6519775390625,
+        342.0634460449219,
+        703.7799682617188
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 41,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.1667,
+        "shifted_word_ratio": 0.1667,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "massive des projets d’énergies renouvelables;"
+    },
+    {
+      "block_index": 8,
+      "line_index": 8,
+      "native_text": "• Le lancement de l’étude de stabilité du système électrique tunisien aux horizons ",
+      "bbox": [
+        73.97570037841797,
+        705.7780151367188,
+        528.93359375,
+        721.906005859375
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 70,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.3846,
+        "shifted_word_ratio": 0.3077,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "• Le lancement de l’étude de stabilité du système électrique tunisien aux horizons "
+    },
+    {
+      "block_index": 8,
+      "line_index": 9,
+      "native_text": "2022, 2025 et 2030.",
+      "bbox": [
+        82.21089935302734,
+        721.7780151367188,
+        186.11752319335938,
+        737.906005859375
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 16,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 1.0,
+        "shifted_word_ratio": 1.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "2022, 2025 et 2030."
+    },
+    {
+      "block_index": 9,
+      "line_index": 0,
+      "native_text": "27",
+      "bbox": [
+        504.427001953125,
+        762.02880859375,
+        524.2669677734375,
+        782.956787109375
+      ],
+      "fonts": [
+        "Futura-Light"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 2,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "27"
+    },
+    {
+      "block_index": 10,
+      "line_index": 0,
+      "native_text": "RAPPORT ANNUEL 2020",
+      "bbox": [
+        409.5069885253906,
+        784.482421875,
+        506.4019470214844,
+        796.2544555664062
+      ],
+      "fonts": [
+        "Futura-Light"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 17,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "RAPPORT ANNUEL 2020"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "page": 2,
+  "page_width": 595.2760009765625,
+  "page_height": 841.8900146484375,
+  "lines": [
+    {
+      "text": " RAPPORT",
+      "native_text": " RAPPORT",
+      "bbox": [
+        155.02499389648438,
+        392.28302001953125,
+        354.474609375,
+        455.0670166015625
+      ],
+      "font_size": 48.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 0,
+      "line_index": 0,
+      "heading_level": 1
+    },
+    {
+      "text": "ANNUEL",
+      "native_text": "ANNUEL",
+      "bbox": [
+        166.26699829101562,
+        449.8830261230469,
+        354.47503662109375,
+        512.6669921875
+      ],
+      "font_size": 48.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 1,
+      "line_index": 0,
+      "heading_level": 1
+    },
+    {
+      "text": "20",
+      "native_text": "20",
+      "bbox": [
+        366.385986328125,
+        392.28302001953125,
+        425.906005859375,
+        455.0670166015625
+      ],
+      "font_size": 48.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 2,
+      "line_index": 0,
+      "heading_level": 1
+    },
+    {
+      "text": "20",
+      "native_text": "20",
+      "bbox": [
+        366.385986328125,
+        449.8830261230469,
+        425.906005859375,
+        512.6669921875
+      ],
+      "font_size": 48.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 2,
+      "line_index": 1,
+      "heading_level": 1
+    }
+  ]
+}

@@ -1,0 +1,1012 @@
+{
+  "method": "native_lines",
+  "native_quality": {
+    "status": "usable",
+    "characters": 1703,
+    "replacement_ratio": 0.0,
+    "private_use_ratio": 0.0,
+    "odd_glyph_ratio": 0.0,
+    "french_word_ratio": 0.4241,
+    "shifted_word_ratio": 0.3734,
+    "suspicion_score": 0.0,
+    "reason": "none"
+  },
+  "line_count": 34,
+  "suspicious_lines": 0,
+  "ocr_attempted_lines": 0,
+  "repaired_lines": 0,
+  "unrecovered_lines": 0,
+  "ocr_errors": [],
+  "lines": [
+    {
+      "block_index": 0,
+      "line_index": 0,
+      "native_text": "RESSOURCES HUMAINES ET SECURITE DU PERSONNEL",
+      "bbox": [
+        78.23619842529297,
+        86.05001831054688,
+        343.35113525390625,
+        99.87401580810547
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 39,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.3333,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "RESSOURCES HUMAINES ET SECURITE DU PERSONNEL"
+    },
+    {
+      "block_index": 2,
+      "line_index": 0,
+      "native_text": "ACTIONS SOCIALES ET MEDICALES",
+      "bbox": [
+        180.9600067138672,
+        113.43704223632812,
+        413.87359619140625,
+        132.22103881835938
+      ],
+      "fonts": [
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 26,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.25,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "ACTIONS SOCIALES ET MEDICALES"
+    },
+    {
+      "block_index": 3,
+      "line_index": 0,
+      "native_text": "n En matière de politique sociale, les actions sociales programmées durant l’année ",
+      "bbox": [
+        71.77279663085938,
+        150.30503845214844,
+        526.9821166992188,
+        166.7410430908203
+      ],
+      "fonts": [
+        "ZapfDingbatsITC",
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 71,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.3077,
+        "shifted_word_ratio": 0.2308,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "n En matière de politique sociale, les actions sociales programmées durant l’année "
+    },
+    {
+      "block_index": 4,
+      "line_index": 0,
+      "native_text": "2020 ont été durement affectées par la propagation de la pandémie COVID 19.",
+      "bbox": [
+        81.89420318603516,
+        166.30503845214844,
+        500.87811279296875,
+        182.7410430908203
+      ],
+      "fonts": [
+        "Agenda-Bold",
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 63,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.5455,
+        "shifted_word_ratio": 0.5455,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "2020 ont été durement affectées par la propagation de la pandémie COVID 19."
+    },
+    {
+      "block_index": 5,
+      "line_index": 0,
+      "native_text": "Au cours de l’année 2020, l’action sociale s’est caractérisée par :",
+      "bbox": [
+        70.67890167236328,
+        187.97398376464844,
+        436.02850341796875,
+        204.4099884033203
+      ],
+      "fonts": [
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 57,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.5,
+        "shifted_word_ratio": 0.4167,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "Au cours de l’année 2020, l’action sociale s’est caractérisée par :"
+    },
+    {
+      "block_index": 6,
+      "line_index": 0,
+      "native_text": "• \tLa participation dans la stratégie nationale de lutte contre la propagation de ",
+      "bbox": [
+        86.73159790039062,
+        209.88099670410156,
+        527.32275390625,
+        226.0089874267578
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 68,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.5,
+        "shifted_word_ratio": 0.4167,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "• \tLa participation dans la stratégie nationale de lutte contre la propagation de "
+    },
+    {
+      "block_index": 6,
+      "line_index": 1,
+      "native_text": "la pandémie de COVID 19 ; ",
+      "bbox": [
+        96.6958999633789,
+        225.88099670410156,
+        249.6725311279297,
+        242.0089874267578
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 20,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.5,
+        "shifted_word_ratio": 0.5,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "la pandémie de COVID 19 ; "
+    },
+    {
+      "block_index": 7,
+      "line_index": 0,
+      "native_text": "• La mise en place de 24 commissions sociales régionales, à travers l’organisation ",
+      "bbox": [
+        86.73159790039062,
+        247.5500030517578,
+        527.1506958007812,
+        263.6780090332031
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 70,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.25,
+        "shifted_word_ratio": 0.1667,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "• La mise en place de 24 commissions sociales régionales, à travers l’organisation "
+    },
+    {
+      "block_index": 7,
+      "line_index": 1,
+      "native_text": "de sessions de formation destinées aux membres des Commissions portant ",
+      "bbox": [
+        96.76789855957031,
+        263.54998779296875,
+        528.2606201171875,
+        279.6780090332031
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 61,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.4,
+        "shifted_word_ratio": 0.4,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "de sessions de formation destinées aux membres des Commissions portant "
+    },
+    {
+      "block_index": 7,
+      "line_index": 2,
+      "native_text": "sur les bonnes pratiques de gestion des dossiers de prêts et des demandes de ",
+      "bbox": [
+        96.71150207519531,
+        279.54998779296875,
+        527.32373046875,
+        295.6780090332031
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 63,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.5714,
+        "shifted_word_ratio": 0.5714,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "sur les bonnes pratiques de gestion des dossiers de prêts et des demandes de "
+    },
+    {
+      "block_index": 7,
+      "line_index": 3,
+      "native_text": "participation aux activités de loisirs;",
+      "bbox": [
+        96.90709686279297,
+        295.54998779296875,
+        295.58111572265625,
+        311.6780090332031
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 35,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.4,
+        "shifted_word_ratio": 0.4,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "participation aux activités de loisirs;"
+    },
+    {
+      "block_index": 8,
+      "line_index": 0,
+      "native_text": "• L’assistance et le suivi des travaux des différentes commissions sociales  régionales, ",
+      "bbox": [
+        86.76589965820312,
+        317.2200012207031,
+        529.2445068359375,
+        333.3480224609375
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 76,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.3333,
+        "shifted_word_ratio": 0.3333,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "• L’assistance et le suivi des travaux des différentes commissions sociales  régionales, "
+    },
+    {
+      "block_index": 8,
+      "line_index": 1,
+      "native_text": "afin de garantir la réussite de cette nouvelle expérience;",
+      "bbox": [
+        96.46289825439453,
+        333.2200012207031,
+        388.6393737792969,
+        349.3480224609375
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 50,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.5556,
+        "shifted_word_ratio": 0.5556,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "afin de garantir la réussite de cette nouvelle expérience;"
+    },
+    {
+      "block_index": 9,
+      "line_index": 0,
+      "native_text": "• La valorisation du mérite scolaire et universitaire des enfants d’agents STEG, ",
+      "bbox": [
+        86.73159790039062,
+        354.8890075683594,
+        529.3934936523438,
+        371.01702880859375
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 69,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.4167,
+        "shifted_word_ratio": 0.25,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "• La valorisation du mérite scolaire et universitaire des enfants d’agents STEG, "
+    },
+    {
+      "block_index": 9,
+      "line_index": 1,
+      "native_text": "à travers la réalisation des journées régionales du Savoir, en sus de la Journée ",
+      "bbox": [
+        96.46549987792969,
+        370.8890075683594,
+        527.3238525390625,
+        387.01702880859375
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 67,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.4286,
+        "shifted_word_ratio": 0.4286,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "à travers la réalisation des journées régionales du Savoir, en sus de la Journée "
+    },
+    {
+      "block_index": 9,
+      "line_index": 2,
+      "native_text": "Nationale du Savoir.",
+      "bbox": [
+        96.7667007446289,
+        386.8890075683594,
+        209.53672790527344,
+        403.01702880859375
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 18,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.3333,
+        "shifted_word_ratio": 0.3333,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "Nationale du Savoir."
+    },
+    {
+      "block_index": 10,
+      "line_index": 0,
+      "native_text": "n En ce qui concerne les actions médicales, des actions médicales considérées ",
+      "bbox": [
+        71.79129791259766,
+        408.3200378417969,
+        527.4039916992188,
+        424.7560119628906
+      ],
+      "fonts": [
+        "ZapfDingbatsITC",
+        "Agenda-Bold",
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 66,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.3333,
+        "shifted_word_ratio": 0.25,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "n En ce qui concerne les actions médicales, des actions médicales considérées "
+    },
+    {
+      "block_index": 11,
+      "line_index": 0,
+      "native_text": "comme prioritaires dans la gestion médicale du risque maladie ont été réalisées, ",
+      "bbox": [
+        82.5947036743164,
+        424.5580139160156,
+        529.3919677734375,
+        440.68603515625
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 69,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.5,
+        "shifted_word_ratio": 0.5,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "comme prioritaires dans la gestion médicale du risque maladie ont été réalisées, "
+    },
+    {
+      "block_index": 11,
+      "line_index": 1,
+      "native_text": "à savoir : ",
+      "bbox": [
+        82.29229736328125,
+        440.5580139160156,
+        133.7436981201172,
+        456.68603515625
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 8,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "à savoir : "
+    },
+    {
+      "block_index": 12,
+      "line_index": 0,
+      "native_text": "• La mise en place d’une stratégie de prévention et d’éducation sanitaire destinée au ",
+      "bbox": [
+        86.77729797363281,
+        462.2279968261719,
+        526.8848876953125,
+        478.35601806640625
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 72,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.4,
+        "shifted_word_ratio": 0.3333,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "• La mise en place d’une stratégie de prévention et d’éducation sanitaire destinée au "
+    },
+    {
+      "block_index": 12,
+      "line_index": 1,
+      "native_text": "personnel et menée par les médecins de travail contre le risque de contamination ;",
+      "bbox": [
+        96.88600158691406,
+        478.2279968261719,
+        524.6946411132812,
+        494.35601806640625
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 69,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.4615,
+        "shifted_word_ratio": 0.4615,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "personnel et menée par les médecins de travail contre le risque de contamination ;"
+    },
+    {
+      "block_index": 13,
+      "line_index": 0,
+      "native_text": "• La mise en place d’un plan de continuité de l’activité durant la période du ",
+      "bbox": [
+        86.73159790039062,
+        499.89697265625,
+        526.9854125976562,
+        516.0249633789062
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 63,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.4375,
+        "shifted_word_ratio": 0.375,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "• La mise en place d’un plan de continuité de l’activité durant la période du "
+    },
+    {
+      "block_index": 13,
+      "line_index": 1,
+      "native_text": "confinement total et partiel ;",
+      "bbox": [
+        96.76789855957031,
+        515.89697265625,
+        266.59912109375,
+        532.0249633789062
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 26,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.25,
+        "shifted_word_ratio": 0.25,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "confinement total et partiel ;"
+    },
+    {
+      "block_index": 14,
+      "line_index": 0,
+      "native_text": "• L’élaboration des guides de prévention, des référentiels et des notes de ",
+      "bbox": [
+        86.73159790039062,
+        537.5660400390625,
+        527.32421875,
+        553.6940307617188
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 63,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.5,
+        "shifted_word_ratio": 0.5,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "• L’élaboration des guides de prévention, des référentiels et des notes de "
+    },
+    {
+      "block_index": 14,
+      "line_index": 1,
+      "native_text": "procédure lors de la reprise orientée de l’activité ;",
+      "bbox": [
+        96.90709686279297,
+        553.5660400390625,
+        393.86383056640625,
+        569.6940307617188
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 45,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.4444,
+        "shifted_word_ratio": 0.4444,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "procédure lors de la reprise orientée de l’activité ;"
+    },
+    {
+      "block_index": 15,
+      "line_index": 0,
+      "native_text": "• La garantie de l’approvisionnement en équipements de protection individuels ",
+      "bbox": [
+        86.73159790039062,
+        575.2349853515625,
+        527.5174560546875,
+        591.3629760742188
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 68,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.4,
+        "shifted_word_ratio": 0.3,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "• La garantie de l’approvisionnement en équipements de protection individuels "
+    },
+    {
+      "block_index": 15,
+      "line_index": 1,
+      "native_text": "(EPI) et leur distribution à l’ensemble des unités, suite aux recommandations ",
+      "bbox": [
+        96.69830322265625,
+        591.2349853515625,
+        527.5160522460938,
+        607.3629760742188
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 67,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.25,
+        "shifted_word_ratio": 0.25,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "(EPI) et leur distribution à l’ensemble des unités, suite aux recommandations "
+    },
+    {
+      "block_index": 15,
+      "line_index": 2,
+      "native_text": "de la cellule de crise centrale;",
+      "bbox": [
+        96.76789855957031,
+        607.2349853515625,
+        260.8114929199219,
+        623.3629760742188
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 27,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.5,
+        "shifted_word_ratio": 0.5,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "de la cellule de crise centrale;"
+    },
+    {
+      "block_index": 16,
+      "line_index": 0,
+      "native_text": "• La dispensation des médicaments réservés au COVID 19 ;",
+      "bbox": [
+        86.73159790039062,
+        628.905029296875,
+        410.71826171875,
+        645.0330200195312
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 47,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.4286,
+        "shifted_word_ratio": 0.2857,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "• La dispensation des médicaments réservés au COVID 19 ;"
+    },
+    {
+      "block_index": 17,
+      "line_index": 0,
+      "native_text": "• La mise en place d’une équipe au sein du Département « Promotions des ",
+      "bbox": [
+        86.73159790039062,
+        650.573974609375,
+        527.5159912109375,
+        666.7019653320312
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 58,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.4615,
+        "shifted_word_ratio": 0.3846,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "• La mise en place d’une équipe au sein du Département « Promotions des "
+    },
+    {
+      "block_index": 17,
+      "line_index": 1,
+      "native_text": "Affaires Médicales » de la STEG, pour la prise en charge et le suivi des malades ",
+      "bbox": [
+        95.84269714355469,
+        666.573974609375,
+        527.5172119140625,
+        682.7019653320312
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 65,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.6,
+        "shifted_word_ratio": 0.5333,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "Affaires Médicales » de la STEG, pour la prise en charge et le suivi des malades "
+    },
+    {
+      "block_index": 18,
+      "line_index": 0,
+      "native_text": "atteints du COVID 19.",
+      "bbox": [
+        96.46549987792969,
+        682.573974609375,
+        217.9323272705078,
+        698.7019653320312
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 18,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.3333,
+        "shifted_word_ratio": 0.3333,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "atteints du COVID 19."
+    },
+    {
+      "block_index": 19,
+      "line_index": 0,
+      "native_text": "51",
+      "bbox": [
+        504.427001953125,
+        762.02880859375,
+        524.2669677734375,
+        782.956787109375
+      ],
+      "fonts": [
+        "Futura-Light"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 2,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "51"
+    },
+    {
+      "block_index": 20,
+      "line_index": 0,
+      "native_text": "RAPPORT ANNUEL 2020",
+      "bbox": [
+        409.9800109863281,
+        783.773681640625,
+        506.87493896484375,
+        795.5457153320312
+      ],
+      "fonts": [
+        "Futura-Light"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 17,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "RAPPORT ANNUEL 2020"
+    }
+  ]
+}

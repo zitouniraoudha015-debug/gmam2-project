@@ -1,0 +1,567 @@
+{
+  "page": 65,
+  "page_width": 595.2760009765625,
+  "page_height": 841.8900146484375,
+  "lines": [
+    {
+      "text": "MANAGEMENT",
+      "native_text": "MANAGEMENT",
+      "bbox": [
+        80.31490325927734,
+        98.57003784179688,
+        155.94850158691406,
+        112.39403533935547
+      ],
+      "font_size": 12.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 0,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "CONTRÔLE DE GESTION",
+      "native_text": "CONTRÔLE DE GESTION",
+      "bbox": [
+        216.06300354003906,
+        121.94100952148438,
+        378.60064697265625,
+        140.72500610351562
+      ],
+      "font_size": 16.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 3,
+      "line_index": 0,
+      "heading_level": 3
+    },
+    {
+      "text": " En 2020, plusieurs actions ont été réalisées, à savoir :",
+      "native_text": " En 2020, plusieurs actions ont été réalisées, à savoir :",
+      "bbox": [
+        70.86609649658203,
+        151.1470184326172,
+        378.4223327636719,
+        167.58302307128906
+      ],
+      "font_size": 14.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 4,
+      "line_index": 0,
+      "heading_level": 3
+    },
+    {
+      "text": "• La présentation au Conseil d’Administration des tableaux de bord trimestriels de ",
+      "native_text": "• La présentation au Conseil d’Administration des tableaux de bord trimestriels de ",
+      "bbox": [
+        72.55840301513672,
+        170.2200469970703,
+        527.32470703125,
+        186.34803771972656
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 5,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "la Société  reflétant l’évolution de ses principaux indicateurs de gestion;",
+      "native_text": "la Société  reflétant l’évolution de ses principaux indicateurs de gestion;",
+      "bbox": [
+        82.52269744873047,
+        186.2200469970703,
+        479.0083312988281,
+        202.34803771972656
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 5,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "• L’élaboration du budget annuel 2021 de la STEG et son approbation par le Ministère ",
+      "native_text": "• L’élaboration du budget annuel 2021 de la STEG et son approbation par le Ministère ",
+      "bbox": [
+        72.5698013305664,
+        202.2200469970703,
+        527.2996826171875,
+        218.34803771972656
+      ],
+      "font_size": 13.929823875427246,
+      "bold": false,
+      "method": "native",
+      "block_index": 5,
+      "line_index": 2,
+      "heading_level": 0
+    },
+    {
+      "text": "de Tutelle;",
+      "native_text": "de Tutelle;",
+      "bbox": [
+        82.5907974243164,
+        218.2200469970703,
+        138.58657836914062,
+        234.34803771972656
+      ],
+      "font_size": 13.929823875427246,
+      "bold": false,
+      "method": "native",
+      "block_index": 5,
+      "line_index": 3,
+      "heading_level": 0
+    },
+    {
+      "text": "• L’élaboration du rapport de mesure de la productivité au titre de l’exercice 2019 ",
+      "native_text": "• L’élaboration du rapport de mesure de la productivité au titre de l’exercice 2019 ",
+      "bbox": [
+        72.55840301513672,
+        234.2200469970703,
+        527.7627563476562,
+        250.34803771972656
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 5,
+      "line_index": 4,
+      "heading_level": 0
+    },
+    {
+      "text": "et l’accord de la Commission Nationale de la Productivité, pour l’octroi et la ",
+      "native_text": "et l’accord de la Commission Nationale de la Productivité, pour l’octroi et la ",
+      "bbox": [
+        82.5947036743164,
+        250.2200469970703,
+        527.3045654296875,
+        266.3480529785156
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 5,
+      "line_index": 5,
+      "heading_level": 0
+    },
+    {
+      "text": "distribution de la prime d’économie aux agents STEG;",
+      "native_text": "distribution de la prime d’économie aux agents STEG;",
+      "bbox": [
+        82.5947036743164,
+        266.22003173828125,
+        388.829345703125,
+        282.3480529785156
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 5,
+      "line_index": 6,
+      "heading_level": 0
+    },
+    {
+      "text": "• Le suivi de la mission du Commissaire aux comptes pour la révision légale des ",
+      "native_text": "• Le suivi de la mission du Commissaire aux comptes pour la révision légale des ",
+      "bbox": [
+        72.55840301513672,
+        282.22003173828125,
+        527.517822265625,
+        298.3480529785156
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 5,
+      "line_index": 7,
+      "heading_level": 0
+    },
+    {
+      "text": "comptes financiers de la STEG.",
+      "native_text": "comptes financiers de la STEG.",
+      "bbox": [
+        82.5947036743164,
+        298.22003173828125,
+        258.283447265625,
+        314.3480529785156
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 5,
+      "line_index": 8,
+      "heading_level": 0
+    },
+    {
+      "text": "AUDIT ET INSPECTION",
+      "native_text": "AUDIT ET INSPECTION",
+      "bbox": [
+        221.14700317382812,
+        337.4520263671875,
+        373.01416015625,
+        356.23602294921875
+      ],
+      "font_size": 16.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 6,
+      "line_index": 0,
+      "heading_level": 3
+    },
+    {
+      "text": "En 2020, les activités Audit et Inspection ont été principalement matérialisées par :",
+      "native_text": "En 2020, les activités Audit et Inspection ont été principalement matérialisées par :",
+      "bbox": [
+        71.4530029296875,
+        366.6590270996094,
+        524.8858642578125,
+        383.0950012207031
+      ],
+      "font_size": 13.859292984008789,
+      "bold": true,
+      "method": "native",
+      "block_index": 7,
+      "line_index": 0,
+      "heading_level": 3
+    },
+    {
+      "text": "• L’accomplissement de 20 missions d’audit aux niveaux central et régional. Ces ",
+      "native_text": "• L’accomplissement de 20 missions d’audit aux niveaux central et régional. Ces ",
+      "bbox": [
+        69.72370147705078,
+        382.6590270996094,
+        527.5162353515625,
+        399.0950012207031
+      ],
+      "font_size": 14.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 7,
+      "line_index": 1,
+      "heading_level": 3
+    },
+    {
+      "text": "missions ont couvert les domaines: Gestion, Informatique, Technique Electricité ",
+      "native_text": "missions ont couvert les domaines: Gestion, Informatique, Technique Electricité ",
+      "bbox": [
+        79.89929962158203,
+        398.8970031738281,
+        527.3238525390625,
+        415.0250244140625
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 7,
+      "line_index": 2,
+      "heading_level": 0
+    },
+    {
+      "text": "et Technique Gaz ;",
+      "native_text": "et Technique Gaz ;",
+      "bbox": [
+        79.76010131835938,
+        414.8970031738281,
+        184.55992126464844,
+        431.0250244140625
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 7,
+      "line_index": 3,
+      "heading_level": 0
+    },
+    {
+      "text": "• La réalisation de 105 actions de suivi avec les unités auditées afin de s’assurer de ",
+      "native_text": "• La réalisation de 105 actions de suivi avec les unités auditées afin de s’assurer de ",
+      "bbox": [
+        69.72370147705078,
+        430.6590270996094,
+        527.3236083984375,
+        447.0950012207031
+      ],
+      "font_size": 14.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 7,
+      "line_index": 4,
+      "heading_level": 3
+    },
+    {
+      "text": "la mise en œuvre des recommandations issues des missions d’audit réalisées dans ",
+      "native_text": "la mise en œuvre des recommandations issues des missions d’audit réalisées dans ",
+      "bbox": [
+        79.68800354003906,
+        446.8970031738281,
+        527.5160522460938,
+        463.0250244140625
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 7,
+      "line_index": 5,
+      "heading_level": 0
+    },
+    {
+      "text": "le cadre de l’audit interne, ainsi que de celles issues des rapports du Contrôle ",
+      "native_text": "le cadre de l’audit interne, ainsi que de celles issues des rapports du Contrôle ",
+      "bbox": [
+        79.68800354003906,
+        462.8970031738281,
+        527.3226318359375,
+        479.0250244140625
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 7,
+      "line_index": 6,
+      "heading_level": 0
+    },
+    {
+      "text": "Général des Services Publics, de l’Audit Externe de la Sécurité du Système ",
+      "native_text": "Général des Services Publics, de l’Audit Externe de la Sécurité du Système ",
+      "bbox": [
+        79.54039764404297,
+        478.8970031738281,
+        527.3233642578125,
+        495.0250244140625
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 7,
+      "line_index": 7,
+      "heading_level": 0
+    },
+    {
+      "text": "d’Information et de Communication et de l’Auditeur Externe Réviseur Légal des ",
+      "native_text": "d’Information et de Communication et de l’Auditeur Externe Réviseur Légal des ",
+      "bbox": [
+        79.76000213623047,
+        494.8970031738281,
+        527.5164794921875,
+        511.0250244140625
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 7,
+      "line_index": 8,
+      "heading_level": 0
+    },
+    {
+      "text": "Comptes ;",
+      "native_text": "Comptes ;",
+      "bbox": [
+        79.38800048828125,
+        510.89697265625,
+        137.54678344726562,
+        527.0249633789062
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 7,
+      "line_index": 9,
+      "heading_level": 0
+    },
+    {
+      "text": "• La réalisation de 13 missions d’inspection ayant couvert les domaines de Gestion, ",
+      "native_text": "• La réalisation de 13 missions d’inspection ayant couvert les domaines de Gestion, ",
+      "bbox": [
+        69.72370147705078,
+        526.6589965820312,
+        529.3930053710938,
+        543.094970703125
+      ],
+      "font_size": 14.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 7,
+      "line_index": 10,
+      "heading_level": 3
+    },
+    {
+      "text": "de l’Informatique; de l’Electricité et du Gaz, ainsi que la réalisation de 8 missions ",
+      "native_text": "de l’Informatique; de l’Electricité et du Gaz, ainsi que la réalisation de 8 missions ",
+      "bbox": [
+        79.76000213623047,
+        542.6589965820312,
+        527.0009765625,
+        559.094970703125
+      ],
+      "font_size": 14.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 7,
+      "line_index": 11,
+      "heading_level": 3
+    },
+    {
+      "text": "d’enquête tous domaines confondus.",
+      "native_text": "d’enquête tous domaines confondus.",
+      "bbox": [
+        79.88610076904297,
+        558.6589965820312,
+        286.1688537597656,
+        575.094970703125
+      ],
+      "font_size": 14.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 7,
+      "line_index": 12,
+      "heading_level": 3
+    },
+    {
+      "text": "GOUVERNANCE",
+      "native_text": "GOUVERNANCE",
+      "bbox": [
+        243.1820068359375,
+        598.9639892578125,
+        351.5979919433594,
+        617.748046875
+      ],
+      "font_size": 16.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 8,
+      "line_index": 0,
+      "heading_level": 3
+    },
+    {
+      "text": "L’année 2020 a été marquée par :",
+      "native_text": "L’année 2020 a été marquée par :",
+      "bbox": [
+        71.46489715576172,
+        628.1710205078125,
+        260.1919250488281,
+        644.6069946289062
+      ],
+      "font_size": 14.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 9,
+      "line_index": 0,
+      "heading_level": 3
+    },
+    {
+      "text": "• L’achèvement de l’intervention du consultant en matière d’assistance technique de ",
+      "native_text": "• L’achèvement de l’intervention du consultant en matière d’assistance technique de ",
+      "bbox": [
+        69.72370147705078,
+        644.4089965820312,
+        527.323486328125,
+        660.5369873046875
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 9,
+      "line_index": 1,
+      "heading_level": 0
+    },
+    {
+      "text": "la Banque Européenne pour la Reconstruction et le Développement (BERD) pour ",
+      "native_text": "la Banque Européenne pour la Reconstruction et le Développement (BERD) pour ",
+      "bbox": [
+        79.68810272216797,
+        660.1710205078125,
+        528.6343994140625,
+        676.6069946289062
+      ],
+      "font_size": 14.0,
+      "bold": true,
+      "method": "native",
+      "block_index": 9,
+      "line_index": 2,
+      "heading_level": 3
+    },
+    {
+      "text": "la mise en place d’un « Plan d’Action de Conformité » (PAC), visant à améliorer les ",
+      "native_text": "la mise en place d’un « Plan d’Action de Conformité » (PAC), visant à améliorer les ",
+      "bbox": [
+        79.68810272216797,
+        676.4089965820312,
+        527.515869140625,
+        692.5369873046875
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 9,
+      "line_index": 3,
+      "heading_level": 0
+    },
+    {
+      "text": "procédures de conformité en lien avec les aspects d’intégrité au sein de la STEG;",
+      "native_text": "procédures de conformité en lien avec les aspects d’intégrité au sein de la STEG;",
+      "bbox": [
+        79.89929962158203,
+        692.4089965820312,
+        519.54833984375,
+        708.5369873046875
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 9,
+      "line_index": 4,
+      "heading_level": 0
+    },
+    {
+      "text": "• La poursuite et le démarrage des préparatifs de la mise en place d’un système de ",
+      "native_text": "• La poursuite et le démarrage des préparatifs de la mise en place d’un système de ",
+      "bbox": [
+        72.55840301513672,
+        708.4089965820312,
+        527.3232421875,
+        724.5369873046875
+      ],
+      "font_size": 14.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 9,
+      "line_index": 5,
+      "heading_level": 0
+    },
+    {
+      "text": "64",
+      "native_text": "64",
+      "bbox": [
+        504.14300537109375,
+        762.7374267578125,
+        523.9829711914062,
+        783.6654052734375
+      ],
+      "font_size": 16.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 10,
+      "line_index": 0,
+      "heading_level": 0
+    },
+    {
+      "text": "RAPPORT ANNUEL 2020",
+      "native_text": "RAPPORT ANNUEL 2020",
+      "bbox": [
+        407.239990234375,
+        784.482421875,
+        504.1339416503906,
+        796.2544555664062
+      ],
+      "font_size": 9.0,
+      "bold": false,
+      "method": "native",
+      "block_index": 11,
+      "line_index": 0,
+      "heading_level": 0
+    }
+  ]
+}

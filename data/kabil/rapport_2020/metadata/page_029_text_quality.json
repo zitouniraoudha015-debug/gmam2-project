@@ -1,0 +1,1680 @@
+{
+  "method": "native_lines",
+  "native_quality": {
+    "status": "usable",
+    "characters": 875,
+    "replacement_ratio": 0.0,
+    "private_use_ratio": 0.0,
+    "odd_glyph_ratio": 0.0,
+    "french_word_ratio": 0.2698,
+    "shifted_word_ratio": 0.2063,
+    "suspicion_score": 0.0,
+    "reason": "none"
+  },
+  "line_count": 57,
+  "suspicious_lines": 0,
+  "ocr_attempted_lines": 0,
+  "repaired_lines": 0,
+  "unrecovered_lines": 0,
+  "ocr_errors": [],
+  "lines": [
+    {
+      "block_index": 0,
+      "line_index": 0,
+      "native_text": "ELECTRICITE",
+      "bbox": [
+        81.96849822998047,
+        86.52304077148438,
+        142.14849853515625,
+        100.34703826904297
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 11,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "ELECTRICITE"
+    },
+    {
+      "block_index": 2,
+      "line_index": 0,
+      "native_text": " DISTRIBUTION D’ELECTRICITE",
+      "bbox": [
+        170.1479949951172,
+        112.74102020263672,
+        424.3160400390625,
+        136.2210235595703
+      ],
+      "fonts": [
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 25,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": " DISTRIBUTION D’ELECTRICITE"
+    },
+    {
+      "block_index": 3,
+      "line_index": 0,
+      "native_text": "EVOLUTION DU RESEAU DE DISTRIBUTION MT- BT ",
+      "bbox": [
+        71.08809661865234,
+        150.0870361328125,
+        403.2768859863281,
+        168.51902770996094
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 36,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.2857,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "EVOLUTION DU RESEAU DE DISTRIBUTION MT- BT "
+    },
+    {
+      "block_index": 4,
+      "line_index": 0,
+      "native_text": "Le réseau de distribution d’électricité s’est étendu à 183 189 km à fin 2020 contre ",
+      "bbox": [
+        71.46489715576172,
+        179.0220184326172,
+        527.3223876953125,
+        195.45802307128906
+      ],
+      "fonts": [
+        "Agenda-Bold",
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 69,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.2857,
+        "shifted_word_ratio": 0.2143,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "Le réseau de distribution d’électricité s’est étendu à 183 189 km à fin 2020 contre "
+    },
+    {
+      "block_index": 4,
+      "line_index": 1,
+      "native_text": "180 419 km à fin 2019, soit une augmentation relative de 1,5%.",
+      "bbox": [
+        70.8853988647461,
+        195.0220184326172,
+        406.6159973144531,
+        211.45802307128906
+      ],
+      "fonts": [
+        "Agenda-Bold",
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 51,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.25,
+        "shifted_word_ratio": 0.25,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "180 419 km à fin 2019, soit une augmentation relative de 1,5%."
+    },
+    {
+      "block_index": 5,
+      "line_index": 0,
+      "native_text": "Ce réseau se décompose comme suit: ",
+      "bbox": [
+        70.88410186767578,
+        219.7639923095703,
+        284.860107421875,
+        235.89198303222656
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 29,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.1667,
+        "shifted_word_ratio": 0.1667,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "Ce réseau se décompose comme suit: "
+    },
+    {
+      "block_index": 6,
+      "line_index": 0,
+      "native_text": "EVOLUTION DU RESEAU DE DISTRIBUTION MT- BT",
+      "bbox": [
+        71.08820343017578,
+        253.92999267578125,
+        399.53302001953125,
+        272.36199951171875
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 36,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.2857,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "EVOLUTION DU RESEAU DE DISTRIBUTION MT- BT"
+    },
+    {
+      "block_index": 7,
+      "line_index": 1,
+      "native_text": "2018\t",
+      "bbox": [
+        325.3198547363281,
+        297.39398193359375,
+        349.0165100097656,
+        311.48199462890625
+      ],
+      "fonts": [
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "2018\t"
+    },
+    {
+      "block_index": 7,
+      "line_index": 2,
+      "native_text": "2019\t",
+      "bbox": [
+        379.3486633300781,
+        297.39398193359375,
+        402.9761962890625,
+        311.48199462890625
+      ],
+      "fonts": [
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "2019\t"
+    },
+    {
+      "block_index": 7,
+      "line_index": 3,
+      "native_text": "2020",
+      "bbox": [
+        431.5880126953125,
+        297.39398193359375,
+        454.1441955566406,
+        311.48199462890625
+      ],
+      "fonts": [
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "2020"
+    },
+    {
+      "block_index": 7,
+      "line_index": 5,
+      "native_text": "Var ",
+      "bbox": [
+        488.9320068359375,
+        282.39398193359375,
+        507.3492736816406,
+        296.48199462890625
+      ],
+      "fonts": [
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 3,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "Var "
+    },
+    {
+      "block_index": 7,
+      "line_index": 10,
+      "native_text": "2020/2019",
+      "bbox": [
+        472.9544677734375,
+        296.39398193359375,
+        520.78955078125,
+        310.48199462890625
+      ],
+      "fonts": [
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 9,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "2020/2019"
+    },
+    {
+      "block_index": 7,
+      "line_index": 15,
+      "native_text": "en %",
+      "bbox": [
+        485.87664794921875,
+        310.39398193359375,
+        507.85009765625,
+        324.48199462890625
+      ],
+      "fonts": [
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 3,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 1.0,
+        "shifted_word_ratio": 1.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "en %"
+    },
+    {
+      "block_index": 10,
+      "line_index": 0,
+      "native_text": "Lignes Moyenne Tension (en km)\t",
+      "bbox": [
+        76.90499877929688,
+        334.69403076171875,
+        233.6034393310547,
+        348.39801025390625
+      ],
+      "fonts": [
+        "Agenda-Light"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 26,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.2,
+        "shifted_word_ratio": 0.2,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "Lignes Moyenne Tension (en km)\t"
+    },
+    {
+      "block_index": 10,
+      "line_index": 1,
+      "native_text": "59 691\t",
+      "bbox": [
+        321.87298583984375,
+        334.69403076171875,
+        353.0849609375,
+        348.39801025390625
+      ],
+      "fonts": [
+        "Agenda-Light"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 5,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "59 691\t"
+    },
+    {
+      "block_index": 10,
+      "line_index": 2,
+      "native_text": "60 966\t",
+      "bbox": [
+        374.02496337890625,
+        334.69403076171875,
+        408.9329528808594,
+        348.39801025390625
+      ],
+      "fonts": [
+        "Agenda-Light"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 5,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "60 966\t"
+    },
+    {
+      "block_index": 10,
+      "line_index": 3,
+      "native_text": "62 115 \t",
+      "bbox": [
+        430.5209655761719,
+        334.69403076171875,
+        461.30096435546875,
+        348.39801025390625
+      ],
+      "fonts": [
+        "Agenda-Light"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 5,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "62 115 \t"
+    },
+    {
+      "block_index": 10,
+      "line_index": 4,
+      "native_text": "1,9",
+      "bbox": [
+        491.4329833984375,
+        334.69403076171875,
+        502.3145751953125,
+        348.39801025390625
+      ],
+      "fonts": [
+        "Agenda-Light"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 3,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "1,9"
+    },
+    {
+      "block_index": 11,
+      "line_index": 0,
+      "native_text": "Lignes Basse Tension (en km)\t",
+      "bbox": [
+        76.90499877929688,
+        359.69403076171875,
+        214.2018280029297,
+        373.39801025390625
+      ],
+      "fonts": [
+        "Agenda-Light"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 24,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.2,
+        "shifted_word_ratio": 0.2,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "Lignes Basse Tension (en km)\t"
+    },
+    {
+      "block_index": 11,
+      "line_index": 1,
+      "native_text": "115 698\t",
+      "bbox": [
+        320.2409973144531,
+        359.69403076171875,
+        354.71697998046875,
+        373.39801025390625
+      ],
+      "fonts": [
+        "Agenda-Light"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 6,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "115 698\t"
+    },
+    {
+      "block_index": 11,
+      "line_index": 2,
+      "native_text": "119 453\t",
+      "bbox": [
+        374.708984375,
+        359.69403076171875,
+        408.2369689941406,
+        373.39801025390625
+      ],
+      "fonts": [
+        "Agenda-Light"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 6,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "119 453\t"
+    },
+    {
+      "block_index": 11,
+      "line_index": 3,
+      "native_text": "121 074\t",
+      "bbox": [
+        427.7489929199219,
+        359.69403076171875,
+        461.1929931640625,
+        373.39801025390625
+      ],
+      "fonts": [
+        "Agenda-Light"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 6,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "121 074\t"
+    },
+    {
+      "block_index": 11,
+      "line_index": 4,
+      "native_text": "1,4",
+      "bbox": [
+        491.5169982910156,
+        359.69403076171875,
+        502.2090148925781,
+        373.39801025390625
+      ],
+      "fonts": [
+        "Agenda-Light"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 3,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "1,4"
+    },
+    {
+      "block_index": 12,
+      "line_index": 0,
+      "native_text": "Longueur totale de lignes MT- BT (en km)\t",
+      "bbox": [
+        77.10900115966797,
+        383.3940124511719,
+        283.2678527832031,
+        397.4820251464844
+      ],
+      "fonts": [
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 33,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.25,
+        "shifted_word_ratio": 0.25,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "Longueur totale de lignes MT- BT (en km)\t"
+    },
+    {
+      "block_index": 12,
+      "line_index": 1,
+      "native_text": "175 389\t",
+      "bbox": [
+        318.9209899902344,
+        383.3940124511719,
+        356.1089782714844,
+        397.4820251464844
+      ],
+      "fonts": [
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 6,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "175 389\t"
+    },
+    {
+      "block_index": 12,
+      "line_index": 2,
+      "native_text": "180 419\t",
+      "bbox": [
+        372.8489685058594,
+        383.3940124511719,
+        410.1689758300781,
+        397.4820251464844
+      ],
+      "fonts": [
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 6,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "180 419\t"
+    },
+    {
+      "block_index": 12,
+      "line_index": 3,
+      "native_text": "183 189\t",
+      "bbox": [
+        426.3569641113281,
+        383.3940124511719,
+        462.656982421875,
+        397.4820251464844
+      ],
+      "fonts": [
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 6,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "183 189\t"
+    },
+    {
+      "block_index": 12,
+      "line_index": 4,
+      "native_text": "1,5",
+      "bbox": [
+        490.8569641113281,
+        383.3940124511719,
+        502.8809814453125,
+        397.4820251464844
+      ],
+      "fonts": [
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 3,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "1,5"
+    },
+    {
+      "block_index": 13,
+      "line_index": 0,
+      "native_text": "Nombre de postes de transformation MT- BT\t",
+      "bbox": [
+        77.10900115966797,
+        407.3940124511719,
+        302.8195495605469,
+        421.4820251464844
+      ],
+      "fonts": [
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 35,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.2857,
+        "shifted_word_ratio": 0.2857,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "Nombre de postes de transformation MT- BT\t"
+    },
+    {
+      "block_index": 13,
+      "line_index": 1,
+      "native_text": "75 065\t",
+      "bbox": [
+        320.6130065917969,
+        407.3940124511719,
+        354.4049987792969,
+        421.4820251464844
+      ],
+      "fonts": [
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 5,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "75 065\t"
+    },
+    {
+      "block_index": 13,
+      "line_index": 2,
+      "native_text": "78 507\t",
+      "bbox": [
+        374.6730041503906,
+        407.3940124511719,
+        408.3570251464844,
+        421.4820251464844
+      ],
+      "fonts": [
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 5,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "78 507\t"
+    },
+    {
+      "block_index": 13,
+      "line_index": 3,
+      "native_text": "79 180\t",
+      "bbox": [
+        428.14501953125,
+        407.3940124511719,
+        460.8810119628906,
+        421.4820251464844
+      ],
+      "fonts": [
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 5,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "79 180\t"
+    },
+    {
+      "block_index": 13,
+      "line_index": 4,
+      "native_text": "0,9",
+      "bbox": [
+        489.5010070800781,
+        407.3940124511719,
+        504.2478332519531,
+        421.4820251464844
+      ],
+      "fonts": [
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 3,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "0,9"
+    },
+    {
+      "block_index": 15,
+      "line_index": 0,
+      "native_text": "ELECTRIFICATION DU PAYS ",
+      "bbox": [
+        71.08820343017578,
+        457.26800537109375,
+        250.26260375976562,
+        475.70001220703125
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 21,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.3333,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "ELECTRIFICATION DU PAYS "
+    },
+    {
+      "block_index": 16,
+      "line_index": 0,
+      "native_text": "En 2020, les investissements pour l’électrification du milieu urbain se sont élevés ",
+      "bbox": [
+        71.46499633789062,
+        486.2030334472656,
+        527.5166015625,
+        502.6390075683594
+      ],
+      "fonts": [
+        "Agenda-Bold",
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 72,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.4167,
+        "shifted_word_ratio": 0.3333,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "En 2020, les investissements pour l’électrification du milieu urbain se sont élevés "
+    },
+    {
+      "block_index": 16,
+      "line_index": 1,
+      "native_text": "à 42,3 MDT et des milieux agricoles et ruraux à 32,5 MDT. ",
+      "bbox": [
+        70.95379638671875,
+        502.4410400390625,
+        384.1225891113281,
+        518.5690307617188
+      ],
+      "fonts": [
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 46,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.3,
+        "shifted_word_ratio": 0.3,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "à 42,3 MDT et des milieux agricoles et ruraux à 32,5 MDT. "
+    },
+    {
+      "block_index": 17,
+      "line_index": 0,
+      "native_text": "Ces investissements ont permis de réaliser 103 443 nouveaux branchements en ",
+      "bbox": [
+        70.88410186767578,
+        523.8720092773438,
+        526.825927734375,
+        540.3079833984375
+      ],
+      "fonts": [
+        "Agenda-Regular",
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 65,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.4444,
+        "shifted_word_ratio": 0.3333,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "Ces investissements ont permis de réaliser 103 443 nouveaux branchements en "
+    },
+    {
+      "block_index": 17,
+      "line_index": 1,
+      "native_text": "2020 contre 107 132 en 2019, répartis comme suit :",
+      "bbox": [
+        70.54940032958984,
+        539.8720092773438,
+        354.527587890625,
+        556.3079833984375
+      ],
+      "fonts": [
+        "Agenda-Bold",
+        "Agenda-Regular"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 41,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.4,
+        "shifted_word_ratio": 0.4,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "2020 contre 107 132 en 2019, répartis comme suit :"
+    },
+    {
+      "block_index": 18,
+      "line_index": 1,
+      "native_text": "2019\t",
+      "bbox": [
+        386.9159851074219,
+        569.739990234375,
+        411.52801513671875,
+        583.8280029296875
+      ],
+      "fonts": [
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "2019\t"
+    },
+    {
+      "block_index": 18,
+      "line_index": 2,
+      "native_text": "2020",
+      "bbox": [
+        469.11602783203125,
+        569.739990234375,
+        492.612060546875,
+        583.8280029296875
+      ],
+      "fonts": [
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "2020"
+    },
+    {
+      "block_index": 20,
+      "line_index": 0,
+      "native_text": "Milieu urbain\t",
+      "bbox": [
+        82.54550170898438,
+        594.0399780273438,
+        146.9975128173828,
+        607.7440185546875
+      ],
+      "fonts": [
+        "Agenda-Light"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 12,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "Milieu urbain\t"
+    },
+    {
+      "block_index": 20,
+      "line_index": 1,
+      "native_text": "79 836\t",
+      "bbox": [
+        382.77349853515625,
+        594.0399780273438,
+        416.1454772949219,
+        607.7440185546875
+      ],
+      "fonts": [
+        "Agenda-Light"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 5,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "79 836\t"
+    },
+    {
+      "block_index": 20,
+      "line_index": 2,
+      "native_text": "78 635",
+      "bbox": [
+        465.8014831542969,
+        594.0399780273438,
+        495.9071044921875,
+        607.7440185546875
+      ],
+      "fonts": [
+        "Agenda-Light"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 5,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "78 635"
+    },
+    {
+      "block_index": 21,
+      "line_index": 0,
+      "native_text": "Milieu rural\t",
+      "bbox": [
+        82.54550170898438,
+        618.0399780273438,
+        138.0406951904297,
+        631.7440185546875
+      ],
+      "fonts": [
+        "Agenda-Light"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 11,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "Milieu rural\t"
+    },
+    {
+      "block_index": 21,
+      "line_index": 1,
+      "native_text": "24 488\t",
+      "bbox": [
+        382.4855041503906,
+        618.0399780273438,
+        416.44549560546875,
+        631.7440185546875
+      ],
+      "fonts": [
+        "Agenda-Light"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 5,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "24 488\t"
+    },
+    {
+      "block_index": 21,
+      "line_index": 2,
+      "native_text": "22 574",
+      "bbox": [
+        466.10150146484375,
+        618.0399780273438,
+        495.6178894042969,
+        631.7440185546875
+      ],
+      "fonts": [
+        "Agenda-Light"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 5,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "22 574"
+    },
+    {
+      "block_index": 22,
+      "line_index": 0,
+      "native_text": "Milieu Agricole (pompage) \t",
+      "bbox": [
+        82.54550170898438,
+        642.0399780273438,
+        212.1503143310547,
+        655.7440185546875
+      ],
+      "fonts": [
+        "Agenda-Light"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 23,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "Milieu Agricole (pompage) \t"
+    },
+    {
+      "block_index": 22,
+      "line_index": 1,
+      "native_text": "2 717\t",
+      "bbox": [
+        387.0455017089844,
+        642.0399780273438,
+        411.8735046386719,
+        655.7440185546875
+      ],
+      "fonts": [
+        "Agenda-Light"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "2 717\t"
+    },
+    {
+      "block_index": 22,
+      "line_index": 2,
+      "native_text": "2 166",
+      "bbox": [
+        469.3175048828125,
+        642.0399780273438,
+        492.39349365234375,
+        655.7440185546875
+      ],
+      "fonts": [
+        "Agenda-Light"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 4,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "2 166"
+    },
+    {
+      "block_index": 23,
+      "line_index": 0,
+      "native_text": "Milieux tertiaire et industriel\t",
+      "bbox": [
+        82.54550170898438,
+        666.0399780273438,
+        219.49432373046875,
+        679.7440185546875
+      ],
+      "fonts": [
+        "Agenda-Light"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 28,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.25,
+        "shifted_word_ratio": 0.25,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "Milieux tertiaire et industriel\t"
+    },
+    {
+      "block_index": 23,
+      "line_index": 1,
+      "native_text": "91\t",
+      "bbox": [
+        393.74151611328125,
+        666.0399780273438,
+        405.2015075683594,
+        679.7440185546875
+      ],
+      "fonts": [
+        "Agenda-Light"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 2,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "91\t"
+    },
+    {
+      "block_index": 23,
+      "line_index": 2,
+      "native_text": "68",
+      "bbox": [
+        474.9455261230469,
+        666.0399780273438,
+        486.8015441894531,
+        679.7440185546875
+      ],
+      "fonts": [
+        "Agenda-Light"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 2,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "68"
+    },
+    {
+      "block_index": 24,
+      "line_index": 0,
+      "native_text": "Total\t",
+      "bbox": [
+        82.03309631347656,
+        690.739990234375,
+        109.95110321044922,
+        704.8280029296875
+      ],
+      "fonts": [
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 5,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "Total\t"
+    },
+    {
+      "block_index": 24,
+      "line_index": 1,
+      "native_text": "107 132\t",
+      "bbox": [
+        381.33709716796875,
+        690.739990234375,
+        416.9291076660156,
+        704.8280029296875
+      ],
+      "fonts": [
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 6,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "107 132\t"
+    },
+    {
+      "block_index": 24,
+      "line_index": 2,
+      "native_text": "103 443",
+      "bbox": [
+        463.1890869140625,
+        690.739990234375,
+        498.5399169921875,
+        704.8280029296875
+      ],
+      "fonts": [
+        "Agenda-Bold"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 6,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "103 443"
+    },
+    {
+      "block_index": 26,
+      "line_index": 0,
+      "native_text": "28",
+      "bbox": [
+        504.427001953125,
+        762.02880859375,
+        524.2669677734375,
+        782.956787109375
+      ],
+      "fonts": [
+        "Futura-Light"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 2,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "28"
+    },
+    {
+      "block_index": 27,
+      "line_index": 0,
+      "native_text": "RAPPORT ANNUEL 2020",
+      "bbox": [
+        407.239990234375,
+        784.482421875,
+        504.1339416503906,
+        796.2544555664062
+      ],
+      "fonts": [
+        "Futura-Light"
+      ],
+      "quality": {
+        "status": "usable",
+        "characters": 17,
+        "replacement_ratio": 0.0,
+        "private_use_ratio": 0.0,
+        "odd_glyph_ratio": 0.0,
+        "french_word_ratio": 0.0,
+        "shifted_word_ratio": 0.0,
+        "suspicion_score": 0.0,
+        "reason": "none"
+      },
+      "method": "native",
+      "ocr_text": "",
+      "ocr_language": null,
+      "selected_text": "RAPPORT ANNUEL 2020"
+    }
+  ]
+}

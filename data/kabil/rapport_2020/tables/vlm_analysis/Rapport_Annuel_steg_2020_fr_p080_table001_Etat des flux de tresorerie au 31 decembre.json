@@ -1,0 +1,709 @@
+{
+  "schema_version": "teip.table_vision.v1",
+  "report": "Rapport_Annuel_steg_2020_fr",
+  "source_image": "Rapport_Annuel_steg_2020_fr_p080_table001_Etat des flux de tresorerie au 31 decembre.png",
+  "source_image_path": "C:\\Users\\Adam\\Desktop\\energy\\reports_parsed\\Rapport_Annuel_steg_2020_fr\\tables\\Rapport_Annuel_steg_2020_fr_p080_table001_Etat des flux de tresorerie au 31 decembre.png",
+  "page": 80,
+  "title_from_filename": "Etat des flux de tresorerie au 31 decembre",
+  "model_requested": "google/gemma-4-31b-it",
+  "model_used": "google/gemma-4-31b-it",
+  "analyzed_at": "2026-10-13T16:10:43.484377+00:00",
+  "status": "success",
+  "analysis": {
+    "title": "Etat des flux de tresorerie au 31 decembre",
+    "table_type": "financial_statement",
+    "unit_context": "DT",
+    "language": "French",
+    "year_context": "2020",
+    "columns": [
+      {
+        "column_id": "c2019",
+        "label": "2019*",
+        "kind": "year",
+        "year": 2019,
+        "unit": "DT",
+        "base_year": null
+      },
+      {
+        "column_id": "c2020",
+        "label": "2020",
+        "kind": "year",
+        "year": 2020,
+        "unit": "DT",
+        "base_year": null
+      }
+    ],
+    "rows": [
+      {
+        "row_id": "r001",
+        "label": "FLUX DE TRESORERIE LIES A L'EXPLOITATION",
+        "parent_row_id": null,
+        "level": 0,
+        "role": "heading",
+        "section": null,
+        "cells": {}
+      },
+      {
+        "row_id": "r002",
+        "label": "Résultat net",
+        "parent_row_id": "r001",
+        "level": 1,
+        "role": "component",
+        "section": "FLUX DE TRESORERIE LIES A L'EXPLOITATION",
+        "cells": {
+          "c2019": {
+            "raw": "106 409 910",
+            "value": 106409910,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "-60 170 126",
+            "value": -60170126,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r003",
+        "label": "Effets des modifications comptables sur les résultats reportés",
+        "parent_row_id": "r001",
+        "level": 1,
+        "role": "component",
+        "section": "FLUX DE TRESORERIE LIES A L'EXPLOITATION",
+        "cells": {
+          "c2019": {
+            "raw": null,
+            "value": null,
+            "status": "blank",
+            "note": null
+          },
+          "c2020": {
+            "raw": null,
+            "value": null,
+            "status": "blank",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r004",
+        "label": "Ajustements pour :",
+        "parent_row_id": "r001",
+        "level": 1,
+        "role": "heading",
+        "section": "FLUX DE TRESORERIE LIES A L'EXPLOITATION",
+        "cells": {}
+      },
+      {
+        "row_id": "r005",
+        "label": "- Amortissements & provisions",
+        "parent_row_id": "r004",
+        "level": 2,
+        "role": "component",
+        "section": "FLUX DE TRESORERIE LIES A L'EXPLOITATION",
+        "cells": {
+          "c2019": {
+            "raw": "695 901 941",
+            "value": 695901941,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "655 709 951",
+            "value": 655709951,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r006",
+        "label": "- Amortissement des subventions",
+        "parent_row_id": "r004",
+        "level": 2,
+        "role": "component",
+        "section": "FLUX DE TRESORERIE LIES A L'EXPLOITATION",
+        "cells": {
+          "c2019": {
+            "raw": "-91 301 660",
+            "value": -91301660,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "-92 831 191",
+            "value": -92831191,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r007",
+        "label": "- Gains et pertes de change latents",
+        "parent_row_id": "r004",
+        "level": 2,
+        "role": "component",
+        "section": "FLUX DE TRESORERIE LIES A L'EXPLOITATION",
+        "cells": {
+          "c2019": {
+            "raw": "-840 698 496",
+            "value": -840698496,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "-10 361",
+            "value": -10361,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r008",
+        "label": "Variation des :",
+        "parent_row_id": "r001",
+        "level": 1,
+        "role": "heading",
+        "section": "FLUX DE TRESORERIE LIES A L'EXPLOITATION",
+        "cells": {}
+      },
+      {
+        "row_id": "r009",
+        "label": "- Stocks",
+        "parent_row_id": "r008",
+        "level": 2,
+        "role": "component",
+        "section": "FLUX DE TRESORERIE LIES A L'EXPLOITATION",
+        "cells": {
+          "c2019": {
+            "raw": "-51 440 151",
+            "value": -51440151,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "-35 783 906",
+            "value": -35783906,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r010",
+        "label": "- Clients et comptes rattachés",
+        "parent_row_id": "r008",
+        "level": 2,
+        "role": "component",
+        "section": "FLUX DE TRESORERIE LIES A L'EXPLOITATION",
+        "cells": {
+          "c2019": {
+            "raw": "-402 471 529",
+            "value": -402471529,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "-287 267 211",
+            "value": -287267211,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r011",
+        "label": "- Autres actifs courants",
+        "parent_row_id": "r008",
+        "level": 2,
+        "role": "component",
+        "section": "FLUX DE TRESORERIE LIES A L'EXPLOITATION",
+        "cells": {
+          "c2019": {
+            "raw": "-72 344 537",
+            "value": -72344537,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "-45 205 962",
+            "value": -45205962,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r012",
+        "label": "- Fournisseurs d'exploitation",
+        "parent_row_id": "r008",
+        "level": 2,
+        "role": "component",
+        "section": "FLUX DE TRESORERIE LIES A L'EXPLOITATION",
+        "cells": {
+          "c2019": {
+            "raw": "1 137 290 012",
+            "value": 1137290012,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "-626 260 352",
+            "value": -626260352,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r013",
+        "label": "- Autres passifs courants",
+        "parent_row_id": "r008",
+        "level": 2,
+        "role": "component",
+        "section": "FLUX DE TRESORERIE LIES A L'EXPLOITATION",
+        "cells": {
+          "c2019": {
+            "raw": "104 289 515",
+            "value": 104289515,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "305 315 608",
+            "value": 305315608,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r014",
+        "label": "- Résultat des cessions",
+        "parent_row_id": "r008",
+        "level": 2,
+        "role": "component",
+        "section": "FLUX DE TRESORERIE LIES A L'EXPLOITATION",
+        "cells": {
+          "c2019": {
+            "raw": "1 093 242",
+            "value": 1093242,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "395 563",
+            "value": 395563,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r015",
+        "label": "Flux de trésorerie provenant de l'exploitation",
+        "parent_row_id": "r001",
+        "level": 1,
+        "role": "total",
+        "section": "FLUX DE TRESORERIE LIES A L'EXPLOITATION",
+        "cells": {
+          "c2019": {
+            "raw": "586 728 247",
+            "value": 586728247,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "-186 107 987",
+            "value": -186107987,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r016",
+        "label": "FLUX DE TRESORERIE LIES AUX ACTIVITÉS D'INVESTISSEMENT",
+        "parent_row_id": null,
+        "level": 0,
+        "role": "heading",
+        "section": null,
+        "cells": {}
+      },
+      {
+        "row_id": "r017",
+        "label": "Cession d'immobilisations corporelles",
+        "parent_row_id": "r016",
+        "level": 1,
+        "role": "component",
+        "section": "FLUX DE TRESORERIE LIES AUX ACTIVITÉS D'INVESTISSEMENT",
+        "cells": {
+          "c2019": {
+            "raw": "9 737 427",
+            "value": 9737427,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "9 481 657",
+            "value": 9481657,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r018",
+        "label": "Cession d'immobilisations financières",
+        "parent_row_id": "r016",
+        "level": 1,
+        "role": "component",
+        "section": "FLUX DE TRESORERIE LIES AUX ACTIVITÉS D'INVESTISSEMENT",
+        "cells": {
+          "c2019": {
+            "raw": "17 146 010",
+            "value": 17146010,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "11 342 392",
+            "value": 11342392,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r019",
+        "label": "Acquisitions d'immobilisations incorporelles",
+        "parent_row_id": "r016",
+        "level": 1,
+        "role": "component",
+        "section": "FLUX DE TRESORERIE LIES AUX ACTIVITÉS D'INVESTISSEMENT",
+        "cells": {
+          "c2019": {
+            "raw": null,
+            "value": null,
+            "status": "blank",
+            "note": null
+          },
+          "c2020": {
+            "raw": "-492 556",
+            "value": -492556,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r020",
+        "label": "Acquisitions d'immobilisations corporelles",
+        "parent_row_id": "r016",
+        "level": 1,
+        "role": "component",
+        "section": "FLUX DE TRESORERIE LIES AUX ACTIVITÉS D'INVESTISSEMENT",
+        "cells": {
+          "c2019": {
+            "raw": "-1 092 127 036",
+            "value": -1092127036,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "-628 561 653",
+            "value": -628561653,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r021",
+        "label": "Acquisitions d'immobilisations financières",
+        "parent_row_id": "r016",
+        "level": 1,
+        "role": "component",
+        "section": "FLUX DE TRESORERIE LIES AUX ACTIVITÉS D'INVESTISSEMENT",
+        "cells": {
+          "c2019": {
+            "raw": "-28 240 530",
+            "value": -28240530,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "-20 953 940",
+            "value": -20953940,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r022",
+        "label": "Flux de trésorerie liés à l'investissement",
+        "parent_row_id": "r016",
+        "level": 1,
+        "role": "total",
+        "section": "FLUX DE TRESORERIE LIES AUX ACTIVITÉS D'INVESTISSEMENT",
+        "cells": {
+          "c2019": {
+            "raw": "-1 093 484 129",
+            "value": -1093484129,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "-629 184 100",
+            "value": -629184100,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r023",
+        "label": "FLUX DE TRESORERIE LIES AUX ACTIVITES DE FINANCEMENT",
+        "parent_row_id": null,
+        "level": 0,
+        "role": "heading",
+        "section": null,
+        "cells": {}
+      },
+      {
+        "row_id": "r024",
+        "label": "Emprunts",
+        "parent_row_id": "r023",
+        "level": 1,
+        "role": "component",
+        "section": "FLUX DE TRESORERIE LIES AUX ACTIVITES DE FINANCEMENT",
+        "cells": {
+          "c2019": {
+            "raw": "2 801 139 918",
+            "value": 2801139918,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "2 733 253 556",
+            "value": 2733253556,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r025",
+        "label": "Remboursement d'emprunts",
+        "parent_row_id": "r023",
+        "level": 1,
+        "role": "component",
+        "section": "FLUX DE TRESORERIE LIES AUX ACTIVITES DE FINANCEMENT",
+        "cells": {
+          "c2019": {
+            "raw": "-2 362 897 140",
+            "value": -2362897140,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "-1 934 211 130",
+            "value": -1934211130,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r026",
+        "label": "Subventions d'investissement",
+        "parent_row_id": "r023",
+        "level": 1,
+        "role": "component",
+        "section": "FLUX DE TRESORERIE LIES AUX ACTIVITES DE FINANCEMENT",
+        "cells": {
+          "c2019": {
+            "raw": "106 937 799",
+            "value": 106937799,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "93 667 802",
+            "value": 93667802,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r027",
+        "label": "Dépôts de garantie engagés",
+        "parent_row_id": "r023",
+        "level": 1,
+        "role": "component",
+        "section": "FLUX DE TRESORERIE LIES AUX ACTIVITES DE FINANCEMENT",
+        "cells": {
+          "c2019": {
+            "raw": "81 483 636",
+            "value": 81483636,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "52 205 365",
+            "value": 52205365,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r028",
+        "label": "Dépôts de garantie décaissés",
+        "parent_row_id": "r023",
+        "level": 1,
+        "role": "component",
+        "section": "FLUX DE TRESORERIE LIES AUX ACTIVITES DE FINANCEMENT",
+        "cells": {
+          "c2019": {
+            "raw": "-37 897 310",
+            "value": -37897310,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "-25 644 715",
+            "value": -25644715,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r029",
+        "label": "Flux de trésorerie provenant des activités de financement",
+        "parent_row_id": "r023",
+        "level": 1,
+        "role": "total",
+        "section": "FLUX DE TRESORERIE LIES AUX ACTIVITES DE FINANCEMENT",
+        "cells": {
+          "c2019": {
+            "raw": "588 766 903",
+            "value": 588766903,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "919 270 878",
+            "value": 919270878,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r030",
+        "label": "VARIATION DE TRESORERIE",
+        "parent_row_id": null,
+        "level": 0,
+        "role": "total",
+        "section": null,
+        "cells": {
+          "c2019": {
+            "raw": "82 011 021",
+            "value": 82011021,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "103 978 791",
+            "value": 103978791,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r031",
+        "label": "Trésorerie au début de l'exercice",
+        "parent_row_id": null,
+        "level": 0,
+        "role": "component",
+        "section": null,
+        "cells": {
+          "c2019": {
+            "raw": "240 332 475",
+            "value": 240332475,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "322 343 495",
+            "value": 322343495,
+            "status": "observed",
+            "note": null
+          }
+        }
+      },
+      {
+        "row_id": "r032",
+        "label": "Trésorerie à la fin de l'exercice",
+        "parent_row_id": null,
+        "level": 0,
+        "role": "total",
+        "section": null,
+        "cells": {
+          "c2019": {
+            "raw": "322 343 495",
+            "value": 322343495,
+            "status": "observed",
+            "note": null
+          },
+          "c2020": {
+            "raw": "426 322 286",
+            "value": 426322286,
+            "status": "observed",
+            "note": null
+          }
+        }
+      }
+    ],
+    "footnotes": [],
+    "uncertainties": [],
+    "confidence": "high"
+  },
+  "raw_model_response": null,
+  "validation_errors": [],
+  "usage": {
+    "prompt_tokens": 1245,
+    "completion_tokens": 6409,
+    "total_tokens": 7654,
+    "cost": 0.00229111,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00229111,
+      "upstream_inference_prompt_cost": 0.00011205,
+      "upstream_inference_completions_cost": 0.00217906
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "error": null,
+  "duration_seconds": 276.35,
+  "image_sha256": "dca819babb0f8ba0f4cbeb21a2b434d2b5d538977bb8c890dfa477abcdc33aa5"
+}
