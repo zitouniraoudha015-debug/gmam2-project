@@ -63,3 +63,10 @@ constant US$ (not PPP); solar and wind shares are subsets of the renewables shar
 ## Additional note on NASA POWER coverage
 
 NASA POWER all-sky solar irradiance starts in January 1984; temperature and wind start in January 1981. The 864 missing rows (24 locations × 36 months) are intentionally absent, never filled with zeros.
+## Additional note on installed capacity vs generation
+
+Installed capacity (`electricity_mix.csv`, from Ember) was cross-checked against IRENA electricity statistics (ELECSTAT 2026_H2; see `data/metadata/irena_vs_ember.csv`). Recent capacity agrees within about 1% for solar and gas; the 2-6% gaps for wind and hydro come from Ember rounding to 10 MW; gas capacity differs by one year in timing around 2020. IRENA reports about 660 MW of oil capacity that Ember does not include (IRENA non-renewable total 6,072 MW vs Ember fossil 5,450 MW in 2025).
+
+Solar generation is the open issue: solar capacity grew from about 200 MW (2022) to about 890 MW (2025) while generation stayed low (Ember 0.56 TWh in 2025; IRENA 0.61 TWh in 2024), an implied capacity factor of about 0.08-0.11 (expected 0.20-0.27). Off-grid solar is only about 9 MW, so it does not explain the gap, and both sources agree for 2021-2024, so it is not an Ember artifact (older years differ: in 2018-2019 IRENA solar generation is about twice Ember's). Possible causes: late commissioning of new plants, or generation not captured in national statistics. To be cross-checked against STEG/ANME reports. Do not calibrate solar capacity factors on 2023-2025.
+
+
