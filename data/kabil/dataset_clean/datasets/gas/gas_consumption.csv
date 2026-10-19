@@ -1,0 +1,502 @@
+year,criteria,value,unit,source
+,"Gas consumption — Industries des matériaux de construction, céramique et verreries",62,%,Rapport_Annuel_steg_2005_fr | p. 30 | Figure: Consommation gaz des industriels par activite
+,Gas consumption — Industries chimiques,17,%,Rapport_Annuel_steg_2005_fr | p. 30 | Figure: Consommation gaz des industriels par activite
+,Gas consumption — Industries textiles habillements et cuirs,8,%,Rapport_Annuel_steg_2005_fr | p. 30 | Figure: Consommation gaz des industriels par activite
+,Gas consumption — Industries agro-alimentaires,5,%,Rapport_Annuel_steg_2005_fr | p. 30 | Figure: Consommation gaz des industriels par activite
+,Gas consumption — Papeterie et édition,4,%,Rapport_Annuel_steg_2005_fr | p. 30 | Figure: Consommation gaz des industriels par activite
+,Gas consumption — Industries mécaniques et électriques,3,%,Rapport_Annuel_steg_2005_fr | p. 30 | Figure: Consommation gaz des industriels par activite
+,Gas consumption — Industries diverses,1,%,Rapport_Annuel_steg_2005_fr | p. 30 | Figure: Consommation gaz des industriels par activite
+2000,Gas consumption — STEG,2228,ktep,Rapport_Annuel_steg_2005_fr | p. 49 | Figure: Evolution des utilisations du gaz
+2000,Gas consumption — Hors STEG,638,ktep,Rapport_Annuel_steg_2005_fr | p. 49 | Figure: Evolution des utilisations du gaz
+2001,Gas consumption — STEG,2468,ktep,Rapport_Annuel_steg_2005_fr | p. 49 | Figure: Evolution des utilisations du gaz
+2001,Gas consumption — IPP Rads,41,ktep,Rapport_Annuel_steg_2005_fr | p. 49 | Figure: Evolution des utilisations du gaz
+2001,Gas consumption — Hors STEG,671,ktep,Rapport_Annuel_steg_2005_fr | p. 49 | Figure: Evolution des utilisations du gaz
+2002,Gas consumption — STEG,2092,ktep,Rapport_Annuel_steg_2005_fr | p. 49 | Figure: Evolution des utilisations du gaz
+2002,Gas consumption — IPP Rads,403,ktep,Rapport_Annuel_steg_2005_fr | p. 49 | Figure: Evolution des utilisations du gaz
+2002,Gas consumption — Hors STEG,687,ktep,Rapport_Annuel_steg_2005_fr | p. 49 | Figure: Evolution des utilisations du gaz
+2003,Gas consumption — STEG,2115,ktep,Rapport_Annuel_steg_2005_fr | p. 49 | Figure: Evolution des utilisations du gaz
+2003,Gas consumption — IPP Rads,482,ktep,Rapport_Annuel_steg_2005_fr | p. 49 | Figure: Evolution des utilisations du gaz
+2003,Gas consumption — Hors STEG,761,ktep,Rapport_Annuel_steg_2005_fr | p. 49 | Figure: Evolution des utilisations du gaz
+2004,Gas consumption — STEG,2136,ktep,Rapport_Annuel_steg_2005_fr | p. 49 | Figure: Evolution des utilisations du gaz
+2004,Gas consumption — IPP Rads,526,ktep,Rapport_Annuel_steg_2005_fr | p. 49 | Figure: Evolution des utilisations du gaz
+2004,Gas consumption — Hors STEG,850,ktep,Rapport_Annuel_steg_2005_fr | p. 49 | Figure: Evolution des utilisations du gaz
+2005,Gas consumption — STEG,2215,ktep,Rapport_Annuel_steg_2005_fr | p. 49 | Figure: Evolution des utilisations du gaz
+2005,Gas consumption — IPP Rads,541,ktep,Rapport_Annuel_steg_2005_fr | p. 49 | Figure: Evolution des utilisations du gaz
+2005,Gas consumption — Hors STEG,861,ktep,Rapport_Annuel_steg_2005_fr | p. 49 | Figure: Evolution des utilisations du gaz
+2001,Gas consumption — STEG,2468,ktep,Rapport_Annuel_steg_2005_fr | p. 28 | Table: Utilisations du gaz par secteur
+2002,Gas consumption — STEG,2092,ktep,Rapport_Annuel_steg_2005_fr | p. 28 | Table: Utilisations du gaz par secteur
+2003,Gas consumption — STEG,2124,ktep,Rapport_Annuel_steg_2005_fr | p. 28 | Table: Utilisations du gaz par secteur
+2004,Gas consumption — STEG,2136,ktep,Rapport_Annuel_steg_2005_fr | p. 28 | Table: Utilisations du gaz par secteur
+2005,Gas consumption — STEG,2215,ktep,Rapport_Annuel_steg_2005_fr | p. 28 | Table: Utilisations du gaz par secteur
+2004-2005,Gas consumption — STEG — VAR 05/04,3.7,%,Rapport_Annuel_steg_2005_fr | p. 28 | Table: Utilisations du gaz par secteur
+,Gas consumption — STEG — part en % — share year ambiguous,61.2,%,Rapport_Annuel_steg_2005_fr | p. 28 | Table: Utilisations du gaz par secteur
+2001,Gas consumption — IPP,41,ktep,Rapport_Annuel_steg_2005_fr | p. 28 | Table: Utilisations du gaz par secteur
+2002,Gas consumption — IPP,403,ktep,Rapport_Annuel_steg_2005_fr | p. 28 | Table: Utilisations du gaz par secteur
+2003,Gas consumption — IPP,482,ktep,Rapport_Annuel_steg_2005_fr | p. 28 | Table: Utilisations du gaz par secteur
+2004,Gas consumption — IPP,526,ktep,Rapport_Annuel_steg_2005_fr | p. 28 | Table: Utilisations du gaz par secteur
+2005,Gas consumption — IPP,541,ktep,Rapport_Annuel_steg_2005_fr | p. 28 | Table: Utilisations du gaz par secteur
+2004-2005,Gas consumption — IPP — VAR 05/04,2.9,%,Rapport_Annuel_steg_2005_fr | p. 28 | Table: Utilisations du gaz par secteur
+,Gas consumption — IPP — part en % — share year ambiguous,15,%,Rapport_Annuel_steg_2005_fr | p. 28 | Table: Utilisations du gaz par secteur
+2001,Gas consumption — INDUSTRIELS,493,ktep,Rapport_Annuel_steg_2005_fr | p. 28 | Table: Utilisations du gaz par secteur
+2002,Gas consumption — INDUSTRIELS,511,ktep,Rapport_Annuel_steg_2005_fr | p. 28 | Table: Utilisations du gaz par secteur
+2003,Gas consumption — INDUSTRIELS,561,ktep,Rapport_Annuel_steg_2005_fr | p. 28 | Table: Utilisations du gaz par secteur
+2004,Gas consumption — INDUSTRIELS,623,ktep,Rapport_Annuel_steg_2005_fr | p. 28 | Table: Utilisations du gaz par secteur
+2005,Gas consumption — INDUSTRIELS,604,ktep,Rapport_Annuel_steg_2005_fr | p. 28 | Table: Utilisations du gaz par secteur
+2004-2005,Gas consumption — INDUSTRIELS — VAR 05/04,-3,%,Rapport_Annuel_steg_2005_fr | p. 28 | Table: Utilisations du gaz par secteur
+,Gas consumption — INDUSTRIELS — part en % — share year ambiguous,16.7,%,Rapport_Annuel_steg_2005_fr | p. 28 | Table: Utilisations du gaz par secteur
+2001,Gas consumption — DISTRIBUTION PUBLIQUE,134,ktep,Rapport_Annuel_steg_2005_fr | p. 28 | Table: Utilisations du gaz par secteur
+2002,Gas consumption — DISTRIBUTION PUBLIQUE,132,ktep,Rapport_Annuel_steg_2005_fr | p. 28 | Table: Utilisations du gaz par secteur
+2003,Gas consumption — DISTRIBUTION PUBLIQUE,154,ktep,Rapport_Annuel_steg_2005_fr | p. 28 | Table: Utilisations du gaz par secteur
+2004,Gas consumption — DISTRIBUTION PUBLIQUE,174,ktep,Rapport_Annuel_steg_2005_fr | p. 28 | Table: Utilisations du gaz par secteur
+2005,Gas consumption — DISTRIBUTION PUBLIQUE,203,ktep,Rapport_Annuel_steg_2005_fr | p. 28 | Table: Utilisations du gaz par secteur
+2004-2005,Gas consumption — DISTRIBUTION PUBLIQUE — VAR 05/04,16.7,%,Rapport_Annuel_steg_2005_fr | p. 28 | Table: Utilisations du gaz par secteur
+,Gas consumption — DISTRIBUTION PUBLIQUE — part en % — share year ambiguous,5.6,%,Rapport_Annuel_steg_2005_fr | p. 28 | Table: Utilisations du gaz par secteur
+2001,Gas consumption — HOTELLERIE,44,ktep,Rapport_Annuel_steg_2005_fr | p. 28 | Table: Utilisations du gaz par secteur
+2002,Gas consumption — HOTELLERIE,44,ktep,Rapport_Annuel_steg_2005_fr | p. 28 | Table: Utilisations du gaz par secteur
+2003,Gas consumption — HOTELLERIE,46,ktep,Rapport_Annuel_steg_2005_fr | p. 28 | Table: Utilisations du gaz par secteur
+2004,Gas consumption — HOTELLERIE,52,ktep,Rapport_Annuel_steg_2005_fr | p. 28 | Table: Utilisations du gaz par secteur
+2005,Gas consumption — HOTELLERIE,54,ktep,Rapport_Annuel_steg_2005_fr | p. 28 | Table: Utilisations du gaz par secteur
+2004-2005,Gas consumption — HOTELLERIE — VAR 05/04,3.8,%,Rapport_Annuel_steg_2005_fr | p. 28 | Table: Utilisations du gaz par secteur
+,Gas consumption — HOTELLERIE — part en % — share year ambiguous,1.5,%,Rapport_Annuel_steg_2005_fr | p. 28 | Table: Utilisations du gaz par secteur
+2001,Gas consumption — TOTAL,3180,ktep,Rapport_Annuel_steg_2005_fr | p. 28 | Table: Utilisations du gaz par secteur
+2002,Gas consumption — TOTAL,3182,ktep,Rapport_Annuel_steg_2005_fr | p. 28 | Table: Utilisations du gaz par secteur
+2003,Gas consumption — TOTAL,3367,ktep,Rapport_Annuel_steg_2005_fr | p. 28 | Table: Utilisations du gaz par secteur
+2004,Gas consumption — TOTAL,3511,ktep,Rapport_Annuel_steg_2005_fr | p. 28 | Table: Utilisations du gaz par secteur
+2005,Gas consumption — TOTAL,3617,ktep,Rapport_Annuel_steg_2005_fr | p. 28 | Table: Utilisations du gaz par secteur
+2004-2005,Gas consumption — TOTAL — VAR 05/04,3,%,Rapport_Annuel_steg_2005_fr | p. 28 | Table: Utilisations du gaz par secteur
+,Gas consumption — TOTAL — part en % — share year ambiguous,100,%,Rapport_Annuel_steg_2005_fr | p. 28 | Table: Utilisations du gaz par secteur
+2003,Gas consumption — Turbines à Combustion — Consommation 2003 Ktep,501,ktep,Rapport_Annuel_steg_2005_fr | p. 29 | Table: Utilisations du gaz par type de centrale electrique(hors auxiliaires)
+2003,Gas consumption — Turbines à Combustion — Consommation 2003 Part %,19,%,Rapport_Annuel_steg_2005_fr | p. 29 | Table: Utilisations du gaz par type de centrale electrique(hors auxiliaires)
+2004,Gas consumption — Turbines à Combustion — Consommation 2004 Ktep,415,ktep,Rapport_Annuel_steg_2005_fr | p. 29 | Table: Utilisations du gaz par type de centrale electrique(hors auxiliaires)
+2004,Gas consumption — Turbines à Combustion — Consommation 2004 Part %,16,%,Rapport_Annuel_steg_2005_fr | p. 29 | Table: Utilisations du gaz par type de centrale electrique(hors auxiliaires)
+2005,Gas consumption — Turbines à Combustion — Consommation 2005 Ktep,378,ktep,Rapport_Annuel_steg_2005_fr | p. 29 | Table: Utilisations du gaz par type de centrale electrique(hors auxiliaires)
+2005,Gas consumption — Turbines à Combustion — Consommation 2005 Part %,14,%,Rapport_Annuel_steg_2005_fr | p. 29 | Table: Utilisations du gaz par type de centrale electrique(hors auxiliaires)
+2003,Gas consumption — Cycle Combiné — Consommation 2003 Ktep,387,ktep,Rapport_Annuel_steg_2005_fr | p. 29 | Table: Utilisations du gaz par type de centrale electrique(hors auxiliaires)
+2003,Gas consumption — Cycle Combiné — Consommation 2003 Part %,15,%,Rapport_Annuel_steg_2005_fr | p. 29 | Table: Utilisations du gaz par type de centrale electrique(hors auxiliaires)
+2004,Gas consumption — Cycle Combiné — Consommation 2004 Ktep,516,ktep,Rapport_Annuel_steg_2005_fr | p. 29 | Table: Utilisations du gaz par type de centrale electrique(hors auxiliaires)
+2004,Gas consumption — Cycle Combiné — Consommation 2004 Part %,19,%,Rapport_Annuel_steg_2005_fr | p. 29 | Table: Utilisations du gaz par type de centrale electrique(hors auxiliaires)
+2005,Gas consumption — Cycle Combiné — Consommation 2005 Ktep,485,ktep,Rapport_Annuel_steg_2005_fr | p. 29 | Table: Utilisations du gaz par type de centrale electrique(hors auxiliaires)
+2005,Gas consumption — Cycle Combiné — Consommation 2005 Part %,18,%,Rapport_Annuel_steg_2005_fr | p. 29 | Table: Utilisations du gaz par type de centrale electrique(hors auxiliaires)
+2003,Gas consumption — Turbines à Vapeur — Consommation 2003 Ktep,1228,ktep,Rapport_Annuel_steg_2005_fr | p. 29 | Table: Utilisations du gaz par type de centrale electrique(hors auxiliaires)
+2003,Gas consumption — Turbines à Vapeur — Consommation 2003 Part %,47,%,Rapport_Annuel_steg_2005_fr | p. 29 | Table: Utilisations du gaz par type de centrale electrique(hors auxiliaires)
+2004,Gas consumption — Turbines à Vapeur — Consommation 2004 Ktep,1205,ktep,Rapport_Annuel_steg_2005_fr | p. 29 | Table: Utilisations du gaz par type de centrale electrique(hors auxiliaires)
+2004,Gas consumption — Turbines à Vapeur — Consommation 2004 Part %,45,%,Rapport_Annuel_steg_2005_fr | p. 29 | Table: Utilisations du gaz par type de centrale electrique(hors auxiliaires)
+2005,Gas consumption — Turbines à Vapeur — Consommation 2005 Ktep,1352,ktep,Rapport_Annuel_steg_2005_fr | p. 29 | Table: Utilisations du gaz par type de centrale electrique(hors auxiliaires)
+2005,Gas consumption — Turbines à Vapeur — Consommation 2005 Part %,49,%,Rapport_Annuel_steg_2005_fr | p. 29 | Table: Utilisations du gaz par type de centrale electrique(hors auxiliaires)
+2003,Gas consumption — IPP Radès — Consommation 2003 Ktep,482,ktep,Rapport_Annuel_steg_2005_fr | p. 29 | Table: Utilisations du gaz par type de centrale electrique(hors auxiliaires)
+2003,Gas consumption — IPP Radès — Consommation 2003 Part %,19,%,Rapport_Annuel_steg_2005_fr | p. 29 | Table: Utilisations du gaz par type de centrale electrique(hors auxiliaires)
+2004,Gas consumption — IPP Radès — Consommation 2004 Ktep,526,ktep,Rapport_Annuel_steg_2005_fr | p. 29 | Table: Utilisations du gaz par type de centrale electrique(hors auxiliaires)
+2004,Gas consumption — IPP Radès — Consommation 2004 Part %,20,%,Rapport_Annuel_steg_2005_fr | p. 29 | Table: Utilisations du gaz par type de centrale electrique(hors auxiliaires)
+2005,Gas consumption — IPP Radès — Consommation 2005 Ktep,541,ktep,Rapport_Annuel_steg_2005_fr | p. 29 | Table: Utilisations du gaz par type de centrale electrique(hors auxiliaires)
+2005,Gas consumption — IPP Radès — Consommation 2005 Part %,19,%,Rapport_Annuel_steg_2005_fr | p. 29 | Table: Utilisations du gaz par type de centrale electrique(hors auxiliaires)
+2003,Gas consumption — Total — Consommation 2003 Ktep,2598,ktep,Rapport_Annuel_steg_2005_fr | p. 29 | Table: Utilisations du gaz par type de centrale electrique(hors auxiliaires)
+2003,Gas consumption — Total — Consommation 2003 Part %,100,%,Rapport_Annuel_steg_2005_fr | p. 29 | Table: Utilisations du gaz par type de centrale electrique(hors auxiliaires)
+2004,Gas consumption — Total — Consommation 2004 Ktep,2662,ktep,Rapport_Annuel_steg_2005_fr | p. 29 | Table: Utilisations du gaz par type de centrale electrique(hors auxiliaires)
+2004,Gas consumption — Total — Consommation 2004 Part %,100,%,Rapport_Annuel_steg_2005_fr | p. 29 | Table: Utilisations du gaz par type de centrale electrique(hors auxiliaires)
+2005,Gas consumption — Total — Consommation 2005 Ktep,2756,ktep,Rapport_Annuel_steg_2005_fr | p. 29 | Table: Utilisations du gaz par type de centrale electrique(hors auxiliaires)
+2005,Gas consumption — Total — Consommation 2005 Part %,100,%,Rapport_Annuel_steg_2005_fr | p. 29 | Table: Utilisations du gaz par type de centrale electrique(hors auxiliaires)
+2005,"Gas consumption — Matériaux de construction, Céramique et Verrerie — Nombre d'industriels",68,,Rapport_Annuel_steg_2005_fr | p. 30 | Table: Consommation gaz des industriels par activite
+2005,"Gas consumption — Matériaux de construction, Céramique et Verrerie — Consommation en Ktep",376,ktep,Rapport_Annuel_steg_2005_fr | p. 30 | Table: Consommation gaz des industriels par activite
+2005,Gas consumption — Industries chimiques — Nombre d'industriels,37,,Rapport_Annuel_steg_2005_fr | p. 30 | Table: Consommation gaz des industriels par activite
+2005,Gas consumption — Industries chimiques — Consommation en Ktep,104,ktep,Rapport_Annuel_steg_2005_fr | p. 30 | Table: Consommation gaz des industriels par activite
+2005,"Gas consumption — Textiles, Habillement et Cuir — Nombre d'industriels",90,,Rapport_Annuel_steg_2005_fr | p. 30 | Table: Consommation gaz des industriels par activite
+2005,"Gas consumption — Textiles, Habillement et Cuir — Consommation en Ktep",47,ktep,Rapport_Annuel_steg_2005_fr | p. 30 | Table: Consommation gaz des industriels par activite
+2005,Gas consumption — Mécanique et électrique — Nombre d'industriels,50,,Rapport_Annuel_steg_2005_fr | p. 30 | Table: Consommation gaz des industriels par activite
+2005,Gas consumption — Mécanique et électrique — Consommation en Ktep,15,ktep,Rapport_Annuel_steg_2005_fr | p. 30 | Table: Consommation gaz des industriels par activite
+2005,Gas consumption — Papeterie et édition — Nombre d'industriels,5,,Rapport_Annuel_steg_2005_fr | p. 30 | Table: Consommation gaz des industriels par activite
+2005,Gas consumption — Papeterie et édition — Consommation en Ktep,26,ktep,Rapport_Annuel_steg_2005_fr | p. 30 | Table: Consommation gaz des industriels par activite
+2005,Gas consumption — Production agricole — Nombre d'industriels,2,,Rapport_Annuel_steg_2005_fr | p. 30 | Table: Consommation gaz des industriels par activite
+2005,Gas consumption — Production agricole — Consommation en Ktep,0.2,ktep,Rapport_Annuel_steg_2005_fr | p. 30 | Table: Consommation gaz des industriels par activite
+2005,Gas consumption — Agro-alimentaire — Nombre d'industriels,76,,Rapport_Annuel_steg_2005_fr | p. 30 | Table: Consommation gaz des industriels par activite
+2005,Gas consumption — Agro-alimentaire — Consommation en Ktep,32,ktep,Rapport_Annuel_steg_2005_fr | p. 30 | Table: Consommation gaz des industriels par activite
+2005,Gas consumption — Industries diverses — Nombre d'industriels,20,,Rapport_Annuel_steg_2005_fr | p. 30 | Table: Consommation gaz des industriels par activite
+2005,Gas consumption — Industries diverses — Consommation en Ktep,5,ktep,Rapport_Annuel_steg_2005_fr | p. 30 | Table: Consommation gaz des industriels par activite
+2005,Gas consumption — TOTAL — Nombre d'industriels,348,,Rapport_Annuel_steg_2005_fr | p. 30 | Table: Consommation gaz des industriels par activite
+2005,Gas consumption — TOTAL — Consommation en Ktep,605.2,ktep,Rapport_Annuel_steg_2005_fr | p. 30 | Table: Consommation gaz des industriels par activite
+2009,Gas consumption — STEG,2629,ktep,Rapport_Annuel_steg_2010_fr | p. 13 | Figure: Evolution des utilisations du gaz
+2009,Gas consumption — IPP Radès,626,ktep,Rapport_Annuel_steg_2010_fr | p. 13 | Figure: Evolution des utilisations du gaz
+2009,Gas consumption — Hors STEG et IPP,1192,ktep,Rapport_Annuel_steg_2010_fr | p. 13 | Figure: Evolution des utilisations du gaz
+2010,Gas consumption — STEG,2916,ktep,Rapport_Annuel_steg_2010_fr | p. 13 | Figure: Evolution des utilisations du gaz
+2010,Gas consumption — IPP Radès,636,ktep,Rapport_Annuel_steg_2010_fr | p. 13 | Figure: Evolution des utilisations du gaz
+2010,Gas consumption — Hors STEG et IPP,1274,ktep,Rapport_Annuel_steg_2010_fr | p. 13 | Figure: Evolution des utilisations du gaz
+2009,Gas consumption — STEG,2629,ktep,Rapport_Annuel_steg_2010_fr | p. 13 | Figure: Evolution des utilisations du gaz
+2009,Gas consumption — IPP Radès,626,ktep,Rapport_Annuel_steg_2010_fr | p. 13 | Figure: Evolution des utilisations du gaz
+2009,Gas consumption — Hors STEG et IPP,1192,ktep,Rapport_Annuel_steg_2010_fr | p. 13 | Figure: Evolution des utilisations du gaz
+2010,Gas consumption — STEG,2916,ktep,Rapport_Annuel_steg_2010_fr | p. 13 | Figure: Evolution des utilisations du gaz
+2010,Gas consumption — IPP Radès,636,ktep,Rapport_Annuel_steg_2010_fr | p. 13 | Figure: Evolution des utilisations du gaz
+2010,Gas consumption — Hors STEG et IPP,1274,ktep,Rapport_Annuel_steg_2010_fr | p. 13 | Figure: Evolution des utilisations du gaz
+2008,Gas consumption — 1- Utilisations pour la production d'Electricité (en ktep) — Subtotal,3141,ktep,Rapport_Annuel_steg_2010_fr | p. 34 | Table: Utilisations du gaz par secteur
+2009,Gas consumption — 1- Utilisations pour la production d'Electricité (en ktep) — Subtotal,3255,ktep,Rapport_Annuel_steg_2010_fr | p. 34 | Table: Utilisations du gaz par secteur
+2010,Gas consumption — 1- Utilisations pour la production d'Electricité (en ktep) — Subtotal,3552,ktep,Rapport_Annuel_steg_2010_fr | p. 34 | Table: Utilisations du gaz par secteur
+2009-2010,Gas consumption — 1- Utilisations pour la production d'Electricité (en ktep) — Var 10/09 en % — Subtotal,9,%,Rapport_Annuel_steg_2010_fr | p. 34 | Table: Utilisations du gaz par secteur
+,Gas consumption — 1- Utilisations pour la production d'Electricité (en ktep) — Part en % — share year ambiguous — Subtotal,73,%,Rapport_Annuel_steg_2010_fr | p. 34 | Table: Utilisations du gaz par secteur
+2008,Gas consumption — STEG — 1- Utilisations pour la production d'Electricité (en ktep) > STEG — 1- Utilisations pour la production d'Electricité (en ktep),2481,ktep,Rapport_Annuel_steg_2010_fr | p. 34 | Table: Utilisations du gaz par secteur
+2009,Gas consumption — STEG — 1- Utilisations pour la production d'Electricité (en ktep) > STEG — 1- Utilisations pour la production d'Electricité (en ktep),2629,ktep,Rapport_Annuel_steg_2010_fr | p. 34 | Table: Utilisations du gaz par secteur
+2010,Gas consumption — STEG — 1- Utilisations pour la production d'Electricité (en ktep) > STEG — 1- Utilisations pour la production d'Electricité (en ktep),2916,ktep,Rapport_Annuel_steg_2010_fr | p. 34 | Table: Utilisations du gaz par secteur
+2009-2010,Gas consumption — STEG — 1- Utilisations pour la production d'Electricité (en ktep) > STEG — 1- Utilisations pour la production d'Electricité (en ktep) — Var 10/09 en %,11,%,Rapport_Annuel_steg_2010_fr | p. 34 | Table: Utilisations du gaz par secteur
+,Gas consumption — STEG — 1- Utilisations pour la production d'Electricité (en ktep) > STEG — 1- Utilisations pour la production d'Electricité (en ktep) — Part en % — share year ambiguous,59,%,Rapport_Annuel_steg_2010_fr | p. 34 | Table: Utilisations du gaz par secteur
+2008,Gas consumption — IPP — 1- Utilisations pour la production d'Electricité (en ktep) > IPP — 1- Utilisations pour la production d'Electricité (en ktep),660,ktep,Rapport_Annuel_steg_2010_fr | p. 34 | Table: Utilisations du gaz par secteur
+2009,Gas consumption — IPP — 1- Utilisations pour la production d'Electricité (en ktep) > IPP — 1- Utilisations pour la production d'Electricité (en ktep),626,ktep,Rapport_Annuel_steg_2010_fr | p. 34 | Table: Utilisations du gaz par secteur
+2010,Gas consumption — IPP — 1- Utilisations pour la production d'Electricité (en ktep) > IPP — 1- Utilisations pour la production d'Electricité (en ktep),636,ktep,Rapport_Annuel_steg_2010_fr | p. 34 | Table: Utilisations du gaz par secteur
+2009-2010,Gas consumption — IPP — 1- Utilisations pour la production d'Electricité (en ktep) > IPP — 1- Utilisations pour la production d'Electricité (en ktep) — Var 10/09 en %,2,%,Rapport_Annuel_steg_2010_fr | p. 34 | Table: Utilisations du gaz par secteur
+,Gas consumption — IPP — 1- Utilisations pour la production d'Electricité (en ktep) > IPP — 1- Utilisations pour la production d'Electricité (en ktep) — Part en % — share year ambiguous,14,%,Rapport_Annuel_steg_2010_fr | p. 34 | Table: Utilisations du gaz par secteur
+2008,Gas consumption — 2- Autres utilisations (en ktep) — Subtotal,1086,ktep,Rapport_Annuel_steg_2010_fr | p. 34 | Table: Utilisations du gaz par secteur
+2009,Gas consumption — 2- Autres utilisations (en ktep) — Subtotal,1192,ktep,Rapport_Annuel_steg_2010_fr | p. 34 | Table: Utilisations du gaz par secteur
+2010,Gas consumption — 2- Autres utilisations (en ktep) — Subtotal,1274,ktep,Rapport_Annuel_steg_2010_fr | p. 34 | Table: Utilisations du gaz par secteur
+2009-2010,Gas consumption — 2- Autres utilisations (en ktep) — Var 10/09 en % — Subtotal,6.9,%,Rapport_Annuel_steg_2010_fr | p. 34 | Table: Utilisations du gaz par secteur
+,Gas consumption — 2- Autres utilisations (en ktep) — Part en % — share year ambiguous — Subtotal,27,%,Rapport_Annuel_steg_2010_fr | p. 34 | Table: Utilisations du gaz par secteur
+2008,Gas consumption — Clients industriels HP — 2- Autres utilisations (en ktep) > Clients industriels HP — 2- Autres utilisations (en ktep),424,ktep,Rapport_Annuel_steg_2010_fr | p. 34 | Table: Utilisations du gaz par secteur
+2009,Gas consumption — Clients industriels HP — 2- Autres utilisations (en ktep) > Clients industriels HP — 2- Autres utilisations (en ktep),433,ktep,Rapport_Annuel_steg_2010_fr | p. 34 | Table: Utilisations du gaz par secteur
+2010,Gas consumption — Clients industriels HP — 2- Autres utilisations (en ktep) > Clients industriels HP — 2- Autres utilisations (en ktep),421,ktep,Rapport_Annuel_steg_2010_fr | p. 34 | Table: Utilisations du gaz par secteur
+2009-2010,Gas consumption — Clients industriels HP — 2- Autres utilisations (en ktep) > Clients industriels HP — 2- Autres utilisations (en ktep) — Var 10/09 en %,-3,%,Rapport_Annuel_steg_2010_fr | p. 34 | Table: Utilisations du gaz par secteur
+,Gas consumption — Clients industriels HP — 2- Autres utilisations (en ktep) > Clients industriels HP — 2- Autres utilisations (en ktep) — Part en % — share year ambiguous,10,%,Rapport_Annuel_steg_2010_fr | p. 34 | Table: Utilisations du gaz par secteur
+2008,Gas consumption — Clients MP & BP — 2- Autres utilisations (en ktep) > Clients MP & BP — 2- Autres utilisations (en ktep),662,ktep,Rapport_Annuel_steg_2010_fr | p. 34 | Table: Utilisations du gaz par secteur
+2009,Gas consumption — Clients MP & BP — 2- Autres utilisations (en ktep) > Clients MP & BP — 2- Autres utilisations (en ktep),759,ktep,Rapport_Annuel_steg_2010_fr | p. 34 | Table: Utilisations du gaz par secteur
+2010,Gas consumption — Clients MP & BP — 2- Autres utilisations (en ktep) > Clients MP & BP — 2- Autres utilisations (en ktep),853,ktep,Rapport_Annuel_steg_2010_fr | p. 34 | Table: Utilisations du gaz par secteur
+2009-2010,Gas consumption — Clients MP & BP — 2- Autres utilisations (en ktep) > Clients MP & BP — 2- Autres utilisations (en ktep) — Var 10/09 en %,12,%,Rapport_Annuel_steg_2010_fr | p. 34 | Table: Utilisations du gaz par secteur
+,Gas consumption — Clients MP & BP — 2- Autres utilisations (en ktep) > Clients MP & BP — 2- Autres utilisations (en ktep) — Part en % — share year ambiguous,17,%,Rapport_Annuel_steg_2010_fr | p. 34 | Table: Utilisations du gaz par secteur
+2008,Gas consumption — TOTAL,4227,ktep,Rapport_Annuel_steg_2010_fr | p. 34 | Table: Utilisations du gaz par secteur
+2009,Gas consumption — TOTAL,4447,ktep,Rapport_Annuel_steg_2010_fr | p. 34 | Table: Utilisations du gaz par secteur
+2010,Gas consumption — TOTAL,4826,ktep,Rapport_Annuel_steg_2010_fr | p. 34 | Table: Utilisations du gaz par secteur
+2009-2010,Gas consumption — TOTAL — Var 10/09 en %,8.5,%,Rapport_Annuel_steg_2010_fr | p. 34 | Table: Utilisations du gaz par secteur
+,Gas consumption — TOTAL — Part en % — share year ambiguous,100,%,Rapport_Annuel_steg_2010_fr | p. 34 | Table: Utilisations du gaz par secteur
+2008,Gas consumption — Turbines à Vapeur — Consommation 2008 ktep,1502,ktep,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Utilisations du gaz par les centrales electriques
+2008,Gas consumption — Turbines à Vapeur — Consommation 2008 Part %,48,%,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Utilisations du gaz par les centrales electriques
+2009,Gas consumption — Turbines à Vapeur — Consommation 2009 ktep,1462,ktep,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Utilisations du gaz par les centrales electriques
+2009,Gas consumption — Turbines à Vapeur — Consommation 2009 Part %,45,%,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Utilisations du gaz par les centrales electriques
+2010,Gas consumption — Turbines à Vapeur — Consommation 2010 ktep,1521,ktep,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Utilisations du gaz par les centrales electriques
+2010,Gas consumption — Turbines à Vapeur — Consommation 2010 Part %,43,%,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Utilisations du gaz par les centrales electriques
+2008,Gas consumption — Cycle Combiné — Consommation 2008 ktep,334,ktep,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Utilisations du gaz par les centrales electriques
+2008,Gas consumption — Cycle Combiné — Consommation 2008 Part %,11,%,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Utilisations du gaz par les centrales electriques
+2009,Gas consumption — Cycle Combiné — Consommation 2009 ktep,443,ktep,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Utilisations du gaz par les centrales electriques
+2009,Gas consumption — Cycle Combiné — Consommation 2009 Part %,14,%,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Utilisations du gaz par les centrales electriques
+2010,Gas consumption — Cycle Combiné — Consommation 2010 ktep,547,ktep,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Utilisations du gaz par les centrales electriques
+2010,Gas consumption — Cycle Combiné — Consommation 2010 Part %,15,%,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Utilisations du gaz par les centrales electriques
+2008,Gas consumption — Turbines à Gaz — Consommation 2008 ktep,645,ktep,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Utilisations du gaz par les centrales electriques
+2008,Gas consumption — Turbines à Gaz — Consommation 2008 Part %,20,%,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Utilisations du gaz par les centrales electriques
+2009,Gas consumption — Turbines à Gaz — Consommation 2009 ktep,724,ktep,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Utilisations du gaz par les centrales electriques
+2009,Gas consumption — Turbines à Gaz — Consommation 2009 Part %,22,%,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Utilisations du gaz par les centrales electriques
+2010,Gas consumption — Turbines à Gaz — Consommation 2010 ktep,848,ktep,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Utilisations du gaz par les centrales electriques
+2010,Gas consumption — Turbines à Gaz — Consommation 2010 Part %,24,%,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Utilisations du gaz par les centrales electriques
+2008,Gas consumption — IPP Radès — Consommation 2008 ktep,660,ktep,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Utilisations du gaz par les centrales electriques
+2008,Gas consumption — IPP Radès — Consommation 2008 Part %,21,%,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Utilisations du gaz par les centrales electriques
+2009,Gas consumption — IPP Radès — Consommation 2009 ktep,626,ktep,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Utilisations du gaz par les centrales electriques
+2009,Gas consumption — IPP Radès — Consommation 2009 Part %,19,%,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Utilisations du gaz par les centrales electriques
+2010,Gas consumption — IPP Radès — Consommation 2010 ktep,636,ktep,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Utilisations du gaz par les centrales electriques
+2010,Gas consumption — IPP Radès — Consommation 2010 Part %,18,%,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Utilisations du gaz par les centrales electriques
+2008,Gas consumption — TOTAL — Consommation 2008 ktep,3141,ktep,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Utilisations du gaz par les centrales electriques
+2008,Gas consumption — TOTAL — Consommation 2008 Part %,100,%,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Utilisations du gaz par les centrales electriques
+2009,Gas consumption — TOTAL — Consommation 2009 ktep,3255,ktep,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Utilisations du gaz par les centrales electriques
+2009,Gas consumption — TOTAL — Consommation 2009 Part %,100,%,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Utilisations du gaz par les centrales electriques
+2010,Gas consumption — TOTAL — Consommation 2010 ktep,3552,ktep,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Utilisations du gaz par les centrales electriques
+2010,Gas consumption — TOTAL — Consommation 2010 Part %,100,%,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Utilisations du gaz par les centrales electriques
+2008,Gas consumption — HAUTE PRESSION,424,,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Consommation du gaz facturee hors - steg
+2009,Gas consumption — HAUTE PRESSION,433,,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Consommation du gaz facturee hors - steg
+2010,Gas consumption — HAUTE PRESSION,421,,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Consommation du gaz facturee hors - steg
+2009-2010,Gas consumption — HAUTE PRESSION — VAR en %,-2.8,%,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Consommation du gaz facturee hors - steg
+,Gas consumption — HAUTE PRESSION — PART en % — share year ambiguous,33,%,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Consommation du gaz facturee hors - steg
+2008,Gas consumption — MOYENNE PRESSION,311,,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Consommation du gaz facturee hors - steg
+2009,Gas consumption — MOYENNE PRESSION,362,,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Consommation du gaz facturee hors - steg
+2010,Gas consumption — MOYENNE PRESSION,442,,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Consommation du gaz facturee hors - steg
+2009-2010,Gas consumption — MOYENNE PRESSION — VAR en %,22.1,%,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Consommation du gaz facturee hors - steg
+,Gas consumption — MOYENNE PRESSION — PART en % — share year ambiguous,35,%,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Consommation du gaz facturee hors - steg
+2008,Gas consumption — BASSE PRESSION,351,,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Consommation du gaz facturee hors - steg
+2009,Gas consumption — BASSE PRESSION,397,,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Consommation du gaz facturee hors - steg
+2010,Gas consumption — BASSE PRESSION,411,,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Consommation du gaz facturee hors - steg
+2009-2010,Gas consumption — BASSE PRESSION — VAR en %,3.5,%,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Consommation du gaz facturee hors - steg
+,Gas consumption — BASSE PRESSION — PART en % — share year ambiguous,32,%,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Consommation du gaz facturee hors - steg
+2008,Gas consumption — TOTAL,1086,,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Consommation du gaz facturee hors - steg
+2009,Gas consumption — TOTAL,1192,,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Consommation du gaz facturee hors - steg
+2010,Gas consumption — TOTAL,1274,,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Consommation du gaz facturee hors - steg
+2009-2010,Gas consumption — TOTAL — VAR en %,6.8,%,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Consommation du gaz facturee hors - steg
+,Gas consumption — TOTAL — PART en % — share year ambiguous,100,%,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Consommation du gaz facturee hors - steg
+2015,Gas consumption — STEG,3148,ktep,Rapport_Annuel_steg_2015_fr | p. 14 | Figure: Utilisations du gaz (en ktep)
+2015,Gas consumption — IPP Radès,668,ktep,Rapport_Annuel_steg_2015_fr | p. 14 | Figure: Utilisations du gaz (en ktep)
+2015,Gas consumption — Hors STEG et IPP,1374,ktep,Rapport_Annuel_steg_2015_fr | p. 14 | Figure: Utilisations du gaz (en ktep)
+2015,Gas consumption — Pertes,18,ktep,Rapport_Annuel_steg_2015_fr | p. 14 | Figure: Utilisations du gaz (en ktep)
+2014,Gas consumption — STEG — 2014 KTM,77.4,kTM,Rapport_Annuel_steg_2015_fr | p. 38 | Table: Consommation nationale (propane et butane)
+2014,Gas consumption — STEG — 2014 Part en %,15,%,Rapport_Annuel_steg_2015_fr | p. 38 | Table: Consommation nationale (propane et butane)
+2015,Gas consumption — STEG — 2015 KTM,64.9,kTM,Rapport_Annuel_steg_2015_fr | p. 38 | Table: Consommation nationale (propane et butane)
+2015,Gas consumption — STEG — 2015 Part en %,12,%,Rapport_Annuel_steg_2015_fr | p. 38 | Table: Consommation nationale (propane et butane)
+2014-2015,Gas consumption — STEG — Variation en %,-16,%,Rapport_Annuel_steg_2015_fr | p. 38 | Table: Consommation nationale (propane et butane)
+2014,Gas consumption — STIR — 2014 KTM,26,kTM,Rapport_Annuel_steg_2015_fr | p. 38 | Table: Consommation nationale (propane et butane)
+2014,Gas consumption — STIR — 2014 Part en %,5,%,Rapport_Annuel_steg_2015_fr | p. 38 | Table: Consommation nationale (propane et butane)
+2015,Gas consumption — STIR — 2015 KTM,24.5,kTM,Rapport_Annuel_steg_2015_fr | p. 38 | Table: Consommation nationale (propane et butane)
+2015,Gas consumption — STIR — 2015 Part en %,5,%,Rapport_Annuel_steg_2015_fr | p. 38 | Table: Consommation nationale (propane et butane)
+2014-2015,Gas consumption — STIR — Variation en %,-6,%,Rapport_Annuel_steg_2015_fr | p. 38 | Table: Consommation nationale (propane et butane)
+2014,Gas consumption — BGT/ETAP — BGT — ETAP — 2014 KTM,49.9,kTM,Rapport_Annuel_steg_2015_fr | p. 38 | Table: Consommation nationale (propane et butane)
+2014,Gas consumption — BGT/ETAP — BGT — ETAP — 2014 Part en %,10,%,Rapport_Annuel_steg_2015_fr | p. 38 | Table: Consommation nationale (propane et butane)
+2015,Gas consumption — BGT/ETAP — BGT — ETAP — 2015 KTM,47.5,kTM,Rapport_Annuel_steg_2015_fr | p. 38 | Table: Consommation nationale (propane et butane)
+2015,Gas consumption — BGT/ETAP — BGT — ETAP — 2015 Part en %,9,%,Rapport_Annuel_steg_2015_fr | p. 38 | Table: Consommation nationale (propane et butane)
+2014-2015,Gas consumption — BGT/ETAP — BGT — ETAP — Variation en %,-5,%,Rapport_Annuel_steg_2015_fr | p. 38 | Table: Consommation nationale (propane et butane)
+2014,Gas consumption — ENI/ETAP — ENI — ETAP — 2014 KTM,9.4,kTM,Rapport_Annuel_steg_2015_fr | p. 38 | Table: Consommation nationale (propane et butane)
+2014,Gas consumption — ENI/ETAP — ENI — ETAP — 2014 Part en %,2,%,Rapport_Annuel_steg_2015_fr | p. 38 | Table: Consommation nationale (propane et butane)
+2015,Gas consumption — ENI/ETAP — ENI — ETAP — 2015 KTM,8.4,kTM,Rapport_Annuel_steg_2015_fr | p. 38 | Table: Consommation nationale (propane et butane)
+2015,Gas consumption — ENI/ETAP — ENI — ETAP — 2015 Part en %,2,%,Rapport_Annuel_steg_2015_fr | p. 38 | Table: Consommation nationale (propane et butane)
+2014-2015,Gas consumption — ENI/ETAP — ENI — ETAP — Variation en %,-11,%,Rapport_Annuel_steg_2015_fr | p. 38 | Table: Consommation nationale (propane et butane)
+2014,Gas consumption — IMPORTATION — 2014 KTM,339.6,kTM,Rapport_Annuel_steg_2015_fr | p. 38 | Table: Consommation nationale (propane et butane)
+2014,Gas consumption — IMPORTATION — 2014 Part en %,68,%,Rapport_Annuel_steg_2015_fr | p. 38 | Table: Consommation nationale (propane et butane)
+2015,Gas consumption — IMPORTATION — 2015 KTM,380.4,kTM,Rapport_Annuel_steg_2015_fr | p. 38 | Table: Consommation nationale (propane et butane)
+2015,Gas consumption — IMPORTATION — 2015 Part en %,72,%,Rapport_Annuel_steg_2015_fr | p. 38 | Table: Consommation nationale (propane et butane)
+2014-2015,Gas consumption — IMPORTATION — Variation en %,12,%,Rapport_Annuel_steg_2015_fr | p. 38 | Table: Consommation nationale (propane et butane)
+2014,Gas consumption — TOTAL — 2014 KTM,502.3,kTM,Rapport_Annuel_steg_2015_fr | p. 38 | Table: Consommation nationale (propane et butane)
+2014,Gas consumption — TOTAL — 2014 Part en %,100,%,Rapport_Annuel_steg_2015_fr | p. 38 | Table: Consommation nationale (propane et butane)
+2015,Gas consumption — TOTAL — 2015 KTM,525.7,kTM,Rapport_Annuel_steg_2015_fr | p. 38 | Table: Consommation nationale (propane et butane)
+2015,Gas consumption — TOTAL — 2015 Part en %,100,%,Rapport_Annuel_steg_2015_fr | p. 38 | Table: Consommation nationale (propane et butane)
+2014-2015,Gas consumption — TOTAL — Variation en %,5,%,Rapport_Annuel_steg_2015_fr | p. 38 | Table: Consommation nationale (propane et butane)
+2014,Gas consumption — Turbines à Vapeur — Consommation 2014 Ktep,1308,ktep,Rapport_Annuel_steg_2015_fr | p. 40 | Table: Utilisations du gaz par type de centrale electrique
+2014,Gas consumption — Turbines à Vapeur — Consommation 2014 Part %,33,%,Rapport_Annuel_steg_2015_fr | p. 40 | Table: Utilisations du gaz par type de centrale electrique
+2015,Gas consumption — Turbines à Vapeur — Consommation 2015 Ktep,986,ktep,Rapport_Annuel_steg_2015_fr | p. 40 | Table: Utilisations du gaz par type de centrale electrique
+2015,Gas consumption — Turbines à Vapeur — Consommation 2015 Part %,26,%,Rapport_Annuel_steg_2015_fr | p. 40 | Table: Utilisations du gaz par type de centrale electrique
+2014,Gas consumption — Cycle Combiné — Consommation 2014 Ktep,1008,ktep,Rapport_Annuel_steg_2015_fr | p. 40 | Table: Utilisations du gaz par type de centrale electrique
+2014,Gas consumption — Cycle Combiné — Consommation 2014 Part %,25,%,Rapport_Annuel_steg_2015_fr | p. 40 | Table: Utilisations du gaz par type de centrale electrique
+2015,Gas consumption — Cycle Combiné — Consommation 2015 Ktep,1287,ktep,Rapport_Annuel_steg_2015_fr | p. 40 | Table: Utilisations du gaz par type de centrale electrique
+2015,Gas consumption — Cycle Combiné — Consommation 2015 Part %,34,%,Rapport_Annuel_steg_2015_fr | p. 40 | Table: Utilisations du gaz par type de centrale electrique
+2014,Gas consumption — Turbines à Gaz — Consommation 2014 Ktep,1002,ktep,Rapport_Annuel_steg_2015_fr | p. 40 | Table: Utilisations du gaz par type de centrale electrique
+2014,Gas consumption — Turbines à Gaz — Consommation 2014 Part %,25,%,Rapport_Annuel_steg_2015_fr | p. 40 | Table: Utilisations du gaz par type de centrale electrique
+2015,Gas consumption — Turbines à Gaz — Consommation 2015 Ktep,875,ktep,Rapport_Annuel_steg_2015_fr | p. 40 | Table: Utilisations du gaz par type de centrale electrique
+2015,Gas consumption — Turbines à Gaz — Consommation 2015 Part %,23,%,Rapport_Annuel_steg_2015_fr | p. 40 | Table: Utilisations du gaz par type de centrale electrique
+2014,Gas consumption — IPP Radès — Consommation 2014 Ktep,698,ktep,Rapport_Annuel_steg_2015_fr | p. 40 | Table: Utilisations du gaz par type de centrale electrique
+2014,Gas consumption — IPP Radès — Consommation 2014 Part %,17,%,Rapport_Annuel_steg_2015_fr | p. 40 | Table: Utilisations du gaz par type de centrale electrique
+2015,Gas consumption — IPP Radès — Consommation 2015 Ktep,668,ktep,Rapport_Annuel_steg_2015_fr | p. 40 | Table: Utilisations du gaz par type de centrale electrique
+2015,Gas consumption — IPP Radès — Consommation 2015 Part %,18,%,Rapport_Annuel_steg_2015_fr | p. 40 | Table: Utilisations du gaz par type de centrale electrique
+2014,Gas consumption — TOTAL — Consommation 2014 Ktep,4016,ktep,Rapport_Annuel_steg_2015_fr | p. 40 | Table: Utilisations du gaz par type de centrale electrique
+2014,Gas consumption — TOTAL — Consommation 2014 Part %,100,%,Rapport_Annuel_steg_2015_fr | p. 40 | Table: Utilisations du gaz par type de centrale electrique
+2015,Gas consumption — TOTAL — Consommation 2015 Ktep,3816,ktep,Rapport_Annuel_steg_2015_fr | p. 40 | Table: Utilisations du gaz par type de centrale electrique
+2015,Gas consumption — TOTAL — Consommation 2015 Part %,100,%,Rapport_Annuel_steg_2015_fr | p. 40 | Table: Utilisations du gaz par type de centrale electrique
+2014,Gas consumption — NIVEAU DE PRESSION — Haute pression,331,ktep,Rapport_Annuel_steg_2015_fr | p. 40 | Table: Consommation du gaz facturée hors - steg
+2015,Gas consumption — NIVEAU DE PRESSION — Haute pression,315,ktep,Rapport_Annuel_steg_2015_fr | p. 40 | Table: Consommation du gaz facturée hors - steg
+2014-2015,Gas consumption — NIVEAU DE PRESSION — Haute pression — VAR en %,-4.8,%,Rapport_Annuel_steg_2015_fr | p. 40 | Table: Consommation du gaz facturée hors - steg
+2014,Gas consumption — NIVEAU DE PRESSION — Moyenne pression,585,ktep,Rapport_Annuel_steg_2015_fr | p. 40 | Table: Consommation du gaz facturée hors - steg
+2015,Gas consumption — NIVEAU DE PRESSION — Moyenne pression,535,ktep,Rapport_Annuel_steg_2015_fr | p. 40 | Table: Consommation du gaz facturée hors - steg
+2014-2015,Gas consumption — NIVEAU DE PRESSION — Moyenne pression — VAR en %,-8.5,%,Rapport_Annuel_steg_2015_fr | p. 40 | Table: Consommation du gaz facturée hors - steg
+2014,Gas consumption — NIVEAU DE PRESSION — Basse pression,509,ktep,Rapport_Annuel_steg_2015_fr | p. 40 | Table: Consommation du gaz facturée hors - steg
+2015,Gas consumption — NIVEAU DE PRESSION — Basse pression,524,ktep,Rapport_Annuel_steg_2015_fr | p. 40 | Table: Consommation du gaz facturée hors - steg
+2014-2015,Gas consumption — NIVEAU DE PRESSION — Basse pression — VAR en %,2.9,%,Rapport_Annuel_steg_2015_fr | p. 40 | Table: Consommation du gaz facturée hors - steg
+2014,Gas consumption — NIVEAU DE PRESSION — TOTAL,1425,ktep,Rapport_Annuel_steg_2015_fr | p. 40 | Table: Consommation du gaz facturée hors - steg
+2015,Gas consumption — NIVEAU DE PRESSION — TOTAL,1374,ktep,Rapport_Annuel_steg_2015_fr | p. 40 | Table: Consommation du gaz facturée hors - steg
+2014-2015,Gas consumption — NIVEAU DE PRESSION — TOTAL — VAR en %,-3.6,%,Rapport_Annuel_steg_2015_fr | p. 40 | Table: Consommation du gaz facturée hors - steg
+2014,Gas consumption — Industries extractives — Nombre de clients 2014,9,,Rapport_Annuel_steg_2015_fr | p. 41 | Table: Nombre de clients et ventes gaz par secteur economique
+2015,Gas consumption — Industries extractives — Nombre de clients 2015,9,,Rapport_Annuel_steg_2015_fr | p. 41 | Table: Nombre de clients et ventes gaz par secteur economique
+2014,Gas consumption — Industries extractives — Consommation en ktep 2014,10,ktep,Rapport_Annuel_steg_2015_fr | p. 41 | Table: Nombre de clients et ventes gaz par secteur economique
+2015,Gas consumption — Industries extractives — Consommation en ktep 2015,9,ktep,Rapport_Annuel_steg_2015_fr | p. 41 | Table: Nombre de clients et ventes gaz par secteur economique
+2014-2015,Gas consumption — Industries extractives — VAR en %,-8.2,%,Rapport_Annuel_steg_2015_fr | p. 41 | Table: Nombre de clients et ventes gaz par secteur economique
+2014,Gas consumption — Industries alimentaires et du tabac — Nombre de clients 2014,272,,Rapport_Annuel_steg_2015_fr | p. 41 | Table: Nombre de clients et ventes gaz par secteur economique
+2015,Gas consumption — Industries alimentaires et du tabac — Nombre de clients 2015,281,,Rapport_Annuel_steg_2015_fr | p. 41 | Table: Nombre de clients et ventes gaz par secteur economique
+2014,Gas consumption — Industries alimentaires et du tabac — Consommation en ktep 2014,83,ktep,Rapport_Annuel_steg_2015_fr | p. 41 | Table: Nombre de clients et ventes gaz par secteur economique
+2015,Gas consumption — Industries alimentaires et du tabac — Consommation en ktep 2015,86,ktep,Rapport_Annuel_steg_2015_fr | p. 41 | Table: Nombre de clients et ventes gaz par secteur economique
+2014-2015,Gas consumption — Industries alimentaires et du tabac — VAR en %,3.6,%,Rapport_Annuel_steg_2015_fr | p. 41 | Table: Nombre de clients et ventes gaz par secteur economique
+2014,Gas consumption — Industries textiles & de l'habillement — Nombre de clients 2014,158,,Rapport_Annuel_steg_2015_fr | p. 41 | Table: Nombre de clients et ventes gaz par secteur economique
+2015,Gas consumption — Industries textiles & de l'habillement — Nombre de clients 2015,155,,Rapport_Annuel_steg_2015_fr | p. 41 | Table: Nombre de clients et ventes gaz par secteur economique
+2014,Gas consumption — Industries textiles & de l'habillement — Consommation en ktep 2014,63,ktep,Rapport_Annuel_steg_2015_fr | p. 41 | Table: Nombre de clients et ventes gaz par secteur economique
+2015,Gas consumption — Industries textiles & de l'habillement — Consommation en ktep 2015,63,ktep,Rapport_Annuel_steg_2015_fr | p. 41 | Table: Nombre de clients et ventes gaz par secteur economique
+2014-2015,Gas consumption — Industries textiles & de l'habillement — VAR en %,0,%,Rapport_Annuel_steg_2015_fr | p. 41 | Table: Nombre de clients et ventes gaz par secteur economique
+2014,Gas consumption — Industries du papier & de l'édition — Nombre de clients 2014,21,,Rapport_Annuel_steg_2015_fr | p. 41 | Table: Nombre de clients et ventes gaz par secteur economique
+2015,Gas consumption — Industries du papier & de l'édition — Nombre de clients 2015,23,,Rapport_Annuel_steg_2015_fr | p. 41 | Table: Nombre de clients et ventes gaz par secteur economique
+2014,Gas consumption — Industries du papier & de l'édition — Consommation en ktep 2014,53,ktep,Rapport_Annuel_steg_2015_fr | p. 41 | Table: Nombre de clients et ventes gaz par secteur economique
+2015,Gas consumption — Industries du papier & de l'édition — Consommation en ktep 2015,59,ktep,Rapport_Annuel_steg_2015_fr | p. 41 | Table: Nombre de clients et ventes gaz par secteur economique
+2014-2015,Gas consumption — Industries du papier & de l'édition — VAR en %,11.3,%,Rapport_Annuel_steg_2015_fr | p. 41 | Table: Nombre de clients et ventes gaz par secteur economique
+2014,Gas consumption — Industries chimiques — Nombre de clients 2014,71,,Rapport_Annuel_steg_2015_fr | p. 41 | Table: Nombre de clients et ventes gaz par secteur economique
+2015,Gas consumption — Industries chimiques — Nombre de clients 2015,73,,Rapport_Annuel_steg_2015_fr | p. 41 | Table: Nombre de clients et ventes gaz par secteur economique
+2014,Gas consumption — Industries chimiques — Consommation en ktep 2014,136,ktep,Rapport_Annuel_steg_2015_fr | p. 41 | Table: Nombre de clients et ventes gaz par secteur economique
+2015,Gas consumption — Industries chimiques — Consommation en ktep 2015,120,ktep,Rapport_Annuel_steg_2015_fr | p. 41 | Table: Nombre de clients et ventes gaz par secteur economique
+2014-2015,Gas consumption — Industries chimiques — VAR en %,-11.8,%,Rapport_Annuel_steg_2015_fr | p. 41 | Table: Nombre de clients et ventes gaz par secteur economique
+2014,Gas consumption — Industries des matériaux de construction — Nombre de clients 2014,105,,Rapport_Annuel_steg_2015_fr | p. 41 | Table: Nombre de clients et ventes gaz par secteur economique
+2015,Gas consumption — Industries des matériaux de construction — Nombre de clients 2015,98,,Rapport_Annuel_steg_2015_fr | p. 41 | Table: Nombre de clients et ventes gaz par secteur economique
+2014,Gas consumption — Industries des matériaux de construction — Consommation en ktep 2014,564,ktep,Rapport_Annuel_steg_2015_fr | p. 41 | Table: Nombre de clients et ventes gaz par secteur economique
+2015,Gas consumption — Industries des matériaux de construction — Consommation en ktep 2015,517,ktep,Rapport_Annuel_steg_2015_fr | p. 41 | Table: Nombre de clients et ventes gaz par secteur economique
+2014-2015,Gas consumption — Industries des matériaux de construction — VAR en %,-8.3,%,Rapport_Annuel_steg_2015_fr | p. 41 | Table: Nombre de clients et ventes gaz par secteur economique
+2014,Gas consumption — Industries métallurgiques de base — Nombre de clients 2014,40,,Rapport_Annuel_steg_2015_fr | p. 41 | Table: Nombre de clients et ventes gaz par secteur economique
+2015,Gas consumption — Industries métallurgiques de base — Nombre de clients 2015,40,,Rapport_Annuel_steg_2015_fr | p. 41 | Table: Nombre de clients et ventes gaz par secteur economique
+2014,Gas consumption — Industries métallurgiques de base — Consommation en ktep 2014,8,ktep,Rapport_Annuel_steg_2015_fr | p. 41 | Table: Nombre de clients et ventes gaz par secteur economique
+2015,Gas consumption — Industries métallurgiques de base — Consommation en ktep 2015,8,ktep,Rapport_Annuel_steg_2015_fr | p. 41 | Table: Nombre de clients et ventes gaz par secteur economique
+2014-2015,Gas consumption — Industries métallurgiques de base — VAR en %,0,%,Rapport_Annuel_steg_2015_fr | p. 41 | Table: Nombre de clients et ventes gaz par secteur economique
+2014,Gas consumption — Industries diverses — Nombre de clients 2014,132,,Rapport_Annuel_steg_2015_fr | p. 41 | Table: Nombre de clients et ventes gaz par secteur economique
+2015,Gas consumption — Industries diverses — Nombre de clients 2015,137,,Rapport_Annuel_steg_2015_fr | p. 41 | Table: Nombre de clients et ventes gaz par secteur economique
+2014,Gas consumption — Industries diverses — Consommation en ktep 2014,60,ktep,Rapport_Annuel_steg_2015_fr | p. 41 | Table: Nombre de clients et ventes gaz par secteur economique
+2015,Gas consumption — Industries diverses — Consommation en ktep 2015,48,ktep,Rapport_Annuel_steg_2015_fr | p. 41 | Table: Nombre de clients et ventes gaz par secteur economique
+2014-2015,Gas consumption — Industries diverses — VAR en %,-20,%,Rapport_Annuel_steg_2015_fr | p. 41 | Table: Nombre de clients et ventes gaz par secteur economique
+2014,Gas consumption — SOUS - TOTAL (1) — Nombre de clients 2014 — Subtotal,808,,Rapport_Annuel_steg_2015_fr | p. 41 | Table: Nombre de clients et ventes gaz par secteur economique
+2015,Gas consumption — SOUS - TOTAL (1) — Nombre de clients 2015 — Subtotal,816,,Rapport_Annuel_steg_2015_fr | p. 41 | Table: Nombre de clients et ventes gaz par secteur economique
+2014,Gas consumption — SOUS - TOTAL (1) — Consommation en ktep 2014 — Subtotal,977,ktep,Rapport_Annuel_steg_2015_fr | p. 41 | Table: Nombre de clients et ventes gaz par secteur economique
+2015,Gas consumption — SOUS - TOTAL (1) — Consommation en ktep 2015 — Subtotal,910,ktep,Rapport_Annuel_steg_2015_fr | p. 41 | Table: Nombre de clients et ventes gaz par secteur economique
+2014-2015,Gas consumption — SOUS - TOTAL (1) — VAR en % — Subtotal,-6.8,%,Rapport_Annuel_steg_2015_fr | p. 41 | Table: Nombre de clients et ventes gaz par secteur economique
+2014,Gas consumption — Pompage ( Agriculture + eaux et services sanitaires) — Nombre de clients 2014,37,,Rapport_Annuel_steg_2015_fr | p. 41 | Table: Nombre de clients et ventes gaz par secteur economique
+2015,Gas consumption — Pompage ( Agriculture + eaux et services sanitaires) — Nombre de clients 2015,43,,Rapport_Annuel_steg_2015_fr | p. 41 | Table: Nombre de clients et ventes gaz par secteur economique
+2014,Gas consumption — Pompage ( Agriculture + eaux et services sanitaires) — Consommation en ktep 2014,20,ktep,Rapport_Annuel_steg_2015_fr | p. 41 | Table: Nombre de clients et ventes gaz par secteur economique
+2015,Gas consumption — Pompage ( Agriculture + eaux et services sanitaires) — Consommation en ktep 2015,21,ktep,Rapport_Annuel_steg_2015_fr | p. 41 | Table: Nombre de clients et ventes gaz par secteur economique
+2014-2015,Gas consumption — Pompage ( Agriculture + eaux et services sanitaires) — VAR en %,5,%,Rapport_Annuel_steg_2015_fr | p. 41 | Table: Nombre de clients et ventes gaz par secteur economique
+2014,Gas consumption — Transport — Nombre de clients 2014,19,,Rapport_Annuel_steg_2015_fr | p. 41 | Table: Nombre de clients et ventes gaz par secteur economique
+2015,Gas consumption — Transport — Nombre de clients 2015,19,,Rapport_Annuel_steg_2015_fr | p. 41 | Table: Nombre de clients et ventes gaz par secteur economique
+2014,Gas consumption — Transport — Consommation en ktep 2014,6,ktep,Rapport_Annuel_steg_2015_fr | p. 41 | Table: Nombre de clients et ventes gaz par secteur economique
+2015,Gas consumption — Transport — Consommation en ktep 2015,5,ktep,Rapport_Annuel_steg_2015_fr | p. 41 | Table: Nombre de clients et ventes gaz par secteur economique
+2014-2015,Gas consumption — Transport — VAR en %,-16.7,%,Rapport_Annuel_steg_2015_fr | p. 41 | Table: Nombre de clients et ventes gaz par secteur economique
+2014,Gas consumption — Tourisme — Nombre de clients 2014,318,,Rapport_Annuel_steg_2015_fr | p. 41 | Table: Nombre de clients et ventes gaz par secteur economique
+2015,Gas consumption — Tourisme — Nombre de clients 2015,316,,Rapport_Annuel_steg_2015_fr | p. 41 | Table: Nombre de clients et ventes gaz par secteur economique
+2014,Gas consumption — Tourisme — Consommation en ktep 2014,50,ktep,Rapport_Annuel_steg_2015_fr | p. 41 | Table: Nombre de clients et ventes gaz par secteur economique
+2015,Gas consumption — Tourisme — Consommation en ktep 2015,44,ktep,Rapport_Annuel_steg_2015_fr | p. 41 | Table: Nombre de clients et ventes gaz par secteur economique
+2014-2015,Gas consumption — Tourisme — VAR en %,-12,%,Rapport_Annuel_steg_2015_fr | p. 41 | Table: Nombre de clients et ventes gaz par secteur economique
+2014,Gas consumption — Services — Nombre de clients 2014,434,,Rapport_Annuel_steg_2015_fr | p. 41 | Table: Nombre de clients et ventes gaz par secteur economique
+2015,Gas consumption — Services — Nombre de clients 2015,456,,Rapport_Annuel_steg_2015_fr | p. 41 | Table: Nombre de clients et ventes gaz par secteur economique
+2014,Gas consumption — Services — Consommation en ktep 2014,19,ktep,Rapport_Annuel_steg_2015_fr | p. 41 | Table: Nombre de clients et ventes gaz par secteur economique
+2015,Gas consumption — Services — Consommation en ktep 2015,21,ktep,Rapport_Annuel_steg_2015_fr | p. 41 | Table: Nombre de clients et ventes gaz par secteur economique
+2014-2015,Gas consumption — Services — VAR en %,10.5,%,Rapport_Annuel_steg_2015_fr | p. 41 | Table: Nombre de clients et ventes gaz par secteur economique
+2014,Gas consumption — SOUS - TOTAL (2) — Nombre de clients 2014 — Subtotal,808,,Rapport_Annuel_steg_2015_fr | p. 41 | Table: Nombre de clients et ventes gaz par secteur economique
+2015,Gas consumption — SOUS - TOTAL (2) — Nombre de clients 2015 — Subtotal,834,,Rapport_Annuel_steg_2015_fr | p. 41 | Table: Nombre de clients et ventes gaz par secteur economique
+2014,Gas consumption — SOUS - TOTAL (2) — Consommation en ktep 2014 — Subtotal,95,ktep,Rapport_Annuel_steg_2015_fr | p. 41 | Table: Nombre de clients et ventes gaz par secteur economique
+2015,Gas consumption — SOUS - TOTAL (2) — Consommation en ktep 2015 — Subtotal,91,ktep,Rapport_Annuel_steg_2015_fr | p. 41 | Table: Nombre de clients et ventes gaz par secteur economique
+2014-2015,Gas consumption — SOUS - TOTAL (2) — VAR en % — Subtotal,-4.2,%,Rapport_Annuel_steg_2015_fr | p. 41 | Table: Nombre de clients et ventes gaz par secteur economique
+2014,Gas consumption — TOTAL — Nombre de clients 2014,1616,,Rapport_Annuel_steg_2015_fr | p. 41 | Table: Nombre de clients et ventes gaz par secteur economique
+2015,Gas consumption — TOTAL — Nombre de clients 2015,1650,,Rapport_Annuel_steg_2015_fr | p. 41 | Table: Nombre de clients et ventes gaz par secteur economique
+2014,Gas consumption — TOTAL — Consommation en ktep 2014,1072,ktep,Rapport_Annuel_steg_2015_fr | p. 41 | Table: Nombre de clients et ventes gaz par secteur economique
+2015,Gas consumption — TOTAL — Consommation en ktep 2015,1001,ktep,Rapport_Annuel_steg_2015_fr | p. 41 | Table: Nombre de clients et ventes gaz par secteur economique
+2014-2015,Gas consumption — TOTAL — VAR en %,-6.6,%,Rapport_Annuel_steg_2015_fr | p. 41 | Table: Nombre de clients et ventes gaz par secteur economique
+,Gas consumption — Industries des matériaux de construction,48,%,Rapport_Annuel_steg_2020_fr | p. 42 | Figure: Consommations gaz par secteur economique
+,Gas consumption — Industries chimiques,12,%,Rapport_Annuel_steg_2020_fr | p. 42 | Figure: Consommations gaz par secteur economique
+,Gas consumption — Industries du papier & de l'édition,6,%,Rapport_Annuel_steg_2020_fr | p. 42 | Figure: Consommations gaz par secteur economique
+,Gas consumption — Industries du textile,6,%,Rapport_Annuel_steg_2020_fr | p. 42 | Figure: Consommations gaz par secteur economique
+,Gas consumption — Industries alimentaires et du tabac,11,%,Rapport_Annuel_steg_2020_fr | p. 42 | Figure: Consommations gaz par secteur economique
+,Gas consumption — Industries extractives,1,%,Rapport_Annuel_steg_2020_fr | p. 42 | Figure: Consommations gaz par secteur economique
+,Gas consumption — Services,2,%,Rapport_Annuel_steg_2020_fr | p. 42 | Figure: Consommations gaz par secteur economique
+,Gas consumption — Tourisme,4.5,%,Rapport_Annuel_steg_2020_fr | p. 42 | Figure: Consommations gaz par secteur economique
+,Gas consumption — Transport,0.5,%,Rapport_Annuel_steg_2020_fr | p. 42 | Figure: Consommations gaz par secteur economique
+,Gas consumption — Agriculture et pompage,3,%,Rapport_Annuel_steg_2020_fr | p. 42 | Figure: Consommations gaz par secteur economique
+,Gas consumption — Industries diverses,5,%,Rapport_Annuel_steg_2020_fr | p. 42 | Figure: Consommations gaz par secteur economique
+,Gas consumption — Industries métallurgiques de base,1,%,Rapport_Annuel_steg_2020_fr | p. 42 | Figure: Consommations gaz par secteur economique
+2019,Gas consumption — Turbines à Vapeur — Consommation 2019 ktep,756,ktep,Rapport_Annuel_steg_2020_fr | p. 40 | Table: Consommation gaz des centrales electriques (steg+ cpc)
+2019,Gas consumption — Turbines à Vapeur — Consommation 2019 Part %,18,%,Rapport_Annuel_steg_2020_fr | p. 40 | Table: Consommation gaz des centrales electriques (steg+ cpc)
+2020,Gas consumption — Turbines à Vapeur — Consommation 2020 ktep,608,ktep,Rapport_Annuel_steg_2020_fr | p. 40 | Table: Consommation gaz des centrales electriques (steg+ cpc)
+2020,Gas consumption — Turbines à Vapeur — Consommation 2020 Part %,15,%,Rapport_Annuel_steg_2020_fr | p. 40 | Table: Consommation gaz des centrales electriques (steg+ cpc)
+2019,Gas consumption — Cycles Combinés — Consommation 2019 ktep,1818,ktep,Rapport_Annuel_steg_2020_fr | p. 40 | Table: Consommation gaz des centrales electriques (steg+ cpc)
+2019,Gas consumption — Cycles Combinés — Consommation 2019 Part %,43,%,Rapport_Annuel_steg_2020_fr | p. 40 | Table: Consommation gaz des centrales electriques (steg+ cpc)
+2020,Gas consumption — Cycles Combinés — Consommation 2020 ktep,1829,ktep,Rapport_Annuel_steg_2020_fr | p. 40 | Table: Consommation gaz des centrales electriques (steg+ cpc)
+2020,Gas consumption — Cycles Combinés — Consommation 2020 Part %,45,%,Rapport_Annuel_steg_2020_fr | p. 40 | Table: Consommation gaz des centrales electriques (steg+ cpc)
+2019,Gas consumption — Turbines à combustion — Consommation 2019 ktep,998,ktep,Rapport_Annuel_steg_2020_fr | p. 40 | Table: Consommation gaz des centrales electriques (steg+ cpc)
+2019,Gas consumption — Turbines à combustion — Consommation 2019 Part %,24,%,Rapport_Annuel_steg_2020_fr | p. 40 | Table: Consommation gaz des centrales electriques (steg+ cpc)
+2020,Gas consumption — Turbines à combustion — Consommation 2020 ktep,971,ktep,Rapport_Annuel_steg_2020_fr | p. 40 | Table: Consommation gaz des centrales electriques (steg+ cpc)
+2020,Gas consumption — Turbines à combustion — Consommation 2020 Part %,24,%,Rapport_Annuel_steg_2020_fr | p. 40 | Table: Consommation gaz des centrales electriques (steg+ cpc)
+2019,Gas consumption — CPC — Consommation 2019 ktep,624,ktep,Rapport_Annuel_steg_2020_fr | p. 40 | Table: Consommation gaz des centrales electriques (steg+ cpc)
+2019,Gas consumption — CPC — Consommation 2019 Part %,15,%,Rapport_Annuel_steg_2020_fr | p. 40 | Table: Consommation gaz des centrales electriques (steg+ cpc)
+2020,Gas consumption — CPC — Consommation 2020 ktep,681,ktep,Rapport_Annuel_steg_2020_fr | p. 40 | Table: Consommation gaz des centrales electriques (steg+ cpc)
+2020,Gas consumption — CPC — Consommation 2020 Part %,16,%,Rapport_Annuel_steg_2020_fr | p. 40 | Table: Consommation gaz des centrales electriques (steg+ cpc)
+2019,Gas consumption — TOTAL — Consommation 2019 ktep,4196,ktep,Rapport_Annuel_steg_2020_fr | p. 40 | Table: Consommation gaz des centrales electriques (steg+ cpc)
+2019,Gas consumption — TOTAL — Consommation 2019 Part %,100,%,Rapport_Annuel_steg_2020_fr | p. 40 | Table: Consommation gaz des centrales electriques (steg+ cpc)
+2020,Gas consumption — TOTAL — Consommation 2020 ktep,4089,ktep,Rapport_Annuel_steg_2020_fr | p. 40 | Table: Consommation gaz des centrales electriques (steg+ cpc)
+2020,Gas consumption — TOTAL — Consommation 2020 Part %,100,%,Rapport_Annuel_steg_2020_fr | p. 40 | Table: Consommation gaz des centrales electriques (steg+ cpc)
+2019,Gas consumption — Haute Pression,367,ktep,Rapport_Annuel_steg_2020_fr | p. 40 | Table: Consommation des clients par niveau de pression
+2020,Gas consumption — Haute Pression,257,ktep,Rapport_Annuel_steg_2020_fr | p. 40 | Table: Consommation des clients par niveau de pression
+2019-2020,Gas consumption — Haute Pression — Var en %,-30,%,Rapport_Annuel_steg_2020_fr | p. 40 | Table: Consommation des clients par niveau de pression
+,Gas consumption — Haute Pression — Part en % — share year ambiguous,20,%,Rapport_Annuel_steg_2020_fr | p. 40 | Table: Consommation des clients par niveau de pression
+2019,Gas consumption — Moyenne Pression,510,ktep,Rapport_Annuel_steg_2020_fr | p. 40 | Table: Consommation des clients par niveau de pression
+2020,Gas consumption — Moyenne Pression,477,ktep,Rapport_Annuel_steg_2020_fr | p. 40 | Table: Consommation des clients par niveau de pression
+2019-2020,Gas consumption — Moyenne Pression — Var en %,-6,%,Rapport_Annuel_steg_2020_fr | p. 40 | Table: Consommation des clients par niveau de pression
+,Gas consumption — Moyenne Pression — Part en % — share year ambiguous,37,%,Rapport_Annuel_steg_2020_fr | p. 40 | Table: Consommation des clients par niveau de pression
+2019,Gas consumption — Basse Pression,614,ktep,Rapport_Annuel_steg_2020_fr | p. 40 | Table: Consommation des clients par niveau de pression
+2020,Gas consumption — Basse Pression,557,ktep,Rapport_Annuel_steg_2020_fr | p. 40 | Table: Consommation des clients par niveau de pression
+2019-2020,Gas consumption — Basse Pression — Var en %,-9,%,Rapport_Annuel_steg_2020_fr | p. 40 | Table: Consommation des clients par niveau de pression
+,Gas consumption — Basse Pression — Part en % — share year ambiguous,43,%,Rapport_Annuel_steg_2020_fr | p. 40 | Table: Consommation des clients par niveau de pression
+2019,Gas consumption — TOTAL,1491,ktep,Rapport_Annuel_steg_2020_fr | p. 40 | Table: Consommation des clients par niveau de pression
+2020,Gas consumption — TOTAL,1291,ktep,Rapport_Annuel_steg_2020_fr | p. 40 | Table: Consommation des clients par niveau de pression
+2019-2020,Gas consumption — TOTAL — Var en %,-13.4,%,Rapport_Annuel_steg_2020_fr | p. 40 | Table: Consommation des clients par niveau de pression
+,Gas consumption — TOTAL — Part en % — share year ambiguous,100,%,Rapport_Annuel_steg_2020_fr | p. 40 | Table: Consommation des clients par niveau de pression
+2019,Gas consumption — INDUSTRIES — Industries extractives — INDUSTRIES > Industries extractives,9,ktep,Rapport_Annuel_steg_2020_fr | p. 41 | Table: Consommation gaz par secteur economique
+2020,Gas consumption — INDUSTRIES — Industries extractives — INDUSTRIES > Industries extractives,7,ktep,Rapport_Annuel_steg_2020_fr | p. 41 | Table: Consommation gaz par secteur economique
+2020,Gas consumption — INDUSTRIES — Industries extractives — INDUSTRIES > Industries extractives — Var 2020/2019 en %,-22.2,%,Rapport_Annuel_steg_2020_fr | p. 41 | Table: Consommation gaz par secteur economique
+2019,Gas consumption — INDUSTRIES — Industries alimentaires et du tabac — INDUSTRIES > Industries alimentaires et du tabac,114,ktep,Rapport_Annuel_steg_2020_fr | p. 41 | Table: Consommation gaz par secteur economique
+2020,Gas consumption — INDUSTRIES — Industries alimentaires et du tabac — INDUSTRIES > Industries alimentaires et du tabac,124,ktep,Rapport_Annuel_steg_2020_fr | p. 41 | Table: Consommation gaz par secteur economique
+2020,Gas consumption — INDUSTRIES — Industries alimentaires et du tabac — INDUSTRIES > Industries alimentaires et du tabac — Var 2020/2019 en %,8.8,%,Rapport_Annuel_steg_2020_fr | p. 41 | Table: Consommation gaz par secteur economique
+2019,Gas consumption — INDUSTRIES — Industries du textile — INDUSTRIES > Industries du textile,68,ktep,Rapport_Annuel_steg_2020_fr | p. 41 | Table: Consommation gaz par secteur economique
+2020,Gas consumption — INDUSTRIES — Industries du textile — INDUSTRIES > Industries du textile,60,ktep,Rapport_Annuel_steg_2020_fr | p. 41 | Table: Consommation gaz par secteur economique
+2020,Gas consumption — INDUSTRIES — Industries du textile — INDUSTRIES > Industries du textile — Var 2020/2019 en %,-11.8,%,Rapport_Annuel_steg_2020_fr | p. 41 | Table: Consommation gaz par secteur economique
+2019,Gas consumption — INDUSTRIES — Industries du papier & de l'édition — INDUSTRIES > Industries du papier & de l'édition,62,ktep,Rapport_Annuel_steg_2020_fr | p. 41 | Table: Consommation gaz par secteur economique
+2020,Gas consumption — INDUSTRIES — Industries du papier & de l'édition — INDUSTRIES > Industries du papier & de l'édition,60,ktep,Rapport_Annuel_steg_2020_fr | p. 41 | Table: Consommation gaz par secteur economique
+2020,Gas consumption — INDUSTRIES — Industries du papier & de l'édition — INDUSTRIES > Industries du papier & de l'édition — Var 2020/2019 en %,-3.2,%,Rapport_Annuel_steg_2020_fr | p. 41 | Table: Consommation gaz par secteur economique
+2019,Gas consumption — INDUSTRIES — Industries chimiques — INDUSTRIES > Industries chimiques,124,ktep,Rapport_Annuel_steg_2020_fr | p. 41 | Table: Consommation gaz par secteur economique
+2020,Gas consumption — INDUSTRIES — Industries chimiques — INDUSTRIES > Industries chimiques,104,ktep,Rapport_Annuel_steg_2020_fr | p. 41 | Table: Consommation gaz par secteur economique
+2020,Gas consumption — INDUSTRIES — Industries chimiques — INDUSTRIES > Industries chimiques — Var 2020/2019 en %,-16.1,%,Rapport_Annuel_steg_2020_fr | p. 41 | Table: Consommation gaz par secteur economique
+2019,Gas consumption — INDUSTRIES — Industries des matériaux de construction — INDUSTRIES > Industries des matériaux de construction,507,ktep,Rapport_Annuel_steg_2020_fr | p. 41 | Table: Consommation gaz par secteur economique
+2020,Gas consumption — INDUSTRIES — Industries des matériaux de construction — INDUSTRIES > Industries des matériaux de construction,381,ktep,Rapport_Annuel_steg_2020_fr | p. 41 | Table: Consommation gaz par secteur economique
+2020,Gas consumption — INDUSTRIES — Industries des matériaux de construction — INDUSTRIES > Industries des matériaux de construction — Var 2020/2019 en %,-24.9,%,Rapport_Annuel_steg_2020_fr | p. 41 | Table: Consommation gaz par secteur economique
+2019,Gas consumption — INDUSTRIES — Industries métallurgiques de base — INDUSTRIES > Industries métallurgiques de base,11,ktep,Rapport_Annuel_steg_2020_fr | p. 41 | Table: Consommation gaz par secteur economique
+2020,Gas consumption — INDUSTRIES — Industries métallurgiques de base — INDUSTRIES > Industries métallurgiques de base,9,ktep,Rapport_Annuel_steg_2020_fr | p. 41 | Table: Consommation gaz par secteur economique
+2020,Gas consumption — INDUSTRIES — Industries métallurgiques de base — INDUSTRIES > Industries métallurgiques de base — Var 2020/2019 en %,-18.2,%,Rapport_Annuel_steg_2020_fr | p. 41 | Table: Consommation gaz par secteur economique
+2019,Gas consumption — INDUSTRIES — Industries diverses — INDUSTRIES > Industries diverses,56,ktep,Rapport_Annuel_steg_2020_fr | p. 41 | Table: Consommation gaz par secteur economique
+2020,Gas consumption — INDUSTRIES — Industries diverses — INDUSTRIES > Industries diverses,55,ktep,Rapport_Annuel_steg_2020_fr | p. 41 | Table: Consommation gaz par secteur economique
+2020,Gas consumption — INDUSTRIES — Industries diverses — INDUSTRIES > Industries diverses — Var 2020/2019 en %,-1.8,%,Rapport_Annuel_steg_2020_fr | p. 41 | Table: Consommation gaz par secteur economique
+2019,Gas consumption — INDUSTRIES — SOUS - TOTAL (1) — INDUSTRIES > SOUS - TOTAL (1) — Subtotal,951,ktep,Rapport_Annuel_steg_2020_fr | p. 41 | Table: Consommation gaz par secteur economique
+2020,Gas consumption — INDUSTRIES — SOUS - TOTAL (1) — INDUSTRIES > SOUS - TOTAL (1) — Subtotal,800,ktep,Rapport_Annuel_steg_2020_fr | p. 41 | Table: Consommation gaz par secteur economique
+2020,Gas consumption — INDUSTRIES — SOUS - TOTAL (1) — INDUSTRIES > SOUS - TOTAL (1) — Var 2020/2019 en % — Subtotal,-15.9,%,Rapport_Annuel_steg_2020_fr | p. 41 | Table: Consommation gaz par secteur economique
+2019,Gas consumption — AUTRES — Agriculture et pompage — AUTRES > Agriculture et pompage,30,ktep,Rapport_Annuel_steg_2020_fr | p. 41 | Table: Consommation gaz par secteur economique
+2020,Gas consumption — AUTRES — Agriculture et pompage — AUTRES > Agriculture et pompage,33,ktep,Rapport_Annuel_steg_2020_fr | p. 41 | Table: Consommation gaz par secteur economique
+2020,Gas consumption — AUTRES — Agriculture et pompage — AUTRES > Agriculture et pompage — Var 2020/2019 en %,10,%,Rapport_Annuel_steg_2020_fr | p. 41 | Table: Consommation gaz par secteur economique
+2019,Gas consumption — AUTRES — Transport — AUTRES > Transport,5,ktep,Rapport_Annuel_steg_2020_fr | p. 41 | Table: Consommation gaz par secteur economique
+2020,Gas consumption — AUTRES — Transport — AUTRES > Transport,3,ktep,Rapport_Annuel_steg_2020_fr | p. 41 | Table: Consommation gaz par secteur economique
+2020,Gas consumption — AUTRES — Transport — AUTRES > Transport — Var 2020/2019 en %,-40,%,Rapport_Annuel_steg_2020_fr | p. 41 | Table: Consommation gaz par secteur economique
+2019,Gas consumption — AUTRES — Tourisme — AUTRES > Tourisme,48,ktep,Rapport_Annuel_steg_2020_fr | p. 41 | Table: Consommation gaz par secteur economique
+2020,Gas consumption — AUTRES — Tourisme — AUTRES > Tourisme,23,ktep,Rapport_Annuel_steg_2020_fr | p. 41 | Table: Consommation gaz par secteur economique
+2020,Gas consumption — AUTRES — Tourisme — AUTRES > Tourisme — Var 2020/2019 en %,-52.1,%,Rapport_Annuel_steg_2020_fr | p. 41 | Table: Consommation gaz par secteur economique
+2019,Gas consumption — AUTRES — Services — AUTRES > Services,24,ktep,Rapport_Annuel_steg_2020_fr | p. 41 | Table: Consommation gaz par secteur economique
+2020,Gas consumption — AUTRES — Services — AUTRES > Services,19,ktep,Rapport_Annuel_steg_2020_fr | p. 41 | Table: Consommation gaz par secteur economique
+2020,Gas consumption — AUTRES — Services — AUTRES > Services — Var 2020/2019 en %,-20.8,%,Rapport_Annuel_steg_2020_fr | p. 41 | Table: Consommation gaz par secteur economique
+2019,Gas consumption — AUTRES — SOUS - TOTAL (2) — AUTRES > SOUS - TOTAL (2) — Subtotal,107,ktep,Rapport_Annuel_steg_2020_fr | p. 41 | Table: Consommation gaz par secteur economique
+2020,Gas consumption — AUTRES — SOUS - TOTAL (2) — AUTRES > SOUS - TOTAL (2) — Subtotal,78,ktep,Rapport_Annuel_steg_2020_fr | p. 41 | Table: Consommation gaz par secteur economique
+2020,Gas consumption — AUTRES — SOUS - TOTAL (2) — AUTRES > SOUS - TOTAL (2) — Var 2020/2019 en % — Subtotal,-27.1,%,Rapport_Annuel_steg_2020_fr | p. 41 | Table: Consommation gaz par secteur economique
+2019,Gas consumption — TOTAL,1058,ktep,Rapport_Annuel_steg_2020_fr | p. 41 | Table: Consommation gaz par secteur economique
+2020,Gas consumption — TOTAL,878,ktep,Rapport_Annuel_steg_2020_fr | p. 41 | Table: Consommation gaz par secteur economique
+2020,Gas consumption — TOTAL — Var 2020/2019 en %,-17,%,Rapport_Annuel_steg_2020_fr | p. 41 | Table: Consommation gaz par secteur economique
+2024,Gas consumption — janvier,188,tep/GWh,Rapport_Annuel_steg_2025_fr | p. 18 | Figure: Évolution mensuelle de la consommation spécifique globale à fin Décembre
+2024,Gas consumption — février,183.5,tep/GWh,Rapport_Annuel_steg_2025_fr | p. 18 | Figure: Évolution mensuelle de la consommation spécifique globale à fin Décembre
+2024,Gas consumption — mars,184,tep/GWh,Rapport_Annuel_steg_2025_fr | p. 18 | Figure: Évolution mensuelle de la consommation spécifique globale à fin Décembre
+2024,Gas consumption — avril,189,tep/GWh,Rapport_Annuel_steg_2025_fr | p. 18 | Figure: Évolution mensuelle de la consommation spécifique globale à fin Décembre
+2024,Gas consumption — mai,191,tep/GWh,Rapport_Annuel_steg_2025_fr | p. 18 | Figure: Évolution mensuelle de la consommation spécifique globale à fin Décembre
+2024,Gas consumption — juin,196.4,tep/GWh,Rapport_Annuel_steg_2025_fr | p. 18 | Figure: Évolution mensuelle de la consommation spécifique globale à fin Décembre
+2024,Gas consumption — juillet,211,tep/GWh,Rapport_Annuel_steg_2025_fr | p. 18 | Figure: Évolution mensuelle de la consommation spécifique globale à fin Décembre
+2024,Gas consumption — août,213.3,tep/GWh,Rapport_Annuel_steg_2025_fr | p. 18 | Figure: Évolution mensuelle de la consommation spécifique globale à fin Décembre
+2024,Gas consumption — septembre,197.8,tep/GWh,Rapport_Annuel_steg_2025_fr | p. 18 | Figure: Évolution mensuelle de la consommation spécifique globale à fin Décembre
+2024,Gas consumption — octobre,197,tep/GWh,Rapport_Annuel_steg_2025_fr | p. 18 | Figure: Évolution mensuelle de la consommation spécifique globale à fin Décembre
+2024,Gas consumption — novembre,181,tep/GWh,Rapport_Annuel_steg_2025_fr | p. 18 | Figure: Évolution mensuelle de la consommation spécifique globale à fin Décembre
+2024,Gas consumption — décembre,181.8,tep/GWh,Rapport_Annuel_steg_2025_fr | p. 18 | Figure: Évolution mensuelle de la consommation spécifique globale à fin Décembre
+2025,Gas consumption — janvier,188.3,tep/GWh,Rapport_Annuel_steg_2025_fr | p. 18 | Figure: Évolution mensuelle de la consommation spécifique globale à fin Décembre
+2025,Gas consumption — février,192.8,tep/GWh,Rapport_Annuel_steg_2025_fr | p. 18 | Figure: Évolution mensuelle de la consommation spécifique globale à fin Décembre
+2025,Gas consumption — mars,191.1,tep/GWh,Rapport_Annuel_steg_2025_fr | p. 18 | Figure: Évolution mensuelle de la consommation spécifique globale à fin Décembre
+2025,Gas consumption — avril,207,tep/GWh,Rapport_Annuel_steg_2025_fr | p. 18 | Figure: Évolution mensuelle de la consommation spécifique globale à fin Décembre
+2025,Gas consumption — mai,229.1,tep/GWh,Rapport_Annuel_steg_2025_fr | p. 18 | Figure: Évolution mensuelle de la consommation spécifique globale à fin Décembre
+2025,Gas consumption — juin,234.1,tep/GWh,Rapport_Annuel_steg_2025_fr | p. 18 | Figure: Évolution mensuelle de la consommation spécifique globale à fin Décembre
+2025,Gas consumption — juillet,219.7,tep/GWh,Rapport_Annuel_steg_2025_fr | p. 18 | Figure: Évolution mensuelle de la consommation spécifique globale à fin Décembre
+2025,Gas consumption — août,211.6,tep/GWh,Rapport_Annuel_steg_2025_fr | p. 18 | Figure: Évolution mensuelle de la consommation spécifique globale à fin Décembre
+2025,Gas consumption — septembre,200.9,tep/GWh,Rapport_Annuel_steg_2025_fr | p. 18 | Figure: Évolution mensuelle de la consommation spécifique globale à fin Décembre
+2025,Gas consumption — octobre,185.1,tep/GWh,Rapport_Annuel_steg_2025_fr | p. 18 | Figure: Évolution mensuelle de la consommation spécifique globale à fin Décembre
+2025,Gas consumption — novembre,186.4,tep/GWh,Rapport_Annuel_steg_2025_fr | p. 18 | Figure: Évolution mensuelle de la consommation spécifique globale à fin Décembre
+2025,Gas consumption — décembre,194.2,tep/GWh,Rapport_Annuel_steg_2025_fr | p. 18 | Figure: Évolution mensuelle de la consommation spécifique globale à fin Décembre
+2024,Gas consumption — Turbines à combustion — Année 2024 ktep,719,ktep,Rapport_Annuel_steg_2025_fr | p. 32 | Table: Consommation gaz des centrales electriques
+2024,Gas consumption — Turbines à combustion — Année 2024 Part %,21,%,Rapport_Annuel_steg_2025_fr | p. 32 | Table: Consommation gaz des centrales electriques
+2025,Gas consumption — Turbines à combustion — Année 2025 ktep,1179,ktep,Rapport_Annuel_steg_2025_fr | p. 32 | Table: Consommation gaz des centrales electriques
+2025,Gas consumption — Turbines à combustion — Année 2025 Part %,30,%,Rapport_Annuel_steg_2025_fr | p. 32 | Table: Consommation gaz des centrales electriques
+2024,Gas consumption — Cycles Combinés — Année 2024 ktep,2687,ktep,Rapport_Annuel_steg_2025_fr | p. 32 | Table: Consommation gaz des centrales electriques
+2024,Gas consumption — Cycles Combinés — Année 2024 Part %,76,%,Rapport_Annuel_steg_2025_fr | p. 32 | Table: Consommation gaz des centrales electriques
+2025,Gas consumption — Cycles Combinés — Année 2025 ktep,2628,ktep,Rapport_Annuel_steg_2025_fr | p. 32 | Table: Consommation gaz des centrales electriques
+2025,Gas consumption — Cycles Combinés — Année 2025 Part %,67,%,Rapport_Annuel_steg_2025_fr | p. 32 | Table: Consommation gaz des centrales electriques
+2024,Gas consumption — Turbines à vapeur — Année 2024 ktep,114,ktep,Rapport_Annuel_steg_2025_fr | p. 32 | Table: Consommation gaz des centrales electriques
+2024,Gas consumption — Turbines à vapeur — Année 2024 Part %,3,%,Rapport_Annuel_steg_2025_fr | p. 32 | Table: Consommation gaz des centrales electriques
+2025,Gas consumption — Turbines à vapeur — Année 2025 ktep,128,ktep,Rapport_Annuel_steg_2025_fr | p. 32 | Table: Consommation gaz des centrales electriques
+2025,Gas consumption — Turbines à vapeur — Année 2025 Part %,3,%,Rapport_Annuel_steg_2025_fr | p. 32 | Table: Consommation gaz des centrales electriques
+2024,Gas consumption — TOTAL — Année 2024 ktep,3520,ktep,Rapport_Annuel_steg_2025_fr | p. 32 | Table: Consommation gaz des centrales electriques
+2024,Gas consumption — TOTAL — Année 2024 Part %,100,%,Rapport_Annuel_steg_2025_fr | p. 32 | Table: Consommation gaz des centrales electriques
+2025,Gas consumption — TOTAL — Année 2025 ktep,3935,ktep,Rapport_Annuel_steg_2025_fr | p. 32 | Table: Consommation gaz des centrales electriques
+2025,Gas consumption — TOTAL — Année 2025 Part %,100,%,Rapport_Annuel_steg_2025_fr | p. 32 | Table: Consommation gaz des centrales electriques
+2024,Gas consumption — Haute Pression,371,ktep,Rapport_Annuel_steg_2025_fr | p. 32 | Table: Consommation des clients par niveau de pression
+2025,Gas consumption — Haute Pression,377,ktep,Rapport_Annuel_steg_2025_fr | p. 32 | Table: Consommation des clients par niveau de pression
+2024-2025,Gas consumption — Haute Pression — Var en %,1.6,%,Rapport_Annuel_steg_2025_fr | p. 32 | Table: Consommation des clients par niveau de pression
+,Gas consumption — Haute Pression — Part en % — share year ambiguous,26,%,Rapport_Annuel_steg_2025_fr | p. 32 | Table: Consommation des clients par niveau de pression
+2024,Gas consumption — Moyenne Pression,460,ktep,Rapport_Annuel_steg_2025_fr | p. 32 | Table: Consommation des clients par niveau de pression
+2025,Gas consumption — Moyenne Pression,433,ktep,Rapport_Annuel_steg_2025_fr | p. 32 | Table: Consommation des clients par niveau de pression
+2024-2025,Gas consumption — Moyenne Pression — Var en %,-5.9,%,Rapport_Annuel_steg_2025_fr | p. 32 | Table: Consommation des clients par niveau de pression
+,Gas consumption — Moyenne Pression — Part en % — share year ambiguous,30,%,Rapport_Annuel_steg_2025_fr | p. 32 | Table: Consommation des clients par niveau de pression
+2024,Gas consumption — Basse Pression,594,ktep,Rapport_Annuel_steg_2025_fr | p. 32 | Table: Consommation des clients par niveau de pression
+2025,Gas consumption — Basse Pression,635,ktep,Rapport_Annuel_steg_2025_fr | p. 32 | Table: Consommation des clients par niveau de pression
+2024-2025,Gas consumption — Basse Pression — Var en %,6.9,%,Rapport_Annuel_steg_2025_fr | p. 32 | Table: Consommation des clients par niveau de pression
+,Gas consumption — Basse Pression — Part en % — share year ambiguous,44,%,Rapport_Annuel_steg_2025_fr | p. 32 | Table: Consommation des clients par niveau de pression
+2024,Gas consumption — TOTAL,1425,ktep,Rapport_Annuel_steg_2025_fr | p. 32 | Table: Consommation des clients par niveau de pression
+2025,Gas consumption — TOTAL,1445,ktep,Rapport_Annuel_steg_2025_fr | p. 32 | Table: Consommation des clients par niveau de pression
+2024-2025,Gas consumption — TOTAL — Var en %,1.4,%,Rapport_Annuel_steg_2025_fr | p. 32 | Table: Consommation des clients par niveau de pression
+,Gas consumption — TOTAL — Part en % — share year ambiguous,100,%,Rapport_Annuel_steg_2025_fr | p. 32 | Table: Consommation des clients par niveau de pression
