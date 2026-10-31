@@ -67,6 +67,35 @@ Tunisia + 12 comparison countries (DZA, EGY, LBY, MAR, JOR, TUR, AZE, MDA, ITA, 
 | primary_energy_per_capita | kWh_per_person | owid_energy |
 
 Notes: renewables share is a share of ELECTRICITY (not of total energy) and excludes nuclear. GDP per capita is in constant US$ (not PPP). Solar and wind shares are subsets of the renewables share. Net imports share is derived from Ember. The benchmark window 2018-2022 is complete for all countries and indicators (see `countries_coverage_matrix_2018_2022.csv`).
+### Comparison countries
+
+The 12 comparison countries form the starting pool recommended by the project blueprint (Mediterranean, North African and other relevant power systems). Their 2018-2022 profiles show that the pool plays two roles. All 12 have complete data for the 10 comparable indicators over that window (see `data/metadata/countries_coverage_matrix_2018_2022.csv`).
+
+**1. Gas-dependent systems like Tunisia.** Eight countries generate at least 50% of their electricity from gas (Tunisia: 95.7%). Jordan, Moldova, Egypt and Algeria are also the closest to Tunisia on economic structure and electricity use per capita. Jordan already produces 12.0% of its electricity from solar and 5.9% from wind, which makes it a useful precedent. Libya depends on gas but is structurally different (much higher income and electricity use).
+
+**2. Reference systems with more solar and wind.** Spain, Italy, Turkiye and Morocco have lower gas shares and renewable shares of 19% to 42% (Spain: 21.2% wind; Morocco: 12.0% wind). They are not close to Tunisia structurally; they show what a higher share of renewables looks like in the region.
+
+Profiles are 2018-2022 means. Distance is the standardized Euclidean distance to Tunisia on five indicators with equal weights (gas share, electricity per capita, GDP per capita, industry share of GDP, power CO2 intensity), computed across the 13 countries. It is exploratory: similarity generates candidates, and feasibility is judged separately.
+
+| Country | Region | Gas % | Renewables % (solar / wind) | Electricity per capita (kWh) | GDP per capita (constant US$) | Distance to Tunisia |
+|---|---|---|---|---|---|---|
+| Tunisia (target) | North Africa | 95.7 | 3.0 (0.8 / 2.0) | 1,846 | 3,984 | - |
+| **Gas-dependent systems** | | | | | | |
+| Jordan | Middle East | 77.4 | 18.0 (12.0 / 5.9) | 1,956 | 4,280 | 0.71 |
+| Moldova | Eastern Europe | 92.2 | 6.9 (0.2 / 1.1) | 2,080 | 3,439 | 0.77 |
+| Egypt | North Africa | 84.7 | 10.8 (1.6 / 2.4) | 1,866 | 3,782 | 1.07 |
+| Algeria | North Africa | 98.5 | 1.0 (0.9 / 0.0) | 1,866 | 4,551 | 1.31 |
+| Thailand | Southeast Asia | 64.6 | 14.8 (2.8 / 1.7) | 2,900 | 6,236 | 1.72 |
+| Mexico | Latin America | 61.2 | 20.6 (4.2 / 5.4) | 2,674 | 9,887 | 1.79 |
+| Azerbaijan | Caucasus | 93.0 | 6.3 (0.2 / 0.3) | 2,466 | 5,329 | 2.76 |
+| Libya | North Africa | 71.7 | 0.0 (0.0 / 0.0) | 4,894 | 7,925 | 4.20 |
+| **Reference systems with more renewables** | | | | | | |
+| Turkiye | Europe/Asia | 25.2 | 39.1 (3.7 / 8.5) | 3,606 | 12,955 | 3.02 |
+| Morocco | North Africa | 9.1 | 19.4 (3.7 / 12.0) | 1,096 | 3,281 | 3.13 |
+| Italy | Southern Europe | 48.6 | 39.8 (8.8 / 6.9) | 5,402 | 31,955 | 4.55 |
+| Spain | Southern Europe | 27.1 | 41.7 (8.1 / 21.2) | 5,728 | 27,249 | 5.04 |
+
+A distance of 0 would mean identical to Tunisia on these five indicators; larger values mean more different. The values have no unit and are only meaningful relative to each other (here from 0.71 to 5.04).
 
 ## Installed capacity vs generation
 
