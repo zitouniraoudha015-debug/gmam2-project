@@ -3,6 +3,8 @@ __pycache__/
 *.py[cod]
 .venv/
 venv/
+raw/
+logs/
 
 # Large raw scraped artifacts (do not track in git)
 data/salim/nearby_countries_scraped_raw/data/
