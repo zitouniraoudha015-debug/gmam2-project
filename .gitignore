@@ -6,7 +6,3 @@ venv/
 raw/
 logs/
 
-# Large raw scraped artifacts (do not track in git)
-data/salim/nearby_countries_scraped_raw/data/
-data/salim/nearby_countries_scraped_raw/raw/
-data/salim/nearby_countries_scraped_raw/logs/
