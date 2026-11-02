@@ -1,0 +1,5 @@
+dataset,resolution
+electricity-generation,yearly
+electricity-demand,yearly
+power-sector-emissions,yearly
+carbon-intensity,yearly

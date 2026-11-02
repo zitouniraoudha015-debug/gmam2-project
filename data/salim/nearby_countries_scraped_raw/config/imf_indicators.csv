@@ -1,0 +1,11 @@
+theme,indicator_id,name_hint
+financial,NGDP_RPCH,Real GDP growth (annual % change)
+financial,NGDPD,GDP current prices (USD billions)
+financial,NGDPDPC,GDP per capita current prices (USD)
+financial,PPPPC,GDP per capita PPP (international dollars)
+financial,PCPIPCH,Inflation average consumer prices (annual % change)
+financial,GGXWDG_NGDP,General government gross debt (% of GDP)
+financial,GGXCNL_NGDP,General government net lending/borrowing (% of GDP)
+financial,BCA_NGDPD,Current account balance (% of GDP)
+human_resources,LUR,Unemployment rate (%)
+human_resources,LP,Population (millions)
