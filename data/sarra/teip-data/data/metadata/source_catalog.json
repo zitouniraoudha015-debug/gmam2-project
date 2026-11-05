@@ -1,35 +1,35 @@
 {
   "ember_yearly": {
-    "name": "Ember yearly electricity data (long format)",
+    "name": "Ember yearly electricity data (new release format, 2026)",
     "publisher": "Ember",
     "landing_page": "https://ember-energy.org/data/electricity-data-explorer/",
-    "url": "https://files.ember-energy.org/public-downloads/yearly_full_release_long_format.csv",
+    "url": "https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_yearly_global.csv",
     "licence": "CC BY 4.0",
     "notes": "Generation, capacity, demand, net imports, power-sector emissions.",
     "files": {
-      "ember_yearly_20261017.csv": {
+      "ember_generation_yearly_20261105.csv": {
         "source_id": "ember_yearly",
-        "url": "https://files.ember-energy.org/public-downloads/yearly_full_release_long_format.csv",
-        "retrieved_at": "2026-10-17T18:20:09Z",
-        "sha256": "259e1095ee8ffeaf0aff37ad557916ae1823a2da13312da50ba4cec6b4574c3b",
-        "bytes": 49079981
+        "url": "https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_yearly_global.csv",
+        "retrieved_at": "2026-11-05T11:48:32Z",
+        "sha256": "08932763076fa781634371dd1b75d8156f76592710c7e984836ed56a663d5688",
+        "bytes": 16120810
       }
     }
   },
   "ember_monthly": {
-    "name": "Ember monthly electricity data (long format)",
+    "name": "Ember monthly electricity data (new release format, 2026)",
     "publisher": "Ember",
     "landing_page": "https://ember-energy.org/data/electricity-data-explorer/",
-    "url": "https://files.ember-energy.org/public-downloads/monthly_full_release_long_format.csv",
+    "url": "https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv",
     "licence": "CC BY 4.0",
-    "notes": "Monthly series 2020-2025; no capacity.",
+    "notes": "Monthly series 2020 to 2026; no capacity.",
     "files": {
-      "ember_monthly_20261017.csv": {
+      "ember_generation_monthly_20261105.csv": {
         "source_id": "ember_monthly",
-        "url": "https://files.ember-energy.org/public-downloads/monthly_full_release_long_format.csv",
-        "retrieved_at": "2026-10-17T18:20:09Z",
-        "sha256": "2615fea2b9b644a9703bb19e1c24be370b04131a1a9cceae71e471a298ba2246",
-        "bytes": 70337486
+        "url": "https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv",
+        "retrieved_at": "2026-11-05T12:11:29Z",
+        "sha256": "e9814d266356024ef4327fa19cc0fabc6a8bd8552d7be85b43405910cefefa38",
+        "bytes": 29104746
       }
     }
   },
@@ -45,6 +45,13 @@
         "source_id": "owid_energy",
         "url": "https://raw.githubusercontent.com/owid/energy-data/master/owid-energy-data.csv",
         "retrieved_at": "2026-10-17T18:20:09Z",
+        "sha256": "266f2e2baad7975351bc9bb4aa061d22b1da9fe4c47d51d2ac6071e01e171f76",
+        "bytes": 9229369
+      },
+      "owid_energy_20261105.csv": {
+        "source_id": "owid_energy",
+        "url": "https://raw.githubusercontent.com/owid/energy-data/master/owid-energy-data.csv",
+        "retrieved_at": "2026-11-05T11:48:32Z",
         "sha256": "266f2e2baad7975351bc9bb4aa061d22b1da9fe4c47d51d2ac6071e01e171f76",
         "bytes": 9229369
       }
@@ -144,6 +151,41 @@
         "retrieved_at": "2026-10-17T18:21:49Z",
         "sha256": "47365fdf2cb4f9a87a8698951e83a3005903aa8435ae1bcb4beafdcce6b4a1de",
         "bytes": 83655
+      },
+      "worldbank_multi_NY.GDP.PCAP.KD_20261105.json": {
+        "source_id": "worldbank_wdi",
+        "url": "https://api.worldbank.org/v2/country/TUN;DZA;EGY;LBY;MAR;JOR;TUR;AZE;MDA;ITA;ESP;THA;MEX;FRA/indicator/NY.GDP.PCAP.KD?format=json&per_page=20000&date=2000:2026",
+        "retrieved_at": "2026-11-05T11:48:32Z",
+        "sha256": "2c6c3961dddbcf34075e7f237164aa17d562e440c925c837cb7d6601a99a1430",
+        "bytes": 81680
+      },
+      "worldbank_multi_NV.IND.TOTL.ZS_20261105.json": {
+        "source_id": "worldbank_wdi",
+        "url": "https://api.worldbank.org/v2/country/TUN;DZA;EGY;LBY;MAR;JOR;TUR;AZE;MDA;ITA;ESP;THA;MEX;FRA/indicator/NV.IND.TOTL.ZS?format=json&per_page=20000&date=2000:2026",
+        "retrieved_at": "2026-11-05T11:48:32Z",
+        "sha256": "07848e41b00bcd6e0d4f908f2bc382e36b03998ea9f0c3e1bb32874f80b8df5a",
+        "bytes": 90045
+      },
+      "worldbank_multi_SP.URB.TOTL.IN.ZS_20261105.json": {
+        "source_id": "worldbank_wdi",
+        "url": "https://api.worldbank.org/v2/country/TUN;DZA;EGY;LBY;MAR;JOR;TUR;AZE;MDA;ITA;ESP;THA;MEX;FRA/indicator/SP.URB.TOTL.IN.ZS?format=json&per_page=20000&date=2000:2026",
+        "retrieved_at": "2026-11-05T11:48:32Z",
+        "sha256": "ddfa7ccdced07109dc0c5180fca1eb3344048c555c8c99b9fa07d8243f088f26",
+        "bytes": 84972
+      },
+      "worldbank_multi_NY.GDP.MKTP.KD.ZG_20261105.json": {
+        "source_id": "worldbank_wdi",
+        "url": "https://api.worldbank.org/v2/country/TUN;DZA;EGY;LBY;MAR;JOR;TUR;AZE;MDA;ITA;ESP;THA;MEX;FRA/indicator/NY.GDP.MKTP.KD.ZG?format=json&per_page=20000&date=2000:2026",
+        "retrieved_at": "2026-11-05T11:48:32Z",
+        "sha256": "c67edd3780e06a8282ea201054ecc50c2041e62586a54af9c6cf102586d0d853",
+        "bytes": 78146
+      },
+      "worldbank_multi_EG.ELC.LOSS.ZS_20261105.json": {
+        "source_id": "worldbank_wdi",
+        "url": "https://api.worldbank.org/v2/country/TUN;DZA;EGY;LBY;MAR;JOR;TUR;AZE;MDA;ITA;ESP;THA;MEX;FRA/indicator/EG.ELC.LOSS.ZS?format=json&per_page=20000&date=2000:2026",
+        "retrieved_at": "2026-11-05T11:48:32Z",
+        "sha256": "49247e427e993029c3b6e3cc09571c9213214501bcb3b20102e93e66147c4e2d",
+        "bytes": 92856
       }
     },
     "indicator_names": {
@@ -155,7 +197,10 @@
       "EG.USE.PCAP.KG.OE": "Energy use (kg of oil equivalent per capita)",
       "EG.IMP.CONS.ZS": "Energy imports, net (% of energy use)",
       "EG.USE.ELEC.KH.PC": "Electric power consumption (kWh per capita)",
-      "NY.GDP.PCAP.KD": "GDP per capita (constant 2015 US$)"
+      "NY.GDP.PCAP.KD": "GDP per capita (constant 2015 US$)",
+      "SP.URB.TOTL.IN.ZS": "Urban population (% of total population)",
+      "NY.GDP.MKTP.KD.ZG": "GDP growth (annual %)",
+      "EG.ELC.LOSS.ZS": "Electric power transmission and distribution losses (% of output)"
     }
   },
   "weather_daily_slim": {
@@ -374,5 +419,47 @@
         "location_id": "TN-83"
       }
     }
+  },
+  "teip_derived": {
+    "name": "TEIP derived features (computed in this script)",
+    "publisher": "TEIP project",
+    "landing_page": "",
+    "url": "derived: formulas in data_dictionary_indicators.csv",
+    "licence": "Same as the inputs (CC BY 4.0 for Ember and OWID; World Bank open data terms)",
+    "notes": "Features computed from other indicators of this table (shares x generation, growth rates, intensities, rolling elasticity and volatility). Each formula is in the data dictionary. No new external data.",
+    "files": {}
+  },
+  "oxcgrt": {
+    "name": "Oxford COVID-19 Government Response Tracker (compact national file)",
+    "publisher": "Blavatnik School of Government, University of Oxford",
+    "landing_page": "https://github.com/OxCGRT/covid-policy-dataset",
+    "url": "https://raw.githubusercontent.com/OxCGRT/covid-policy-dataset/main/data/OxCGRT_compact_national_v1.csv",
+    "licence": "CC BY 4.0 (to verify on the OxCGRT repository)",
+    "notes": "StringencyIndex_Average, daily, 0-100, national total, 2020-01-01 to 2022-12-31. The series ends on 2022-12-31: later months have NO value.",
+    "files": {
+      "oxcgrt_compact_national_20261105.csv": {
+        "source_id": "oxcgrt",
+        "url": "https://raw.githubusercontent.com/OxCGRT/covid-policy-dataset/main/data/OxCGRT_compact_national_v1.csv",
+        "retrieved_at": "2026-11-05T11:57:21Z",
+        "sha256": "fa5c95fa8f5e386517698cdc17581f7e3333348907c57ad8459c877580d0fe79",
+        "bytes": 43837034
+      }
+    }
+  },
+  "hijridate": {
+    "name": "Hijri (Umm al-Qura) calendar, python package hijridate",
+    "publisher": "hijridate (open-source)",
+    "landing_page": "https://pypi.org/project/hijridate/",
+    "url": "https://pypi.org/project/hijridate/",
+    "licence": "MIT",
+    "notes": "Computed calendar. Local moon sighting can differ by +-1 day, so Ramadan/Eid windows are approximate to one day."
+  },
+  "python_holidays": {
+    "name": "python-holidays (Tunisia public holidays)",
+    "publisher": "python-holidays (open-source)",
+    "landing_page": "https://pypi.org/project/holidays/",
+    "url": "https://pypi.org/project/holidays/",
+    "licence": "MIT",
+    "notes": "Version 0.107. Islamic holidays are estimated. The library lists 14 January every year: official status of 14 January and 17 December since 2022 to verify."
   }
 }
