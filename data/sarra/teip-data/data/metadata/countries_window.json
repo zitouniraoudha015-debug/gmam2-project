@@ -1,0 +1,26 @@
+{
+  "fixed_window": [
+    2000,
+    2025
+  ],
+  "widest_complete_core_window": [
+    2002,
+    2023
+  ],
+  "core_indicators": [
+    "electricity_demand_twh",
+    "electricity_demand_per_capita",
+    "gas_share_electricity",
+    "renewables_share_electricity",
+    "power_co2_intensity",
+    "gdp_per_capita_constant_usd",
+    "industry_value_added_share_gdp",
+    "urban_population_share",
+    "primary_energy_per_capita",
+    "population"
+  ],
+  "benchmark_window": [
+    2018,
+    2022
+  ]
+}
