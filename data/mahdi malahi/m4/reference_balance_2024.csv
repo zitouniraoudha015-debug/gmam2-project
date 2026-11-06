@@ -1,0 +1,5 @@
+year,indicator,value,unit,source
+2024,national_production,18885,GWh,electricity_balance
+2024,steg_sonelgaz_exchange_purchases,2663,GWh,electricity_balance
+2024,gecol_exchange_purchases,462,GWh,electricity_balance
+2024,energy_injected_ht,22010,GWh,electricity_balance

@@ -1,0 +1,5 @@
+year,technology,capacity_mw,avg_capacity_mw,generation_gwh,capacity_factor,quality_flag
+2024,gas,5450,5450,20200,0.423,observed
+2024,hydro,70,70,10,0.016,observed
+2024,solar,770,640,560,0.100,observed
+2024,wind,250,250,370,0.169,observed
