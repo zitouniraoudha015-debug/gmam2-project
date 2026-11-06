@@ -1,15 +1,15 @@
-country,country_name,region,role
-TUN,Tunisia,North Africa,target
-DZA,Algeria,North Africa,comparator
-EGY,Egypt,North Africa,comparator
-LBY,Libya,North Africa,comparator
-MAR,Morocco,North Africa,comparator
-JOR,Jordan,Middle East,comparator
-TUR,Turkiye,Europe/Asia,comparator
-AZE,Azerbaijan,Caucasus,comparator
-MDA,Moldova,Eastern Europe,comparator
-ITA,Italy,Southern Europe,comparator
-ESP,Spain,Southern Europe,comparator
-THA,Thailand,Southeast Asia,comparator
-MEX,Mexico,Latin America,comparator
-FRA,France,Western Europe,comparator
+country,country_name,region,role,window_completeness,data_gate,data_gate_reason
+TUN,Tunisia,North Africa,target,1.0,PASS,10/10 core indicators usable in 2010-2024
+DZA,Algeria,North Africa,comparator,1.0,PASS,10/10 core indicators usable in 2010-2024
+EGY,Egypt,North Africa,comparator,1.0,PASS,10/10 core indicators usable in 2010-2024
+LBY,Libya,North Africa,comparator,1.0,PASS,10/10 core indicators usable in 2010-2024
+MAR,Morocco,North Africa,comparator,1.0,PASS,10/10 core indicators usable in 2010-2024
+JOR,Jordan,Middle East,comparator,1.0,PASS,10/10 core indicators usable in 2010-2024
+TUR,Turkiye,Europe/Asia,comparator,1.0,PASS,10/10 core indicators usable in 2010-2024
+AZE,Azerbaijan,Caucasus,comparator,1.0,PASS,10/10 core indicators usable in 2010-2024
+MDA,Moldova,Eastern Europe,comparator,1.0,PASS,10/10 core indicators usable in 2010-2024
+ITA,Italy,Southern Europe,comparator,1.0,PASS,10/10 core indicators usable in 2010-2024
+ESP,Spain,Southern Europe,comparator,1.0,PASS,10/10 core indicators usable in 2010-2024
+THA,Thailand,Southeast Asia,comparator,1.0,PASS,10/10 core indicators usable in 2010-2024
+MEX,Mexico,Latin America,comparator,1.0,PASS,10/10 core indicators usable in 2010-2024
+FRA,France,Western Europe,comparator,1.0,PASS,10/10 core indicators usable in 2010-2024
