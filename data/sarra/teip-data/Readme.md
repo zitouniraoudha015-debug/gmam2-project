@@ -72,13 +72,7 @@ Last update: 5 November 2026. Ember data: release of 17 October 2026.
 
 Attribution is required for CC BY sources. Licences marked "to verify" must be confirmed before any public release.
 
-## Rebuild order
 
-1. `teip_build_tunisia_v11.py`: Tunisia datasets (default mode refreshes only the Ember-dependent files)
-2. `teip_build_countries_v15.py`: `countries_energy` and `countries_reference`
-3. `teip_build_demand_monthly.py`: `demand_monthly_countries`
-4. `teip_build_events_calendar.py`: `events_calendar` and `covid_stringency_monthly`
-5. `teip_build_master_monthly_tunisia.py`: `master_monthly_tunisia` (needs steps 1 to 4)
 
 ## Known limitations
 
