@@ -1,0 +1,12 @@
+table,column,description
+country_benchmark,mean_window / median_window,Mean and median of the indicator over the comparison window (years with a value).
+country_benchmark,trend_per_year / trend_pct_per_year,"Linear trend over the window, in the indicator unit per year and in % of the mean per year (empty if fewer than 8 years)."
+country_benchmark,trend_pct_per_year note,"Not meaningful for indicators that are already rates or shares (growth, volatility): read trend_per_year for those."
+country_benchmark,rank_high_to_low / n_countries,Rank among the countries that have the indicator (1 = highest); no value judgement.
+country_benchmark,diff_vs_tun / distance_to_tun,Mean minus Tunisia's mean; and the absolute difference in standard deviations across countries.
+country_benchmark,n_years / coverage,Years with a value in the window and their share of the window.
+country_benchmark,run_id / dataset_version / model_version,"Traceability: run, hash of countries_energy.csv, model version."
+country_profiles,section,"identity, key_indicators or highlights (card blocks)."
+country_profiles,value / latest_value / latest_year,Window average; last observed (non-provisional) value and its year.
+country_profiles,text,Texte de la fiche en français (identité et points saillants automatiques d'après les rangs).
+countries_reference,window_completeness / data_gate / data_gate_reason,Share of core indicators usable in the window and PASS / PARTIAL / FAIL.
