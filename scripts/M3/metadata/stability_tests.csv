@@ -1,0 +1,52 @@
+analysis,test,ari_vs_reference,tun_mates_unchanged,top5_unchanged,spearman_vs_reference
+clustering,drop electricity_demand_per_capita | kmeans,0.704471646265301,False,,
+clustering,drop electricity_demand_per_capita | ward,1.0,True,,
+clustering,drop gas_share_electricity | kmeans,1.0,True,,
+clustering,drop gas_share_electricity | ward,1.0,True,,
+clustering,drop renewables_share_electricity | kmeans,1.0,True,,
+clustering,drop renewables_share_electricity | ward,1.0,True,,
+clustering,drop power_co2_intensity | kmeans,0.704471646265301,False,,
+clustering,drop power_co2_intensity | ward,1.0,True,,
+clustering,drop gdp_per_capita_constant_usd | kmeans,0.704471646265301,False,,
+clustering,drop gdp_per_capita_constant_usd | ward,1.0,True,,
+clustering,drop industry_value_added_share_gdp | kmeans,1.0,True,,
+clustering,drop industry_value_added_share_gdp | ward,1.0,True,,
+clustering,drop urban_population_share | kmeans,1.0,True,,
+clustering,drop urban_population_share | ward,1.0,True,,
+clustering,drop primary_energy_per_capita | kmeans,0.704471646265301,False,,
+clustering,drop primary_energy_per_capita | ward,1.0,True,,
+clustering,log of per-capita variables | kmeans,0.704471646265301,False,,
+clustering,log of per-capita variables | ward,1.0,True,,
+clustering,only the 5 structural indicators | kmeans,1.0,True,,
+clustering,only the 5 structural indicators | ward,1.0,True,,
+clustering,robust scaling (median/MAD) | kmeans,1.0,True,,
+clustering,robust scaling (median/MAD) | ward,1.0,True,,
+clustering_other_k,k-means k=3 vs k=2,0.4036697247706422,,,
+clustering_other_k,k-means k=4 vs k=2,0.3386062419837537,,,
+clustering_other_k,k-means k=5 vs k=2,0.30710659898477155,,,
+clustering_other_k,k-means k=6 vs k=2,0.26108682073703937,,,
+similarity_trajectory,drop year 2011,,,False,0.9285714285714285
+similarity_trajectory,drop year 2012,,,False,0.901098901098901
+similarity_trajectory,drop year 2013,,,False,0.989010989010989
+similarity_trajectory,drop year 2014,,,False,0.967032967032967
+similarity_trajectory,drop year 2015,,,False,0.989010989010989
+similarity_trajectory,drop year 2016,,,True,0.9835164835164836
+similarity_trajectory,drop year 2017,,,False,0.9395604395604396
+similarity_trajectory,drop year 2018,,,True,1.0
+similarity_trajectory,drop year 2019,,,True,0.9780219780219779
+similarity_trajectory,drop year 2020,,,True,0.989010989010989
+similarity_trajectory,drop year 2021,,,False,0.9505494505494506
+similarity_trajectory,drop year 2022,,,True,0.9725274725274725
+similarity_trajectory,drop year 2023,,,False,0.9945054945054945
+similarity_trajectory,drop year 2024,,,True,0.9780219780219779
+similarity_structural,drop gas_share_electricity,,,False,0.7472527472527472
+similarity_structural,drop electricity_demand_per_capita,,,True,0.9945054945054945
+similarity_structural,drop gdp_per_capita_constant_usd,,,False,0.989010989010989
+similarity_structural,drop industry_value_added_share_gdp,,,False,0.9175824175824175
+similarity_structural,drop power_co2_intensity,,,True,0.9945054945054945
+similarity_structural,swap gas_share_electricity -> fossil_share_electricity,,,False,0.8406593406593407
+similarity_structural,swap power_co2_intensity -> low_carbon_share_electricity,,,True,0.9945054945054945
+similarity_structural,swap electricity_demand_per_capita -> primary_energy_per_capita,,,False,0.989010989010989
+similarity_structural,log of gdp and demand per capita,,,True,0.989010989010989
+similarity_structural,robust scaling (median/MAD),,,True,0.945054945054945
+similarity_structural,ranks instead of values,,,True,0.945054945054945
