@@ -5,6 +5,6 @@ REJECTED : MAR efficacité (Cour des comptes : pas de mesure des performances, f
 À confirmer par A avant publication :
 - Moldavie (MDA gaz, MDA efficacité) : localisation par paragraphe (§114, §225.1, §184, §188) car le fichier texte n'a pas de numéros de page ; ajouter la page du PDF.
 - Thaïlande (THA renouvelables, THA importations) : localisation par marqueur « N | Page » du texte thaï ; confirmer visuellement dans le PDF.
-- Kabil (EV-001/002) : pages imprimées à vérifier.
+- Data from Kabil (EV-001/002) : pages imprimées à vérifier.
 Turquie : plan officiel 2022 ; page imprimée = page PDF − 10.
 Régénérer : python teip_build_country_references.py --data <dossier> --out <dossier>
