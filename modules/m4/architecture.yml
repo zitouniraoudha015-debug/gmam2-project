@@ -1,0 +1,223 @@
+project:
+  name: "M4 - Agentic Energy Planning and Optimization"
+  version: "0.1.0"
+  description: >
+    Agent decision-support system that transforms human energy-policy preferences,
+    M1 demand forecasts, M3 international benchmarks, and the 2024 reference system
+    into a validated mathematical optimization model and an explainable strategy.
+  scope:
+    geography: "Tunisia"
+    reference_year: 2024
+    planning_horizon:
+      start_year: 2025
+      end_year: 2040
+    note: >
+      The planning horizon and all policy targets are configurable assumptions.
+      They must be confirmed by the human decision-maker before a real study.
+
+inputs:
+  m1_demand_forecast:
+    path: "data/input/m1/"
+    expected_content:
+      - "electricity demand by year (and month if available)"
+      - "unit and forecast horizon"
+      - "forecast metadata and uncertainty if available"
+    source_role: "Demand constraint for M4"
+
+  m3_country_benchmark:
+    path: "data/input/m3/"
+    expected_content:
+      - "technology indicators"
+      - "renewable shares and capacity indicators"
+      - "economic or technical reference values, when available"
+      - "country, year, unit, and source"
+    source_role: "Reference values and scenario assumptions"
+    safeguards:
+      - "Do not transfer another country's values to Tunisia without validation."
+      - "Preserve source, year, and unit for every parameter."
+
+  reference_system_2024:
+    path: "data/input/reference_2024/"
+    expected_content:
+      - "installed capacity by technology"
+      - "generation by technology"
+      - "initial system balance and documented discrepancies"
+    source_role: "Initial state of the Tunisian energy system"
+
+  human_decision:
+    provided_at_runtime: true
+    fields:
+      - "planning horizon"
+      - "budget and investment limits"
+      - "emissions target or cap"
+      - "renewable energy target"
+      - "technology restrictions or minimum/maximum capacities"
+      - "objective priorities or preferences"
+      - "risk tolerance and scenario choices"
+
+workflow:
+  - id: "human_input"
+    component: "Human Decision Interface"
+    responsibility: "Collect objectives, constraints, preferences, and confirm assumptions."
+
+  - id: "data_integration"
+    component: "Data Integration"
+    responsibility: "Load, standardize, and align M1, M3, and 2024 reference data."
+    outputs:
+      - "validated input dataset"
+      - "parameter catalog with units and sources"
+
+  - id: "pre_analysis"
+    component: "Input Analyzer"
+    responsibility: "Check missing values, units, time coverage, and parameter consistency."
+
+  - id: "preference_extraction"
+    component: "Preference Interpreter"
+    responsibility: "Translate human priorities into an explicit optimization preference structure."
+    rule: "Ask the human when preferences are ambiguous; never invent policy priorities."
+
+  - id: "mathematical_formulation"
+    component: "Mathematical Modeler"
+    responsibility: >
+      Build a structured mathematical specification containing sets, parameters,
+      decision variables, objective functions, and constraints.
+    outputs:
+      - "model specification"
+      - "assumptions and unit definitions"
+
+  - id: "model_validation"
+    component: "Model Validator"
+    responsibility: >
+      Check mathematical structure, units, bounds, data completeness, and
+      consistency before solver execution.
+    on_failure: "Return diagnostics and request correction or human clarification."
+
+  - id: "method_selection"
+    component: "Optimization Method Selector"
+    responsibility: >
+      Select a suitable method based on the mathematical model and confirmed
+      human preferences.
+    supported_methods:
+      - "single-objective optimization with policy constraints"
+      - "weighted multi-objective optimization"
+      - "lexicographic optimization"
+      - "Pareto solution exploration"
+
+  - id: "optimization"
+    component: "Optimization Engine"
+    responsibility: "Build and solve the validated mathematical model."
+    initial_technology:
+      modeling: "Pyomo"
+      solver: "HiGHS"
+    solver_selection_note: >
+      HiGHS is suitable for supported LP/MILP formulations. Other problem classes
+      may require another solver; the agent must not assume every model is an LP.
+
+  - id: "solution_evaluation"
+    component: "Solution Evaluator"
+    responsibility: >
+      Verify solver status, constraint satisfaction, objective values, sensitivity
+      where supported, and trade-offs between objectives.
+
+  - id: "strategy_generation"
+    component: "Strategy Generator"
+    responsibility: >
+      Convert numerical results into an explainable strategy with proposed capacity
+      additions, generation mix, investment schedule, costs, emissions, assumptions,
+      and limitations.
+    rule: "Every numerical recommendation must be traceable to solver output or a cited input."
+
+  - id: "human_review"
+    component: "Human-in-the-Loop"
+    responsibility: >
+      Present the model, assumptions, results, and strategy for human acceptance,
+      rejection, or modification.
+    actions:
+      - "accept strategy"
+      - "modify objectives or constraints"
+      - "request alternative scenarios"
+      - "reject and return for reformulation"
+
+optimization_model:
+  status: "initial conceptual specification; not yet implemented"
+  sets:
+    technologies: "I"
+    planning_years: "T"
+  candidate_decision_variables:
+    new_capacity: "x[i,t] - new capacity installed for technology i in year t"
+    available_capacity: "K[i,t] - available installed capacity"
+    generation: "P[i,t] - electricity generated by technology i in year t"
+    imports: "Import[t] - electricity imports, if represented in the system boundary"
+    curtailment: "Curtailment[i,t] - available renewable generation not dispatched, if modeled"
+  candidate_objectives:
+    total_system_cost:
+      direction: "minimize"
+      includes:
+        - "investment cost"
+        - "operating and maintenance cost"
+        - "variable generation cost"
+        - "other costs only when reliable data is available"
+    co2_emissions:
+      direction: "minimize"
+    gas_dependency:
+      direction: "minimize"
+      note: "Define the exact metric and system boundary before implementation."
+  candidate_constraints:
+    - "electricity demand and supply balance"
+    - "generation bounded by available capacity and technology availability"
+    - "capacity evolution and retirement"
+    - "investment budget"
+    - "emissions cap or emissions target"
+    - "minimum renewable generation share"
+    - "technology-specific limits"
+    - "non-negativity and integrality where applicable"
+  modeling_safeguards:
+    - "Use consistent units and explicit time resolution."
+    - "Do not mix MW capacity and GWh generation without the correct time conversion."
+    - "Represent storage, ramping, reserves, and network limits only when data and scope support them."
+    - "Do not force the 2024 reference balance to zero by hiding documented discrepancies."
+    - "Distinguish hard constraints from soft targets and preferences."
+
+human_in_the_loop:
+  approval_required_before:
+    - "finalizing ambiguous policy priorities"
+    - "running a policy scenario with unconfirmed assumptions"
+    - "publishing or presenting a final strategy"
+  feedback_loop:
+    destination: "preference_extraction"
+    behavior: "Update preferences or constraints, validate again, and rerun optimization."
+
+software:
+  language: "Python"
+  orchestration: "LangGraph (planned; introduce after the deterministic pipeline works)"
+  llm_access: "OpenRouter API (optional agent layer)"
+  mathematical_modeling: "Pyomo"
+  initial_solver: "HiGHS"
+  data_processing:
+    - "pandas"
+    - "numpy"
+  human_interface: "Streamlit (planned)"
+  testing: "pytest"
+
+repository_layout:
+  - "architecture.yml"
+  - "README.md"
+  - "data/input/"
+  - "data/processed/"
+  - "src/data_integration/"
+  - "src/modeling/"
+  - "src/validation/"
+  - "src/optimization/"
+  - "src/agent/"
+  - "src/strategy/"
+  - "src/human_interface/"
+  - "tests/"
+  - "docs/"
+
+development_rules:
+  - "Implement and test each block before moving to the next."
+  - "Keep the mathematical solver independent from the LLM."
+  - "The LLM may propose a formulation but must not certify its own correctness."
+  - "Validate every generated model before solver execution."
+  - "Keep raw input data unchanged; store processed copies separately."
+  - "Never overwrite teammates' files in the shared repository."
