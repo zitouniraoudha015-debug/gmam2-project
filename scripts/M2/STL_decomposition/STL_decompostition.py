@@ -260,7 +260,7 @@ def main():
                     f"_o{cfg['outer_iter']}_v1")
     meta = dict(run_id=run_id, dataset_version=cfg["dataset_version"],
                 model_version=model_version)
-    info = dict(meta, status="FAILED", message="", detector=cfg["detector"])
+    info: dict[str, Any] = dict(meta, status="FAILED", message="", detector=cfg["detector"])
 
     try:
         s, source, source_run = load_actual(cfg)
@@ -273,7 +273,7 @@ def main():
 
         expected = obs["trend"] + obs["seasonal"]
         table = pd.DataFrame({
-            "month": obs.index.strftime("%Y-%m"),
+            "month": obs.index.to_series().dt.strftime("%Y-%m").values,
             "country": cfg["country"], "detector": cfg["detector"],
             "actual_gwh": obs["observed"].values,
             "expected_stl_gwh": expected.values,
@@ -293,17 +293,17 @@ def main():
                          if lo <= m <= hi and levels[m] != "none"]
         info.update(
             status=status, input_source=source, source_run_id=source_run,
-            n_months=len(obs), first_month=obs.index.min().strftime("%Y-%m"),
-            last_month=obs.index.max().strftime("%Y-%m"),
-            n_gap_months_interpolated_for_fit_only=n_gaps,
-            trend_strength=round(strength(obs["remainder"], obs["trend"]), 3),
-            seasonal_strength=round(strength(obs["remainder"], obs["seasonal"]), 3),
-            alerts={k: int((levels == k).sum()) for k in ("strong", "medium", "none")},
+            n_months=int(len(obs)), first_month=str(obs.index.min().strftime("%Y-%m")),
+            last_month=str(obs.index.max().strftime("%Y-%m")),
+            n_gap_months_interpolated_for_fit_only=int(n_gaps),
+            trend_strength=float(round(strength(obs["remainder"], obs["trend"]), 3)),
+            seasonal_strength=float(round(strength(obs["remainder"], obs["seasonal"]), 3)),
+            alerts=dict({k: int((levels == k).sum()) for k in ("strong", "medium", "none")}),
             covid_window=list(cfg["covid_window"]),
-            covid_lockdown_detected=bool(flagged_covid), covid_months_flagged=flagged_covid,
-            rule=dict(z="0.6745*(r-median)/MAD", medium=cfg["z_medium"], strong=cfg["z_strong"]),
-            stl=dict(period=cfg["period"], seasonal=cfg["seasonal"], robust=cfg["robust"],
-                     inner_iter=cfg["inner_iter"], outer_iter=cfg["outer_iter"]))
+            covid_lockdown_detected=bool(flagged_covid), covid_months_flagged=list(flagged_covid),
+            rule=dict(z="0.6745*(r-median)/MAD", medium=float(cfg["z_medium"]), strong=float(cfg["z_strong"])),
+            stl=dict(period=int(cfg["period"]), seasonal=int(cfg["seasonal"]), robust=bool(cfg["robust"]),
+                     inner_iter=int(cfg["inner_iter"]), outer_iter=int(cfg["outer_iter"])))
 
         if not a.no_eval:
             perf = evaluate(s, cfg, dict(run_id=run_id, dataset_version=cfg["dataset_version"],
