@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tunisia Power System: 6 KPIs</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<main class="wrap">
+  <header>
+    <p class="eyebrow">Tunisia · electricity · every year 2000–2025</p>
+    <h1>Tunisia Power System: 6 KPIs</h1>
+    <p class="lede">Six indicators of supply security, asset productivity, grid efficiency and decarbonisation. Each card shows the latest value, the change since 2000 and over the last five years, and every year in between.</p>
+    <button class="btn" id="theme" type="button">Switch light / dark</button>
+  </header>
+  <section class="grid" id="cards" aria-label="Key performance indicators"></section>
+  <details class="all"><summary>All KPI values by year</summary><div class="tbl" id="table"></div></details>
+  <footer>Sources: Ember (generation, capacity, demand, CO₂ intensity), World Bank (GDP, population), STEG annual reports (peak demand). Definitions and method: <a href="../docs/kpi_definitions.md">docs/kpi_definitions.md</a>, <a href="../docs/methodology.md">docs/methodology.md</a>.</footer>
+</main>
+<div class="tip" id="tip" role="status"></div>
+<script src="data/kpis.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

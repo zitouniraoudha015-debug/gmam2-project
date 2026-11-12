@@ -1,0 +1,42 @@
+:root{--bg:#f6f7f6;--surface:#fff;--ink:#14201d;--ink2:#4a5753;--ink3:#7a8681;--rule:#dfe4e1;--grid:#e9edeb;
+  --c1:#2a78d6;--c2:#eb6834;--c3:#1baf7a;--c4:#eda100;--peer:#aab4b0;--idle:#e4e9e6;--good:#117a4d;--bad:#b42318;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  --font:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1514;--surface:#171e1c;--ink:#e8eeec;--ink2:#b3bfba;--ink3:#83908b;--rule:#2a3532;--grid:#222c29;--c1:#3987e5;--c2:#d95926;--c3:#199e70;--c4:#c98500;--peer:#5c6a66;--idle:#2a3532;--good:#4cc38a;--bad:#f2766b;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f1514;--surface:#171e1c;--ink:#e8eeec;--ink2:#b3bfba;--ink3:#83908b;--rule:#2a3532;--grid:#222c29;--c1:#3987e5;--c2:#d95926;--c3:#199e70;--c4:#c98500;--peer:#5c6a66;--idle:#2a3532;--good:#4cc38a;--bad:#f2766b;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 var(--font);padding:24px max(16px,env(safe-area-inset-right)) 56px max(16px,env(safe-area-inset-left))}
+.wrap{max-width:1100px;margin:0 auto;display:flex;flex-direction:column;gap:24px}
+.eyebrow{font:11.5px var(--mono);letter-spacing:.05em;text-transform:uppercase;color:var(--ink3);margin:0 0 6px}
+h1{margin:0;font-size:30px;line-height:1.15;letter-spacing:-.01em}
+.lede{color:var(--ink2);max-width:68ch;font-size:15.5px;margin:10px 0 14px}
+.btn{font:inherit;font-size:13px;background:var(--surface);color:var(--ink);border:1px solid var(--rule);border-radius:6px;padding:6px 12px;cursor:pointer}
+.btn:focus-visible,summary:focus-visible{outline:2px solid var(--c1);outline-offset:2px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,480px),1fr));gap:16px}
+.card{background:var(--surface);border:1px solid var(--rule);border-radius:10px;padding:16px 18px 14px;min-width:0}
+.card h2{margin:0;font-size:16px}
+.card .q{margin:2px 0 10px;color:var(--ink2);font-size:13px}
+.top{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.val{font-size:34px;font-weight:700;line-height:1.1;font-variant-numeric:tabular-nums}
+.val small{font-size:13px;font-weight:500;color:var(--ink2);margin-left:4px}
+.chips{display:flex;flex-direction:column;gap:3px;font-size:12px;font-variant-numeric:tabular-nums;text-align:right}
+.chips b{font-weight:600} .good{color:var(--good)} .bad{color:var(--bad)} .flat{color:var(--ink2)}
+.chart{margin:8px 0 4px} .chart svg{display:block;width:100%;height:auto;overflow:visible}
+.read{margin:6px 0 0;color:var(--ink2);font-size:13px}
+.meta{margin-top:8px;padding-top:8px;border-top:1px solid var(--rule);font-size:12px;color:var(--ink3)}
+.meta code{font:12px var(--mono);color:var(--ink2)}
+.meta p{margin:2px 0}
+details.all{font-size:12.5px} summary{cursor:pointer;color:var(--ink2)}
+.tbl{overflow:auto;max-height:360px;margin-top:8px;background:var(--surface);border:1px solid var(--rule);border-radius:8px}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;font-size:12px}
+th,td{padding:4px 10px;text-align:right;border-bottom:1px solid var(--rule);white-space:nowrap} th:first-child,td:first-child{text-align:left}
+th{position:sticky;top:0;background:var(--surface);color:var(--ink2);font-weight:600}
+footer{font-size:12px;color:var(--ink3);max-width:90ch} footer a{color:var(--ink2)}
+.tip{position:fixed;pointer-events:none;display:none;z-index:9;background:var(--surface);border:1px solid var(--rule);border-radius:6px;padding:6px 9px;font-size:12px;box-shadow:0 2px 10px rgba(0,0,0,.2)}
+.tip b{font:500 12px var(--mono);display:block}
+.type{float:right;font:500 10.5px var(--mono);letter-spacing:.04em;text-transform:uppercase;color:var(--ink3);border:1px solid var(--rule);border-radius:99px;padding:1px 8px;margin-top:2px}
+.legend{display:flex;flex-wrap:wrap;gap:3px 14px;font-size:12px;color:var(--ink2);margin-top:6px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+.legend .ramp i{width:46px;background:linear-gradient(90deg,color-mix(in srgb,var(--c1) 10%,transparent),var(--c1))}
+.tip .dot{display:inline-block;width:8px;height:8px;border-radius:2px;margin-right:5px}
+.state{padding:40px 0;color:var(--ink2)} .state.err{color:var(--bad)}
+.tip{display:block}
