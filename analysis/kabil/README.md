@@ -1,29 +1,29 @@
 # analysis/kabil - STEG annual-report charts
 
-Cleans `data/kabil/dataset_clean/` and builds 63 charts (PNG + JSON each) plus a gallery to pick from.
+Cleans `data/kabil/dataset_clean/`, builds 63 charts (kept as one self-contained `gallery.html`) and the **final 6-chart story** (`final/`: PNG + JSON for each chart).
 No web framework: everything is plain Python (pandas, numpy, matplotlib), so the API can serve the JSON files or import the functions.
 
 ## Run (from the repo root)
     pip install -r analysis\requirements.txt
-    python -m analysis.kabil.run_all        # clean -> 4 batches -> automatic checks (rebuilds all 63 charts)
-    python -m analysis.kabil.select_charts  # 31 ranked picks   -> outputs\kabil\selected\
-    python -m analysis.kabil.final_charts   # final 6-chart story -> outputs\kabil\final\
+    python -m analysis.kabil.run_all        # clean -> 4 batches -> checks; rebuilds charts/ (63 PNG+JSON), clean/ and gallery.html
+    python -m analysis.kabil.final_charts   # final 6-chart story -> outputs\kabil\final\   (needs charts/, so run run_all first)
     start analysis\outputs\kabil\gallery.html
+    start analysis\outputs\kabil\final\final.html
 
-In git: the source, `outputs/kabil/selected/`, `outputs/kabil/final/` and `quality_report.md`.
-Git-ignored (rebuilt by `run_all`): `outputs/kabil/charts/`, `outputs/kabil/clean/`, `outputs/kabil/gallery.html`.
+In git: the source, `outputs/kabil/final/` (what the API serves), `outputs/kabil/gallery.html` (all 63 charts, images embedded) and `quality_report.md`.
+Git-ignored, rebuilt by `run_all`: `outputs/kabil/charts/` (63 PNG + JSON) and `outputs/kabil/clean/`. Delete them again after rebuilding if you want a lean folder.
 
 Single steps: `python -m analysis.kabil.clean`, `...batch1_electricity`, `...batch2_gas`, `...batch3_energy_prices`, `...batch4_infrastructure`, `...check`.
 
 ## Outputs (`analysis/outputs/kabil/`)
-- `gallery.html` - every PNG with title, type, section, takeaway and id (filter by section)
-- `charts/<id>.json`, `charts/<id>.png`, `charts/index.json`
+- `final/` - the 6 final charts in story order: `<id>.png`, `<id>.json`, `index.json`, `final.html` (images embedded)
+- `gallery.html` - all 63 charts with title, type, section, takeaway and id (images embedded, filter by section)
 - `quality_report.md` - cleaning steps, overlaps, label collisions, unusable data and why
-- `clean/kabil_tidy.csv`, `clean/conflicts.csv`, `clean/series_conflicts.csv`
+- `charts/` and `clean/` (git-ignored, rebuilt): `charts/<id>.json|png`, `charts/index.json`, `clean/kabil_tidy.csv`, `clean/conflicts.csv`, `clean/series_conflicts.csv`
 
 ## Files
 - `clean.py` tidy loader + quality report; `series.py` curated series access; `render.py` JSON + PNG + gallery;
-  `batchlib.py` helpers; `batch*.py` chart definitions; `check.py` JSON/PNG checks; `run_all.py`.
+  `batchlib.py` helpers; `batch*.py` chart definitions; `check.py` JSON/PNG checks; `run_all.py`; `final_charts.py` the final 6-chart story.
 
 ## JSON schema
 Same top-level fields as `analysis/build_charts.py`:
