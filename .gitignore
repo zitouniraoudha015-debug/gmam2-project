@@ -6,3 +6,10 @@ venv/
 raw/
 logs/
 
+
+# analysis/ generated files (rebuilt by analysis/run_all.py and python -m analysis.kabil.run_all)
+analysis/outputs/dashboard_charts.png
+analysis/outputs/features_*.csv
+analysis/outputs/kabil/charts/
+analysis/outputs/kabil/clean/
+analysis/outputs/kabil/gallery.html
