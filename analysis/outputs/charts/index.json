@@ -1,0 +1,37 @@
+[
+ {
+  "id": "demand_monthly",
+  "file": "demand_monthly.json",
+  "title": "Monthly electricity demand",
+  "type": "line",
+  "section": "Demand"
+ },
+ {
+  "id": "seasonal_index",
+  "file": "seasonal_index.json",
+  "title": "Which months are high-demand?",
+  "type": "bar",
+  "section": "Demand"
+ },
+ {
+  "id": "peak_demand_annual",
+  "file": "peak_demand_annual.json",
+  "title": "Annual peak electricity demand",
+  "type": "line",
+  "section": "Peak"
+ },
+ {
+  "id": "load_factor",
+  "file": "load_factor.json",
+  "title": "Load factor of the network",
+  "type": "line",
+  "section": "Peak"
+ },
+ {
+  "id": "generation_mix_share",
+  "file": "generation_mix_share.json",
+  "title": "Gas and renewables in electricity generation",
+  "type": "line",
+  "section": "Supply"
+ }
+]

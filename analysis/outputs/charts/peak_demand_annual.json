@@ -1,0 +1,90 @@
+{
+ "id": "peak_demand_annual",
+ "type": "line",
+ "section": "Peak",
+ "title": "Annual peak electricity demand",
+ "takeaway": "The peak rose from 1,600 MW in 2000 to 4,837 MW in 2025 (×3.0).",
+ "x": {
+  "label": "Year",
+  "unit": "year",
+  "values": [
+   2000,
+   2001,
+   2002,
+   2003,
+   2004,
+   2005,
+   2006,
+   2007,
+   2008,
+   2009,
+   2010,
+   2011,
+   2012,
+   2013,
+   2014,
+   2015,
+   2016,
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025
+  ]
+ },
+ "series": [
+  {
+   "name": "Peak demand",
+   "unit": "MW",
+   "group": "peak",
+   "values": [
+    1600.0,
+    1683.0,
+    1835.0,
+    2010.0,
+    2008.0,
+    2172.0,
+    2240.0,
+    2416.0,
+    2467.0,
+    2660.0,
+    3010.0,
+    3024.0,
+    3353.0,
+    3144.0,
+    3465.0,
+    3599.0,
+    3400.0,
+    4025.0,
+    3916.0,
+    4247.0,
+    4030.0,
+    4472.0,
+    4677.0,
+    4825.0,
+    4888.0,
+    4837.0
+   ]
+  }
+ ],
+ "annotations": [
+  {
+   "x": 2000,
+   "y": 1600,
+   "text": "1,600 MW"
+  },
+  {
+   "x": 2025,
+   "y": 4837,
+   "text": "4,837 MW"
+  }
+ ],
+ "source": "STEG annual reports",
+ "caveats": [
+  "Yearly maximum of the national peak power; one value per year."
+ ]
+}

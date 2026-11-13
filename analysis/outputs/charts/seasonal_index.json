@@ -1,0 +1,97 @@
+{
+ "id": "seasonal_index",
+ "type": "bar",
+ "section": "Demand",
+ "title": "Which months are high-demand?",
+ "takeaway": "July–August demand is ~39% above the yearly average; April is the lowest month, ~17% below.",
+ "x": {
+  "label": "Month",
+  "unit": "month",
+  "values": [
+   "Jan",
+   "Feb",
+   "Mar",
+   "Apr",
+   "May",
+   "Jun",
+   "Jul",
+   "Aug",
+   "Sep",
+   "Oct",
+   "Nov",
+   "Dec"
+  ]
+ },
+ "series": [
+  {
+   "name": "Seasonal index (1.00 = yearly average)",
+   "unit": "ratio",
+   "group": "demand",
+   "values": [
+    0.918,
+    0.899,
+    0.865,
+    0.834,
+    0.877,
+    1.108,
+    1.393,
+    1.378,
+    1.124,
+    0.897,
+    0.836,
+    0.87
+   ],
+   "groups": [
+    "off_season",
+    "off_season",
+    "off_season",
+    "off_season",
+    "off_season",
+    "summer",
+    "summer",
+    "summer",
+    "summer",
+    "off_season",
+    "off_season",
+    "off_season"
+   ]
+  }
+ ],
+ "range": {
+  "label": "Lowest and highest year",
+  "lower": [
+   0.868,
+   0.827,
+   0.806,
+   0.732,
+   0.791,
+   0.984,
+   1.252,
+   1.335,
+   1.013,
+   0.862,
+   0.769,
+   0.819
+  ],
+  "upper": [
+   0.965,
+   0.983,
+   0.925,
+   0.907,
+   0.926,
+   1.194,
+   1.54,
+   1.456,
+   1.181,
+   0.977,
+   0.881,
+   0.929
+  ]
+ },
+ "annotations": [],
+ "source": "Ember monthly demand",
+ "caveats": [
+  "Average of complete years only (2020–2025); partial years are excluded.",
+  "Demand per day is used so that 28-day and 31-day months are comparable."
+ ]
+}
