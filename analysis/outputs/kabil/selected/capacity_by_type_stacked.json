@@ -1,0 +1,161 @@
+{
+ "id": "capacity_by_type_stacked",
+ "type": "stacked_bar",
+ "section": "Supply",
+ "title": "STEG installed capacity by plant type",
+ "takeaway": "STEG-owned capacity grew from 2,385 MW (2002) to 5,955 MW (2025); solar and wind are the newest additions.",
+ "x": {
+  "label": "Year",
+  "unit": "year",
+  "values": [
+   2002,
+   2003,
+   2004,
+   2005,
+   2008,
+   2009,
+   2010,
+   2013,
+   2014,
+   2015,
+   2019,
+   2020,
+   2024,
+   2025
+  ]
+ },
+ "series": [
+  {
+   "name": "Combined cycle",
+   "unit": "MW",
+   "values": [
+    364.0,
+    364.0,
+    364.0,
+    364.0,
+    364.0,
+    364.0,
+    364.0,
+    789.0,
+    1214.0,
+    1639.0,
+    1612.0,
+    1612.0,
+    2528.0,
+    2528.0
+   ],
+   "group": "combined_cycle"
+  },
+  {
+   "name": "Steam",
+   "unit": "MW",
+   "values": [
+    1145.0,
+    1145.0,
+    1145.0,
+    1145.0,
+    1090.0,
+    1090.0,
+    1090.0,
+    1040.0,
+    1040.0,
+    1040.0,
+    660.0,
+    660.0,
+    660.0,
+    660.0
+   ],
+   "group": "steam"
+  },
+  {
+   "name": "Gas turbines",
+   "unit": "MW",
+   "values": [
+    804.0,
+    804.0,
+    922.0,
+    1163.0,
+    1280.0,
+    1406.0,
+    1532.0,
+    1772.0,
+    1772.0,
+    1772.0,
+    2598.0,
+    2879.0,
+    2457.0,
+    2457.0
+   ],
+   "group": "gas_turbines"
+  },
+  {
+   "name": "Hydro",
+   "unit": "MW",
+   "values": [
+    62.0,
+    62.0,
+    62.0,
+    62.0,
+    62.0,
+    62.0,
+    62.0,
+    62.0,
+    62.0,
+    62.0,
+    62.0,
+    62.0,
+    62.0,
+    62.0
+   ],
+   "group": "hydro"
+  },
+  {
+   "name": "Wind",
+   "unit": "MW",
+   "values": [
+    10.0,
+    19.0,
+    19.0,
+    19.0,
+    19.0,
+    53.0,
+    53.0,
+    200.0,
+    233.0,
+    240.0,
+    240.0,
+    240.0,
+    228.0,
+    228.0
+   ],
+   "group": "wind"
+  },
+  {
+   "name": "Solar PV",
+   "unit": "MW",
+   "values": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    10.0,
+    10.0,
+    20.2,
+    20.2
+   ],
+   "group": "solar_pv"
+  }
+ ],
+ "annotations": [],
+ "source": "STEG annual reports 2005-2025 (data/kabil)",
+ "caveats": [
+  "Each STEG report covers only a few years, so some years are missing (gaps are not interpolated).",
+  "STEG plants only: independent producers (IPP) and private renewable plants are excluded."
+ ]
+}

@@ -1,0 +1,131 @@
+{
+ "id": "sales_growth_heatmap",
+ "type": "heatmap",
+ "section": "Sales",
+ "title": "Year-over-year growth of sales by voltage level",
+ "takeaway": "Low-voltage and medium-voltage sales fell in 2020; high-voltage sales are the most volatile (colour scale centred on 0%).",
+ "x": {
+  "label": "Year",
+  "unit": "year",
+  "values": [
+   2001,
+   2002,
+   2003,
+   2004,
+   2005,
+   2006,
+   2007,
+   2008,
+   2009,
+   2010,
+   2014,
+   2015,
+   2016,
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025
+  ]
+ },
+ "series": [
+  {
+   "name": "Growth",
+   "unit": "% vs previous year",
+   "values": [
+    [
+     4.6108,
+     7.5844,
+     9.2844,
+     3.6271,
+     5.1914,
+     5.0469,
+     2.1896,
+     6.3241,
+     5.0479,
+     5.6063,
+     4.6005,
+     6.48,
+     -1.2667,
+     4.1138,
+     -1.0179,
+     10.5413,
+     -4.0886,
+     5.986,
+     8.225,
+     1.9027,
+     -3.1666,
+     2.2553
+    ],
+    [
+     9.0468,
+     2.6014,
+     3.3805,
+     6.3411,
+     2.8465,
+     2.1212,
+     5.0247,
+     4.935,
+     1.1847,
+     7.3621,
+     0.6172,
+     0.1994,
+     -0.6887,
+     2.7277,
+     2.8503,
+     1.4586,
+     -8.5825,
+     6.6205,
+     5.3835,
+     -0.07,
+     -1.0224,
+     0.566
+    ],
+    [
+     4.5204,
+     -2.3207,
+     0.108,
+     3.9914,
+     6.8465,
+     7.6699,
+     2.1641,
+     5.2074,
+     0.8389,
+     7.5707,
+     8.3587,
+     -1.2623,
+     -2.2017,
+     -1.3798,
+     -4.1237,
+     -3.0722,
+     -6.6561,
+     15.2801,
+     -3.0191,
+     -10.0987,
+     -0.7601,
+     14.9787
+    ]
+   ],
+   "group": "growth"
+  }
+ ],
+ "annotations": [],
+ "source": "STEG annual reports 2005-2025 (data/kabil)",
+ "caveats": [
+  "Computed from consecutive years only; growth around 2011-2012 and 2016-2018 gaps is not shown.",
+  "Colour scale diverging around 0% (blue = decline, red = growth)."
+ ],
+ "y": {
+  "label": "Voltage level",
+  "values": [
+   "BT",
+   "MT",
+   "HT"
+  ]
+ },
+ "scale": "diverging"
+}

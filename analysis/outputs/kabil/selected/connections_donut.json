@@ -1,0 +1,36 @@
+{
+ "id": "connections_donut",
+ "type": "donut",
+ "section": "Infrastructure",
+ "title": "New network connections by area type, 2025",
+ "takeaway": "Urban areas account for 74% of the 87,954 new connections; rural areas 23%.",
+ "x": {
+  "label": "Area type",
+  "unit": "category",
+  "values": [
+   "Agricultural (pumping)",
+   "Rural areas",
+   "Tertiary & industrial",
+   "Urban areas"
+  ]
+ },
+ "series": [
+  {
+   "name": "Connections 2025",
+   "unit": "connections",
+   "values": [
+    1681.0,
+    20184.0,
+    664.0,
+    65425.0
+   ],
+   "group": "connections_2025"
+  }
+ ],
+ "annotations": [],
+ "source": "STEG annual reports 2005-2025 (data/kabil)",
+ "caveats": [
+  "Number of connections made in the year."
+ ],
+ "year": 2025
+}

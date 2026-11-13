@@ -1,0 +1,40 @@
+{
+ "id": "capacity_mix_donut_2025",
+ "type": "donut",
+ "section": "Supply",
+ "title": "STEG installed capacity by plant type, 2025",
+ "takeaway": "Combined cycle is 42% of the 5,955 MW owned by STEG; renewables (wind, hydro, solar) are 5%.",
+ "x": {
+  "label": "Plant type",
+  "unit": "category",
+  "values": [
+   "Combined cycle",
+   "Steam",
+   "Gas turbines",
+   "Hydro",
+   "Wind",
+   "Solar PV"
+  ]
+ },
+ "series": [
+  {
+   "name": "Capacity 2025",
+   "unit": "MW",
+   "values": [
+    2528.0,
+    660.0,
+    2457.0,
+    62.0,
+    228.0,
+    20.2
+   ],
+   "group": "capacity_2025"
+  }
+ ],
+ "annotations": [],
+ "source": "STEG annual reports 2005-2025 (data/kabil)",
+ "caveats": [
+  "STEG plants only (IPP and other producers excluded)."
+ ],
+ "year": 2025
+}

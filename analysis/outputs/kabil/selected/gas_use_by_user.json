@@ -1,0 +1,74 @@
+{
+ "id": "gas_use_by_user",
+ "type": "stacked_bar",
+ "section": "Gas",
+ "title": "Natural gas use by type of user, 2001-2015",
+ "takeaway": "Gas use rose from 3,180 ktep (2001) to 5,190 ktep (2015); STEG power plants take 61% in 2015.",
+ "x": {
+  "label": "Year",
+  "unit": "year",
+  "values": [
+   2001,
+   2002,
+   2003,
+   2004,
+   2005,
+   2009,
+   2010,
+   2015
+  ]
+ },
+ "series": [
+  {
+   "name": "STEG power plants",
+   "unit": "ktep",
+   "values": [
+    2468.0,
+    2092.0,
+    2115.0,
+    2136.0,
+    2215.0,
+    2629.0,
+    2916.0,
+    3148.0
+   ],
+   "group": "steg_power_plants"
+  },
+  {
+   "name": "IPP Radès (power plant)",
+   "unit": "ktep",
+   "values": [
+    41.0,
+    403.0,
+    482.0,
+    526.0,
+    541.0,
+    626.0,
+    636.0,
+    668.0
+   ],
+   "group": "ipp_radès_(power_plant)"
+  },
+  {
+   "name": "Other users (industry, households...)",
+   "unit": "ktep",
+   "values": [
+    671.0,
+    687.0,
+    761.0,
+    850.0,
+    861.0,
+    1192.0,
+    1274.0,
+    1374.0
+   ],
+   "group": "other_users_(industry,_h"
+  }
+ ],
+ "annotations": [],
+ "source": "STEG annual reports 2005-2025 (data/kabil)",
+ "caveats": [
+  "Each STEG report covers only a few years, so some years are missing (gaps are not interpolated).",
+  "Includes gas burned for electricity generation (STEG and the independent producer at Radès); 'TOTAL' gas consumption changes meaning: up to 2015 it is all gas burned (power plants + industry + others); from 2019 the reports only give customer consumption by pressure level (power plants excluded). The two periods are therefore charted separately."
+ ]
+}

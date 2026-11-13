@@ -1,0 +1,54 @@
+{
+ "id": "sector_ranked_bar",
+ "type": "hbar",
+ "section": "Sales",
+ "title": "HT+MT sales by sector, ranked (2020)",
+ "takeaway": "Building materials is the largest consumer (1,253 GWh); Paper & publishing the smallest (80 GWh).",
+ "x": {
+  "label": "Sector",
+  "unit": "category",
+  "values": [
+   "Textile & clothing",
+   "Building materials",
+   "Food & tobacco",
+   "Chemicals & oil",
+   "Basic metals",
+   "Extractive industries",
+   "Paper & publishing",
+   "Misc. industry",
+   "Services",
+   "Tourism",
+   "Transport & comms",
+   "Agriculture / pumping",
+   "Water pumping"
+  ]
+ },
+ "series": [
+  {
+   "name": "HT+MT sales 2020",
+   "unit": "GWh",
+   "values": [
+    422.0,
+    1253.0,
+    660.0,
+    535.0,
+    262.0,
+    286.0,
+    80.0,
+    1054.0,
+    932.0,
+    292.0,
+    252.0,
+    659.0,
+    850.0
+   ],
+   "group": "ht+mt_sales_2020"
+  }
+ ],
+ "annotations": [],
+ "source": "STEG annual reports 2005-2025 (data/kabil)",
+ "caveats": [
+  "'Sales by sector' is the table 'HT-MT sales by sector': it covers high AND medium voltage together (checked: 2020 HT 1,178 + MT 6,359 = 7,537 GWh = sum of sectors).",
+  "Years available: 2008-2010, 2014-2015, 2019-2020."
+ ]
+}

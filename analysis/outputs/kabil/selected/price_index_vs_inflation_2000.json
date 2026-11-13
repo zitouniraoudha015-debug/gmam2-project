@@ -1,0 +1,107 @@
+{
+ "id": "price_index_vs_inflation_2000",
+ "type": "line",
+ "section": "Prices",
+ "title": "Electricity prices vs inflation, 2000-2015 (2000 = 100)",
+ "takeaway": "By 2015, BT electricity prices were at 240, HT-MT at 328 and consumer prices at 176 (2000 = 100).",
+ "x": {
+  "label": "Year",
+  "unit": "year",
+  "values": [
+   2000,
+   2001,
+   2002,
+   2003,
+   2004,
+   2005,
+   2006,
+   2007,
+   2008,
+   2009,
+   2010,
+   2011,
+   2012,
+   2013,
+   2014,
+   2015
+  ]
+ },
+ "series": [
+  {
+   "name": "BT price (current money)",
+   "unit": "index (2000 = 100)",
+   "values": [
+    100.0,
+    104.9,
+    107.2,
+    108.8,
+    116.0,
+    127.9,
+    145.6,
+    167.3,
+    174.8,
+    177.6,
+    181.0,
+    184.0,
+    195.5,
+    232.4,
+    null,
+    239.5
+   ],
+   "group": "bt_price_(current_money)"
+  },
+  {
+   "name": "HT-MT price (current money)",
+   "unit": "index (2000 = 100)",
+   "values": [
+    100.0,
+    103.4,
+    106.2,
+    117.4,
+    127.7,
+    139.2,
+    146.6,
+    178.7,
+    194.4,
+    205.0,
+    213.3,
+    220.2,
+    253.7,
+    315.3,
+    327.6,
+    327.6
+   ],
+   "group": "ht-mt_price_(current_mon"
+  },
+  {
+   "name": "Consumer prices (CPI)",
+   "unit": "index (2000 = 100)",
+   "values": [
+    100.0,
+    102.0,
+    104.7,
+    111.5,
+    113.9,
+    118.9,
+    122.6,
+    128.6,
+    131.3,
+    133.1,
+    139.0,
+    143.9,
+    151.9,
+    161.3,
+    170.0,
+    176.0
+   ],
+   "group": "consumer_prices_(cpi)"
+  }
+ ],
+ "annotations": [],
+ "source": "STEG annual reports 2005-2025 (data/kabil)",
+ "caveats": [
+  "Index re-based to 2000 = 100 in the 2015 report; each report has its own base, so only one report is used per chart.",
+  "Price index: 100 = first year shown. Index values from different reports must not be compared."
+ ],
+ "zero": false
+}

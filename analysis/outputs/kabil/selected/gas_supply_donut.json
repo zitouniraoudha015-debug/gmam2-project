@@ -1,0 +1,32 @@
+{
+ "id": "gas_supply_donut",
+ "type": "donut",
+ "section": "Gas",
+ "title": "Gas available to STEG by origin, 2025",
+ "takeaway": "Algerian gas supplies 77% of the gas available, national fields 23%.",
+ "x": {
+  "label": "Origin",
+  "unit": "category",
+  "values": [
+   "Algerian gas (royalty + purchases)",
+   "National fields (incl. commercial gas)"
+  ]
+ },
+ "series": [
+  {
+   "name": "Gas 2025",
+   "unit": "ktep",
+   "values": [
+    4182.0,
+    1259.0
+   ],
+   "group": "gas_2025"
+  }
+ ],
+ "annotations": [],
+ "source": "STEG annual reports 2005-2025 (data/kabil)",
+ "caveats": [
+  "National = total minus Algerian gas."
+ ],
+ "year": 2025
+}

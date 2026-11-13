@@ -1,0 +1,42 @@
+{
+ "id": "customers_mt_ht_bar",
+ "type": "bar",
+ "section": "Customers",
+ "title": "Medium- and high-voltage customers",
+ "takeaway": "MT customers grew from 16,761 (2013) to 21,964 (2025); HT from 21 to 24.",
+ "x": {
+  "label": "Year",
+  "unit": "year",
+  "values": [
+   2013,
+   2014,
+   2015,
+   2019,
+   2020,
+   2024,
+   2025
+  ]
+ },
+ "series": [
+  {
+   "name": "MT customers",
+   "unit": "customers",
+   "values": [
+    16761.0,
+    17203.0,
+    17477.0,
+    19748.0,
+    20008.0,
+    21602.0,
+    21964.0
+   ],
+   "group": "mt_customers"
+  }
+ ],
+ "annotations": [],
+ "source": "STEG annual reports 2005-2025 (data/kabil)",
+ "caveats": [
+  "Each STEG report covers only a few years, so some years are missing (gaps are not interpolated).",
+  "HT customers (21-24) are too few to show on this scale; see JSON."
+ ]
+}

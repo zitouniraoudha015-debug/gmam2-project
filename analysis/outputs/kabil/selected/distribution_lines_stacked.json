@@ -1,0 +1,76 @@
+{
+ "id": "distribution_lines_stacked",
+ "type": "stacked_bar",
+ "section": "Infrastructure",
+ "title": "Distribution network length (MT + BT)",
+ "takeaway": "MT+BT lines grew from 126,528 km (2004) to 199,814 km (2025), +2.2% a year.",
+ "x": {
+  "label": "Year",
+  "unit": "year",
+  "values": [
+   2004,
+   2005,
+   2008,
+   2009,
+   2010,
+   2013,
+   2014,
+   2015,
+   2018,
+   2019,
+   2020,
+   2023,
+   2024,
+   2025
+  ]
+ },
+ "series": [
+  {
+   "name": "Medium-voltage lines",
+   "unit": "km",
+   "values": [
+    44823.0,
+    46311.0,
+    49309.0,
+    49712.0,
+    50634.0,
+    53885.0,
+    55049.0,
+    56576.0,
+    59691.0,
+    60966.0,
+    62115.0,
+    65926.0,
+    67227.0,
+    68682.0
+   ],
+   "group": "medium-voltage_lines"
+  },
+  {
+   "name": "Low-voltage lines",
+   "unit": "km",
+   "values": [
+    81705.0,
+    84003.0,
+    89489.0,
+    91859.0,
+    92860.0,
+    102709.0,
+    105855.0,
+    108514.0,
+    115698.0,
+    119453.0,
+    121074.0,
+    126955.0,
+    129004.0,
+    131132.0
+   ],
+   "group": "low-voltage_lines"
+  }
+ ],
+ "annotations": [],
+ "source": "STEG annual reports 2005-2025 (data/kabil)",
+ "caveats": [
+  "Each STEG report covers only a few years, so some years are missing (gaps are not interpolated)."
+ ]
+}

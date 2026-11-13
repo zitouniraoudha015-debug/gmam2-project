@@ -1,0 +1,107 @@
+{
+ "id": "price_index_vs_inflation_1990",
+ "type": "line",
+ "section": "Prices",
+ "title": "Electricity prices vs inflation, 1990-2005 (1990 = 100)",
+ "takeaway": "Over 1990-2005, the average electricity price index reached 159 and consumer prices 177.",
+ "x": {
+  "label": "Year",
+  "unit": "year",
+  "values": [
+   1990,
+   1991,
+   1992,
+   1993,
+   1994,
+   1995,
+   1996,
+   1997,
+   1998,
+   1999,
+   2000,
+   2001,
+   2002,
+   2003,
+   2004,
+   2005
+  ]
+ },
+ "series": [
+  {
+   "name": "Average electricity price",
+   "unit": "index (1990 = 100)",
+   "values": [
+    100.0,
+    103.5,
+    106.7,
+    112.6,
+    118.2,
+    121.7,
+    123.2,
+    122.8,
+    122.8,
+    122.5,
+    124.1,
+    130.2,
+    133.1,
+    135.1,
+    144.0,
+    158.8
+   ],
+   "group": "average_electricity_pric"
+  },
+  {
+   "name": "HT-MT price",
+   "unit": "index (1990 = 100)",
+   "values": [
+    100.0,
+    102.9,
+    106.8,
+    111.0,
+    117.1,
+    121.1,
+    121.3,
+    122.0,
+    122.2,
+    122.9,
+    124.0,
+    128.1,
+    131.6,
+    136.7,
+    145.5,
+    158.2
+   ],
+   "group": "ht-mt_price"
+  },
+  {
+   "name": "Consumer prices (CPI)",
+   "unit": "index (1990 = 100)",
+   "values": [
+    100.0,
+    108.2,
+    114.5,
+    119.1,
+    124.6,
+    132.4,
+    137.3,
+    142.4,
+    146.8,
+    150.8,
+    155.2,
+    158.2,
+    162.6,
+    167.0,
+    174.1,
+    176.6
+   ],
+   "group": "consumer_prices_(cpi)"
+  }
+ ],
+ "annotations": [],
+ "source": "STEG annual reports 2005-2025 (data/kabil)",
+ "caveats": [
+  "Index re-based to 1990 = 100 in the 2005 report; each report has its own base, so only one report is used per chart.",
+  "Price index: 100 = first year shown. Index values from different reports must not be compared."
+ ],
+ "zero": false
+}

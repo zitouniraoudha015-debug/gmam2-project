@@ -1,0 +1,40 @@
+{
+ "id": "gas_sector_donut_2020",
+ "type": "donut",
+ "section": "Gas",
+ "title": "Gas consumption by economic sector, 2020",
+ "takeaway": "Building materials is the largest gas-consuming sector (43% of 878 ktep).",
+ "x": {
+  "label": "Sector",
+  "unit": "category",
+  "values": [
+   "Building materials",
+   "Food & tobacco",
+   "Chemicals",
+   "Paper & publishing",
+   "Textile",
+   "Other"
+  ]
+ },
+ "series": [
+  {
+   "name": "Gas 2020",
+   "unit": "ktep",
+   "values": [
+    381.0,
+    124.0,
+    104.0,
+    60.0,
+    60.0,
+    149.0
+   ],
+   "group": "gas_2020"
+  }
+ ],
+ "annotations": [],
+ "source": "STEG annual reports 2005-2025 (data/kabil)",
+ "caveats": [
+  "Customers by economic sector (industry, services, tourism, transport, agriculture); the 2020 table. Power plants excluded."
+ ],
+ "year": 2020
+}
