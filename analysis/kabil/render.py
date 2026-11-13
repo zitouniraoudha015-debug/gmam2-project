@@ -10,7 +10,7 @@ Types added here (same top-level fields):
 Pure functions; no web framework.
 """
 from __future__ import annotations
-import html, json, math, pathlib, textwrap
+import base64, html, json, math, pathlib, textwrap
 import numpy as np
 import matplotlib; matplotlib.use("Agg")
 import matplotlib.pyplot as plt
@@ -203,6 +203,19 @@ def emit(spec: dict, batch: str = "") -> dict:
                 section=spec["section"], takeaway=spec["takeaway"], batch=batch)
 
 
+def embed_img(path, alt: str) -> str:
+    """<img> with the PNG embedded as base64, so the HTML page works without the image files."""
+    b64 = base64.b64encode(pathlib.Path(path).read_bytes()).decode("ascii")
+    return f'<img class="zoom" src="data:image/png;base64,{b64}" alt="{html.escape(alt)}">'
+
+
+# click an image to see it full size (replaces links to image files, which would break when the files are deleted)
+ZOOM_CSS = ".zoom{cursor:zoom-in}#lb{position:fixed;inset:0;background:rgba(0,0,0,.85);display:none;align-items:center;justify-content:center;z-index:9;cursor:zoom-out}#lb img{max-width:96vw;max-height:96vh;background:#fcfcfb}"
+ZOOM_JS = ('<div id="lb"><img alt=""></div><script>(function(){var lb=document.getElementById("lb"),im=lb.firstChild;'
+           'document.addEventListener("click",function(e){if(e.target.classList&&e.target.classList.contains("zoom")){im.src=e.target.src;lb.style.display="flex"}'
+           'else if(lb.contains(e.target)){lb.style.display="none"}});})();</script>')
+
+
 def write_index(entries: list[dict]) -> None:
     """Merge entries into charts/index.json (by id) and rebuild gallery.html."""
     CHARTS.mkdir(parents=True, exist_ok=True)
@@ -224,7 +237,7 @@ def build_gallery(entries: list[dict]) -> None:
     sections = sorted({e["section"] for e in entries})
     cards = "\n".join(
         f'<figure class="card" data-section="{html.escape(e["section"])}" data-type="{e["type"]}">'
-        f'<a href="charts/{e["png"]}" target="_blank"><img loading="lazy" src="charts/{e["png"]}" alt="{html.escape(e["title"])}"></a>'
+        f'{embed_img(CHARTS / e["png"], e["title"])}'
         f'<figcaption><span class="num">#{i + 1}</span> <b>{html.escape(e["title"])}</b>'
         f'<div class="meta"><span class="chip">{e["type"]}</span><span class="chip">{html.escape(e["section"])}</span><code>{e["id"]}</code></div>'
         f'<p>{html.escape(e["takeaway"])}</p></figcaption></figure>' for i, e in enumerate(entries))
@@ -240,10 +253,10 @@ nav button.on{{background:var(--accent);color:#fff;border-color:var(--accent)}}
 main{{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,560px),1fr));gap:16px;max-width:1500px;margin:auto;padding:12px 16px 40px}}
 .card{{margin:0;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}} .card img{{width:100%;display:block;background:#fcfcfb}}
 figcaption{{padding:10px 14px 14px}} .num{{color:var(--ink2)}} .meta{{margin:6px 0;display:flex;flex-wrap:wrap;gap:6px;align-items:center}}
-.chip{{font-size:12px;border:1px solid var(--line);border-radius:99px;padding:1px 8px;color:var(--ink2)}} code{{font-size:12px;color:var(--ink2)}} p{{margin:4px 0 0;color:var(--ink2);font-size:13.5px}}
+.chip{{font-size:12px;border:1px solid var(--line);border-radius:99px;padding:1px 8px;color:var(--ink2)}} code{{font-size:12px;color:var(--ink2)}} p{{margin:4px 0 0;color:var(--ink2);font-size:13.5px}} {ZOOM_CSS}
 </style></head><body><header><h1>STEG charts gallery ({len(entries)} charts)</h1>
 <div class="sub">Click an image for full size. Note the number or id of the charts you want to keep.</div>
 <nav><button class="on" data-f="">All</button>{chips}</nav></header><main>{cards}</main>
 <script>document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{{document.querySelectorAll('nav button').forEach(x=>x.classList.remove('on'));b.classList.add('on');
-document.querySelectorAll('.card').forEach(c=>c.style.display=(!b.dataset.f||c.dataset.section===b.dataset.f)?'':'none')}})</script></body></html>"""
+document.querySelectorAll('.card').forEach(c=>c.style.display=(!b.dataset.f||c.dataset.section===b.dataset.f)?'':'none')}})</script>{ZOOM_JS}</body></html>"""
     (KABIL_OUT / "gallery.html").write_text(doc, encoding="utf-8")

@@ -4,7 +4,7 @@ Copies PNG + JSON (originals untouched) to analysis/outputs/kabil/final/ in stor
 """
 from __future__ import annotations
 import html, json, shutil
-from .render import CHARTS, KABIL_OUT
+from .render import CHARTS, KABIL_OUT, ZOOM_CSS, ZOOM_JS, embed_img
 
 FINAL = KABIL_OUT / "final"
 
@@ -48,7 +48,7 @@ def write_html(out: list[dict]) -> None:
     for e in out:
         warn = " warn" if e["id"] == "peak_vs_capacity" else ""
         cav = "".join(f"<li>{html.escape(c)}</li>" for c in e["caveats"])
-        cards += (f'<figure class="card{warn}"><a href="{e["png"]}" target="_blank"><img src="{e["png"]}" alt="{html.escape(e["title"])}"></a>'
+        cards += (f'<figure class="card{warn}">{embed_img(FINAL / e["png"], e["title"])}'
                   f'<figcaption><div class="step">{html.escape(e["story_step"])}<span class="chip">{e["type"]}</span></div>'
                   f'<b>{html.escape(e["title"])}</b><p>{html.escape(e["takeaway"])}</p>'
                   f'<p class="why"><b>Why here:</b> {html.escape(e["reason"])}</p>'
@@ -61,9 +61,9 @@ body{{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,Seg
 h1{{margin:0 0 4px;font-size:23px}} .sub{{color:var(--ink2);margin-bottom:18px}} .card{{margin:0 0 22px;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}}
 .card.warn{{border-color:var(--warn)}} .card img{{width:100%;display:block;background:#fcfcfb}} figcaption{{padding:12px 16px 14px}}
 .step{{display:flex;gap:8px;align-items:center;font-weight:700;color:var(--accent);margin-bottom:2px}} .chip{{font-size:12px;font-weight:400;border:1px solid var(--line);border-radius:99px;padding:1px 8px;color:var(--ink2)}}
-p{{margin:5px 0 0;color:var(--ink2);font-size:14px}} .why{{color:var(--ink)}} details{{margin-top:8px;color:var(--ink2);font-size:13px}} .warn summary{{color:var(--warn);font-weight:600}}
+p{{margin:5px 0 0;color:var(--ink2);font-size:14px}} .why{{color:var(--ink)}} details{{margin-top:8px;color:var(--ink2);font-size:13px}} .warn summary{{color:var(--warn);font-weight:600}} {ZOOM_CSS}
 </style></head><body><header><h1>STEG electricity consumption: how much, who, how fast, and can supply keep up?</h1>
-<div class="sub">Six charts in story order. Source: STEG annual reports 2005-2025.</div></header><main>{cards}</main></body></html>"""
+<div class="sub">Six charts in story order. Source: STEG annual reports 2005-2025.</div></header><main>{cards}</main>{ZOOM_JS}</body></html>"""
     (FINAL / "final.html").write_text(doc, encoding="utf-8")
 
 

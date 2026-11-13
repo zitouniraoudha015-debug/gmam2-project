@@ -6,7 +6,7 @@ definition-change caveat, readable/clean, variety inside the section.
 """
 from __future__ import annotations
 import html, json, shutil
-from .render import CHARTS, KABIL_OUT
+from .render import CHARTS, KABIL_OUT, ZOOM_CSS, ZOOM_JS, embed_img
 
 SEL = KABIL_OUT / "selected"
 
@@ -103,7 +103,7 @@ def build() -> list[dict]:
 
 
 def card(e: dict, badge: str) -> str:
-    return (f'<figure class="card"><a href="{e["png"]}" target="_blank"><img loading="lazy" src="{e["png"]}" alt="{html.escape(e["title"])}"></a>'
+    return (f'<figure class="card">{embed_img(SEL / e["png"], e["title"])}'
             f'<figcaption><div class="top">{badge}<span class="chip">{e["type"]}</span><code>{e["id"]}</code></div>'
             f'<b>{html.escape(e["title"])}</b><p>{html.escape(e["takeaway"])}</p>'
             f'<p class="why"><b>Why chosen:</b> {html.escape(e["reason"])}</p></figcaption></figure>')
@@ -130,11 +130,11 @@ header,section,.wrap{{max-width:1500px;margin:auto;padding:0 16px}} header{{padd
 figcaption{{padding:10px 14px 14px}} .top{{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:4px}}
 .rank{{font-size:12px;font-weight:600;border-radius:99px;padding:1px 9px;background:var(--accent);color:#fff}} .rank.star{{background:var(--star);color:#fff}}
 .chip{{font-size:12px;border:1px solid var(--line);border-radius:99px;padding:1px 8px;color:var(--ink2)}} code{{font-size:12px;color:var(--ink2)}}
-p{{margin:4px 0 0;color:var(--ink2);font-size:13.5px}} .why{{color:var(--ink)}}
+p{{margin:4px 0 0;color:var(--ink2);font-size:13.5px}} .why{{color:var(--ink)}} {ZOOM_CSS}
 </style></head><body><header><h1>STEG selected charts ({len(out)} of 63)</h1>
 <div class="sub">Top charts per section, ranked, plus the overall must-show top 10. Ranking: clear and important story, few gaps and no unresolved definition change, readable, variety.</div>
 <nav>{nav}</nav></header>
-<section id="top10"><h2>Must-show top 10 <small>across all sections</small></h2><div class="grid">{top}</div></section>{secs}</body></html>"""
+<section id="top10"><h2>Must-show top 10 <small>across all sections</small></h2><div class="grid">{top}</div></section>{secs}{ZOOM_JS}</body></html>"""
     (SEL / "selected.html").write_text(doc, encoding="utf-8")
 
 
