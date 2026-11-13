@@ -1,0 +1,14 @@
+country,country_name,region,role
+TUN,Tunisia,North Africa,target
+DZA,Algeria,North Africa,comparator
+EGY,Egypt,North Africa,comparator
+LBY,Libya,North Africa,comparator
+MAR,Morocco,North Africa,comparator
+JOR,Jordan,Middle East,comparator
+TUR,Turkiye,Europe/Asia,comparator
+AZE,Azerbaijan,Caucasus,comparator
+MDA,Moldova,Eastern Europe,comparator
+ITA,Italy,Southern Europe,comparator
+ESP,Spain,Southern Europe,comparator
+THA,Thailand,Southeast Asia,comparator
+MEX,Mexico,Latin America,comparator

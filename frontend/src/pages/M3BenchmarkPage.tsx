@@ -1,0 +1,488 @@
+import { useCallback, useEffect, useMemo, useState } from 'react';
+import type { ReactNode } from 'react';
+import ReactECharts from 'echarts-for-react';
+import { ChevronDown, Database, Download, RefreshCw, Search, ShieldCheck } from 'lucide-react';
+import { api, post } from '../lib/api';
+import { PageHeading, Panel } from '../components/UI';
+import '../m3-benchmark.css';
+
+type Row = Record<string, string | null>;
+type DS = { name: string; available: boolean; items: Row[]; total: number; columns: string[]; source: string;
+  truncated: boolean; metadata: Record<string, string>; demo: false };
+type Run = { run_id: string; status: string; reason?: string; created_utc?: string; finished_utc?: string;
+  current_step?: string; input_fingerprint?: string; error?: string; warning?: string };
+type Overview = { input_available: boolean; input_changed_since_run: boolean; bootstrap_ready: boolean;
+  latest_run: Run | null; reference_data_available: boolean; summary: {
+    countries: number; indicators: number; window: string | null; groups: string[] } };
+type Section = 'clusters' | 'profiles' | 'similarity' | 'shocks' | 'forecast';
+type DynamicView = 'shocks' | 'seasonality' | 'elasticity';
+type PairMode = 'structural' | 'trajectory';
+
+const keys = ['clusters','ranking','pca_loadings','indicators','profiles','data_quality','group_profiles',
+  'shocks','shocks_stability','seasonality','seasonality_summary','elasticity','elasticity_summary',
+  'forecast_errors'] as const;
+const ISO_NAMES: Record<string,string> = {
+  TUN:'Tunisia',DZA:'Algeria',EGY:'Egypt',LBY:'Libya',MAR:'Morocco',JOR:'Jordan',
+  TUR:'Turkey',AZE:'Azerbaijan',MDA:'Moldova',ITA:'Italy',ESP:'Spain',
+  THA:'Thailand',MEX:'Mexico',FRA:'France',
+};
+const COLORS = ['#00886d','#3678bb','#f6a546','#8d62d1','#e06174','#58a4a5','#9c794a'];
+const tabList: { key: Section; title: string; subtitle: string }[] = [
+  { key:'clusters',title:'Country Clusters & PCA',subtitle:'14-country clustering' },
+  { key:'profiles',title:'Country Profiles',subtitle:'38 indicators' },
+  { key:'similarity',title:'Country Similarity',subtitle:'Structure and trajectory' },
+  { key:'shocks',title:'Dynamic Benchmark',subtitle:'Shocks and seasonality' },
+  { key:'forecast',title:'Forecast Error Analysis',subtitle:'Historical model accuracy' },
+];
+const rget = (r: Row, ...names: string[]): string => {
+  for (const name of names) { const x = r[name]; if (x !== undefined && x !== null && x.trim() !== '') return x; }
+  return '';
+};
+const number = (x: string | null | undefined) => {
+  if (x === undefined || x === null || x === '') return NaN;
+  const result = Number(String(x).replace(',','.'));
+  return Number.isFinite(result) ? result : NaN;
+};
+const pretty = (x: number, digits=2) => Number.isFinite(x) ? x.toLocaleString('en-US',{maximumFractionDigits:digits}) : '—';
+const countryOf = (r:Row) => rget(r,'country','pays');
+const countryName = (iso: string, _row?: Row) => ISO_NAMES[iso] || iso;
+
+// Dataset *_fr narrative fields remain intact in the CSVs. UI summaries do not
+// expose untranslated narratives or fabricate a translation at display time.
+const displayEnglishLabel = (raw: string): string => {
+  const known: Record<string,string> = {
+    region:'Region',role:'Country role',country_name:'Country',group:'Cluster',
+    electricity_demand:'Electricity demand',electricity_demand_gwh:'Electricity demand (GWh)',
+    population:'Population',gdp_per_capita:'GDP per capita',gas_share:'Gas share',
+    renewables_share:'Renewables share',carbon_intensity:'Carbon intensity'
+  };
+  return known[raw] || raw.replaceAll('_',' ').replace(/\b\w/g,c=>c.toUpperCase());
+};
+const displayEnglishText = (raw: string): string => {
+  const known: Record<string,string> = {
+    'Afrique du Nord':'North Africa','Europe':'Europe','Afrique':'Africa',
+    'Pays étudié':'Target country','Pays comparateur':'Comparison country',
+    'pays cible':'Target country','comparateur':'Comparison country'
+  };
+  return known[raw] || (raw ? 'Description available in source CSV' : '—');
+};
+
+const englishChoice = (v:string) => ({annuel:'Annual',mensuel:'Monthly',annual:'Annual',monthly:'Monthly',all_years:'All years',excl_2020_2022:'Excluding 2020 and 2022'} as Record<string,string>)[v] || v.replaceAll('_',' ');
+const distinct = (items: string[]) => Array.from(new Set(items.filter(Boolean)));
+const vals = (d: Record<string,DS|undefined>, key: string):Row[] => d[key]?.items ?? [];
+const chartCommon = {
+  backgroundColor: 'transparent',
+  animationDuration: 450,
+  grid: { left: 54, right: 26, top: 44, bottom: 61, containLabel: false },
+  toolbox: { right: 8, top: 5, itemSize: 15,
+    feature: { dataZoom: { yAxisIndex:'none' }, restore: {}, saveAsImage: { title: 'Save chart image',pixelRatio: 2 } } },
+  textStyle: { fontFamily:'DM Sans,Arial,sans-serif', color:'#294858' },
+};
+const axisStyle = { axisLabel:{color:'#6c828d',fontSize:11}, axisLine:{lineStyle:{color:'#d3e2e4'}},
+  splitLine:{lineStyle:{color:'#edf3f5'}} };
+
+function Chart({ option, height=390, onClick }: { option: Record<string, unknown>; height?: number;
+  onClick?: (e: { name?: string; data?: { country?: string } }) => void }) {
+  return <ReactECharts notMerge lazyUpdate option={{...chartCommon,...option}} style={{height,width:'100%'}}
+    onEvents={onClick?{click:onClick}:undefined} />;
+}
+function Empty({ name }: { name:string }) {
+  return <div className="m3-empty"><Database size={26}/><strong>{name} unavailable</strong>
+    <span>The corresponding M3 results file is not available. Check the model run status.</span></div>;
+}
+function FilterButton({ selected, children, onClick }: {selected:boolean;children:ReactNode;onClick:()=>void}) {
+  return <button type="button" className={`m3-chip ${selected?'m3-chip-on':''}`} onClick={onClick}>{children}</button>;
+}
+function DownloadButton({ filename, rows }: { filename:string;rows:Row[] }) {
+  const exportCsv = () => {
+    if (!rows.length) return;
+    const columns = distinct(rows.flatMap(row=>Object.keys(row)));
+    const csv = [columns.join(','), ...rows.map(row=>columns.map(col=>`"${String(row[col]??'').replaceAll('"','""')}"`).join(','))].join('\r\n');
+    const url = URL.createObjectURL(new Blob(['\ufeff'+csv],{type:'text/csv;charset=utf-8'}));
+    const a = document.createElement('a');a.href=url;a.download=filename;a.click();URL.revokeObjectURL(url);
+  };
+  return <button type="button" className="m3-action m3-action-quiet" onClick={exportCsv} disabled={!rows.length}>
+    <Download size={15}/> Export CSV ({rows.length})</button>;
+}
+function DataGrid({ rows, columns, label }: {rows:Row[];columns: {key:string; title:string}[];label:string}) {
+  const [sortKey,setSortKey]=useState('');
+  const [descending,setDescending]=useState(false);
+  const [search,setSearch]=useState('');
+  const data = useMemo(()=> {
+    const match = rows.filter(r => !search || columns.some(c=>String(r[c.key]??'').toLowerCase().includes(search.toLowerCase())));
+    if (!sortKey) return match;
+    return match.slice().sort((a,b)=> {
+      const na=number(a[sortKey]),nb=number(b[sortKey]);
+      const cmp=Number.isFinite(na)&&Number.isFinite(nb)?na-nb:String(a[sortKey]??'').localeCompare(String(b[sortKey]??''));
+      return descending?-cmp:cmp;
+    });
+  },[rows,columns,sortKey,descending,search]);
+  return <div className="m3-grid-card">
+    <div className="m3-grid-toolbar"><label className="m3-search"><Search size={15}/>
+      <input aria-label={`Search ${label}`} value={search} onChange={e=>setSearch(e.target.value)} placeholder="Search this table"/></label>
+      <DownloadButton filename={`${label}.csv`} rows={data}/></div>
+    <div className="m3-table-scroll"><table className="m3-table"><thead><tr>{columns.map(c=><th key={c.key}>
+      <button onClick={()=>{setDescending(sortKey===c.key?!descending:false);setSortKey(c.key)}}>
+        {c.title}{sortKey===c.key?' ↕':''}</button></th>)}</tr></thead><tbody>
+      {data.slice(0,150).map((r,i)=><tr key={i}>{columns.map(c=><td key={c.key} title={r[c.key]??''}>{r[c.key]??'—'}</td>)}</tr>)}
+      </tbody></table></div>
+    <p className="m3-footnote">{Math.min(data.length,150)} of {data.length} filtered rows · Click a column heading to sort.</p>
+  </div>;
+}
+function Provenance({ data }: {data?:DS}) {
+  if (!data?.available) return null;
+  const m=data.metadata;
+  return <div className="m3-provenance">
+    <span>Source: {data.source}</span>
+    {m.run_id&&<span>Run: {m.run_id}</span>}
+    {m.dataset_version&&<span>Dataset: {m.dataset_version}</span>}
+    {m.model_version&&<span>Model: {m.model_version}</span>}
+    {(m.status||m.run_status)&&<span>Status: {m.status||m.run_status}</span>}
+    {data.truncated&&<strong>Results truncated: narrow your filters</strong>}
+  </div>;
+}
+
+export function M3BenchmarkPage() {
+  const [overview,setOverview] = useState<Overview|null>(null);
+  const [data,setData] = useState<Record<string,DS|undefined>>({});
+  const [section,setSection] = useState<Section>('clusters');
+  const [country,setCountry] = useState('TUN');
+  const [group,setGroup] = useState('ALL');
+  const [measure,setMeasure] = useState<PairMode>('structural');
+  const [indicator,setIndicator] = useState('');
+  const [compare,setCompare] = useState<string[]>(['TUN','MAR','EGY']);
+  const [dynamicView,setDynamicView] = useState<DynamicView>('shocks');
+  const [shockCountry,setShockCountry] = useState('TUN');
+  const [seasonPeriod,setSeasonPeriod] = useState('2021_2025');
+  const [granularity,setGranularity] = useState('annual');
+  const [horizon,setHorizon] = useState('1');
+  const [scope,setScope] = useState('');
+  const [forecastMetric,setForecastMetric] = useState<'MASE'|'MAPE_pct'>('MASE');
+  const [loading,setLoading] = useState(true);
+  const [refreshing,setRefreshing] = useState(false);
+  const [error,setError] = useState('');
+
+  const loadData = useCallback(async()=> {
+    const response = await Promise.all(keys.map(async key=> {
+      try {return [key,await api<DS>(`/m3/datasets/${key}?limit=15000`)] as const;}
+      catch {return [key,undefined] as const;}
+    }));
+    setData(Object.fromEntries(response));
+    setLoading(false);
+  },[]);
+
+  useEffect(()=> {
+    let mounted=true;
+    async function poll() {
+      try {const info=await api<Overview>('/m3/overview');if(mounted)setOverview(info);}
+      catch(e){if(mounted)setError(e instanceof Error?e.message:String(e));}
+    }
+    void poll();void loadData();
+    const interval=window.setInterval(()=>{void poll()},3500);
+    return ()=>{mounted=false;window.clearInterval(interval)};
+  },[loadData]);
+  const runState=overview?.latest_run?.status;
+  const runId=overview?.latest_run?.run_id;
+  useEffect(()=>{
+    if (runId && runState && !['RUNNING','QUEUED'].includes(runState)) {
+      void loadData();setRefreshing(false);
+    }
+  },[runId,runState,loadData]);
+
+  async function refreshAll() {
+    setError('');setRefreshing(true);
+    try {await post('/m3/refresh',{});setOverview(await api<Overview>('/m3/overview'));}
+    catch(e) {setError(e instanceof Error?e.message:String(e));setRefreshing(false)}
+  }
+
+  const clusters=vals(data,'clusters');
+  const rankings=vals(data,'ranking');
+  const indicators=vals(data,'indicators');
+  const profiles=vals(data,'profiles');
+  const countryCodes=distinct([...clusters.map(countryOf),...indicators.map(countryOf)]).sort();
+  const countryOptions = countryCodes.map(c=>({code:c,label:countryName(c,clusters.find(r=>countryOf(r)===c))}));
+  const selectedCluster=clusters.find(r=>countryOf(r)===country);
+  const groups=distinct(clusters.map(r=>rget(r,'group'))).sort();
+  const scatterRows=clusters.filter(r=>group==='ALL'||rget(r,'group')===group);
+  const loadings=vals(data,'pca_loadings');
+  const pcaVariance=loadings.find(r=>rget(r,'variable')==='explained_variance_ratio');
+  const pc1=number(pcaVariance?.PC1);const pc2=number(pcaVariance?.PC2);
+  const indicatorNames=distinct(indicators.map(r=>rget(r,'indicator'))).sort();
+  const metric=indicator||indicatorNames[0]||'';
+  const metricRows=indicators.filter(r=>rget(r,'indicator')===metric && Number.isFinite(number(r.mean_window)));
+  const countryProfile=profiles.filter(r=>countryOf(r)===country);
+  const isRunning=refreshing||['RUNNING','QUEUED'].includes(runState||'');
+  const countryPicker = <label className="m3-labeled-select">Country <select value={country} onChange={e=>setCountry(e.target.value)}>
+    {countryOptions.map(c=><option key={c.code} value={c.code}>{c.label} ({c.code})</option>)}</select></label>;
+
+  const pcaOption:Record<string,unknown> = {
+    color:COLORS,
+    tooltip:{trigger:'item',formatter:(v:{data:{country:string;name:string;group:string;stability:string;value:number[]}})=>
+      `<strong>${v.data.name} (${v.data.country})</strong><br/>Cluster: ${v.data.group}<br/>PC1: ${pretty(v.data.value[0])}<br/>PC2: ${pretty(v.data.value[1])}<br/>Stability: ${v.data.stability||'unavailable'}`},
+    legend:{top:10,left:4,textStyle:{color:'#56717a'}},
+    xAxis:{type:'value',name:Number.isFinite(pc1)?`PC1 · ${pretty(pc1*100,0)} % variance`:'PC1',nameLocation:'middle',nameGap:32,...axisStyle},
+    yAxis:{type:'value',name:Number.isFinite(pc2)?`PC2 · ${pretty(pc2*100,0)} % variance`:'PC2',nameLocation:'middle',nameGap:42,...axisStyle},
+    dataZoom:[{type:'inside',xAxisIndex:0,yAxisIndex:0}],
+    series: groups.map((g,i)=>({type:'scatter',name:g,symbolSize:(v:number[],p:{data:{country:string}})=>p.data.country==='TUN'?20:12,
+      itemStyle:{color:COLORS[i%COLORS.length],borderWidth:1.5,borderColor:'#fff'},
+      label:{show:true,position:'right',fontSize:11,fontWeight:600,formatter:(p:{data:{country:string}})=>p.data.country},
+      data:scatterRows.filter(r=>rget(r,'group')===g).map(r=>({country:countryOf(r),name:countryName(countryOf(r),r),group:g,
+        stability:rget(r,'stability'),value:[number(r.pc1),number(r.pc2)],
+        itemStyle:countryOf(r)===country?{borderWidth:3,borderColor:'#1a3240'}:{}})).filter(p=>p.value.every(Number.isFinite))})),
+  };
+
+  const selectedRanking=rankings.filter(r=>rget(r,'measure')===measure && countryOf(r)!=='TUN')
+    .sort((a,b)=>number(a.rank)-number(b.rank));
+  const rankingOption:Record<string,unknown>={
+    tooltip:{trigger:'item',formatter:(v:{data:{country:string;value:number;summary:string}})=>
+      `<strong>${countryName(v.data.country)}</strong><br/>${measure==='structural'?'Standardized distance':'Correlation'} : ${pretty(v.data.value,3)}<br/>${''}`},
+    grid:{left:100,right:32,top:30,bottom:34},
+    xAxis:{type:'value',name:measure==='structural'?'Standardized distance':'Correlation',...axisStyle},
+    yAxis:{type:'category',inverse:true,data:selectedRanking.map(r=>countryName(countryOf(r))),...axisStyle},
+    dataZoom:[{type:'inside',yAxisIndex:0}],
+    series:[{name:'Ranking',type:'bar',barWidth:16,
+      data:selectedRanking.map(r=>({country:countryOf(r),summary:'',value:number(
+        rget(r,measure==='structural'?'distance':'correlation')),
+        itemStyle:{color:countryOf(r)===country?'#006f5d':rget(r,'in_top5')==='True'?'#57bba3':'#a0b6bf'}})),
+      label:{show:true,position:'right',formatter:(x:{value:number})=>pretty(x.value,3),fontSize:10}}],
+  };
+  const metricUnit=rget(metricRows[0]||{},'unit');
+  const indicatorsOption:Record<string,unknown>={
+    tooltip:{trigger:'axis',axisPointer:{type:'shadow'},valueFormatter:(v:unknown)=>`${pretty(Number(v),2)} ${metricUnit}`},
+    grid:{left:115,right:36,top:25,bottom:38},
+    xAxis:{type:'value',name:metricUnit,...axisStyle},
+    yAxis:{type:'category',inverse:true,data:metricRows.map(r=>countryName(countryOf(r))),...axisStyle},
+    dataZoom:[{type:'inside',yAxisIndex:0}],
+    series:[{name:metric,type:'bar',barWidth:15,data:metricRows.map(r=>({country:countryOf(r),
+      value:number(r.mean_window),itemStyle:{color:countryOf(r)==='TUN'?'#006f5d':
+        countryOf(r)===country?'#eea44d':'#7cb9ad'}}))}],
+  };
+
+  const seasonality=vals(data,'seasonality').filter(r=>rget(r,'periode','period')===seasonPeriod);
+  const selectedSeasonCountries=distinct(compare).filter(c=>seasonality.some(r=>countryOf(r)===c));
+  const seasonOption:Record<string,unknown>={
+    color:COLORS,tooltip:{trigger:'axis'},legend:{top:3,textStyle:{fontSize:11}},
+    xAxis:{type:'category',data:['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'],...axisStyle},
+    yAxis:{type:'value',name:'Seasonal index',...axisStyle},
+    dataZoom:[{type:'inside',xAxisIndex:0}],
+    series:selectedSeasonCountries.map(c=>({type:'line',name:countryName(c),showSymbol:false,smooth:true,lineStyle:{width:c==='TUN'?3:2},
+      data:Array.from({length:12},(_,j)=> {
+        const r=seasonality.find(x=>countryOf(x)===c&&number(rget(x,'mois','month'))===j+1);
+        return r?number(rget(r,'indice_saisonnier','seasonal_index')):null;
+      })})),
+  };
+  const shockRows=vals(data,'shocks').filter(r=>countryOf(r)===shockCountry &&
+    (rget(r,'configuration_retenue')==='True'||rget(r,'configuration_retenue')==='true'||
+     (rget(r,'methode_tendance')==='pre_choc_8ans'&&number(rget(r,'seuil_pct'))===2)));
+  const shockSorted=shockRows.slice().sort((a,b)=>number(rget(a,'annee_choc','shock_year'))-number(rget(b,'annee_choc','shock_year')));
+  const shockOption:Record<string,unknown>={
+    tooltip:{trigger:'item',formatter:(v:{data:{year:string;value:number;comment:string;classification:string}})=>
+      `${v.data.year} · ${pretty(v.data.value)} %<br/>${v.data.classification}<br/>${v.data.comment}`},
+    xAxis:{type:'category',data:shockSorted.map(r=>rget(r,'annee_choc','shock_year')),...axisStyle},
+    yAxis:{type:'value',name:'Deviation from trend (%)',...axisStyle},
+    series:[{type:'bar',barMaxWidth:60,data:shockSorted.map(r=>({year:rget(r,'annee_choc'),
+      value:number(rget(r,'ecart_tendance_pct','trend_gap_pct')),
+      comment:'',classification:rget(r,'classification'),
+      itemStyle:{color:rget(r,'classification')==='global'?'#3678bb':rget(r,'classification')==='national'?'#e5a146':'#62b99f'}})),
+      label:{show:true,position:'top',formatter:(v:{value:number})=>`${pretty(v.value)} %`}}],
+  };
+
+  const elasticities=vals(data,'elasticity').filter(r=>countryOf(r)===shockCountry);
+  const elasticityOption:Record<string,unknown>={
+    tooltip:{trigger:'axis'},xAxis:{type:'category',data:elasticities.map(r=>rget(r,'annee','year')),...axisStyle},
+    yAxis:{type:'value',name:'Five-year elasticity',...axisStyle},
+    series:[{type:'line',name:'Elasticity',showSymbol:true,lineStyle:{color:'#007c6b',width:2},
+      data:elasticities.map(r=>number(rget(r,'elasticite_5y','elasticity_5y')))}],
+  };
+  const forecasts=vals(data,'forecast_errors');
+  const granularities=distinct(forecasts.map(r=>rget(r,'granularite','granularity')));
+  // Data may use "annual/monthly" or "annuel/mensuel". Select an actually available value.
+  const effectiveGranularity = granularities.includes(granularity) ? granularity : (granularities[0] || '');
+  const horizonOptions=distinct(forecasts.filter(r=>countryOf(r)===country &&
+    rget(r,'granularite','granularity')===effectiveGranularity).map(r=>rget(r,'horizon'))).sort();
+  const effectiveHorizon = horizonOptions.includes(horizon) ? horizon : (horizonOptions[0] || '');
+  // Important: declare availableScopes before effectiveScope. The opposite order crashes rendering.
+  const availableScopes=distinct(forecasts.filter(r=>countryOf(r)===country &&
+    rget(r,'granularite','granularity')===effectiveGranularity &&
+    rget(r,'horizon')===effectiveHorizon).map(r=>rget(r,'perimetre','scope')));
+  const effectiveScope = scope && availableScopes.includes(scope) ? scope : (availableScopes[0] || '');
+  const forecastRows=forecasts.filter(r=>countryOf(r)===country &&
+    rget(r,'granularite','granularity')===effectiveGranularity && rget(r,'horizon')===effectiveHorizon &&
+    (!effectiveScope||rget(r,'perimetre','scope')===effectiveScope) && rget(r,'is_true_forecast')!=='False' &&
+    rget(r,'is_true_forecast')!=='false').sort((a,b)=>number(rget(a,forecastMetric))-number(rget(b,forecastMetric)));
+  const forecastOption:Record<string,unknown>={
+    tooltip:{trigger:'axis',axisPointer:{type:'shadow'}},
+    grid:{left:153,right:36,top:40,bottom:48},
+    xAxis:{type:'value',name:forecastMetric==='MASE'?'MASE (lower is better)':'MAPE (%)',...axisStyle},
+    yAxis:{type:'category',inverse:true,data:forecastRows.map(r=>englishChoice(rget(r,'method','methode'))),...axisStyle},
+    series:[{type:'bar',barMaxWidth:27,data:forecastRows.map(r=>({value:number(rget(r,forecastMetric)),
+      itemStyle:{color:rget(r,'best_true_forecast')==='True'?'#00876c':'#96bac0'}})),
+      label:{show:true,position:'right',formatter:(v:{value:number})=>pretty(v.value,3)}}],
+  };
+
+  return <div className="m3-workspace">
+    <PageHeading title="M3 — International Energy Benchmark" description="Compare Tunisia with 13 countries using profiles, PCA, similarity, shocks and historical forecast accuracy. All results come from M3 CSV files."/>
+    <div className="m3-header-bar">
+      <div className="m3-header-meta"><span className={`m3-dot ${runState==='FAILED'?'m3-dot-error':isRunning?'m3-dot-running':''}`}/>
+        <strong>{loading?'Loading CSVs…':isRunning?'Running M3…':runState==='SUCCEEDED'?'M3 up to date':runState==='FAILED'?'Last run failed':overview?.bootstrap_ready?'Results available':'M3 unavailable'}</strong>
+        <span>{overview?.summary.window||'2010–2024'} · {overview?.summary.countries||'—'} countries · {overview?.summary.indicators||'—'} indicators</span>
+      </div>
+      <button className="m3-action m3-action-primary" onClick={()=>void refreshAll()} disabled={isRunning||!overview?.input_available}>
+        <RefreshCw size={16} className={isRunning?'m3-spinning':''}/>{isRunning?'Running…':'Refresh M3 data'}</button>
+    </div>
+    {overview?.input_changed_since_run&&<div className="m3-warning">Input CSV files have changed since the last run. Click Refresh M3 data to rerun all three modules.</div>}
+    {!overview?.input_available&&<div className="m3-warning">Required inputs missing: countries_energy.csv and/or countries_reference.csv.</div>}
+    {runState==='FAILED'&&<div className="m3-warning">Last run failed: {overview?.latest_run?.error||'Check the M3 run manifest'}. Existing files remain available but may belong to an earlier run.</div>}
+    {isRunning&&<div className="m3-run-line"><div className="m3-progress-strip"/><span>Step: {overview?.latest_run?.current_step||'initialization'}. The model runs once in the background; the dashboard updates after completion.</span></div>}
+    {error&&<p className="form-error">{error}</p>}
+    <div className="m3-page-tabs" role="tablist" aria-label="M3 sections">
+      {tabList.map(t=><button key={t.key} role="tab" aria-selected={section===t.key}
+        className={`m3-page-tab ${section===t.key?'m3-page-tab-active':''}`} onClick={()=>setSection(t.key)}>
+        <strong>{t.title}</strong><small>{t.subtitle}</small></button>)}
+    </div>
+
+    {section==='clusters'&&<>
+      <div className="m3-toolbar">{countryPicker}<label className="m3-labeled-select">Cluster
+        <select value={group} onChange={e=>setGroup(e.target.value)}><option value="ALL">All clusters</option>
+          {groups.map(g=><option key={g} value={g}>{englishChoice(g)}</option>)}</select></label>
+        <span className="m3-toolbar-hint">Hover for details · click to select a country · zoom or save the chart</span></div>
+      <div className="m3-main-grid">
+        <Panel title="Country clusters — principal component analysis">
+          {clusters.length?<Chart option={pcaOption} height={490} onClick={e=>{if(e.data?.country)setCountry(e.data.country)}}/>:<Empty name="Country PCA"/>}
+          <Provenance data={data.clusters}/>
+        </Panel>
+        <Panel title={`Analysis: ${countryName(country)}`}>
+          {selectedCluster?<div className="m3-country-summary">
+            <div className="m3-key-figure"><span>Cluster</span><strong>{rget(selectedCluster,'group')}</strong></div>
+            <div className="m3-key-figure"><span>Stability</span><strong>{pretty(number(rget(selectedCluster,'stability')),3)}</strong></div>
+            <div className="m3-key-figure"><span>Individual silhouette</span><strong>{pretty(number(rget(selectedCluster,'silhouette_country')),3)}</strong></div>
+            <p>Cluster {rget(selectedCluster,'group')}: a model-derived grouping based on standardized structural indicators.</p>
+            <div className="m3-minilist"><strong>Hierarchical clustering</strong><span>{rget(selectedCluster,'group_hierarchical')}</span></div>
+            <div className="m3-minilist"><strong>Cluster with k=3</strong><span>{rget(selectedCluster,'group_k3')}</span></div>
+            <button className="m3-action m3-action-quiet" onClick={()=>setSection('profiles')}>Explore country profile <ChevronDown size={13}/></button>
+          </div>:<Empty name="Cluster details"/>}
+          <p className="m3-footnote">Clusters are indicative (14 countries), not a similarity percentage. PCA axes represent standardized components.</p>
+        </Panel>
+      </div>
+      <div className="m3-two-columns"><Panel title="Nearest countries — structural distance">
+        <div className="m3-list-lines">{rankings.filter(r=>rget(r,'measure')==='structural').sort((a,b)=>number(a.rank)-number(b.rank)).slice(0,6).map(r=><button key={countryOf(r)}
+          className="m3-rank-line" onClick={()=>{setCountry(countryOf(r));setSection('similarity')}}>
+          <span>#{rget(r,'rank')} · {countryName(countryOf(r),r)}</span><strong>{pretty(number(rget(r,'distance')),3)}</strong></button>)}</div>
+      </Panel><Panel title="How to interpret PCA">
+        <p className="m3-note">Each point represents a country. Colors indicate k-means clusters. Tunisia is initially selected. Proximity on two PCA axes does not replace structural distance across all variables.</p>
+        <p className="m3-footnote">The PC1/PC2 coordinates, clusters and stability scores come from <code>country_clusters.csv</code>.</p>
+      </Panel></div>
+    </>}
+
+    {section==='profiles'&&<>
+      <div className="m3-toolbar">{countryPicker}<label className="m3-labeled-select m3-select-wide">Indicator
+        <select value={metric} onChange={e=>setIndicator(e.target.value)}>{indicatorNames.map(x=><option value={x} key={x}>{x.replaceAll('_',' ')}</option>)}</select></label>
+        <DownloadButton rows={metricRows} filename={`m3_indicateur_${metric}.csv`}/></div>
+      <div className="m3-main-grid"><Panel title={`Compare countries · ${metric.replaceAll('_',' ')}`}>
+        {metricRows.length?<Chart option={indicatorsOption} height={510} onClick={e=>{if(e.data?.country)setCountry(e.data.country)}}/>:<Empty name="Indicator benchmark"/>}
+        <Provenance data={data.indicators}/>
+      </Panel><Panel title={`Country profile — ${countryName(country)}`}>
+        {countryProfile.length?<div className="m3-profile-list">{countryProfile.slice(0,30).map((r,i)=><div className="m3-profile-item" key={i}>
+          <span>{displayEnglishLabel(rget(r,'field','label'))}</span><strong>{rget(r,'value') ? (Number.isFinite(number(rget(r,'value'))) ? [rget(r,'value'),rget(r,'unit')].filter(Boolean).join(' ') : displayEnglishText(rget(r,'value'))) : displayEnglishText(rget(r,'text'))}</strong>
+          {rget(r,'rank')&&<small>Rank {rget(r,'rank')} / {rget(r,'n_countries')}</small>}
+        </div>)}</div>:<Empty name="Country profile"/>}
+        <Provenance data={data.profiles}/>
+      </Panel></div>
+      <Panel title="Comparison table — value, rank, trend and coverage"><DataGrid label="m3_indicateur_comparaison" rows={metricRows}
+        columns={[{key:'country',title:'ISO3'},{key:'indicator',title:'Indicator'},{key:'mean_window',title:'2010–2024 average'},
+          {key:'unit',title:'Unit'},{key:'rank_high_to_low',title:'Rank'},{key:'trend_per_year',title:'Trend / year'},
+          {key:'diff_vs_tun',title:'Difference vs Tunisia'},{key:'coverage',title:'Coverage'}]}/>
+        <p className="m3-footnote">Average values and coverage are read from country_benchmark.csv. Coverage below 0.8 is insufficient for a robust comparison.</p>
+      </Panel>
+    </>}
+
+    {section==='similarity'&&<>
+      <div className="m3-toolbar"><div className="m3-chip-row">
+        <FilterButton selected={measure==='structural'} onClick={()=>setMeasure('structural')}>Structure</FilterButton>
+        <FilterButton selected={measure==='trajectory'} onClick={()=>setMeasure('trajectory')}>Trajectory</FilterButton></div>
+        {countryPicker}<DownloadButton rows={selectedRanking} filename={`m3_similarite_${measure}.csv`}/></div>
+      <div className="m3-main-grid"><Panel title={measure==='structural'?'Distance to Tunisia · structure':'Similarity to Tunisia · trajectory'}>
+        {selectedRanking.length?<Chart option={rankingOption} height={505} onClick={e=>{if(e.data?.country)setCountry(e.data.country)}}/>:<Empty name="Similarity ranking"/>}
+        <Provenance data={data.ranking}/>
+      </Panel><Panel title={`Details: ${countryName(country)}`}>
+        {rankings.filter(r=>countryOf(r)===country).length?rankings.filter(r=>countryOf(r)===country).map((r,i)=><div className="m3-ranked-detail" key={i}>
+          <small>{rget(r,'measure')==='structural'?'Structure':'Trajectory'}</small>
+          <strong>Rank {rget(r,'rank')} / 13</strong><p>{rget(r,'measure')==='structural'?'Standardized structural distance':'Demand-growth trajectory correlation'}: {pretty(number(rget(r,rget(r,'measure')==='structural'?'distance':'correlation')),3)}</p>
+          {rget(r,'top5_share_tests')&&<span>Top-five stability: {rget(r,'top5_share_tests')}</span>}
+        </div>):<p className="m3-note">Select a country on the chart. Tunisia is the comparison target and is not ranked among its own neighbors.</p>}
+        <p className="m3-footnote">Structural distances and trajectory correlations use different units. No similarity percentage is calculated.</p>
+      </Panel></div>
+      <Panel title="Detailed ranking and supporting metrics"><DataGrid label={`m3_classement_${measure}`} rows={selectedRanking}
+        columns={[{key:'country',title:'Country'},{key:'measure',title:'Measure'},{key:'rank',title:'Rank'},
+          {key:'distance',title:'Distance'},{key:'correlation',title:'Correlation'},
+          {key:'top5_share_tests',title:'Stability top 5'},{key:'in_top5',title:'Top 5'}]}/></Panel>
+    </>}
+
+    {section==='shocks'&&<>
+      <div className="m3-toolbar"><div className="m3-chip-row">
+        <FilterButton selected={dynamicView==='shocks'} onClick={()=>setDynamicView('shocks')}>Historical shocks</FilterButton>
+        <FilterButton selected={dynamicView==='seasonality'} onClick={()=>setDynamicView('seasonality')}>Seasonality</FilterButton>
+        <FilterButton selected={dynamicView==='elasticity'} onClick={()=>setDynamicView('elasticity')}>Demand–GDP elasticity</FilterButton></div>
+        <label className="m3-labeled-select">Country <select value={shockCountry} onChange={e=>setShockCountry(e.target.value)}>
+          {countryOptions.map(c=><option key={c.code} value={c.code}>{c.label}</option>)}</select></label></div>
+      {dynamicView==='shocks'&&<><Panel title={`Deviation from trend · ${countryName(shockCountry)}`}>
+        {shockSorted.length?<Chart option={shockOption} height={380}/>:<Empty name="Shock classification"/>}
+        <p className="m3-footnote">Rawen’s selected configuration uses the eight years before the shock and a ±2% threshold. Classification is relative to Tunisia even when another country is selected. Status and robustness come from model outputs.</p>
+        <Provenance data={data.shocks}/>
+      </Panel><Panel title="Shock diagnostics"><DataGrid label="m3_chocs" rows={shockSorted}
+        columns={[{key:'annee_choc',title:'Year'},{key:'ecart_tendance_pct',title:'Deviation (%)'},
+          {key:'classification',title:'Classification'},{key:'part_pays_meme_sens',title:'Countries with same direction'},
+          {key:'data_quality',title:'Data quality'}]}/></Panel></>}
+      {dynamicView==='seasonality'&&<><div className="m3-toolbar m3-toolbar-secondary">
+        <label className="m3-labeled-select">Period <select value={seasonPeriod} onChange={e=>setSeasonPeriod(e.target.value)}>
+          <option value="2021_2025">2021–2025</option><option value="2020_2025">2020–2025</option></select></label>
+        <span className="m3-toolbar-hint">Select up to five countries to compare their seasonal curves.</span></div>
+        <div className="m3-chip-row m3-chip-overflow">{countryOptions.filter(c=>seasonality.some(r=>countryOf(r)===c.code)).map(c=><FilterButton key={c.code}
+          selected={compare.includes(c.code)} onClick={()=>setCompare(prev=>prev.includes(c.code)?prev.filter(x=>x!==c.code):prev.length<5?[...prev,c.code]:prev)}>{c.code}</FilterButton>)}</div>
+        <Panel title="Normalized seasonal profile · relative daily demand">
+          {seasonality.length?<Chart option={seasonOption} height={425}/>:<Empty name="Seasonal profiles"/>}
+          <Provenance data={data.seasonality}/><p className="m3-footnote">Index = daily demand in the month / average daily demand in the year. The dashboard does not recompute these indices.</p>
+        </Panel><Panel title="Seasonality: country comparison"><DataGrid label="m3_saisonnalite" rows={vals(data,'seasonality_summary').filter(r=>rget(r,'periode')===seasonPeriod)}
+          columns={[{key:'pays',title:'Country'},{key:'mois_pic',title:'Peak month'},{key:'mois_creux',title:'Lowest month'},
+            {key:'amplitude_pic_creux',title:'Amplitude'},{key:'correlation_avec_TUN',title:'Correlation with Tunisia'},
+            {key:'annees_completes',title:'Complete years'}]}/></Panel></>}
+      {dynamicView==='elasticity'&&<><Panel title={`Demand–GDP relationship · ${countryName(shockCountry)}`}>
+        {elasticities.length?<Chart option={elasticityOption} height={415}/>:<Empty name="Historical elasticities"/>}
+        <p className="m3-footnote">Rawen estimates the five-year elasticity. It is neither a causal effect nor the M1 What-If elasticity.</p>
+        <Provenance data={data.elasticity}/></Panel><Panel title="Data and estimation quality"><DataGrid label="m3_elasticites" rows={elasticities}
+          columns={[{key:'annee',title:'Year'},{key:'elasticite_5y',title:'Five-year elasticity'},
+            {key:'cagr_demande_pct',title:'Demand (%/year)'},{key:'cagr_pib_pct',title:'GDP (%/year)'},
+            {key:'origine',title:'Source'},{key:'qualite_donnees',title:'Data quality'}]}/></Panel></>}
+    </>}
+
+    {section==='forecast'&&<>
+      <div className="m3-toolbar">{countryPicker}<label className="m3-labeled-select">Granularity<select value={effectiveGranularity} onChange={e=>{setGranularity(e.target.value);setScope('');setHorizon('1')}}>
+        {granularities.map(g=><option key={g} value={g}>{englishChoice(g)}</option>)}</select></label>
+        <label className="m3-labeled-select">Horizon<select value={effectiveHorizon} onChange={e=>{setHorizon(e.target.value);setScope('')}}>
+          {horizonOptions.map(x=><option key={x} value={x}>{x}</option>)}</select></label>
+        <label className="m3-labeled-select">Scope<select value={effectiveScope} onChange={e=>setScope(e.target.value)}>
+          {availableScopes.map(s=><option key={s} value={s}>{englishChoice(s)}</option>)}</select></label>
+      </div>
+      <div className="m3-toolbar m3-toolbar-secondary"><div className="m3-chip-row">
+        <FilterButton selected={forecastMetric==='MASE'} onClick={()=>setForecastMetric('MASE')}>MASE</FilterButton>
+        <FilterButton selected={forecastMetric==='MAPE_pct'} onClick={()=>setForecastMetric('MAPE_pct')}>MAPE (%)</FilterButton></div>
+        <DownloadButton rows={forecastRows} filename="m3_erreurs_prevision.csv"/></div>
+      <Panel title={`Method comparison · ${countryName(country)} · ${englishChoice(effectiveGranularity)}`}>
+        {forecastRows.length?<Chart option={forecastOption} height={370}/>:<Empty name="Forecast-error benchmark"/>}
+        <Provenance data={data.forecast_errors}/>
+        <p className="m3-footnote">These results measure errors in historical predictions; M3 does not produce future forecasts. Methods using observed GDP/population ex post are excluded from the true-forecast ranking.</p>
+      </Panel>
+      <Panel title="Detailed methods and errors"><DataGrid label="m3_previsions" rows={forecastRows} columns={[
+        {key:'methode',title:'Method'},{key:'granularite',title:'Granularity'},
+        {key:'horizon',title:'Horizon'},{key:'perimetre',title:'Scope'},
+        {key:'MASE',title:'MASE'},{key:'MAPE_pct',title:'MAPE (%)'},
+        {key:'mase_vs_reference',title:'Relative to naive'},
+        {key:'best_true_forecast',title:'Best true forecast'},{key:'n_plis',title:'Folds'},
+      ]}/></Panel>
+    </>}
+
+    <div className="m3-bottom-status"><ShieldCheck size={15}/>
+      <span>Up to 14 countries · Indicative comparisons · No synthetic M3 data · Computations are performed by the models, not the browser</span>
+      <span>{overview?.latest_run?.run_id||'Existing results / no application run'}</span></div>
+  </div>;
+}

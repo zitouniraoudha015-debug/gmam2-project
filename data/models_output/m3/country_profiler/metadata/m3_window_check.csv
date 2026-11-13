@@ -1,0 +1,6 @@
+window,years,all_core_indicators_usable,every_year_present,lowest_coverage,where,spearman_vs_chosen,closest_5,same_closest_5_as_chosen
+2010-2024,15.0,True,False,0.933,TUN / primary_energy_per_capita,1.0,"MDA, EGY, DZA, JOR, THA",True
+2015-2019,,,,,,0.951,"MDA, JOR, DZA, EGY, THA",True
+2015-2024,10.0,True,False,0.9,TUN / primary_energy_per_capita,0.978,"MDA, JOR, EGY, DZA, THA",True
+2018-2022,5.0,True,True,1.0,TUN / electricity_demand_twh,0.978,"MDA, JOR, EGY, DZA, THA",True
+2020-2024,,,,,,0.989,"MDA, EGY, JOR, DZA, THA",True

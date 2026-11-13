@@ -1,0 +1,5 @@
+name,co2_reduction_pct,cost_billion,import_dependency_pct,renewable_share_pct,feasibility,source
+Reference,0,31.0,29.6,28.2,BASELINE,SYNTHETIC_GENERATOR
+Balanced transition,36.8,28.4,18.2,48.6,ILLUSTRATIVE,SYNTHETIC_GENERATOR
+High renewables,42.5,29.6,16.1,55.9,ILLUSTRATIVE,SYNTHETIC_GENERATOR
+Stress case,28.1,25.1,21.8,42.7,INFEASIBLE_DEMO,SYNTHETIC_GENERATOR

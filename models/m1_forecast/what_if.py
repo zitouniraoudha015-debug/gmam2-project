@@ -1,0 +1,2 @@
+from whatif_engine.main import run
+if __name__ == '__main__':run()
