@@ -1,5 +1,5 @@
 {
- "note": "Final selection: 6 charts in story order (how much, who, growth, supply vs demand, supply mix).",
+ "note": "Final selection: 8 charts in story order (how much, who, growth, supply vs demand, capacity, supply mix).",
  "charts": [
   {
    "order": 1,
@@ -35,29 +35,46 @@
   },
   {
    "order": 3,
+   "id": "sector_group_donut_2020",
+   "file": "sector_group_donut_2020.json",
+   "png": "sector_group_donut_2020.png",
+   "title": "HT+MT sales by sector group, 2020",
+   "type": "donut",
+   "section": "Sales",
+   "story_step": "3. Who consumes? (sector groups)",
+   "takeaway": "Industry takes 60% of the 7,537 GWh sold to medium- and high-voltage customers; water and agricultural pumping 20%, services, tourism and transport 20%.",
+   "reason": "The structure at a glance: of the 7,537 GWh sold to medium- and high-voltage customers in 2020, industry takes 60%, water and agricultural pumping 20%, services, tourism and transport 20%. Uses the source's own industry subtotal (4,552 GWh).",
+   "caveats": [
+    "Same 13 sectors and total as 'HT+MT sales by sector, ranked (2020)'; here they are grouped. Industry = the 8 industrial sectors = the source's INDUSTRIES subtotal (4,552 GWh).",
+    "The source's 'other' subtotal (2,985 GWh) is split here into pumping (water + agriculture) and services (services, tourism, transport).",
+    "The source table covers high AND medium voltage together (2020: HT 1,178 + MT 6,359 = 7,537 GWh)."
+   ]
+  },
+  {
+   "order": 4,
    "id": "sector_ranked_bar",
    "file": "sector_ranked_bar.json",
    "png": "sector_ranked_bar.png",
    "title": "HT+MT sales by sector, ranked (2020)",
    "type": "hbar",
    "section": "Sales",
-   "story_step": "3. Who consumes? (industry and services)",
+   "story_step": "4. Who consumes? (sector detail)",
    "takeaway": "Building materials is the largest consumer (1,253 GWh); Paper & publishing the smallest (80 GWh).",
-   "reason": "Inside medium and high voltage: building materials lead, then miscellaneous industry, services and water pumping. 2020 table, total checked against HT+MT sales (7,537 GWh).",
+   "reason": "The drill-down of the previous chart: the same 7,537 GWh across all 13 sectors, building materials first, then miscellaneous industry, services and water pumping. Shows what the groups hide.",
    "caveats": [
     "'Sales by sector' is the table 'HT-MT sales by sector': it covers high AND medium voltage together (checked: 2020 HT 1,178 + MT 6,359 = 7,537 GWh = sum of sectors).",
     "Years available: 2008-2010, 2014-2015, 2019-2020."
    ]
   },
   {
-   "order": 4,
+   "order": 5,
    "id": "sales_growth_by_period",
    "file": "sales_growth_by_period.json",
    "png": "sales_growth_by_period.png",
    "title": "How fast do sales grow?",
    "type": "bar",
    "section": "Sales",
-   "story_step": "4. How fast does it grow?",
+   "story_step": "5. How fast does it grow?",
    "takeaway": "Average yearly growth of domestic sales slowed from 4.8% (2000–2010) to 2.6% (2010–2019) and 1.1% (2019–2025); high voltage went from +3.6% to -0.3%.",
    "reason": "Average yearly growth by period and voltage level: growth slows from 4.8% to 2.6% to 1.1% a year, with high voltage flat or falling. Endpoints are years with data for all three levels, so no gaps.",
    "caveats": [
@@ -67,14 +84,14 @@
    ]
   },
   {
-   "order": 5,
+   "order": 6,
    "id": "peak_vs_capacity",
    "file": "peak_vs_capacity.json",
    "png": "peak_vs_capacity.png",
    "title": "Peak demand vs installed capacity",
    "type": "line",
    "section": "Supply",
-   "story_step": "5. Does supply keep up?",
+   "story_step": "6. Does supply keep up?",
    "takeaway": "Peak demand rose from 1,600 MW (2000) to 4,837 MW (2025); installed capacity reached 6,155 MW in 2025.",
    "reason": "Peak demand tripled to 4,837 MW while installed capacity reached 6,155 MW. CAUTION: the capacity line changes definition (gross to net) between 2015 and 2019 (marked on the chart), so compare capacity only within each segment. The peak line is consistent.",
    "caveats": [
@@ -83,14 +100,31 @@
    ]
   },
   {
-   "order": 6,
+   "order": 7,
+   "id": "capacity_by_type_stacked",
+   "file": "capacity_by_type_stacked.json",
+   "png": "capacity_by_type_stacked.png",
+   "title": "STEG installed capacity by plant type",
+   "type": "stacked_bar",
+   "section": "Supply",
+   "story_step": "7. What is the capacity made of?",
+   "takeaway": "STEG-owned capacity grew from 2,385 MW (2002) to 5,955 MW (2025), with combined-cycle plants rising from 364 to 2,528 MW; solar PV appears from 2019.",
+   "reason": "How STEG's own fleet was built: combined cycle 364 to 2,528 MW, gas turbines the other pillar, solar PV from 2019. Adds the composition behind the capacity line, and contrasts with the generation mix next. Same gross-to-net CAUTION as the previous chart, marked on the chart; report gaps stay visible.",
+   "caveats": [
+    "Each STEG report covers only a few years, so some years are missing (gaps are not interpolated).",
+    "STEG plants only: independent producers (IPP) and private renewable plants are excluded.",
+    "Installed capacity changes definition between reports: 2002-2015 tables are 'puissances installees brutes' (gross), the 2019-2020 table is 'installees nettes' (net) and 2024-2025 is 'puissance installee'. The series is therefore not strictly comparable across 2015 -> 2019 (e.g. STEG steam plants 1,040 -> 660 MW); compare within each window. Peak demand has no such break."
+   ]
+  },
+  {
+   "order": 8,
    "id": "generation_mix_donut_2025",
    "file": "generation_mix_donut_2025.json",
    "png": "generation_mix_donut_2025.png",
    "title": "Electricity generation mix, 2025 (by equipment)",
    "type": "donut",
    "section": "Supply",
-   "story_step": "6. What supplies it?",
+   "story_step": "8. What supplies it?",
    "takeaway": "Combined cycle supplies 75% of the 19,510 GWh reported; wind + hydro + solar = 1.6%.",
    "reason": "Closes the story: 75% of the 19,510 GWh comes from combined-cycle plants, 21% from gas turbines, and wind + hydro + solar only 1.6%. Single-year share, no gaps.",
    "caveats": [

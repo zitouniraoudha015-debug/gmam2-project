@@ -1,0 +1,36 @@
+{
+ "id": "sector_group_donut_2020",
+ "type": "donut",
+ "section": "Sales",
+ "title": "HT+MT sales by sector group, 2020",
+ "takeaway": "Industry takes 60% of the 7,537 GWh sold to medium- and high-voltage customers; water and agricultural pumping 20%, services, tourism and transport 20%.",
+ "x": {
+  "label": "Sector group",
+  "unit": "category",
+  "values": [
+   "Industry (8 sectors)",
+   "Water & agricultural pumping",
+   "Services, tourism & transport"
+  ]
+ },
+ "series": [
+  {
+   "name": "HT+MT sales 2020",
+   "unit": "GWh",
+   "values": [
+    4552.0,
+    1509.0,
+    1476.0
+   ],
+   "group": "ht+mt_sales_2020"
+  }
+ ],
+ "annotations": [],
+ "source": "STEG annual reports 2005-2025 (data/kabil)",
+ "caveats": [
+  "Same 13 sectors and total as 'HT+MT sales by sector, ranked (2020)'; here they are grouped. Industry = the 8 industrial sectors = the source's INDUSTRIES subtotal (4,552 GWh).",
+  "The source's 'other' subtotal (2,985 GWh) is split here into pumping (water + agriculture) and services (services, tourism, transport).",
+  "The source table covers high AND medium voltage together (2020: HT 1,178 + MT 6,359 = 7,537 GWh)."
+ ],
+ "year": 2020
+}

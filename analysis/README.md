@@ -2,7 +2,7 @@
 
 Builds the feature tables and the 5 website charts (JSON) from the team data.
 
-> The STEG annual-report charts (cleaning, 63 charts in `outputs/kabil/gallery.html`, and the 6 final charts in `outputs/kabil/final/`) live in [`kabil/`](kabil/README.md) and have their own pipeline: `python -m analysis.kabil.run_all`, then `python -m analysis.kabil.final_charts`.
+> The STEG annual-report charts (cleaning, 63 charts in `outputs/kabil/gallery.html`, and the 8 final charts in `outputs/kabil/final/`) live in [`kabil/`](kabil/README.md) and have their own pipeline: `python -m analysis.kabil.run_all`, then `python -m analysis.kabil.final_charts`.
 
 ## Run (PowerShell, from the repo root, e.g. D:\gmam2-project)
     git pull

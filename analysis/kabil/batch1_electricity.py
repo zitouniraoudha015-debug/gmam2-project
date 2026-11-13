@@ -144,9 +144,9 @@ CAPT = {"Combined cycle": r"(S T E G|STEG) — Cycles? Combinés?", "Steam": r"(
 capt = pd.DataFrame({k: S.pull(k, "installed_capacity", "^Installed capacity — " + p, "MW", exclude="IPP|HORS|TOTAL") for k, p in CAPT.items()}).sort_index()
 cy = capt.dropna(thresh=4).index.tolist()
 add(R.make_spec("capacity_by_type_stacked", "stacked_bar", "Supply", "STEG installed capacity by plant type",
-    f"STEG-owned capacity grew from {capt.loc[cy[0]].sum():,.0f} MW ({cy[0]}) to {capt.loc[cy[-1]].sum():,.0f} MW ({cy[-1]}); solar and wind are the newest additions.",
+    f"STEG-owned capacity grew from {capt.loc[cy[0]].sum():,.0f} MW ({cy[0]}) to {capt.loc[cy[-1]].sum():,.0f} MW ({cy[-1]}), with combined-cycle plants rising from {capt.loc[cy[0], 'Combined cycle']:,.0f} to {capt.loc[cy[-1], 'Combined cycle']:,.0f} MW; solar PV appears from 2019.",
     dict(YEAR, values=cy), [dict(name=k, unit="MW", values=capt.loc[cy, k].fillna(0).tolist()) for k in capt.columns], SRC,
-    [CAVEAT_GAPS, "STEG plants only: independent producers (IPP) and private renewable plants are excluded."]))
+    [CAVEAT_GAPS, "STEG plants only: independent producers (IPP) and private renewable plants are excluded.", NEWCAP]))
 c25v = capt.loc[2025].dropna()
 add(R.make_spec("capacity_mix_donut_2025", "donut", "Supply", "STEG installed capacity by plant type, 2025",
     f"{c25v.idxmax()} is {c25v.max()/c25v.sum()*100:.0f}% of the {c25v.sum():,.0f} MW owned by STEG; renewables (wind, hydro, solar) are {c25v[[k for k in ['Wind','Hydro','Solar PV'] if k in c25v]].sum()/c25v.sum()*100:.0f}%.",

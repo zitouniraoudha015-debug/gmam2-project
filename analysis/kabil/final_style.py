@@ -18,10 +18,17 @@ FONT = [f for f in ("Inter", "Segoe UI", "Helvetica Neue", "Arial") if f in _AVA
 
 # text and structure colours (dark enough to read: all >= 4.5:1 on white except the source note)
 INK, INK2, MUTED, GRID, AXIS, FAINT = "#0f1420", "#374151", "#5f6b7a", "#e2e6ec", "#b5bdc9", "#7b8696"
-# categorical palette, fixed order (colour follows the entity, never the rank).  Validated with dataviz validate_palette.js (light):
-# lightness band, chroma, normal-vision floor and 3:1 contrast on white all PASS; colour-blind separation is in the 6-8 band, so every
-# chart also names its series (direct labels / list), never colour alone.
-PAL = ["#1d5fd6", "#e8590c", "#0b8f63", "#b7791f", "#c2255c", "#6741d9"]     # blue, orange, green, gold, magenta, violet
+# Colours. The colour follows the ENTITY, never its rank: the same source has the same colour in every final chart.
+# All sets below were checked with the dataviz validate_palette.js (light mode):
+#   generation sources (adjacent pairs in ring / stack order): lightness band, chroma, normal-vision >= 15 and colour-blind >= 8 PASS
+#       (tightest neighbours: orange/magenta dE 15.7 normal / 14.7 colour-blind; blue/wind-green 25; blue/solar-amber 43). Hydro and solar
+#       slices are often too thin to see, so the visible neighbours of the big blue slice (wind, steam) were also checked pairwise.
+#       Amber solar is 2.1:1 on white (WARN), which is why every slice / series is also named in a label or list, never colour alone.
+#   voltage levels (all pairs) and sector groups (all pairs): all PASS.
+BLUE, ORANGE, GREEN, CYAN, VIOLET, MAGENTA, AMBER = "#1d5fd6", "#e8590c", "#0b8f63", "#0891b2", "#7048e8", "#c2255c", "#e8a400"
+PAL = [BLUE, ORANGE, GREEN, CYAN, VIOLET, MAGENTA]
+GEN_COLORS = {"Combined cycle": BLUE, "Steam plants": MAGENTA, "Gas turbines": ORANGE, "Hydro": VIOLET, "Wind": GREEN, "Solar": AMBER}   # ring / stack order
+VOLT_COLORS = {"BT": BLUE, "MT": ORANGE, "HT": GREEN}
 OTHER = "#8a93a1"
 W, H, DPI = 11.5, 7.0, 200
 M = 0.05          # left margin shared by title, subtitle, legend, y-axis label, note and source
@@ -46,11 +53,11 @@ def num(v: float, nd: int = 0) -> str: return f"{v:,.{nd}f}"
 def fit_text(fig, x: float, y: float, text: str, max_w: float, **kw):
     """Wrap `text` by its measured width (figure fraction), so it fits whichever font is installed."""
     r = fig.canvas.get_renderer()
-    for width in range(160, 28, -3):
+    for width in range(160, 9, -2):
         t = fig.text(x, y, textwrap.fill(text, width), **kw)
         if t.get_window_extent(r).width / (W * DPI) <= max_w: return t
         t.remove()
-    return fig.text(x, y, textwrap.fill(text, 28), **kw)
+    return fig.text(x, y, textwrap.fill(text, 10), **kw)
 
 
 def frame(spec: dict, note: str | None = None):
@@ -71,16 +78,25 @@ def check_bounds(fig, name: str):
     fig.canvas.draw()                                   # legend/tick positions are only final after a draw pass
     r = fig.canvas.get_renderer(); w, h = fig.bbox.width, fig.bbox.height
     texts = list(fig.texts) + [t for ax in fig.axes for t in ax.texts] + [t for lg in fig.legends for t in lg.get_texts()]
+    tick_texts = []
     for ax in fig.axes:
         for axis, (lo, hi) in ((ax.xaxis, sorted(ax.get_xlim())), (ax.yaxis, sorted(ax.get_ylim()))):
             for tick in axis.get_major_ticks():
-                if lo - 1e-9 <= tick.get_loc() <= hi + 1e-9: texts.append(tick.label1)
+                if lo - 1e-9 <= tick.get_loc() <= hi + 1e-9: tick_texts.append(tick.label1)
         texts += [ax.xaxis.label, ax.yaxis.label]
+    texts += tick_texts
     for t in texts:
         if not t.get_visible() or not t.get_text().strip(): continue
         bb = t.get_window_extent(r)
         if bb.x0 < -2 or bb.y0 < -2 or bb.x1 > w + 2 or bb.y1 > h + 2:
             raise AssertionError(f"{name}: text leaves the canvas: {t.get_text()[:50]!r}")
+    # figure-level texts (title, subtitle, notes, labels beside donuts) must not overlap each other
+    ft = [(t, t.get_window_extent(r)) for t in fig.texts if t.get_visible() and t.get_text().strip()]
+    ft += [(t, t.get_window_extent(r)) for t in tick_texts if t.get_visible() and t.get_text().strip()]      # notes must not touch axis labels either
+    for i, (a, ba) in enumerate(ft):
+        for b, bb in ft[i + 1:]:
+            if ba.x0 < bb.x1 - 2 and bb.x0 < ba.x1 - 2 and ba.y0 < bb.y1 - 2 and bb.y0 < ba.y1 - 2:
+                raise AssertionError(f"{name}: texts overlap: {a.get_text()[:30]!r} / {b.get_text()[:30]!r}")
 
 
 def style_axes(ax):
@@ -88,6 +104,13 @@ def style_axes(ax):
     ax.spines["bottom"].set_color(AXIS); ax.spines["bottom"].set_linewidth(1.2)
     ax.grid(axis="y", color=GRID, lw=1.0); ax.grid(axis="x", visible=False); ax.set_axisbelow(True)
     ax.tick_params(axis="both", length=0, labelsize=13, pad=9)
+
+
+def mark_break(ax, vx: float, text: str):
+    """Dashed vertical marker with a label, e.g. where the source changes the definition of a series."""
+    ax.axvline(vx, color=AXIS, lw=1.8, ls=(0, (5, 4)), zorder=1)
+    ax.text(vx, ax.get_ylim()[1] * 0.985, text, ha="center", va="top", fontsize=12, color=MUTED, linespacing=1.3,
+            bbox=dict(facecolor="white", edgecolor="none", pad=3.5), zorder=2)
 
 
 def legend_row(fig, ax, handles, labels):
@@ -122,11 +145,7 @@ def draw_line(spec: dict, out, colors: list[str] | None = None, note: str | None
     ax.set_ylabel(series[0]["unit"], fontsize=13)
     ax.yaxis.set_label_coords((M + 0.008 - ax.get_position().x0) / ax.get_position().width, 0.5)
     style_axes(ax)
-    if vline:                                                           # dashed vertical marker, e.g. a change of definition in the source data
-        vx, vtxt = vline
-        ax.axvline(vx, color=AXIS, lw=1.8, ls=(0, (5, 4)), zorder=1)
-        ax.text(vx, ax.get_ylim()[1] * 0.985, vtxt, ha="center", va="top", fontsize=12, color=MUTED, linespacing=1.3,
-                bbox=dict(facecolor="white", edgecolor="none", pad=3.5), zorder=2)
+    if vline: mark_break(ax, *vline)
     if labels_end:                                                      # value labels at the right end; the higher one sits above, the lower below
         ordered = sorted(ends, key=lambda e: -e[2])
         for r, (k, x, v) in enumerate(ordered):
@@ -164,7 +183,7 @@ def draw_donut(spec: dict, out, labels: list[str] | None = None, colors: list[st
     y = (area_top + area_bottom) / 2 + step * (n - 1) / 2
     for i in range(n):
         fig.add_artist(Line2D([x_dot], [y], marker="o", ms=15, color=cols[i], transform=fig.transFigure, linestyle="none"))
-        fig.text(x_name, y + 0.015, names[i], fontsize=18, color=INK, va="center", ha="left")
+        fit_text(fig, x_name, y - 0.006, names[i], x_val - 0.115 - x_name, fontsize=18, color=INK, va="bottom", ha="left", linespacing=1.12)   # long names wrap, never touch the %
         fig.text(x_name, y - 0.028, f"{num(vals[i])} {s['unit']}", fontsize=13.5, color=MUTED, va="center", ha="left")
         fig.text(x_val, y, f"{vals[i] / tot * 100:.1f}%", fontsize=24, color=INK, va="center", ha="right", fontweight="bold")
         y -= step
@@ -229,6 +248,40 @@ def draw_grouped_bars(spec: dict, out, colors: list[str] | None = None, note: st
     ax.axhline(0, color=AXIS, lw=1.4, zorder=2)
     handles = [Line2D([0], [0], marker="s", ms=13, color=cols[k], linestyle="none") for k in range(n)]
     legend_row(fig, ax, handles, [s["name"] for s in series])
+    check_bounds(fig, spec["id"])
+    fig.savefig(out, dpi=DPI)
+    plt.close(fig)
+
+
+# ------------------------------------------------------------------ stacked bars on a true year axis (report gaps stay visible)
+@styled
+def draw_stacked_bars(spec: dict, out, colors: list[str], labels: list[str] | None = None, note: str | None = None,
+                      vline: tuple[float, str] | None = None):
+    fig, y0 = frame(spec, note)
+    top = y0 - 0.095
+    ax = fig.add_axes([0.135, 0.19, 0.835, top - 0.19])
+    xs = np.array(spec["x"]["values"], dtype=float); series = spec["series"]
+    names = labels or [s["name"] for s in series]
+    data = np.array([[0 if v is None else v for v in s["values"]] for s in series], dtype=float)
+    bottom = np.zeros(len(xs))
+    for k in range(len(series)):
+        ax.bar(xs, data[k], bottom=bottom, width=0.78, color=colors[k], edgecolor="white", linewidth=1.3, zorder=3)
+        bottom += data[k]
+    ax.set_ylim(0, bottom.max() * 1.2)
+    ax.set_xlim(xs.min() - 1.3, xs.max() + 1.5)
+    ax.set_xticks([x for x in range(int(xs.min()), int(xs.max()) + 1) if x % 5 == 0])
+    ax.yaxis.set_major_formatter(lambda v, _: num(v))
+    ax.set_ylabel(series[0]["unit"], fontsize=13)
+    ax.yaxis.set_label_coords((M + 0.008 - ax.get_position().x0) / ax.get_position().width, 0.5)
+    style_axes(ax)
+    if vline: mark_break(ax, *vline)
+    # total above the first bar and above the last bar of each run of consecutive report years
+    runs = [i for i in range(len(xs)) if i == 0 or i == len(xs) - 1 or xs[i + 1] - xs[i] > 1]
+    for i in runs:
+        ax.annotate(num(bottom[i]), (xs[i], bottom[i]), xytext=(0, 8), textcoords="offset points", ha="center", va="bottom",
+                    fontsize=12.5, fontweight="bold", color=INK2, zorder=4)
+    handles = [Line2D([0], [0], marker="s", ms=13, color=colors[k], linestyle="none") for k in range(len(series))]
+    legend_row(fig, ax, handles, names)
     check_bounds(fig, spec["id"])
     fig.savefig(out, dpi=DPI)
     plt.close(fig)
