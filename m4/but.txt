@@ -1,0 +1,1 @@
+objectif de m4: un programme Python qui reçoit les données énergétiques et les contraintes, simule plusieurs scénarios, puis cherche les plans d'investissement et de production qui respectent les objectifs.
