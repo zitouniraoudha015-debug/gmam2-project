@@ -11,7 +11,8 @@ from . import series as S, final_style as F
 from .render import CHARTS, KABIL_OUT, ZOOM_CSS, ZOOM_JS, embed_img, make_spec
 
 FINAL = KABIL_OUT / "final"
-PNG = FINAL / "png"          # the 8 PNGs live here; JSON, index.json, final.html and dashboard.html stay in final/
+PNG = FINAL / "png"          # the 8 PNGs live here
+JSON = FINAL / "json"        # the 8 chart JSON files live here; index.json, final.html and dashboard.html stay in final/
 SRC = "STEG annual reports 2005-2025 (data/kabil)"
 G = "GWh"
 
@@ -137,20 +138,20 @@ def build() -> list[dict]:
     if not (CHARTS / "index.json").exists():
         sys.exit("charts/ is missing: run `python -m analysis.kabil.run_all` first (charts/ is git-ignored and rebuilt on demand).")
     FINAL.mkdir(parents=True, exist_ok=True)
-    PNG.mkdir(parents=True, exist_ok=True)
-    for old in list(FINAL.glob("*")) + list(PNG.glob("*")):
+    PNG.mkdir(parents=True, exist_ok=True); JSON.mkdir(parents=True, exist_ok=True)
+    for old in list(FINAL.glob("*")) + list(PNG.glob("*")) + list(JSON.glob("*")):
         if old.is_file(): old.unlink()
     out = []
     for n, (cid, step, why) in enumerate(STORY, 1):
         if cid in BUILT:
             spec = BUILT[cid]()
-            (FINAL / f"{cid}.json").write_text(json.dumps(spec, indent=1, ensure_ascii=False, allow_nan=False), encoding="utf-8")
+            (JSON / f"{cid}.json").write_text(json.dumps(spec, indent=1, ensure_ascii=False, allow_nan=False), encoding="utf-8")
         else:
-            shutil.copy2(CHARTS / f"{cid}.json", FINAL / f"{cid}.json")           # spec identical to the one in the 63-chart set
-            spec = json.loads((FINAL / f"{cid}.json").read_text(encoding="utf-8"))
+            shutil.copy2(CHARTS / f"{cid}.json", JSON / f"{cid}.json")           # spec identical to the one in the 63-chart set
+            spec = json.loads((JSON / f"{cid}.json").read_text(encoding="utf-8"))
         draw(cid, spec, PNG / f"{cid}.png")
         validate(spec, PNG / f"{cid}.png")
-        out.append(dict(order=n, id=cid, file=f"{cid}.json", png=f"png/{cid}.png", title=spec["title"], type=spec["type"], section=spec["section"],
+        out.append(dict(order=n, id=cid, file=f"json/{cid}.json", png=f"png/{cid}.png", title=spec["title"], type=spec["type"], section=spec["section"],
                         story_step=step, takeaway=spec["takeaway"], reason=why, caveats=spec["caveats"]))
     (FINAL / "index.json").write_text(json.dumps(dict(note=f"Final selection: {len(out)} charts in story order (how much, who, growth, supply vs demand, capacity, supply mix).", charts=out),
                                                   indent=1, ensure_ascii=False), encoding="utf-8")
