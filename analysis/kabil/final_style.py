@@ -29,6 +29,9 @@ BLUE, ORANGE, GREEN, CYAN, VIOLET, MAGENTA, AMBER = "#1d5fd6", "#e8590c", "#0b8f
 PAL = [BLUE, ORANGE, GREEN, CYAN, VIOLET, MAGENTA]
 GEN_COLORS = {"Combined cycle": BLUE, "Steam plants": MAGENTA, "Gas turbines": ORANGE, "Hydro": VIOLET, "Wind": GREEN, "Solar": AMBER}   # ring / stack order
 VOLT_COLORS = {"BT": BLUE, "MT": ORANGE, "HT": GREEN}
+# Dashboard dark mode (validate_palette.js --mode dark): the colours above pass unchanged on a dark surface except amber, whose
+# lightness is above the dark band; AMBER_DARK passes (all checks, 3:1 contrast). SLATE is the neutral "total" colour.
+AMBER_DARK, SLATE, SLATE_DARK = "#c98500", "#374151", "#cbd5e1"
 OTHER = "#8a93a1"
 W, H, DPI = 11.5, 7.0, 200
 M = 0.05          # left margin shared by title, subtitle, legend, y-axis label, note and source

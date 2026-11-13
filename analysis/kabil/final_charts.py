@@ -153,6 +153,8 @@ def build() -> list[dict]:
     (FINAL / "index.json").write_text(json.dumps(dict(note=f"Final selection: {len(out)} charts in story order (how much, who, growth, supply vs demand, capacity, supply mix).", charts=out),
                                                   indent=1, ensure_ascii=False), encoding="utf-8")
     write_html(out)
+    from .final_dashboard import build as build_dashboard       # offline dashboard from the same JSON files
+    build_dashboard()
     return out
 
 

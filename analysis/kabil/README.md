@@ -16,7 +16,7 @@ Git-ignored, rebuilt by `run_all`: `outputs/kabil/charts/` (63 PNG + JSON) and `
 Single steps: `python -m analysis.kabil.clean`, `...batch1_electricity`, `...batch2_gas`, `...batch3_energy_prices`, `...batch4_infrastructure`, `...check`.
 
 ## Outputs (`analysis/outputs/kabil/`)
-- `final/` - the 8 final charts in story order (what the API serves): `<id>.png` (2300x1400 px, modern style), `<id>.json`, `index.json` (ranked, with story step, reason and caveats), `final.html` (images embedded).
+- `final/` - the 8 final charts in story order (what the API serves): `<id>.png` (2300x1400 px, modern style), `<id>.json`, `index.json` (ranked, with story step, reason and caveats), `final.html` (images embedded) and **`dashboard.html`**: one offline page with a KPI row and the 8 charts as interactive SVG (hover tooltips, light/dark mode, responsive), computed in the browser from `final/*.json`.
   Story: 1 `sales_total_trend` (how much); 2 `sales_voltage_donut_2025`, 3 `sector_group_donut_2020`, 4 `sector_ranked_bar` (who: voltage, sector groups, sector detail); 5 `sales_growth_by_period` (growth);
   6 `peak_vs_capacity` (supply vs demand), 7 `capacity_by_type_stacked` (capacity mix), 8 `generation_mix_donut_2025` (generation mix). Charts 6 and 7 carry the gross-to-net capacity break (marked).
 - `gallery.html` - all 63 charts with title, type, section, takeaway and id (images embedded, filter by section)
@@ -26,7 +26,7 @@ Single steps: `python -m analysis.kabil.clean`, `...batch1_electricity`, `...bat
 ## Files
 - `clean.py` tidy loader + quality report; `series.py` curated series access; `render.py` JSON + PNG + gallery;
   `batchlib.py` helpers; `batch*.py` chart definitions; `check.py` JSON/PNG checks; `run_all.py`;
-  `final_charts.py` the final 8-chart story (builds `sales_growth_by_period` and `sector_group_donut_2020` from the data and writes `final/`); `final_style.py` the modern chart style used only by `final/`.
+  `final_charts.py` the final 8-chart story (builds `sales_growth_by_period` and `sector_group_donut_2020` from the data and writes `final/`); `final_style.py` the modern chart style used only by `final/`; `final_dashboard.py` builds `final/dashboard.html` (also run by `final_charts`; it only needs `final/`, so `python -m analysis.kabil.final_dashboard` works without `charts/`).
 
 ## Style of the final charts (`final_style.py`)
 Bold 32 pt title, grey takeaway as subtitle, small grey note and source, no top/right spines, light horizontal gridlines, thousands separators, legends above the plot, 200 dpi.
