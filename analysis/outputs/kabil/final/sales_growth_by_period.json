@@ -1,0 +1,65 @@
+{
+ "id": "sales_growth_by_period",
+ "type": "bar",
+ "section": "Sales",
+ "title": "How fast do sales grow?",
+ "takeaway": "Average yearly growth of domestic sales slowed from 4.8% (2000–2010) to 2.6% (2010–2019) and 1.1% (2019–2025); high voltage went from +3.6% to -0.3%.",
+ "x": {
+  "label": "Period",
+  "unit": "period",
+  "values": [
+   "2000–2010",
+   "2010–2019",
+   "2019–2025"
+  ]
+ },
+ "series": [
+  {
+   "name": "Low voltage (BT)",
+   "unit": "% per year",
+   "values": [
+    5.43,
+    4.14,
+    1.76
+   ],
+   "group": "low_voltage_(bt)"
+  },
+  {
+   "name": "Medium voltage (MT)",
+   "unit": "% per year",
+   "values": [
+    4.46,
+    1.56,
+    0.36
+   ],
+   "group": "medium_voltage_(mt)"
+  },
+  {
+   "name": "High voltage (HT)",
+   "unit": "% per year",
+   "values": [
+    3.61,
+    -0.27,
+    1.14
+   ],
+   "group": "high_voltage_(ht)"
+  },
+  {
+   "name": "Total (BT+MT+HT)",
+   "unit": "% per year",
+   "values": [
+    4.78,
+    2.59,
+    1.13
+   ],
+   "group": "total_(bt+mt+ht)"
+  }
+ ],
+ "annotations": [],
+ "source": "STEG annual reports 2005-2025 (data/kabil)",
+ "caveats": [
+  "Compound average yearly growth between the first and last year of each period (BT+MT+HT domestic sales; exports and fraud adjustments excluded).",
+  "The 2019-2025 period includes the 2020 fall (BT -4.1%, MT -8.6%).",
+  "Period ends (2000, 2010, 2019, 2025) are years with data for all three voltage levels; MT is missing for 2011-2012, which does not affect these endpoints."
+ ]
+}

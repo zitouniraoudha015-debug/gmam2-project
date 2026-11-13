@@ -1,5 +1,5 @@
 {
- "note": "Final selection: 6 charts in story order (how much, who, growth, supply vs demand).",
+ "note": "Final selection: 6 charts in story order (how much, who, growth, supply vs demand, supply mix).",
  "charts": [
   {
    "order": 1,
@@ -51,18 +51,19 @@
   },
   {
    "order": 4,
-   "id": "sales_growth_heatmap",
-   "file": "sales_growth_heatmap.json",
-   "png": "sales_growth_heatmap.png",
-   "title": "Year-over-year growth of sales by voltage level",
-   "type": "heatmap",
+   "id": "sales_growth_by_period",
+   "file": "sales_growth_by_period.json",
+   "png": "sales_growth_by_period.png",
+   "title": "How fast do sales grow?",
+   "type": "bar",
    "section": "Sales",
    "story_step": "4. How fast does it grow?",
-   "takeaway": "Low-voltage and medium-voltage sales fell in 2020; high-voltage sales are the most volatile (colour scale centred on 0%).",
-   "reason": "Year-over-year growth by voltage level: steady growth most years, the 2020 drop (BT -4.1%, MT -8.6%) and volatile high voltage. Years without a consecutive previous year are not shown.",
+   "takeaway": "Average yearly growth of domestic sales slowed from 4.8% (2000–2010) to 2.6% (2010–2019) and 1.1% (2019–2025); high voltage went from +3.6% to -0.3%.",
+   "reason": "Average yearly growth by period and voltage level: growth slows from 4.8% to 2.6% to 1.1% a year, with high voltage flat or falling. Endpoints are years with data for all three levels, so no gaps.",
    "caveats": [
-    "Computed from consecutive years only; growth around 2011-2012 and 2016-2018 gaps is not shown.",
-    "Colour scale diverging around 0% (blue = decline, red = growth)."
+    "Compound average yearly growth between the first and last year of each period (BT+MT+HT domestic sales; exports and fraud adjustments excluded).",
+    "The 2019-2025 period includes the 2020 fall (BT -4.1%, MT -8.6%).",
+    "Period ends (2000, 2010, 2019, 2025) are years with data for all three voltage levels; MT is missing for 2011-2012, which does not affect these endpoints."
    ]
   },
   {
@@ -75,7 +76,7 @@
    "section": "Supply",
    "story_step": "5. Does supply keep up?",
    "takeaway": "Peak demand rose from 1,600 MW (2000) to 4,837 MW (2025); installed capacity reached 6,155 MW in 2025.",
-   "reason": "Peak demand tripled to 4,837 MW while installed capacity reached 6,155 MW. CAUTION: the capacity line changes definition (gross to net) between 2015 and 2019, so compare only within each segment. The peak line is consistent.",
+   "reason": "Peak demand tripled to 4,837 MW while installed capacity reached 6,155 MW. CAUTION: the capacity line changes definition (gross to net) between 2015 and 2019 (marked on the chart), so compare capacity only within each segment. The peak line is consistent.",
    "caveats": [
     "Each STEG report covers only a few years, so some years are missing (gaps are not interpolated).",
     "Installed capacity changes definition between reports: 2002-2015 tables are 'puissances installees brutes' (gross), the 2019-2020 table is 'installees nettes' (net) and 2024-2025 is 'puissance installee'. The series is therefore not strictly comparable across 2015 -> 2019 (e.g. STEG steam plants 1,040 -> 660 MW); compare within each window. Peak demand has no such break."

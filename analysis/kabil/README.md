@@ -6,7 +6,7 @@ No web framework: everything is plain Python (pandas, numpy, matplotlib), so the
 ## Run (from the repo root)
     pip install -r analysis\requirements.txt
     python -m analysis.kabil.run_all        # clean -> 4 batches -> checks; rebuilds charts/ (63 PNG+JSON), clean/ and gallery.html
-    python -m analysis.kabil.final_charts   # final 6-chart story -> outputs\kabil\final\   (needs charts/, so run run_all first)
+    python -m analysis.kabil.final_charts   # final 6 charts, modern style + growth chart -> outputs\kabil\final\   (needs charts/, so run run_all first)
     start analysis\outputs\kabil\gallery.html
     start analysis\outputs\kabil\final\final.html
 
@@ -16,14 +16,22 @@ Git-ignored, rebuilt by `run_all`: `outputs/kabil/charts/` (63 PNG + JSON) and `
 Single steps: `python -m analysis.kabil.clean`, `...batch1_electricity`, `...batch2_gas`, `...batch3_energy_prices`, `...batch4_infrastructure`, `...check`.
 
 ## Outputs (`analysis/outputs/kabil/`)
-- `final/` - the 6 final charts in story order: `<id>.png`, `<id>.json`, `index.json`, `final.html` (images embedded)
+- `final/` - the 6 final charts in story order (what the API serves): `<id>.png` (2300x1400 px, modern style), `<id>.json`, `index.json` (ranked, with story step, reason and caveats), `final.html` (images embedded).
+  Story: 1 `sales_total_trend` (how much), 2 `sales_voltage_donut_2025` and 3 `sector_ranked_bar` (who), 4 `sales_growth_by_period` (growth), 5 `peak_vs_capacity` (supply vs demand), 6 `generation_mix_donut_2025` (supply mix).
 - `gallery.html` - all 63 charts with title, type, section, takeaway and id (images embedded, filter by section)
 - `quality_report.md` - cleaning steps, overlaps, label collisions, unusable data and why
 - `charts/` and `clean/` (git-ignored, rebuilt): `charts/<id>.json|png`, `charts/index.json`, `clean/kabil_tidy.csv`, `clean/conflicts.csv`, `clean/series_conflicts.csv`
 
 ## Files
 - `clean.py` tidy loader + quality report; `series.py` curated series access; `render.py` JSON + PNG + gallery;
-  `batchlib.py` helpers; `batch*.py` chart definitions; `check.py` JSON/PNG checks; `run_all.py`; `final_charts.py` the final 6-chart story.
+  `batchlib.py` helpers; `batch*.py` chart definitions; `check.py` JSON/PNG checks; `run_all.py`;
+  `final_charts.py` the final 6-chart story (builds the growth chart `sales_growth_by_period` from the data and writes `final/`); `final_style.py` the modern chart style used only by `final/`.
+
+## Style of the final charts (`final_style.py`)
+Bold 32 pt title, grey takeaway as subtitle, small grey note and source, no top/right spines, light horizontal gridlines, thousands separators, legends above the plot, 200 dpi.
+Font: Inter / Segoe UI / Helvetica Neue / Arial, whichever is installed first (DejaVu Sans fallback). Palette (colour follows the entity: BT blue, MT orange, HT green) was checked with the dataviz palette validator:
+all colours reach 3:1 contrast on white; series are always named (labels or list), never colour alone. Text is wrapped by measured width and the build fails if any text leaves the canvas.
+The 63-chart gallery keeps the compact style of `render.py`.
 
 ## JSON schema
 Same top-level fields as `analysis/build_charts.py`:
