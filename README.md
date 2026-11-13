@@ -340,9 +340,7 @@ flowchart LR
 From the TEIP repository root:
 
 ```powershell
-py -m pip install -r backend\requirements.txt
-py -m pip install -r models\main_dashboard\requirements.txt
-py -m pip install -r models\m3\requirements.txt
+py -m pip install -r requirements.txt
 ```
 
 Install any additional M1 requirements specified by its model package. A project virtual environment is recommended.
