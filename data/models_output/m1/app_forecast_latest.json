@@ -1,12 +1,12 @@
 {
-  "run_id": "M1-FC-20261113T010428-1adf3858",
+  "run_id": "M1-FC-20261113T025338-20dd6fa7",
   "status": "SUCCEEDED",
   "model_version": "sarimax_baseline_v1",
   "demo": false,
-  "target_month": "2030-08",
+  "target_month": "2027-08",
   "last_observed_month": "2026-06",
-  "horizon": 50,
-  "target_forecast_gwh": 1788.7083119626839,
+  "horizon": 14,
+  "target_forecast_gwh": 2039.3506215085288,
   "interval_note": "SARIMAX model-based intervals; not independently calibrated",
   "model_spec": {
     "order": [
