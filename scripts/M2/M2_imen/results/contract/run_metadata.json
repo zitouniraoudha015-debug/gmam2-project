@@ -1,0 +1,30 @@
+{
+  "run_id": "m2if-f8a04a7dd829-s42",
+  "dataset_version": "f8a04a7dd829",
+  "model_version": "m2-isolation-forest-v1.1.0",
+  "status": "PARTIAL",
+  "status_reason": "z_robust, explained_share and weather/event labels are not computed in this module (no weather or events_calendar data; MAD detector owned by another team member)",
+  "detector": "isolation_forest_v1",
+  "alert_budget_c": 0.05,
+  "main_seed": 42,
+  "n_seeds_stability": 20,
+  "n_trees": 200,
+  "min_train": 36,
+  "injection": {
+    "fraction": 0.2,
+    "draws": 1000,
+    "amplitudes_pct": [
+      5,
+      10,
+      20
+    ],
+    "signs": [
+      "+",
+      "-"
+    ]
+  },
+  "python": "3.12.6",
+  "pandas": "3.1.1",
+  "numpy": "2.5.4",
+  "scikit_learn": "1.9.1"
+}
