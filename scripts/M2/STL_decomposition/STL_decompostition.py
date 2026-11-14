@@ -1,26 +1,22 @@
 #!/usr/bin/env python3
 """
-TEIP - M2 anomaly detection - DECOMPOSITION DETECTOR (robust STL)
+Robust STL Anomaly Detector - Flexible Pipeline
 
-Spec (M2, step 3): "Detecteur par decomposition : STL robuste, meme regle sur
-son residu."  This is detector 2 of the 3 voters (statistical, decomposition,
-Isolation Forest). The vote (>= 2 detectors out of 3) is done elsewhere.
+This script applies robust STL decomposition to detect anomalies in time series data.
+Supports multiple data sources:
+  - DEMAND: Tunisia monthly electricity demand (OOS + Ember backfill, 2020-2026)
+  - PRODUCTION: Monthly electricity production by fuel type (2005-2024)
 
 What this script does
-  1. Reads the monthly actual demand (actual_gwh) of Tunisia.
-  2. Fits a robust STL (period 12) on the series alone: NO event variable,
-     no Ramadan, no covid index (the detector must not know the events,
-     otherwise it absorbs them; events only label anomalies afterwards).
+  1. Reads monthly time series data (configurable source)
+  2. Fits a robust STL (period 12) on the series: NO external events/covariates
   3. Applies the SHARED rule to the STL residual:
          z = 0.6745 * (residual - median) / MAD
          strong alert if |z| > 3, medium alert if |z| > 2
-  4. Writes detector_stl.csv (+ detection_performance_stl.csv, run_info_stl.json,
-     stl_plot.png) with run_id, dataset_version, model_version and status.
+  4. Writes detector_stl.csv, detection_performance_stl.csv, run_info_stl.json, stl_plot.png
 
-Input  : oos_residuals_tunisia.csv (column actual_gwh). While M1 is not ready,
-         falls back to master_monthly_tunisia.csv (column demand_gwh).
-         STL does not use any forecast, so there is no in-sample forecast issue.
-Output : output/ folder next to this script.
+Input  : Configurable CSV file (see CFG)
+Output : output/ folder next to this script
 
 Requires: pandas, numpy, statsmodels, matplotlib
 """
@@ -39,37 +35,44 @@ from statsmodels.tsa.seasonal import STL
 ROOT = Path(__file__).resolve().parents[3]  # repository root
 
 # ---- CONFIG -----------------------------------------------------------------
-CFG: dict[str, Any] = dict(
-    # inputs (real paths from repository)
-    oos_file=ROOT / "scripts/modele_M1/oos_residuals_tunisia.csv",
-    master_file=ROOT / "scripts/modele_M1/master_monthly_tunisia.csv",
-    ember_file=ROOT / "data/sarra/teip-data/data/clean/demand_monthly_countries.csv",
-    out_dir=Path(__file__).resolve().parent / "output",
-    country="TUN",                         # ISO3
-    # column names from the project file contract
-    col_month="month",
-    col_actual="actual_gwh",               # in oos_residuals_tunisia.csv
-    col_master_actual="demand_gwh",        # in master_monthly_tunisia.csv
-    # robust STL
-    period=12, seasonal=13, robust=True, min_months=24,
-    # statsmodels' default robust loop (outer_iter=15) shrinks the residual MAD on short
-    # series, so the MAD-based rule over-alerts (measured: ~7% false strong alerts on
-    # clean synthetic data). outer_iter=1 keeps outlier down-weighting with far fewer
-    # false alerts. Check false_alert_rate in detection_performance_stl.csv.
-    inner_iter=2, outer_iter=1,
-    # SHARED detection rule (M2 step 2) - same constants for every detector
-    z_const=0.6745, z_medium=2.0, z_strong=3.0,
-    # provenance
-    detector="stl_robust",
-    dataset_version=os.environ.get("TEIP_DATASET_VERSION", "unversioned"),
-    provisional_from="2025-01",            # 2025 and 2026-H1 Ember values are provisional
-    # known-event check: is the 2020 lockdown detected?
-    covid_window=("2020-03", "2020-06"),
-    # injected-anomaly evaluation (M2 step 8)
-    eval_magnitudes=(0.05, 0.10, 0.20), eval_draws=100,
-    eval_share=0.08, eval_seed=42,
-    eval_exclude=("2020-03", "2020-06"),   # real event months left out of the evaluation pool
-)
+# Configuration profiles for different data sources
+CONFIG_PROFILES = {
+    "demand": {
+        # Tunisia electricity demand (OOS + Ember backfill)
+        "oos_file": ROOT / "scripts/modele_M1/oos_residuals_tunisia.csv",
+        "master_file": ROOT / "scripts/modele_M1/master_monthly_tunisia.csv",
+        "ember_file": ROOT / "data/sarra/teip-data/data/clean/demand_monthly_countries.csv",
+        "country": "TUN",
+        "col_month": "month",
+        "col_actual": "actual_gwh",
+        "col_master_actual": "demand_gwh",
+        "detector": "stl_robust_demand",
+        "data_type": "demand",
+    },
+    "production": {
+        # Nearby countries electricity production
+        "production_file": ROOT / "data/salim/nearby_countries_scraped_raw/data/productionmensuelledelectricitepartypedecombustible.csv",
+        "col_date": "Date",
+        "col_production": "Production totale . en GWh",
+        "detector": "stl_robust_production",
+        "data_type": "production",
+    }
+}
+
+# Default configuration (demand)
+CFG: dict[str, Any] = {
+    **CONFIG_PROFILES["demand"],
+    "out_dir": Path(__file__).resolve().parent / "output",
+    "period": 12, "seasonal": 13, "robust": True, "min_months": 24,
+    "inner_iter": 2, "outer_iter": 1,
+    "z_const": 0.6745, "z_medium": 2.0, "z_strong": 3.0,
+    "dataset_version": os.environ.get("TEIP_DATASET_VERSION", "unversioned"),
+    "provisional_from": "2025-01",
+    "covid_window": ("2020-03", "2020-06"),
+    "eval_magnitudes": (0.05, 0.10, 0.20), "eval_draws": 100,
+    "eval_share": 0.08, "eval_seed": 42,
+    "eval_exclude": ("2020-03", "2020-06"),
+}
 
 
 # ---- SHARED RULE ------------------------------------------------------------
@@ -90,7 +93,91 @@ def alert_levels(z: pd.Series, cfg: dict) -> pd.Series:
         index=z.index)
 
 
+
+
 # ---- LOAD -------------------------------------------------------------------
+def parse_french_date(date_str: str) -> pd.Timestamp:
+    """Parse French month format: 'janvier-05', 'janv-24', '1 / 2005', etc."""
+    months_full = {
+        "janvier": 1, "février": 2, "mars": 3, "avril": 4, "mai": 5, "juin": 6,
+        "juillet": 7, "août": 8, "septembre": 9, "octobre": 10, "novembre": 11,
+        "décembre": 12
+    }
+    months_abbr = {
+        "janv": 1, "févr": 2, "mars": 3, "avr": 4, "mai": 5, "juin": 6,
+        "juil": 7, "août": 8, "sept": 9, "oct": 10, "nov": 11, "déc": 12
+    }
+    
+    date_str = date_str.strip().lower()
+    
+    # Format: "1 / 2005"
+    if " / " in date_str:
+        parts = date_str.split(" / ")
+        month = int(parts[0])
+        year = int(parts[1])
+        return pd.Timestamp(year=year, month=month, day=1)
+    
+    # Format: "janvier-05", "janv-24", etc.
+    if "-" in date_str:
+        parts = date_str.split("-")
+        month_name = parts[0].strip()
+        year_str = parts[1].strip()
+        
+        # Try abbreviated form first
+        if month_name in months_abbr:
+            month = months_abbr[month_name]
+        elif month_name in months_full:
+            month = months_full[month_name]
+        else:
+            raise ValueError(f"Unknown month: {month_name}")
+        
+        year = int(year_str)
+        if year < 100:
+            year = 2000 + year if year < 50 else 1900 + year
+        return pd.Timestamp(year=year, month=month, day=1)
+    
+    raise ValueError(f"Cannot parse date: {date_str}")
+
+
+def load_production(cfg: dict[str, Any]) -> pd.Series:
+    """Load monthly total electricity production."""
+    path = Path(cfg["production_file"])
+    if not path.exists():
+        raise FileNotFoundError(f"Production file not found: {path}")
+    
+    # Try different encodings
+    encodings = ["utf-8", "latin-1", "iso-8859-1", "cp1252"]
+    df = None
+    for encoding in encodings:
+        try:
+            df = pd.read_csv(path, delimiter=";", encoding=encoding)
+            break
+        except (UnicodeDecodeError, LookupError):
+            continue
+    
+    if df is None:
+        raise ValueError(f"Could not read production file with encodings: {encodings}")
+    
+    if cfg["col_date"] not in df.columns or cfg["col_production"] not in df.columns:
+        raise ValueError(f"Missing columns. Found: {list(df.columns)}")
+    
+    dates = pd.to_datetime(df[cfg["col_date"]].apply(parse_french_date))
+    production = pd.to_numeric(df[cfg["col_production"]], errors="coerce")
+    
+    valid_idx = production.notna()
+    dates = dates[valid_idx]
+    production = production[valid_idx]
+    
+    if dates.duplicated().any():
+        raise ValueError("Duplicate dates found in production data")
+    
+    s = pd.Series(production.values, index=dates).sort_index()
+    
+    if (s <= 0).any():
+        raise ValueError("Non-positive production values found (invalid data)")
+    
+    return s
+
 def load_actual(cfg: dict[str, Any]) -> tuple[pd.Series, str, str]:
     """Return (monthly series with NaN for gaps, source label, M1 run_id).
     
@@ -236,24 +323,35 @@ def plot(res: pd.DataFrame, levels: pd.Series, path: Path):
 
 
 # ---- MAIN -------------------------------------------------------------------
-TABLE_COLUMNS = [
-    "month", "country", "detector", "actual_gwh", "expected_stl_gwh", "trend_gwh",
-    "seasonal_gwh", "residual_gwh", "residual_pct", "z_robust", "alert_level",
-    "alert_stl", "direction", "is_provisional", "source_run_id",
-    "run_id", "dataset_version", "model_version", "status"]
-
-
 def main():
-    ap = argparse.ArgumentParser(description="TEIP M2 - robust STL detector")
-    ap.add_argument("--oos", type=Path, default=CFG["oos_file"])
-    ap.add_argument("--master", type=Path, default=CFG["master_file"])
-    ap.add_argument("--out-dir", type=Path, default=CFG["out_dir"])
-    ap.add_argument("--dataset-version", default=CFG["dataset_version"])
+    ap = argparse.ArgumentParser(description="Robust STL Anomaly Detector")
+    ap.add_argument("--data-source", choices=["demand", "production"], default="demand",
+                    help="Data source to analyze (demand: Tunisia demand 2020-2026, production: 2005-2024)")
+    ap.add_argument("--oos", type=Path, help="OOS residuals file (demand only)")
+    ap.add_argument("--master", type=Path, help="Master file (demand only)")
+    ap.add_argument("--production-file", type=Path, help="Production file (production only)")
+    ap.add_argument("--out-dir", type=Path, help="Output directory")
+    ap.add_argument("--dataset-version", help="Dataset version")
     ap.add_argument("--no-eval", action="store_true", help="skip the injected-anomaly evaluation")
     a = ap.parse_args()
 
-    cfg = dict(CFG, oos_file=a.oos, master_file=a.master, out_dir=a.out_dir,
-               dataset_version=a.dataset_version)
+    # Load configuration profile
+    cfg = dict(CFG)
+    profile = CONFIG_PROFILES.get(a.data_source, CONFIG_PROFILES["demand"])
+    cfg.update(profile)
+    
+    # Override with command-line arguments
+    if a.oos:
+        cfg["oos_file"] = a.oos
+    if a.master:
+        cfg["master_file"] = a.master
+    if a.production_file:
+        cfg["production_file"] = a.production_file
+    if a.out_dir:
+        cfg["out_dir"] = a.out_dir
+    if a.dataset_version:
+        cfg["dataset_version"] = a.dataset_version
+    
     out = Path(cfg["out_dir"]); out.mkdir(parents=True, exist_ok=True)
     run_id = "stl_" + datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
     model_version = (f"stl_robust_p{cfg['period']}_s{cfg['seasonal']}"
@@ -263,7 +361,14 @@ def main():
     info: dict[str, Any] = dict(meta, status="FAILED", message="", detector=cfg["detector"])
 
     try:
-        s, source, source_run = load_actual(cfg)
+        # Load data based on source
+        if a.data_source == "production":
+            s = load_production(cfg)
+            source = "production_monthly"
+            source_run = ""
+        else:
+            s, source, source_run = load_actual(cfg)
+        
         res, n_gaps = fit_stl(s, cfg)
         obs = res[res["observed"].notna()]
         z = robust_z(obs["remainder"], cfg)
@@ -272,9 +377,11 @@ def main():
         meta["status"] = status
 
         expected = obs["trend"] + obs["seasonal"]
-        table = pd.DataFrame({
+        
+        # Build table with data source-specific columns
+        table_dict = {
             "month": obs.index.to_series().dt.strftime("%Y-%m").values,
-            "country": cfg["country"], "detector": cfg["detector"],
+            "detector": cfg["detector"],
             "actual_gwh": obs["observed"].values,
             "expected_stl_gwh": expected.values,
             "trend_gwh": obs["trend"].values, "seasonal_gwh": obs["seasonal"].values,
@@ -283,8 +390,21 @@ def main():
             "z_robust": z.values, "alert_level": levels.values,
             "alert_stl": (levels != "none").values,
             "direction": np.where(obs["remainder"] >= 0, "positive", "negative"),
-            "is_provisional": (obs.index >= pd.Timestamp(cfg["provisional_from"])),
-            "source_run_id": source_run, **meta})[TABLE_COLUMNS]
+            "source_run_id": source_run, **meta}
+        
+        # Add country for demand data
+        if a.data_source == "demand":
+            table_dict["country"] = cfg.get("country", "TUN")
+            table_dict["is_provisional"] = (obs.index >= pd.Timestamp(cfg["provisional_from"]))
+        
+        table_columns = ["month", "detector", "actual_gwh", "expected_stl_gwh", "trend_gwh",
+                        "seasonal_gwh", "residual_gwh", "residual_pct", "z_robust", "alert_level",
+                        "alert_stl", "direction", "source_run_id", "run_id", "dataset_version", "model_version", "status"]
+        if a.data_source == "demand":
+            table_columns.insert(1, "country")
+            table_columns.insert(11, "is_provisional")
+        
+        table = pd.DataFrame(table_dict)[table_columns]
         table.round(4).to_csv(out / "detector_stl.csv", index=False)
         plot(res, levels[levels != "none"], out / "stl_plot.png")
 
@@ -315,7 +435,10 @@ def main():
         print("alerts:", info["alerts"], "| covid detected:", info["covid_lockdown_detected"])
     except Exception as e:                                   # status FAILED
         info.update(status="FAILED", message=f"{type(e).__name__}: {e}")
-        pd.DataFrame(columns=TABLE_COLUMNS).to_csv(out / "detector_stl.csv", index=False)
+        table_columns = ["month", "detector", "actual_gwh", "expected_stl_gwh", "trend_gwh",
+                        "seasonal_gwh", "residual_gwh", "residual_pct", "z_robust", "alert_level",
+                        "alert_stl", "direction", "source_run_id", "run_id", "dataset_version", "model_version", "status"]
+        pd.DataFrame(columns=table_columns).to_csv(out / "detector_stl.csv", index=False)
         print("[FAILED]", info["message"], file=sys.stderr)
         (out / "run_info_stl.json").write_text(json.dumps(info, indent=2))
         sys.exit(1)
