@@ -1,0 +1,89 @@
+year,criteria,value,unit,source
+,Electricity peak demand — NET TUN — minimum peak,1439,MW,Rapport_Annuel_steg_2005_fr | p. 12 | Figure: Diagramme de charge
+,Electricity peak demand — NET TUN — maximum peak,2172,MW,Rapport_Annuel_steg_2005_fr | p. 12 | Figure: Diagramme de charge
+,Electricity peak demand — NET TUN — evening peak,2062,MW,Rapport_Annuel_steg_2005_fr | p. 12 | Figure: Diagramme de charge
+2000,Electricity peak demand — Peak Power,1600,MW,Rapport_Annuel_steg_2005_fr | p. 50 | Figure: Evolution de la pointe en mw
+2001,Electricity peak demand — Peak Power,1683,MW,Rapport_Annuel_steg_2005_fr | p. 50 | Figure: Evolution de la pointe en mw
+2002,Electricity peak demand — Peak Power,1835,MW,Rapport_Annuel_steg_2005_fr | p. 50 | Figure: Evolution de la pointe en mw
+2003,Electricity peak demand — Peak Power,2010,MW,Rapport_Annuel_steg_2005_fr | p. 50 | Figure: Evolution de la pointe en mw
+2004,Electricity peak demand — Peak Power,2008,MW,Rapport_Annuel_steg_2005_fr | p. 50 | Figure: Evolution de la pointe en mw
+2005,Electricity peak demand — Peak Power,2172,MW,Rapport_Annuel_steg_2005_fr | p. 50 | Figure: Evolution de la pointe en mw
+2001,Electricity peak demand — PUISSANCE — Puissance maximale de pointe (MW) — PUISSANCE > Puissance maximale de pointe (MW),1683,MW,Rapport_Annuel_steg_2005_fr | p. 11 | Table: Evolution de la puissance maximale de pointe
+2002,Electricity peak demand — PUISSANCE — Puissance maximale de pointe (MW) — PUISSANCE > Puissance maximale de pointe (MW),1835,MW,Rapport_Annuel_steg_2005_fr | p. 11 | Table: Evolution de la puissance maximale de pointe
+2003,Electricity peak demand — PUISSANCE — Puissance maximale de pointe (MW) — PUISSANCE > Puissance maximale de pointe (MW),2010,MW,Rapport_Annuel_steg_2005_fr | p. 11 | Table: Evolution de la puissance maximale de pointe
+2004,Electricity peak demand — PUISSANCE — Puissance maximale de pointe (MW) — PUISSANCE > Puissance maximale de pointe (MW),2008,MW,Rapport_Annuel_steg_2005_fr | p. 11 | Table: Evolution de la puissance maximale de pointe
+2005,Electricity peak demand — PUISSANCE — Puissance maximale de pointe (MW) — PUISSANCE > Puissance maximale de pointe (MW),2172,MW,Rapport_Annuel_steg_2005_fr | p. 11 | Table: Evolution de la puissance maximale de pointe
+2006,Electricity peak demand — Peak Power,2240,MW,Rapport_Annuel_steg_2010_fr | p. 14 | Figure: Evolution de la pointe en mw
+2007,Electricity peak demand — Peak Power,2416,MW,Rapport_Annuel_steg_2010_fr | p. 14 | Figure: Evolution de la pointe en mw
+2008,Electricity peak demand — Peak Power,2467,MW,Rapport_Annuel_steg_2010_fr | p. 14 | Figure: Evolution de la pointe en mw
+2009,Electricity peak demand — Peak Power,2660,MW,Rapport_Annuel_steg_2010_fr | p. 14 | Figure: Evolution de la pointe en mw
+2010,Electricity peak demand — Peak Power,3010,MW,Rapport_Annuel_steg_2010_fr | p. 14 | Figure: Evolution de la pointe en mw
+,Electricity peak demand — 23/07/2010 — approx 5,1921,MW,Rapport_Annuel_steg_2010_fr | p. 19 | Figure: Journée de puissance maximale appelée
+,Electricity peak demand — 23/07/2010 — approx 12,3010,MW,Rapport_Annuel_steg_2010_fr | p. 19 | Figure: Journée de puissance maximale appelée
+,Electricity peak demand — 23/07/2010 — approx 20,2658,MW,Rapport_Annuel_steg_2010_fr | p. 19 | Figure: Journée de puissance maximale appelée
+,Electricity peak demand — 25/08/2009 — approx 6,1646,MW,Rapport_Annuel_steg_2010_fr | p. 19 | Figure: Journée de puissance maximale appelée
+,Electricity peak demand — 25/08/2009 — approx 13,2660,MW,Rapport_Annuel_steg_2010_fr | p. 19 | Figure: Journée de puissance maximale appelée
+,Electricity peak demand — 25/08/2009 — approx 20,2383,MW,Rapport_Annuel_steg_2010_fr | p. 19 | Figure: Journée de puissance maximale appelée
+2008,Electricity peak demand — Puissance maximale de pointe,2467,MW,Rapport_Annuel_steg_2010_fr | p. 18 | Table: Evolution de la puissance maximale de pointe
+2009,Electricity peak demand — Puissance maximale de pointe,2660,MW,Rapport_Annuel_steg_2010_fr | p. 18 | Table: Evolution de la puissance maximale de pointe
+2010,Electricity peak demand — Puissance maximale de pointe,3010,MW,Rapport_Annuel_steg_2010_fr | p. 18 | Table: Evolution de la puissance maximale de pointe
+2011,Electricity peak demand — Peak Power,3024,MW,Rapport_Annuel_steg_2015_fr | p. 13 | Figure: Evolution de la pointe (en mw)
+2012,Electricity peak demand — Peak Power,3353,MW,Rapport_Annuel_steg_2015_fr | p. 13 | Figure: Evolution de la pointe (en mw)
+2013,Electricity peak demand — Peak Power,3144,MW,Rapport_Annuel_steg_2015_fr | p. 13 | Figure: Evolution de la pointe (en mw)
+2014,Electricity peak demand — Peak Power,3465,MW,Rapport_Annuel_steg_2015_fr | p. 13 | Figure: Evolution de la pointe (en mw)
+2015,Electricity peak demand — Peak Power,3599,MW,Rapport_Annuel_steg_2015_fr | p. 13 | Figure: Evolution de la pointe (en mw)
+,Electricity peak demand — 2014-09-19 — peak,3465,MW,Rapport_Annuel_steg_2015_fr | p. 20 | Figure: Courbes de charges
+,Electricity peak demand — 2014-09-19 — trough,2008,MW,Rapport_Annuel_steg_2015_fr | p. 20 | Figure: Courbes de charges
+,Electricity peak demand — 2014-09-19 — secondary_peak,3177,MW,Rapport_Annuel_steg_2015_fr | p. 20 | Figure: Courbes de charges
+,Electricity peak demand — 2015-07-30 — peak,3599,MW,Rapport_Annuel_steg_2015_fr | p. 20 | Figure: Courbes de charges
+,Electricity peak demand — 2015-07-30 — trough,2374,MW,Rapport_Annuel_steg_2015_fr | p. 20 | Figure: Courbes de charges
+,Electricity peak demand — 2015-07-30 — secondary_peak,3202,MW,Rapport_Annuel_steg_2015_fr | p. 20 | Figure: Courbes de charges
+2013,Electricity peak demand — Puissance maximale de pointe,3144,MW,Rapport_Annuel_steg_2015_fr | p. 20 | Table: Evolution de la puissance maximale de pointe
+2014,Electricity peak demand — Puissance maximale de pointe,3465,MW,Rapport_Annuel_steg_2015_fr | p. 20 | Table: Evolution de la puissance maximale de pointe
+2015,Electricity peak demand — Puissance maximale de pointe,3599,MW,Rapport_Annuel_steg_2015_fr | p. 20 | Table: Evolution de la puissance maximale de pointe
+2016,Electricity peak demand — Peak Power,3400,MW,Rapport_Annuel_steg_2020_fr | p. 13 | Figure: Evolution de la pointe
+2017,Electricity peak demand — Peak Power,4025,MW,Rapport_Annuel_steg_2020_fr | p. 13 | Figure: Evolution de la pointe
+2018,Electricity peak demand — Peak Power,3916,MW,Rapport_Annuel_steg_2020_fr | p. 13 | Figure: Evolution de la pointe
+2019,Electricity peak demand — Peak Power,4247,MW,Rapport_Annuel_steg_2020_fr | p. 13 | Figure: Evolution de la pointe
+2020,Electricity peak demand — Peak Power,4030,MW,Rapport_Annuel_steg_2020_fr | p. 13 | Figure: Evolution de la pointe
+,Electricity peak demand — 2019 (red) — peak,4247,MW,Rapport_Annuel_steg_2020_fr | p. 23 | Figure: Courbes des charges des journees de pointes 2019-2020
+,Electricity peak demand — 2020 (blue) — peak,4030,MW,Rapport_Annuel_steg_2020_fr | p. 23 | Figure: Courbes des charges des journees de pointes 2019-2020
+,Electricity peak demand — 2019 (red) — trough,2927,MW,Rapport_Annuel_steg_2020_fr | p. 23 | Figure: Courbes des charges des journees de pointes 2019-2020
+,Electricity peak demand — 2020 (blue) — trough,2753,MW,Rapport_Annuel_steg_2020_fr | p. 23 | Figure: Courbes des charges des journees de pointes 2019-2020
+,Electricity peak demand — 2019 (red) — secondary peak,3654,MW,Rapport_Annuel_steg_2020_fr | p. 23 | Figure: Courbes des charges des journees de pointes 2019-2020
+,Electricity peak demand — 2020 (blue) — secondary peak,3427,MW,Rapport_Annuel_steg_2020_fr | p. 23 | Figure: Courbes des charges des journees de pointes 2019-2020
+2021,Electricity peak demand — Pointe électricité,4472,MW,Rapport_Annuel_steg_2025_fr | p. 9 | Figure: Evolution de la pointe electricite
+2022,Electricity peak demand — Pointe électricité,4677,MW,Rapport_Annuel_steg_2025_fr | p. 9 | Figure: Evolution de la pointe electricite
+2023,Electricity peak demand — Pointe électricité,4825,MW,Rapport_Annuel_steg_2025_fr | p. 9 | Figure: Evolution de la pointe electricite
+2024,Electricity peak demand — Pointe électricité,4888,MW,Rapport_Annuel_steg_2025_fr | p. 9 | Figure: Evolution de la pointe electricite
+2025,Electricity peak demand — Pointe électricité,4837,MW,Rapport_Annuel_steg_2025_fr | p. 9 | Figure: Evolution de la pointe electricite
+2024,Electricity peak demand — janvier,3073,MW,Rapport_Annuel_steg_2025_fr | p. 19 | Figure: Evolution mensuelle de la pointe de la demande à fin Décembre
+2025,Electricity peak demand — janvier,3211,MW,Rapport_Annuel_steg_2025_fr | p. 19 | Figure: Evolution mensuelle de la pointe de la demande à fin Décembre
+2024,Electricity peak demand — février,2935,MW,Rapport_Annuel_steg_2025_fr | p. 19 | Figure: Evolution mensuelle de la pointe de la demande à fin Décembre
+2025,Electricity peak demand — février,2967,MW,Rapport_Annuel_steg_2025_fr | p. 19 | Figure: Evolution mensuelle de la pointe de la demande à fin Décembre
+2024,Electricity peak demand — mars,2790,MW,Rapport_Annuel_steg_2025_fr | p. 19 | Figure: Evolution mensuelle de la pointe de la demande à fin Décembre
+2025,Electricity peak demand — mars,2946,MW,Rapport_Annuel_steg_2025_fr | p. 19 | Figure: Evolution mensuelle de la pointe de la demande à fin Décembre
+2024,Electricity peak demand — avril,2671,MW,Rapport_Annuel_steg_2025_fr | p. 19 | Figure: Evolution mensuelle de la pointe de la demande à fin Décembre
+2025,Electricity peak demand — avril,2547,MW,Rapport_Annuel_steg_2025_fr | p. 19 | Figure: Evolution mensuelle de la pointe de la demande à fin Décembre
+2024,Electricity peak demand — mai,2845,MW,Rapport_Annuel_steg_2025_fr | p. 19 | Figure: Evolution mensuelle de la pointe de la demande à fin Décembre
+2025,Electricity peak demand — mai,2762,MW,Rapport_Annuel_steg_2025_fr | p. 19 | Figure: Evolution mensuelle de la pointe de la demande à fin Décembre
+2024,Electricity peak demand — juin,4024,MW,Rapport_Annuel_steg_2025_fr | p. 19 | Figure: Evolution mensuelle de la pointe de la demande à fin Décembre
+2025,Electricity peak demand — juin,4531,MW,Rapport_Annuel_steg_2025_fr | p. 19 | Figure: Evolution mensuelle de la pointe de la demande à fin Décembre
+2024,Electricity peak demand — juillet,4550,MW,Rapport_Annuel_steg_2025_fr | p. 19 | Figure: Evolution mensuelle de la pointe de la demande à fin Décembre
+2025,Electricity peak demand — juillet,4837,MW,Rapport_Annuel_steg_2025_fr | p. 19 | Figure: Evolution mensuelle de la pointe de la demande à fin Décembre
+2024,Electricity peak demand — août,4760,MW,Rapport_Annuel_steg_2025_fr | p. 19 | Figure: Evolution mensuelle de la pointe de la demande à fin Décembre
+2025,Electricity peak demand — août,4888,MW,Rapport_Annuel_steg_2025_fr | p. 19 | Figure: Evolution mensuelle de la pointe de la demande à fin Décembre
+2024,Electricity peak demand — septembre,4619,MW,Rapport_Annuel_steg_2025_fr | p. 19 | Figure: Evolution mensuelle de la pointe de la demande à fin Décembre
+2025,Electricity peak demand — septembre,4694,MW,Rapport_Annuel_steg_2025_fr | p. 19 | Figure: Evolution mensuelle de la pointe de la demande à fin Décembre
+2024,Electricity peak demand — octobre,3070,MW,Rapport_Annuel_steg_2025_fr | p. 19 | Figure: Evolution mensuelle de la pointe de la demande à fin Décembre
+2025,Electricity peak demand — octobre,2840,MW,Rapport_Annuel_steg_2025_fr | p. 19 | Figure: Evolution mensuelle de la pointe de la demande à fin Décembre
+2024,Electricity peak demand — novembre,2598,MW,Rapport_Annuel_steg_2025_fr | p. 19 | Figure: Evolution mensuelle de la pointe de la demande à fin Décembre
+2025,Electricity peak demand — novembre,3128,MW,Rapport_Annuel_steg_2025_fr | p. 19 | Figure: Evolution mensuelle de la pointe de la demande à fin Décembre
+2024,Electricity peak demand — décembre,3219,MW,Rapport_Annuel_steg_2025_fr | p. 19 | Figure: Evolution mensuelle de la pointe de la demande à fin Décembre
+2025,Electricity peak demand — décembre,3225,MW,Rapport_Annuel_steg_2025_fr | p. 19 | Figure: Evolution mensuelle de la pointe de la demande à fin Décembre
+2024,Electricity peak demand — minimum point (approx hour 6),3493,MW,Rapport_Annuel_steg_2025_fr | p. 19 | Figure: COURBES DE CHARGE DES JOURNEES DE POINTE 2024/2025
+2024,Electricity peak demand — maximum point (approx hour 16),4888,MW,Rapport_Annuel_steg_2025_fr | p. 19 | Figure: COURBES DE CHARGE DES JOURNEES DE POINTE 2024/2025
+2024,Electricity peak demand — approx hour 21,4181,MW,Rapport_Annuel_steg_2025_fr | p. 19 | Figure: COURBES DE CHARGE DES JOURNEES DE POINTE 2024/2025
+2025,Electricity peak demand — approx hour 6,3862,MW,Rapport_Annuel_steg_2025_fr | p. 19 | Figure: COURBES DE CHARGE DES JOURNEES DE POINTE 2024/2025
+2025,Electricity peak demand — maximum point (approx hour 16),4837,MW,Rapport_Annuel_steg_2025_fr | p. 19 | Figure: COURBES DE CHARGE DES JOURNEES DE POINTE 2024/2025
+2025,Electricity peak demand — approx hour 21,4192,MW,Rapport_Annuel_steg_2025_fr | p. 19 | Figure: COURBES DE CHARGE DES JOURNEES DE POINTE 2024/2025

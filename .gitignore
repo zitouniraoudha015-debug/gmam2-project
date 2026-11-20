@@ -24,3 +24,10 @@ credentials.json
 *.log
 .DS_Store
 Thumbs.db
+.env
+.env.*
+*.sqlite
+.rag_state/
+.venv/
+__pycache__/
+*.py[cod]

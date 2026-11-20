@@ -1,0 +1,223 @@
+year,criteria,value,unit,source
+,Electricity sales — Voltage Level — MOYENNE TENSION,47,%,Rapport_Annuel_steg_2005_fr | p. 21 | Figure: Repartition des ventes d'electricite par niveau de tension annee 2005
+,Electricity sales — Voltage Level — BASSE TENSION,43,%,Rapport_Annuel_steg_2005_fr | p. 21 | Figure: Repartition des ventes d'electricite par niveau de tension annee 2005
+,Electricity sales — Voltage Level — HAUTE TENSION,10,%,Rapport_Annuel_steg_2005_fr | p. 21 | Figure: Repartition des ventes d'electricite par niveau de tension annee 2005
+2000,Electricity sales,8160,GWh,Rapport_Annuel_steg_2005_fr | p. 49 | Figure: Evolution des ventes d’electricite (y compris les exportations)
+2001,Electricity sales,8751,GWh,Rapport_Annuel_steg_2005_fr | p. 49 | Figure: Evolution des ventes d’electricite (y compris les exportations)
+2002,Electricity sales,9124,GWh,Rapport_Annuel_steg_2005_fr | p. 49 | Figure: Evolution des ventes d’electricite (y compris les exportations)
+2003,Electricity sales,9567,GWh,Rapport_Annuel_steg_2005_fr | p. 49 | Figure: Evolution des ventes d’electricite (y compris les exportations)
+2004,Electricity sales,10026,GWh,Rapport_Annuel_steg_2005_fr | p. 49 | Figure: Evolution des ventes d’electricite (y compris les exportations)
+2005,Electricity sales,10392,GWh,Rapport_Annuel_steg_2005_fr | p. 49 | Figure: Evolution des ventes d’electricite (y compris les exportations)
+2001,Electricity sales — VENTES — Haute Tension — VENTES > Haute Tension,948,GWh,Rapport_Annuel_steg_2005_fr | p. 21 | Table: Evolution des ventes d’electricite
+2002,Electricity sales — VENTES — Haute Tension — VENTES > Haute Tension,926,GWh,Rapport_Annuel_steg_2005_fr | p. 21 | Table: Evolution des ventes d’electricite
+2003,Electricity sales — VENTES — Haute Tension — VENTES > Haute Tension,927,GWh,Rapport_Annuel_steg_2005_fr | p. 21 | Table: Evolution des ventes d’electricite
+2004,Electricity sales — VENTES — Haute Tension — VENTES > Haute Tension,964,GWh,Rapport_Annuel_steg_2005_fr | p. 21 | Table: Evolution des ventes d’electricite
+2005,Electricity sales — VENTES — Haute Tension — VENTES > Haute Tension,1030,GWh,Rapport_Annuel_steg_2005_fr | p. 21 | Table: Evolution des ventes d’electricite
+2004-2005,Electricity sales — VENTES — Haute Tension — VENTES > Haute Tension — Variation 05/04 en %,6.8,%,Rapport_Annuel_steg_2005_fr | p. 21 | Table: Evolution des ventes d’electricite
+2001,Electricity sales — VENTES — Moyenne tension — VENTES > Moyenne tension,4267,GWh,Rapport_Annuel_steg_2005_fr | p. 21 | Table: Evolution des ventes d’electricite
+2002,Electricity sales — VENTES — Moyenne tension — VENTES > Moyenne tension,4378,GWh,Rapport_Annuel_steg_2005_fr | p. 21 | Table: Evolution des ventes d’electricite
+2003,Electricity sales — VENTES — Moyenne tension — VENTES > Moyenne tension,4526,GWh,Rapport_Annuel_steg_2005_fr | p. 21 | Table: Evolution des ventes d’electricite
+2004,Electricity sales — VENTES — Moyenne tension — VENTES > Moyenne tension,4813,GWh,Rapport_Annuel_steg_2005_fr | p. 21 | Table: Evolution des ventes d’electricite
+2005,Electricity sales — VENTES — Moyenne tension — VENTES > Moyenne tension,4950,GWh,Rapport_Annuel_steg_2005_fr | p. 21 | Table: Evolution des ventes d’electricite
+2004-2005,Electricity sales — VENTES — Moyenne tension — VENTES > Moyenne tension — Variation 05/04 en %,2.9,%,Rapport_Annuel_steg_2005_fr | p. 21 | Table: Evolution des ventes d’electricite
+2001,Electricity sales — VENTES — SOUS - TOTAL — VENTES > SOUS - TOTAL — Subtotal,5215,GWh,Rapport_Annuel_steg_2005_fr | p. 21 | Table: Evolution des ventes d’electricite
+2002,Electricity sales — VENTES — SOUS - TOTAL — VENTES > SOUS - TOTAL — Subtotal,5304,GWh,Rapport_Annuel_steg_2005_fr | p. 21 | Table: Evolution des ventes d’electricite
+2003,Electricity sales — VENTES — SOUS - TOTAL — VENTES > SOUS - TOTAL — Subtotal,5453,GWh,Rapport_Annuel_steg_2005_fr | p. 21 | Table: Evolution des ventes d’electricite
+2004,Electricity sales — VENTES — SOUS - TOTAL — VENTES > SOUS - TOTAL — Subtotal,5777,GWh,Rapport_Annuel_steg_2005_fr | p. 21 | Table: Evolution des ventes d’electricite
+2005,Electricity sales — VENTES — SOUS - TOTAL — VENTES > SOUS - TOTAL — Subtotal,5980,GWh,Rapport_Annuel_steg_2005_fr | p. 21 | Table: Evolution des ventes d’electricite
+2004-2005,Electricity sales — VENTES — SOUS - TOTAL — VENTES > SOUS - TOTAL — Variation 05/04 en % — Subtotal,3.5,%,Rapport_Annuel_steg_2005_fr | p. 21 | Table: Evolution des ventes d’electricite
+2001,Electricity sales — VENTES — Basse Tension — VENTES > Basse Tension,3494,GWh,Rapport_Annuel_steg_2005_fr | p. 21 | Table: Evolution des ventes d’electricite
+2002,Electricity sales — VENTES — Basse Tension — VENTES > Basse Tension,3759,GWh,Rapport_Annuel_steg_2005_fr | p. 21 | Table: Evolution des ventes d’electricite
+2003,Electricity sales — VENTES — Basse Tension — VENTES > Basse Tension,4108,GWh,Rapport_Annuel_steg_2005_fr | p. 21 | Table: Evolution des ventes d’electricite
+2004,Electricity sales — VENTES — Basse Tension — VENTES > Basse Tension,4257,GWh,Rapport_Annuel_steg_2005_fr | p. 21 | Table: Evolution des ventes d’electricite
+2005,Electricity sales — VENTES — Basse Tension — VENTES > Basse Tension,4478,GWh,Rapport_Annuel_steg_2005_fr | p. 21 | Table: Evolution des ventes d’electricite
+2004-2005,Electricity sales — VENTES — Basse Tension — VENTES > Basse Tension — Variation 05/04 en %,5.2,%,Rapport_Annuel_steg_2005_fr | p. 21 | Table: Evolution des ventes d’electricite
+2001,Electricity sales — VENTES — TOTAL — VENTES > TOTAL,8709,GWh,Rapport_Annuel_steg_2005_fr | p. 21 | Table: Evolution des ventes d’electricite
+2002,Electricity sales — VENTES — TOTAL — VENTES > TOTAL,9063,GWh,Rapport_Annuel_steg_2005_fr | p. 21 | Table: Evolution des ventes d’electricite
+2003,Electricity sales — VENTES — TOTAL — VENTES > TOTAL,9561,GWh,Rapport_Annuel_steg_2005_fr | p. 21 | Table: Evolution des ventes d’electricite
+2004,Electricity sales — VENTES — TOTAL — VENTES > TOTAL,10034,GWh,Rapport_Annuel_steg_2005_fr | p. 21 | Table: Evolution des ventes d’electricite
+2005,Electricity sales — VENTES — TOTAL — VENTES > TOTAL,10458,GWh,Rapport_Annuel_steg_2005_fr | p. 21 | Table: Evolution des ventes d’electricite
+2004-2005,Electricity sales — VENTES — TOTAL — VENTES > TOTAL — Variation 05/04 en %,4.2,%,Rapport_Annuel_steg_2005_fr | p. 21 | Table: Evolution des ventes d’electricite
+2001,Electricity sales — VENTES — Ventes Externes(*) — VENTES > Ventes Externes(*),3,GWh,Rapport_Annuel_steg_2005_fr | p. 21 | Table: Evolution des ventes d’electricite
+2002,Electricity sales — VENTES — Ventes Externes(*) — VENTES > Ventes Externes(*),38,GWh,Rapport_Annuel_steg_2005_fr | p. 21 | Table: Evolution des ventes d’electricite
+2003,Electricity sales — VENTES — Ventes Externes(*) — VENTES > Ventes Externes(*),25,GWh,Rapport_Annuel_steg_2005_fr | p. 21 | Table: Evolution des ventes d’electricite
+2004,Electricity sales — VENTES — Ventes Externes(*) — VENTES > Ventes Externes(*),34,GWh,Rapport_Annuel_steg_2005_fr | p. 21 | Table: Evolution des ventes d’electricite
+2005,Electricity sales — VENTES — Ventes Externes(*) — VENTES > Ventes Externes(*),33,GWh,Rapport_Annuel_steg_2005_fr | p. 21 | Table: Evolution des ventes d’electricite
+2004-2005,Electricity sales — VENTES — Ventes Externes(*) — VENTES > Ventes Externes(*) — Variation 05/04 en %,-3,%,Rapport_Annuel_steg_2005_fr | p. 21 | Table: Evolution des ventes d’electricite
+2001,Electricity sales — VENTES — TOTAL GENERAL — VENTES > TOTAL GENERAL,8712,GWh,Rapport_Annuel_steg_2005_fr | p. 21 | Table: Evolution des ventes d’electricite
+2002,Electricity sales — VENTES — TOTAL GENERAL — VENTES > TOTAL GENERAL,9101,GWh,Rapport_Annuel_steg_2005_fr | p. 21 | Table: Evolution des ventes d’electricite
+2003,Electricity sales — VENTES — TOTAL GENERAL — VENTES > TOTAL GENERAL,9586,GWh,Rapport_Annuel_steg_2005_fr | p. 21 | Table: Evolution des ventes d’electricite
+2004,Electricity sales — VENTES — TOTAL GENERAL — VENTES > TOTAL GENERAL,10068,GWh,Rapport_Annuel_steg_2005_fr | p. 21 | Table: Evolution des ventes d’electricite
+2005,Electricity sales — VENTES — TOTAL GENERAL — VENTES > TOTAL GENERAL,10491,GWh,Rapport_Annuel_steg_2005_fr | p. 21 | Table: Evolution des ventes d’electricite
+2004-2005,Electricity sales — VENTES — TOTAL GENERAL — VENTES > TOTAL GENERAL — Variation 05/04 en %,4.2,%,Rapport_Annuel_steg_2005_fr | p. 21 | Table: Evolution des ventes d’electricite
+2004,Electricity sales — Industries extractives,322,GWh,Rapport_Annuel_steg_2005_fr | p. 22 | Table: Ventes d’electricite ht- mt par secteur economique
+2005,Electricity sales — Industries extractives,314,GWh,Rapport_Annuel_steg_2005_fr | p. 22 | Table: Ventes d’electricite ht- mt par secteur economique
+2004-2005,Electricity sales — Industries extractives — VARIATION %,-2.5,%,Rapport_Annuel_steg_2005_fr | p. 22 | Table: Ventes d’electricite ht- mt par secteur economique
+2004,Electricity sales — Industries alimentaires & du tabac,458,GWh,Rapport_Annuel_steg_2005_fr | p. 22 | Table: Ventes d’electricite ht- mt par secteur economique
+2005,Electricity sales — Industries alimentaires & du tabac,477,GWh,Rapport_Annuel_steg_2005_fr | p. 22 | Table: Ventes d’electricite ht- mt par secteur economique
+2004-2005,Electricity sales — Industries alimentaires & du tabac — VARIATION %,4.1,%,Rapport_Annuel_steg_2005_fr | p. 22 | Table: Ventes d’electricite ht- mt par secteur economique
+2004,Electricity sales — Industries du textile & de l'habillement,544,GWh,Rapport_Annuel_steg_2005_fr | p. 22 | Table: Ventes d’electricite ht- mt par secteur economique
+2005,Electricity sales — Industries du textile & de l'habillement,538,GWh,Rapport_Annuel_steg_2005_fr | p. 22 | Table: Ventes d’electricite ht- mt par secteur economique
+2004-2005,Electricity sales — Industries du textile & de l'habillement — VARIATION %,-1.1,%,Rapport_Annuel_steg_2005_fr | p. 22 | Table: Ventes d’electricite ht- mt par secteur economique
+2004,Electricity sales — Industries du papier & de l'édition,151,GWh,Rapport_Annuel_steg_2005_fr | p. 22 | Table: Ventes d’electricite ht- mt par secteur economique
+2005,Electricity sales — Industries du papier & de l'édition,153,GWh,Rapport_Annuel_steg_2005_fr | p. 22 | Table: Ventes d’electricite ht- mt par secteur economique
+2004-2005,Electricity sales — Industries du papier & de l'édition — VARIATION %,1.3,%,Rapport_Annuel_steg_2005_fr | p. 22 | Table: Ventes d’electricite ht- mt par secteur economique
+2004,Electricity sales — Industries chimiques & du pétrole,250,GWh,Rapport_Annuel_steg_2005_fr | p. 22 | Table: Ventes d’electricite ht- mt par secteur economique
+2005,Electricity sales — Industries chimiques & du pétrole,255,GWh,Rapport_Annuel_steg_2005_fr | p. 22 | Table: Ventes d’electricite ht- mt par secteur economique
+2004-2005,Electricity sales — Industries chimiques & du pétrole — VARIATION %,2,%,Rapport_Annuel_steg_2005_fr | p. 22 | Table: Ventes d’electricite ht- mt par secteur economique
+2004,Electricity sales — Industries des matériaux de construction,1184,GWh,Rapport_Annuel_steg_2005_fr | p. 22 | Table: Ventes d’electricite ht- mt par secteur economique
+2005,Electricity sales — Industries des matériaux de construction,1187,GWh,Rapport_Annuel_steg_2005_fr | p. 22 | Table: Ventes d’electricite ht- mt par secteur economique
+2004-2005,Electricity sales — Industries des matériaux de construction — VARIATION %,0.3,%,Rapport_Annuel_steg_2005_fr | p. 22 | Table: Ventes d’electricite ht- mt par secteur economique
+2004,Electricity sales — Industries métallurgiques de base,171,GWh,Rapport_Annuel_steg_2005_fr | p. 22 | Table: Ventes d’electricite ht- mt par secteur economique
+2005,Electricity sales — Industries métallurgiques de base,186,GWh,Rapport_Annuel_steg_2005_fr | p. 22 | Table: Ventes d’electricite ht- mt par secteur economique
+2004-2005,Electricity sales — Industries métallurgiques de base — VARIATION %,8.8,%,Rapport_Annuel_steg_2005_fr | p. 22 | Table: Ventes d’electricite ht- mt par secteur economique
+2004,Electricity sales — Industries diverses,565,GWh,Rapport_Annuel_steg_2005_fr | p. 22 | Table: Ventes d’electricite ht- mt par secteur economique
+2005,Electricity sales — Industries diverses,604,GWh,Rapport_Annuel_steg_2005_fr | p. 22 | Table: Ventes d’electricite ht- mt par secteur economique
+2004-2005,Electricity sales — Industries diverses — VARIATION %,6.9,%,Rapport_Annuel_steg_2005_fr | p. 22 | Table: Ventes d’electricite ht- mt par secteur economique
+2004,Electricity sales — SOUS - TOTAL (1) — Subtotal,3645,GWh,Rapport_Annuel_steg_2005_fr | p. 22 | Table: Ventes d’electricite ht- mt par secteur economique
+2005,Electricity sales — SOUS - TOTAL (1) — Subtotal,3714,GWh,Rapport_Annuel_steg_2005_fr | p. 22 | Table: Ventes d’electricite ht- mt par secteur economique
+2004-2005,Electricity sales — SOUS - TOTAL (1) — VARIATION % — Subtotal,1.9,%,Rapport_Annuel_steg_2005_fr | p. 22 | Table: Ventes d’electricite ht- mt par secteur economique
+2004,Electricity sales — Pompage agricole,336,GWh,Rapport_Annuel_steg_2005_fr | p. 22 | Table: Ventes d’electricite ht- mt par secteur economique
+2005,Electricity sales — Pompage agricole,350,GWh,Rapport_Annuel_steg_2005_fr | p. 22 | Table: Ventes d’electricite ht- mt par secteur economique
+2004-2005,Electricity sales — Pompage agricole — VARIATION %,4.2,%,Rapport_Annuel_steg_2005_fr | p. 22 | Table: Ventes d’electricite ht- mt par secteur economique
+2004,Electricity sales — Pompage ( eaux & services sanitaires ),405,GWh,Rapport_Annuel_steg_2005_fr | p. 22 | Table: Ventes d’electricite ht- mt par secteur economique
+2005,Electricity sales — Pompage ( eaux & services sanitaires ),420,GWh,Rapport_Annuel_steg_2005_fr | p. 22 | Table: Ventes d’electricite ht- mt par secteur economique
+2004-2005,Electricity sales — Pompage ( eaux & services sanitaires ) — VARIATION %,3.7,%,Rapport_Annuel_steg_2005_fr | p. 22 | Table: Ventes d’electricite ht- mt par secteur economique
+2004,Electricity sales — Transport & communications,219,GWh,Rapport_Annuel_steg_2005_fr | p. 22 | Table: Ventes d’electricite ht- mt par secteur economique
+2005,Electricity sales — Transport & communications,237,GWh,Rapport_Annuel_steg_2005_fr | p. 22 | Table: Ventes d’electricite ht- mt par secteur economique
+2004-2005,Electricity sales — Transport & communications — VARIATION %,8.2,%,Rapport_Annuel_steg_2005_fr | p. 22 | Table: Ventes d’electricite ht- mt par secteur economique
+2004,Electricity sales — Tourisme,573,GWh,Rapport_Annuel_steg_2005_fr | p. 22 | Table: Ventes d’electricite ht- mt par secteur economique
+2005,Electricity sales — Tourisme,607,GWh,Rapport_Annuel_steg_2005_fr | p. 22 | Table: Ventes d’electricite ht- mt par secteur economique
+2004-2005,Electricity sales — Tourisme — VARIATION %,5.9,%,Rapport_Annuel_steg_2005_fr | p. 22 | Table: Ventes d’electricite ht- mt par secteur economique
+2004,Electricity sales — Services,587,GWh,Rapport_Annuel_steg_2005_fr | p. 22 | Table: Ventes d’electricite ht- mt par secteur economique
+2005,Electricity sales — Services,620,GWh,Rapport_Annuel_steg_2005_fr | p. 22 | Table: Ventes d’electricite ht- mt par secteur economique
+2004-2005,Electricity sales — Services — VARIATION %,5.6,%,Rapport_Annuel_steg_2005_fr | p. 22 | Table: Ventes d’electricite ht- mt par secteur economique
+2004,Electricity sales — SOUS - TOTAL (2) — Subtotal,2120,GWh,Rapport_Annuel_steg_2005_fr | p. 22 | Table: Ventes d’electricite ht- mt par secteur economique
+2005,Electricity sales — SOUS - TOTAL (2) — Subtotal,2234,GWh,Rapport_Annuel_steg_2005_fr | p. 22 | Table: Ventes d’electricite ht- mt par secteur economique
+2004-2005,Electricity sales — SOUS - TOTAL (2) — VARIATION % — Subtotal,5.4,%,Rapport_Annuel_steg_2005_fr | p. 22 | Table: Ventes d’electricite ht- mt par secteur economique
+2004,Electricity sales — Locaux STEG et énergie en compteurs,12,GWh,Rapport_Annuel_steg_2005_fr | p. 22 | Table: Ventes d’electricite ht- mt par secteur economique
+2005,Electricity sales — Locaux STEG et énergie en compteurs,32,GWh,Rapport_Annuel_steg_2005_fr | p. 22 | Table: Ventes d’electricite ht- mt par secteur economique
+2004-2005,Electricity sales — Locaux STEG et énergie en compteurs — VARIATION %,167,%,Rapport_Annuel_steg_2005_fr | p. 22 | Table: Ventes d’electricite ht- mt par secteur economique
+2004,Electricity sales — TOTAL,5777,GWh,Rapport_Annuel_steg_2005_fr | p. 22 | Table: Ventes d’electricite ht- mt par secteur economique
+2005,Electricity sales — TOTAL,5980,GWh,Rapport_Annuel_steg_2005_fr | p. 22 | Table: Ventes d’electricite ht- mt par secteur economique
+2004-2005,Electricity sales — TOTAL — VARIATION %,3.2,%,Rapport_Annuel_steg_2005_fr | p. 22 | Table: Ventes d’electricite ht- mt par secteur economique
+2006,Electricity sales,10868,E3 GWh,Rapport_Annuel_steg_2010_fr | p. 13 | Figure: Evolution des ventes d’electricite (y compris les ventes a l’etranger)
+2007,Electricity sales,11249,E3 GWh,Rapport_Annuel_steg_2010_fr | p. 13 | Figure: Evolution des ventes d’electricite (y compris les ventes a l’etranger)
+2008,Electricity sales,11942,E3 GWh,Rapport_Annuel_steg_2010_fr | p. 13 | Figure: Evolution des ventes d’electricite (y compris les ventes a l’etranger)
+2009,Electricity sales,12254,E3 GWh,Rapport_Annuel_steg_2010_fr | p. 13 | Figure: Evolution des ventes d’electricite (y compris les ventes a l’etranger)
+2010,Electricity sales,13015,E3 GWh,Rapport_Annuel_steg_2010_fr | p. 13 | Figure: Evolution des ventes d’electricite (y compris les ventes a l’etranger)
+,Electricity sales — basse tension — voltage level,44,%,Rapport_Annuel_steg_2010_fr | p. 28 | Figure: Repartition des ventes d'electricite par niveau de tension
+,Electricity sales — moyenne tension — voltage level,46,%,Rapport_Annuel_steg_2010_fr | p. 28 | Figure: Repartition des ventes d'electricite par niveau de tension
+,Electricity sales — haute tension — voltage level,10,%,Rapport_Annuel_steg_2010_fr | p. 28 | Figure: Repartition des ventes d'electricite par niveau de tension
+2008,Electricity sales — Haute Tension,1192,GWh,Rapport_Annuel_steg_2010_fr | p. 28 | Table: Evolution des ventes d’electricite
+2009,Electricity sales — Haute Tension,1202,GWh,Rapport_Annuel_steg_2010_fr | p. 28 | Table: Evolution des ventes d’electricite
+2010,Electricity sales — Haute Tension,1293,GWh,Rapport_Annuel_steg_2010_fr | p. 28 | Table: Evolution des ventes d’electricite
+2009-2010,Electricity sales — Haute Tension — Variation 10/09 en %,7.6,%,Rapport_Annuel_steg_2010_fr | p. 28 | Table: Evolution des ventes d’electricite
+2008,Electricity sales — Moyenne Tension,5571,GWh,Rapport_Annuel_steg_2010_fr | p. 28 | Table: Evolution des ventes d’electricite
+2009,Electricity sales — Moyenne Tension,5637,GWh,Rapport_Annuel_steg_2010_fr | p. 28 | Table: Evolution des ventes d’electricite
+2010,Electricity sales — Moyenne Tension,6052,GWh,Rapport_Annuel_steg_2010_fr | p. 28 | Table: Evolution des ventes d’electricite
+2009-2010,Electricity sales — Moyenne Tension — Variation 10/09 en %,7.4,%,Rapport_Annuel_steg_2010_fr | p. 28 | Table: Evolution des ventes d’electricite
+2008,Electricity sales — SOUS-TOTAL — Subtotal,6763,GWh,Rapport_Annuel_steg_2010_fr | p. 28 | Table: Evolution des ventes d’electricite
+2009,Electricity sales — SOUS-TOTAL — Subtotal,6839,GWh,Rapport_Annuel_steg_2010_fr | p. 28 | Table: Evolution des ventes d’electricite
+2010,Electricity sales — SOUS-TOTAL — Subtotal,7345,GWh,Rapport_Annuel_steg_2010_fr | p. 28 | Table: Evolution des ventes d’electricite
+2009-2010,Electricity sales — SOUS-TOTAL — Variation 10/09 en % — Subtotal,7.4,%,Rapport_Annuel_steg_2010_fr | p. 28 | Table: Evolution des ventes d’electricite
+2008,Electricity sales — Basse Tension,5179,GWh,Rapport_Annuel_steg_2010_fr | p. 28 | Table: Evolution des ventes d’electricite
+2009,Electricity sales — Basse Tension,5369,GWh,Rapport_Annuel_steg_2010_fr | p. 28 | Table: Evolution des ventes d’electricite
+2010,Electricity sales — Basse Tension,5670,GWh,Rapport_Annuel_steg_2010_fr | p. 28 | Table: Evolution des ventes d’electricite
+2009-2010,Electricity sales — Basse Tension — Variation 10/09 en %,5.6,%,Rapport_Annuel_steg_2010_fr | p. 28 | Table: Evolution des ventes d’electricite
+2008,Electricity sales — TOTAL,11942,GWh,Rapport_Annuel_steg_2010_fr | p. 28 | Table: Evolution des ventes d’electricite
+2009,Electricity sales — TOTAL,12208,GWh,Rapport_Annuel_steg_2010_fr | p. 28 | Table: Evolution des ventes d’electricite
+2010,Electricity sales — TOTAL,13015,GWh,Rapport_Annuel_steg_2010_fr | p. 28 | Table: Evolution des ventes d’electricite
+2009-2010,Electricity sales — TOTAL — Variation 10/09 en %,6.6,%,Rapport_Annuel_steg_2010_fr | p. 28 | Table: Evolution des ventes d’electricite
+2008,Electricity sales — Ventes Externes*,0,GWh,Rapport_Annuel_steg_2010_fr | p. 28 | Table: Evolution des ventes d’electricite
+2009,Electricity sales — Ventes Externes*,46,GWh,Rapport_Annuel_steg_2010_fr | p. 28 | Table: Evolution des ventes d’electricite
+2010,Electricity sales — Ventes Externes*,0,GWh,Rapport_Annuel_steg_2010_fr | p. 28 | Table: Evolution des ventes d’electricite
+2008,Electricity sales — TOTAL GENERAL,11942,GWh,Rapport_Annuel_steg_2010_fr | p. 28 | Table: Evolution des ventes d’electricite
+2009,Electricity sales — TOTAL GENERAL,12254,GWh,Rapport_Annuel_steg_2010_fr | p. 28 | Table: Evolution des ventes d’electricite
+2010,Electricity sales — TOTAL GENERAL,13015,GWh,Rapport_Annuel_steg_2010_fr | p. 28 | Table: Evolution des ventes d’electricite
+2009-2010,Electricity sales — TOTAL GENERAL — Variation 10/09 en %,6.2,%,Rapport_Annuel_steg_2010_fr | p. 28 | Table: Evolution des ventes d’electricite
+2008,Electricity sales — Ventes d'électricité HT,105,MDT,Rapport_Annuel_steg_2010_fr | p. 54 | Table: Les ventes d'electricite
+2009,Electricity sales — Ventes d'électricité HT,124,MDT,Rapport_Annuel_steg_2010_fr | p. 54 | Table: Les ventes d'electricite
+2010,Electricity sales — Ventes d'électricité HT,135,MDT,Rapport_Annuel_steg_2010_fr | p. 54 | Table: Les ventes d'electricite
+2009-2010,Electricity sales — Ventes d'électricité HT — VARIATION En valeur,11,MDT,Rapport_Annuel_steg_2010_fr | p. 54 | Table: Les ventes d'electricite
+2009-2010,Electricity sales — Ventes d'électricité HT — VARIATION En %,9.1,%,Rapport_Annuel_steg_2010_fr | p. 54 | Table: Les ventes d'electricite
+2008,Electricity sales — Ventes d'électricité MT,573,MDT,Rapport_Annuel_steg_2010_fr | p. 54 | Table: Les ventes d'electricite
+2009,Electricity sales — Ventes d'électricité MT,626,MDT,Rapport_Annuel_steg_2010_fr | p. 54 | Table: Les ventes d'electricite
+2010,Electricity sales — Ventes d'électricité MT,708,MDT,Rapport_Annuel_steg_2010_fr | p. 54 | Table: Les ventes d'electricite
+2009-2010,Electricity sales — Ventes d'électricité MT — VARIATION En valeur,82,MDT,Rapport_Annuel_steg_2010_fr | p. 54 | Table: Les ventes d'electricite
+2009-2010,Electricity sales — Ventes d'électricité MT — VARIATION En %,13,%,Rapport_Annuel_steg_2010_fr | p. 54 | Table: Les ventes d'electricite
+2008,Electricity sales — Ventes d'électricité BT,658,MDT,Rapport_Annuel_steg_2010_fr | p. 54 | Table: Les ventes d'electricite
+2009,Electricity sales — Ventes d'électricité BT,727,MDT,Rapport_Annuel_steg_2010_fr | p. 54 | Table: Les ventes d'electricite
+2010,Electricity sales — Ventes d'électricité BT,768,MDT,Rapport_Annuel_steg_2010_fr | p. 54 | Table: Les ventes d'electricite
+2009-2010,Electricity sales — Ventes d'électricité BT — VARIATION En valeur,41,MDT,Rapport_Annuel_steg_2010_fr | p. 54 | Table: Les ventes d'electricite
+2009-2010,Electricity sales — Ventes d'électricité BT — VARIATION En %,5.6,%,Rapport_Annuel_steg_2010_fr | p. 54 | Table: Les ventes d'electricite
+2008,Electricity sales — TOTAL,1336,MDT,Rapport_Annuel_steg_2010_fr | p. 54 | Table: Les ventes d'electricite
+2009,Electricity sales — TOTAL,1477,MDT,Rapport_Annuel_steg_2010_fr | p. 54 | Table: Les ventes d'electricite
+2010,Electricity sales — TOTAL,1611,MDT,Rapport_Annuel_steg_2010_fr | p. 54 | Table: Les ventes d'electricite
+2009-2010,Electricity sales — TOTAL — VARIATION En valeur,134,MDT,Rapport_Annuel_steg_2010_fr | p. 54 | Table: Les ventes d'electricite
+2009-2010,Electricity sales — TOTAL — VARIATION En %,9.1,%,Rapport_Annuel_steg_2010_fr | p. 54 | Table: Les ventes d'electricite
+2011,Electricity sales,12976,GWh,Rapport_Annuel_steg_2015_fr | p. 14 | Figure: Evolution des ventes d'electricite y compris les ventes a l’exterieur (en gwh)
+2012,Electricity sales,14111,GWh,Rapport_Annuel_steg_2015_fr | p. 14 | Figure: Evolution des ventes d'electricite y compris les ventes a l’exterieur (en gwh)
+2013,Electricity sales,14383,GWh,Rapport_Annuel_steg_2015_fr | p. 14 | Figure: Evolution des ventes d'electricite y compris les ventes a l’exterieur (en gwh)
+2014,Electricity sales,14835,GWh,Rapport_Annuel_steg_2015_fr | p. 14 | Figure: Evolution des ventes d'electricite y compris les ventes a l’exterieur (en gwh)
+2015,Electricity sales,15350,GWh,Rapport_Annuel_steg_2015_fr | p. 14 | Figure: Evolution des ventes d'electricite y compris les ventes a l’exterieur (en gwh)
+,Electricity sales — Basse tension — Voltage Level,47,%,Rapport_Annuel_steg_2015_fr | p. 31 | Figure: Repartition des ventes d’electricite par niveau de tension
+,Electricity sales — Moyenne tension — Voltage Level,43,%,Rapport_Annuel_steg_2015_fr | p. 31 | Figure: Repartition des ventes d’electricite par niveau de tension
+,Electricity sales — Haute tension — Voltage Level,9,%,Rapport_Annuel_steg_2015_fr | p. 31 | Figure: Repartition des ventes d’electricite par niveau de tension
+,Electricity sales — Autres — Voltage Level,1,%,Rapport_Annuel_steg_2015_fr | p. 31 | Figure: Repartition des ventes d’electricite par niveau de tension
+2013,Electricity sales — TENSION — Haute Tension — TENSION > Haute Tension,1316,GWh,Rapport_Annuel_steg_2015_fr | p. 30 | Table: Evolution des ventes d’electricite
+2014,Electricity sales — TENSION — Haute Tension — TENSION > Haute Tension,1426,GWh,Rapport_Annuel_steg_2015_fr | p. 30 | Table: Evolution des ventes d’electricite
+2015,Electricity sales — TENSION — Haute Tension — TENSION > Haute Tension,1408,GWh,Rapport_Annuel_steg_2015_fr | p. 30 | Table: Evolution des ventes d’electricite
+2014-2015,Electricity sales — TENSION — Haute Tension — TENSION > Haute Tension — Variation 15/14,-1.3,%,Rapport_Annuel_steg_2015_fr | p. 30 | Table: Evolution des ventes d’electricite
+2013,Electricity sales — TENSION — Moyenne Tension — TENSION > Moyenne Tension,6481,GWh,Rapport_Annuel_steg_2015_fr | p. 30 | Table: Evolution des ventes d’electricite
+2014,Electricity sales — TENSION — Moyenne Tension — TENSION > Moyenne Tension,6521,GWh,Rapport_Annuel_steg_2015_fr | p. 30 | Table: Evolution des ventes d’electricite
+2015,Electricity sales — TENSION — Moyenne Tension — TENSION > Moyenne Tension,6534,GWh,Rapport_Annuel_steg_2015_fr | p. 30 | Table: Evolution des ventes d’electricite
+2014-2015,Electricity sales — TENSION — Moyenne Tension — TENSION > Moyenne Tension — Variation 15/14,0.2,%,Rapport_Annuel_steg_2015_fr | p. 30 | Table: Evolution des ventes d’electricite
+2013,Electricity sales — TENSION — SOUS-TOTAL — TENSION > SOUS-TOTAL — Subtotal,7797,GWh,Rapport_Annuel_steg_2015_fr | p. 30 | Table: Evolution des ventes d’electricite
+2014,Electricity sales — TENSION — SOUS-TOTAL — TENSION > SOUS-TOTAL — Subtotal,7947,GWh,Rapport_Annuel_steg_2015_fr | p. 30 | Table: Evolution des ventes d’electricite
+2015,Electricity sales — TENSION — SOUS-TOTAL — TENSION > SOUS-TOTAL — Subtotal,7942,GWh,Rapport_Annuel_steg_2015_fr | p. 30 | Table: Evolution des ventes d’electricite
+2014-2015,Electricity sales — TENSION — SOUS-TOTAL — TENSION > SOUS-TOTAL — Variation 15/14 — Subtotal,-0.1,%,Rapport_Annuel_steg_2015_fr | p. 30 | Table: Evolution des ventes d’electricite
+2013,Electricity sales — Basse Tension,6521,GWh,Rapport_Annuel_steg_2015_fr | p. 30 | Table: Evolution des ventes d’electricite
+2014,Electricity sales — Basse Tension,6821,GWh,Rapport_Annuel_steg_2015_fr | p. 30 | Table: Evolution des ventes d’electricite
+2015,Electricity sales — Basse Tension,7263,GWh,Rapport_Annuel_steg_2015_fr | p. 30 | Table: Evolution des ventes d’electricite
+2014-2015,Electricity sales — Basse Tension — Variation 15/14,6.5,%,Rapport_Annuel_steg_2015_fr | p. 30 | Table: Evolution des ventes d’electricite
+2015,Electricity sales — Autres (fraudes),98,GWh,Rapport_Annuel_steg_2015_fr | p. 30 | Table: Evolution des ventes d’electricite
+2013,Electricity sales — TOTAL,14318,GWh,Rapport_Annuel_steg_2015_fr | p. 30 | Table: Evolution des ventes d’electricite
+2014,Electricity sales — TOTAL,14768,GWh,Rapport_Annuel_steg_2015_fr | p. 30 | Table: Evolution des ventes d’electricite
+2015,Electricity sales — TOTAL,15303,GWh,Rapport_Annuel_steg_2015_fr | p. 30 | Table: Evolution des ventes d’electricite
+2014-2015,Electricity sales — TOTAL — Variation 15/14,3.6,%,Rapport_Annuel_steg_2015_fr | p. 30 | Table: Evolution des ventes d’electricite
+2013,Electricity sales — Ventes Externes *,62,GWh,Rapport_Annuel_steg_2015_fr | p. 30 | Table: Evolution des ventes d’electricite
+2014,Electricity sales — Ventes Externes *,67,GWh,Rapport_Annuel_steg_2015_fr | p. 30 | Table: Evolution des ventes d’electricite
+2015,Electricity sales — Ventes Externes *,47,GWh,Rapport_Annuel_steg_2015_fr | p. 30 | Table: Evolution des ventes d’electricite
+2014-2015,Electricity sales — Ventes Externes * — Variation 15/14,-29.9,%,Rapport_Annuel_steg_2015_fr | p. 30 | Table: Evolution des ventes d’electricite
+2013,Electricity sales — TOTAL GENERAL,14380,GWh,Rapport_Annuel_steg_2015_fr | p. 30 | Table: Evolution des ventes d’electricite
+2014,Electricity sales — TOTAL GENERAL,14835,GWh,Rapport_Annuel_steg_2015_fr | p. 30 | Table: Evolution des ventes d’electricite
+2015,Electricity sales — TOTAL GENERAL,15350,GWh,Rapport_Annuel_steg_2015_fr | p. 30 | Table: Evolution des ventes d’electricite
+2014-2015,Electricity sales — TOTAL GENERAL — Variation 15/14,3.5,%,Rapport_Annuel_steg_2015_fr | p. 30 | Table: Evolution des ventes d’electricite
+2019,Electricity sales — Haute Tension,1262,GWh,Rapport_Annuel_steg_2020_fr | p. 32 | Table: Ventes d’electricite
+2020,Electricity sales — Haute Tension,1178,GWh,Rapport_Annuel_steg_2020_fr | p. 32 | Table: Ventes d’electricite
+2019-2020,Electricity sales — Haute Tension — Var 2020/2019 en %,-6.7,%,Rapport_Annuel_steg_2020_fr | p. 32 | Table: Ventes d’electricite
+2019,Electricity sales — Moyenne Tension,6956,GWh,Rapport_Annuel_steg_2020_fr | p. 32 | Table: Ventes d’electricite
+2020,Electricity sales — Moyenne Tension,6359,GWh,Rapport_Annuel_steg_2020_fr | p. 32 | Table: Ventes d’electricite
+2019-2020,Electricity sales — Moyenne Tension — Var 2020/2019 en %,-8.6,%,Rapport_Annuel_steg_2020_fr | p. 32 | Table: Ventes d’electricite
+2019,Electricity sales — SOUS-TOTAL HT-MT — Subtotal,8218,GWh,Rapport_Annuel_steg_2020_fr | p. 32 | Table: Ventes d’electricite
+2020,Electricity sales — SOUS-TOTAL HT-MT — Subtotal,7537,GWh,Rapport_Annuel_steg_2020_fr | p. 32 | Table: Ventes d’electricite
+2019-2020,Electricity sales — SOUS-TOTAL HT-MT — Var 2020/2019 en % — Subtotal,-8.2,%,Rapport_Annuel_steg_2020_fr | p. 32 | Table: Ventes d’electricite
+2019,Electricity sales — Basse Tension,8169,GWh,Rapport_Annuel_steg_2020_fr | p. 32 | Table: Ventes d’electricite
+2020,Electricity sales — Basse Tension,7835,GWh,Rapport_Annuel_steg_2020_fr | p. 32 | Table: Ventes d’electricite
+2019-2020,Electricity sales — Basse Tension — Var 2020/2019 en %,-4.1,%,Rapport_Annuel_steg_2020_fr | p. 32 | Table: Ventes d’electricite
+2019,Electricity sales — TOTAL HT-MT-BT,16387,GWh,Rapport_Annuel_steg_2020_fr | p. 32 | Table: Ventes d’electricite
+2020,Electricity sales — TOTAL HT-MT-BT,15372,GWh,Rapport_Annuel_steg_2020_fr | p. 32 | Table: Ventes d’electricite
+2019-2020,Electricity sales — TOTAL HT-MT-BT — Var 2020/2019 en %,-6.2,%,Rapport_Annuel_steg_2020_fr | p. 32 | Table: Ventes d’electricite
+2019,Electricity sales — Fraudes et proratas,129,GWh,Rapport_Annuel_steg_2020_fr | p. 32 | Table: Ventes d’electricite
+2020,Electricity sales — Fraudes et proratas,123,GWh,Rapport_Annuel_steg_2020_fr | p. 32 | Table: Ventes d’electricite
+2019-2020,Electricity sales — Fraudes et proratas — Var 2020/2019 en %,-4.7,%,Rapport_Annuel_steg_2020_fr | p. 32 | Table: Ventes d’electricite
+2019,Electricity sales — SOUS-TOTAL GENERAL — Subtotal,16516,GWh,Rapport_Annuel_steg_2020_fr | p. 32 | Table: Ventes d’electricite
+2020,Electricity sales — SOUS-TOTAL GENERAL — Subtotal,15495,GWh,Rapport_Annuel_steg_2020_fr | p. 32 | Table: Ventes d’electricite
+2019-2020,Electricity sales — SOUS-TOTAL GENERAL — Var 2020/2019 en % — Subtotal,-6.2,%,Rapport_Annuel_steg_2020_fr | p. 32 | Table: Ventes d’electricite
+2019,Electricity sales — Ventes Externes (GECOL),294,GWh,Rapport_Annuel_steg_2020_fr | p. 32 | Table: Ventes d’electricite
+2020,Electricity sales — Ventes Externes (GECOL),649,GWh,Rapport_Annuel_steg_2020_fr | p. 32 | Table: Ventes d’electricite
+2019-2020,Electricity sales — Ventes Externes (GECOL) — Var 2020/2019 en %,120.7,%,Rapport_Annuel_steg_2020_fr | p. 32 | Table: Ventes d’electricite
+2019,Electricity sales — TOTAL GENERAL,16810,GWh,Rapport_Annuel_steg_2020_fr | p. 32 | Table: Ventes d’electricite
+2020,Electricity sales — TOTAL GENERAL,16144,GWh,Rapport_Annuel_steg_2020_fr | p. 32 | Table: Ventes d’electricite
+2019-2020,Electricity sales — TOTAL GENERAL — Var 2020/2019 en %,-4,%,Rapport_Annuel_steg_2020_fr | p. 32 | Table: Ventes d’electricite

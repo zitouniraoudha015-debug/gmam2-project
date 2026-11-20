@@ -1,0 +1,297 @@
+year,criteria,value,unit,source
+2000,Revenue,670,MDT,Rapport_Annuel_steg_2005_fr | p. 51 | Figure: Chiffre d’affaires hors taxes
+2001,Revenue,727,MDT,Rapport_Annuel_steg_2005_fr | p. 51 | Figure: Chiffre d’affaires hors taxes
+2002,Revenue,821,MDT,Rapport_Annuel_steg_2005_fr | p. 51 | Figure: Chiffre d’affaires hors taxes
+2003,Revenue,903,MDT,Rapport_Annuel_steg_2005_fr | p. 51 | Figure: Chiffre d’affaires hors taxes
+2004,Revenue,1028,MDT,Rapport_Annuel_steg_2005_fr | p. 51 | Figure: Chiffre d’affaires hors taxes
+2005,Revenue,1157,MDT,Rapport_Annuel_steg_2005_fr | p. 51 | Figure: Chiffre d’affaires hors taxes
+,Revenue — Electricité,75.3,%,Rapport_Annuel_steg_2005_fr | p. 54 | Figure: Structure du chiffre d’affaires par activite
+,Revenue — Gaz,19,%,Rapport_Annuel_steg_2005_fr | p. 54 | Figure: Structure du chiffre d’affaires par activite
+,Revenue — GPL,4,%,Rapport_Annuel_steg_2005_fr | p. 54 | Figure: Structure du chiffre d’affaires par activite
+,Revenue — Autres,1.7,%,Rapport_Annuel_steg_2005_fr | p. 54 | Figure: Structure du chiffre d’affaires par activite
+2003,Revenue — Ventes d'électricité,690,MDT,Rapport_Annuel_steg_2005_fr | p. 54 | Table: Chiffre d'affaires hors taxes
+2004,Revenue — Ventes d'électricité,767,MDT,Rapport_Annuel_steg_2005_fr | p. 54 | Table: Chiffre d'affaires hors taxes
+2005,Revenue — Ventes d'électricité,871,MDT,Rapport_Annuel_steg_2005_fr | p. 54 | Table: Chiffre d'affaires hors taxes
+2004-2005,Revenue — Ventes d'électricité — En valeur,104,MDT,Rapport_Annuel_steg_2005_fr | p. 54 | Table: Chiffre d'affaires hors taxes
+2004-2005,Revenue — Ventes d'électricité — En %,13.6,%,Rapport_Annuel_steg_2005_fr | p. 54 | Table: Chiffre d'affaires hors taxes
+2003,Revenue — Ventes de gaz,176,MDT,Rapport_Annuel_steg_2005_fr | p. 54 | Table: Chiffre d'affaires hors taxes
+2004,Revenue — Ventes de gaz,204,MDT,Rapport_Annuel_steg_2005_fr | p. 54 | Table: Chiffre d'affaires hors taxes
+2005,Revenue — Ventes de gaz,220,MDT,Rapport_Annuel_steg_2005_fr | p. 54 | Table: Chiffre d'affaires hors taxes
+2004-2005,Revenue — Ventes de gaz — En valeur,16,MDT,Rapport_Annuel_steg_2005_fr | p. 54 | Table: Chiffre d'affaires hors taxes
+2004-2005,Revenue — Ventes de gaz — En %,7.8,%,Rapport_Annuel_steg_2005_fr | p. 54 | Table: Chiffre d'affaires hors taxes
+2003,Revenue — Ventes GPL,30,MDT,Rapport_Annuel_steg_2005_fr | p. 54 | Table: Chiffre d'affaires hors taxes
+2004,Revenue — Ventes GPL,38,MDT,Rapport_Annuel_steg_2005_fr | p. 54 | Table: Chiffre d'affaires hors taxes
+2005,Revenue — Ventes GPL,46,MDT,Rapport_Annuel_steg_2005_fr | p. 54 | Table: Chiffre d'affaires hors taxes
+2004-2005,Revenue — Ventes GPL — En valeur,8,MDT,Rapport_Annuel_steg_2005_fr | p. 54 | Table: Chiffre d'affaires hors taxes
+2004-2005,Revenue — Ventes GPL — En %,21,%,Rapport_Annuel_steg_2005_fr | p. 54 | Table: Chiffre d'affaires hors taxes
+2003,Revenue — Autres,7,MDT,Rapport_Annuel_steg_2005_fr | p. 54 | Table: Chiffre d'affaires hors taxes
+2004,Revenue — Autres,19,MDT,Rapport_Annuel_steg_2005_fr | p. 54 | Table: Chiffre d'affaires hors taxes
+2005,Revenue — Autres,20,MDT,Rapport_Annuel_steg_2005_fr | p. 54 | Table: Chiffre d'affaires hors taxes
+2004-2005,Revenue — Autres — En valeur,1,MDT,Rapport_Annuel_steg_2005_fr | p. 54 | Table: Chiffre d'affaires hors taxes
+2004-2005,Revenue — Autres — En %,5.3,%,Rapport_Annuel_steg_2005_fr | p. 54 | Table: Chiffre d'affaires hors taxes
+2003,Revenue — TOTAL,903,MDT,Rapport_Annuel_steg_2005_fr | p. 54 | Table: Chiffre d'affaires hors taxes
+2004,Revenue — TOTAL,1028,MDT,Rapport_Annuel_steg_2005_fr | p. 54 | Table: Chiffre d'affaires hors taxes
+2005,Revenue — TOTAL,1157,MDT,Rapport_Annuel_steg_2005_fr | p. 54 | Table: Chiffre d'affaires hors taxes
+2004-2005,Revenue — TOTAL — En valeur,129,MDT,Rapport_Annuel_steg_2005_fr | p. 54 | Table: Chiffre d'affaires hors taxes
+2004-2005,Revenue — TOTAL — En %,12.5,%,Rapport_Annuel_steg_2005_fr | p. 54 | Table: Chiffre d'affaires hors taxes
+2003,Revenue — Ventes d'électricité HT,47,MDT,Rapport_Annuel_steg_2005_fr | p. 55 | Table: Chiffre d'affaires hors taxes electricite
+2004,Revenue — Ventes d'électricité HT,54,MDT,Rapport_Annuel_steg_2005_fr | p. 55 | Table: Chiffre d'affaires hors taxes electricite
+2005,Revenue — Ventes d'électricité HT,64,MDT,Rapport_Annuel_steg_2005_fr | p. 55 | Table: Chiffre d'affaires hors taxes electricite
+2004-2005,Revenue — Ventes d'électricité HT — En valeur,10,MDT,Rapport_Annuel_steg_2005_fr | p. 55 | Table: Chiffre d'affaires hors taxes electricite
+2004-2005,Revenue — Ventes d'électricité HT — En %,18.5,%,Rapport_Annuel_steg_2005_fr | p. 55 | Table: Chiffre d'affaires hors taxes electricite
+2003,Revenue — Ventes d'électricité MT,296,MDT,Rapport_Annuel_steg_2005_fr | p. 55 | Table: Chiffre d'affaires hors taxes electricite
+2004,Revenue — Ventes d'électricité MT,331,MDT,Rapport_Annuel_steg_2005_fr | p. 55 | Table: Chiffre d'affaires hors taxes electricite
+2005,Revenue — Ventes d'électricité MT,370,MDT,Rapport_Annuel_steg_2005_fr | p. 55 | Table: Chiffre d'affaires hors taxes electricite
+2004-2005,Revenue — Ventes d'électricité MT — En valeur,39,MDT,Rapport_Annuel_steg_2005_fr | p. 55 | Table: Chiffre d'affaires hors taxes electricite
+2004-2005,Revenue — Ventes d'électricité MT — En %,11.8,%,Rapport_Annuel_steg_2005_fr | p. 55 | Table: Chiffre d'affaires hors taxes electricite
+2003,Revenue — Ventes d'électricité BT,347,MDT,Rapport_Annuel_steg_2005_fr | p. 55 | Table: Chiffre d'affaires hors taxes electricite
+2004,Revenue — Ventes d'électricité BT,382,MDT,Rapport_Annuel_steg_2005_fr | p. 55 | Table: Chiffre d'affaires hors taxes electricite
+2005,Revenue — Ventes d'électricité BT,437,MDT,Rapport_Annuel_steg_2005_fr | p. 55 | Table: Chiffre d'affaires hors taxes electricite
+2004-2005,Revenue — Ventes d'électricité BT — En valeur,55,MDT,Rapport_Annuel_steg_2005_fr | p. 55 | Table: Chiffre d'affaires hors taxes electricite
+2004-2005,Revenue — Ventes d'électricité BT — En %,14.4,%,Rapport_Annuel_steg_2005_fr | p. 55 | Table: Chiffre d'affaires hors taxes electricite
+2003,Revenue — TOTAL,690,MDT,Rapport_Annuel_steg_2005_fr | p. 55 | Table: Chiffre d'affaires hors taxes electricite
+2004,Revenue — TOTAL,767,MDT,Rapport_Annuel_steg_2005_fr | p. 55 | Table: Chiffre d'affaires hors taxes electricite
+2005,Revenue — TOTAL,871,MDT,Rapport_Annuel_steg_2005_fr | p. 55 | Table: Chiffre d'affaires hors taxes electricite
+2004-2005,Revenue — TOTAL — En valeur,104,MDT,Rapport_Annuel_steg_2005_fr | p. 55 | Table: Chiffre d'affaires hors taxes electricite
+2004-2005,Revenue — TOTAL — En %,13.6,%,Rapport_Annuel_steg_2005_fr | p. 55 | Table: Chiffre d'affaires hors taxes electricite
+2003,Revenue — Gaz Naturel,176,MDT,Rapport_Annuel_steg_2005_fr | p. 55 | Table: Chiffre d'affaires (hors taxes) gaz et produits gpl
+2004,Revenue — Gaz Naturel,204,MDT,Rapport_Annuel_steg_2005_fr | p. 55 | Table: Chiffre d'affaires (hors taxes) gaz et produits gpl
+2005,Revenue — Gaz Naturel,220,MDT,Rapport_Annuel_steg_2005_fr | p. 55 | Table: Chiffre d'affaires (hors taxes) gaz et produits gpl
+2004-2005,Revenue — Gaz Naturel — En valeur,16,MDT,Rapport_Annuel_steg_2005_fr | p. 55 | Table: Chiffre d'affaires (hors taxes) gaz et produits gpl
+2004-2005,Revenue — Gaz Naturel — En %,7.8,%,Rapport_Annuel_steg_2005_fr | p. 55 | Table: Chiffre d'affaires (hors taxes) gaz et produits gpl
+2003,Revenue — G.P.L,30,MDT,Rapport_Annuel_steg_2005_fr | p. 55 | Table: Chiffre d'affaires (hors taxes) gaz et produits gpl
+2004,Revenue — G.P.L,38,MDT,Rapport_Annuel_steg_2005_fr | p. 55 | Table: Chiffre d'affaires (hors taxes) gaz et produits gpl
+2005,Revenue — G.P.L,46,MDT,Rapport_Annuel_steg_2005_fr | p. 55 | Table: Chiffre d'affaires (hors taxes) gaz et produits gpl
+2004-2005,Revenue — G.P.L — En valeur,8,MDT,Rapport_Annuel_steg_2005_fr | p. 55 | Table: Chiffre d'affaires (hors taxes) gaz et produits gpl
+2004-2005,Revenue — G.P.L — En %,21,%,Rapport_Annuel_steg_2005_fr | p. 55 | Table: Chiffre d'affaires (hors taxes) gaz et produits gpl
+2003,Revenue — TOTAL,206,MDT,Rapport_Annuel_steg_2005_fr | p. 55 | Table: Chiffre d'affaires (hors taxes) gaz et produits gpl
+2004,Revenue — TOTAL,242,MDT,Rapport_Annuel_steg_2005_fr | p. 55 | Table: Chiffre d'affaires (hors taxes) gaz et produits gpl
+2005,Revenue — TOTAL,266,MDT,Rapport_Annuel_steg_2005_fr | p. 55 | Table: Chiffre d'affaires (hors taxes) gaz et produits gpl
+2004-2005,Revenue — TOTAL — En valeur,24,MDT,Rapport_Annuel_steg_2005_fr | p. 55 | Table: Chiffre d'affaires (hors taxes) gaz et produits gpl
+2004-2005,Revenue — TOTAL — En %,9.9,%,Rapport_Annuel_steg_2005_fr | p. 55 | Table: Chiffre d'affaires (hors taxes) gaz et produits gpl
+2006,Revenue — Turnover,1317,MDT,Rapport_Annuel_steg_2010_fr | p. 15 | Figure: Chiffre d’affaires hors taxes
+2007,Revenue — Turnover,1433,MDT,Rapport_Annuel_steg_2010_fr | p. 15 | Figure: Chiffre d’affaires hors taxes
+2008,Revenue — Turnover,1878,MDT,Rapport_Annuel_steg_2010_fr | p. 15 | Figure: Chiffre d’affaires hors taxes
+2009,Revenue — Turnover,2064,MDT,Rapport_Annuel_steg_2010_fr | p. 15 | Figure: Chiffre d’affaires hors taxes
+2010,Revenue — Turnover,2309,MDT,Rapport_Annuel_steg_2010_fr | p. 15 | Figure: Chiffre d’affaires hors taxes
+,Revenue — ELECTRICITE — Activity,70,%,Rapport_Annuel_steg_2010_fr | p. 54 | Figure: Structure du chiffre d’affaires par activites
+,Revenue — GAZ — Activity,24,%,Rapport_Annuel_steg_2010_fr | p. 54 | Figure: Structure du chiffre d’affaires par activites
+,Revenue — GPL — Activity,3.9,%,Rapport_Annuel_steg_2010_fr | p. 54 | Figure: Structure du chiffre d’affaires par activites
+,Revenue — AUTRES — Activity,0.1,%,Rapport_Annuel_steg_2010_fr | p. 54 | Figure: Structure du chiffre d’affaires par activites
+2008,Revenue — Ventes d'électricité,1336,MDT,Rapport_Annuel_steg_2010_fr | p. 54 | Table: Chiffre d'affaires hors taxes
+2009,Revenue — Ventes d'électricité,1477,MDT,Rapport_Annuel_steg_2010_fr | p. 54 | Table: Chiffre d'affaires hors taxes
+2010,Revenue — Ventes d'électricité,1611,MDT,Rapport_Annuel_steg_2010_fr | p. 54 | Table: Chiffre d'affaires hors taxes
+2009-2010,Revenue — Ventes d'électricité — VARIATION En valeur,134,MDT,Rapport_Annuel_steg_2010_fr | p. 54 | Table: Chiffre d'affaires hors taxes
+2009-2010,Revenue — Ventes d'électricité — VARIATION En %,9.1,%,Rapport_Annuel_steg_2010_fr | p. 54 | Table: Chiffre d'affaires hors taxes
+2008,Revenue — Ventes de gaz,432,MDT,Rapport_Annuel_steg_2010_fr | p. 54 | Table: Chiffre d'affaires hors taxes
+2009,Revenue — Ventes de gaz,495,MDT,Rapport_Annuel_steg_2010_fr | p. 54 | Table: Chiffre d'affaires hors taxes
+2010,Revenue — Ventes de gaz,546,MDT,Rapport_Annuel_steg_2010_fr | p. 54 | Table: Chiffre d'affaires hors taxes
+2009-2010,Revenue — Ventes de gaz — VARIATION En valeur,51,MDT,Rapport_Annuel_steg_2010_fr | p. 54 | Table: Chiffre d'affaires hors taxes
+2009-2010,Revenue — Ventes de gaz — VARIATION En %,10.3,%,Rapport_Annuel_steg_2010_fr | p. 54 | Table: Chiffre d'affaires hors taxes
+2008,Revenue — Ventes GPL,90,MDT,Rapport_Annuel_steg_2010_fr | p. 54 | Table: Chiffre d'affaires hors taxes
+2009,Revenue — Ventes GPL,81,MDT,Rapport_Annuel_steg_2010_fr | p. 54 | Table: Chiffre d'affaires hors taxes
+2010,Revenue — Ventes GPL,134,MDT,Rapport_Annuel_steg_2010_fr | p. 54 | Table: Chiffre d'affaires hors taxes
+2009-2010,Revenue — Ventes GPL — VARIATION En valeur,53,MDT,Rapport_Annuel_steg_2010_fr | p. 54 | Table: Chiffre d'affaires hors taxes
+2009-2010,Revenue — Ventes GPL — VARIATION En %,66.3,%,Rapport_Annuel_steg_2010_fr | p. 54 | Table: Chiffre d'affaires hors taxes
+2008,Revenue — Autres,20,MDT,Rapport_Annuel_steg_2010_fr | p. 54 | Table: Chiffre d'affaires hors taxes
+2009,Revenue — Autres,11,MDT,Rapport_Annuel_steg_2010_fr | p. 54 | Table: Chiffre d'affaires hors taxes
+2010,Revenue — Autres,18,MDT,Rapport_Annuel_steg_2010_fr | p. 54 | Table: Chiffre d'affaires hors taxes
+2009-2010,Revenue — Autres — VARIATION En valeur,7,MDT,Rapport_Annuel_steg_2010_fr | p. 54 | Table: Chiffre d'affaires hors taxes
+2009-2010,Revenue — Autres — VARIATION En %,18.2,%,Rapport_Annuel_steg_2010_fr | p. 54 | Table: Chiffre d'affaires hors taxes
+2008,Revenue — TOTAL,1878,MDT,Rapport_Annuel_steg_2010_fr | p. 54 | Table: Chiffre d'affaires hors taxes
+2009,Revenue — TOTAL,2064,MDT,Rapport_Annuel_steg_2010_fr | p. 54 | Table: Chiffre d'affaires hors taxes
+2010,Revenue — TOTAL,2309,MDT,Rapport_Annuel_steg_2010_fr | p. 54 | Table: Chiffre d'affaires hors taxes
+2009-2010,Revenue — TOTAL — VARIATION En valeur,245,MDT,Rapport_Annuel_steg_2010_fr | p. 54 | Table: Chiffre d'affaires hors taxes
+2009-2010,Revenue — TOTAL — VARIATION En %,11.9,%,Rapport_Annuel_steg_2010_fr | p. 54 | Table: Chiffre d'affaires hors taxes
+2011,Revenue — Turnover,2408,MDT,Rapport_Annuel_steg_2015_fr | p. 15 | Figure: Chiffre d’affaires hors taxes (en mdt)
+2012,Revenue — Turnover,2669,MDT,Rapport_Annuel_steg_2015_fr | p. 15 | Figure: Chiffre d’affaires hors taxes (en mdt)
+2013,Revenue — Turnover,2969,MDT,Rapport_Annuel_steg_2015_fr | p. 15 | Figure: Chiffre d’affaires hors taxes (en mdt)
+2014,Revenue — Turnover,3736,MDT,Rapport_Annuel_steg_2015_fr | p. 15 | Figure: Chiffre d’affaires hors taxes (en mdt)
+2015,Revenue — Turnover,3814,MDT,Rapport_Annuel_steg_2015_fr | p. 15 | Figure: Chiffre d’affaires hors taxes (en mdt)
+,Revenue — Electricité,73.4,%,Rapport_Annuel_steg_2015_fr | p. 66 | Figure: Structure du chiffre d’affaire par activites
+,Revenue — Gaz,23.5,%,Rapport_Annuel_steg_2015_fr | p. 66 | Figure: Structure du chiffre d’affaire par activites
+,Revenue — GPL,1.9,%,Rapport_Annuel_steg_2015_fr | p. 66 | Figure: Structure du chiffre d’affaire par activites
+,Revenue — Autres,1.2,%,Rapport_Annuel_steg_2015_fr | p. 66 | Figure: Structure du chiffre d’affaire par activites
+2013,Revenue — Ventes d'électricité HT,182,MDT,Rapport_Annuel_steg_2015_fr | p. 66 | Table: Chiffre d’affaires hors taxes electricite
+2014,Revenue — Ventes d'électricité HT,292,MDT,Rapport_Annuel_steg_2015_fr | p. 66 | Table: Chiffre d’affaires hors taxes electricite
+2015,Revenue — Ventes d'électricité HT,311,MDT,Rapport_Annuel_steg_2015_fr | p. 66 | Table: Chiffre d’affaires hors taxes electricite
+2014-2015,Revenue — Ventes d'électricité HT — En valeur,19,MDT,Rapport_Annuel_steg_2015_fr | p. 66 | Table: Chiffre d’affaires hors taxes electricite
+2014-2015,Revenue — Ventes d'électricité HT — en %,6.5,%,Rapport_Annuel_steg_2015_fr | p. 66 | Table: Chiffre d’affaires hors taxes electricite
+2013,Revenue — Ventes d'électricité MT,936,MDT,Rapport_Annuel_steg_2015_fr | p. 66 | Table: Chiffre d’affaires hors taxes electricite
+2014,Revenue — Ventes d'électricité MT,1128,MDT,Rapport_Annuel_steg_2015_fr | p. 66 | Table: Chiffre d’affaires hors taxes electricite
+2015,Revenue — Ventes d'électricité MT,1166,MDT,Rapport_Annuel_steg_2015_fr | p. 66 | Table: Chiffre d’affaires hors taxes electricite
+2014-2015,Revenue — Ventes d'électricité MT — En valeur,38,MDT,Rapport_Annuel_steg_2015_fr | p. 66 | Table: Chiffre d’affaires hors taxes electricite
+2014-2015,Revenue — Ventes d'électricité MT — en %,3.4,%,Rapport_Annuel_steg_2015_fr | p. 66 | Table: Chiffre d’affaires hors taxes electricite
+2013,Revenue — Ventes d'électricité BT,995,MDT,Rapport_Annuel_steg_2015_fr | p. 66 | Table: Chiffre d’affaires hors taxes electricite
+2014,Revenue — Ventes d'électricité BT,1229,MDT,Rapport_Annuel_steg_2015_fr | p. 66 | Table: Chiffre d’affaires hors taxes electricite
+2015,Revenue — Ventes d'électricité BT,1325,MDT,Rapport_Annuel_steg_2015_fr | p. 66 | Table: Chiffre d’affaires hors taxes electricite
+2014-2015,Revenue — Ventes d'électricité BT — En valeur,96,MDT,Rapport_Annuel_steg_2015_fr | p. 66 | Table: Chiffre d’affaires hors taxes electricite
+2014-2015,Revenue — Ventes d'électricité BT — en %,7.8,%,Rapport_Annuel_steg_2015_fr | p. 66 | Table: Chiffre d’affaires hors taxes electricite
+2013,Revenue — TOTAL,2113,MDT,Rapport_Annuel_steg_2015_fr | p. 66 | Table: Chiffre d’affaires hors taxes electricite
+2014,Revenue — TOTAL,2649,MDT,Rapport_Annuel_steg_2015_fr | p. 66 | Table: Chiffre d’affaires hors taxes electricite
+2015,Revenue — TOTAL,2802,MDT,Rapport_Annuel_steg_2015_fr | p. 66 | Table: Chiffre d’affaires hors taxes electricite
+2014-2015,Revenue — TOTAL — En valeur,153,MDT,Rapport_Annuel_steg_2015_fr | p. 66 | Table: Chiffre d’affaires hors taxes electricite
+2014-2015,Revenue — TOTAL — en %,5.8,%,Rapport_Annuel_steg_2015_fr | p. 66 | Table: Chiffre d’affaires hors taxes electricite
+2013,Revenue — Ventes Gaz naturel,707,MDT,Rapport_Annuel_steg_2015_fr | p. 67 | Table: Chiffre d’affaires hors taxes gaz et produits gpl
+2014,Revenue — Ventes Gaz naturel,900,MDT,Rapport_Annuel_steg_2015_fr | p. 67 | Table: Chiffre d’affaires hors taxes gaz et produits gpl
+2015,Revenue — Ventes Gaz naturel,895,MDT,Rapport_Annuel_steg_2015_fr | p. 67 | Table: Chiffre d’affaires hors taxes gaz et produits gpl
+2014-2015,Revenue — Ventes Gaz naturel — En valeur,-5,MDT,Rapport_Annuel_steg_2015_fr | p. 67 | Table: Chiffre d’affaires hors taxes gaz et produits gpl
+2014-2015,Revenue — Ventes Gaz naturel — en %,-0.6,%,Rapport_Annuel_steg_2015_fr | p. 67 | Table: Chiffre d’affaires hors taxes gaz et produits gpl
+2013,Revenue — GPL,149,MDT,Rapport_Annuel_steg_2015_fr | p. 67 | Table: Chiffre d’affaires hors taxes gaz et produits gpl
+2014,Revenue — GPL,144,MDT,Rapport_Annuel_steg_2015_fr | p. 67 | Table: Chiffre d’affaires hors taxes gaz et produits gpl
+2015,Revenue — GPL,74,MDT,Rapport_Annuel_steg_2015_fr | p. 67 | Table: Chiffre d’affaires hors taxes gaz et produits gpl
+2014-2015,Revenue — GPL — En valeur,-70,MDT,Rapport_Annuel_steg_2015_fr | p. 67 | Table: Chiffre d’affaires hors taxes gaz et produits gpl
+2014-2015,Revenue — GPL — en %,-48.6,%,Rapport_Annuel_steg_2015_fr | p. 67 | Table: Chiffre d’affaires hors taxes gaz et produits gpl
+2013,Revenue — TOTAL,856,MDT,Rapport_Annuel_steg_2015_fr | p. 67 | Table: Chiffre d’affaires hors taxes gaz et produits gpl
+2014,Revenue — TOTAL,1044,MDT,Rapport_Annuel_steg_2015_fr | p. 67 | Table: Chiffre d’affaires hors taxes gaz et produits gpl
+2015,Revenue — TOTAL,969,MDT,Rapport_Annuel_steg_2015_fr | p. 67 | Table: Chiffre d’affaires hors taxes gaz et produits gpl
+2014-2015,Revenue — TOTAL — En valeur,-75,MDT,Rapport_Annuel_steg_2015_fr | p. 67 | Table: Chiffre d’affaires hors taxes gaz et produits gpl
+2014-2015,Revenue — TOTAL — en %,-7.2,%,Rapport_Annuel_steg_2015_fr | p. 67 | Table: Chiffre d’affaires hors taxes gaz et produits gpl
+2016,Revenue,3752,MDT,Rapport_Annuel_steg_2020_fr | p. 17 | Figure: Chiffre d’affaires
+2017,Revenue,4068,MDT,Rapport_Annuel_steg_2020_fr | p. 17 | Figure: Chiffre d’affaires
+2018,Revenue,4534,MDT,Rapport_Annuel_steg_2020_fr | p. 17 | Figure: Chiffre d’affaires
+2019,Revenue,5474,MDT,Rapport_Annuel_steg_2020_fr | p. 17 | Figure: Chiffre d’affaires
+2020,Revenue,5282,MDT,Rapport_Annuel_steg_2020_fr | p. 17 | Figure: Chiffre d’affaires
+,Revenue — ELECTRICITE,75.5,%,Rapport_Annuel_steg_2020_fr | p. 73 | Figure: VENTILATION DES REVENUS PAR PRODUIT
+,Revenue — GAZ,23.1,%,Rapport_Annuel_steg_2020_fr | p. 73 | Figure: VENTILATION DES REVENUS PAR PRODUIT
+,Revenue — GPL,1.2,%,Rapport_Annuel_steg_2020_fr | p. 73 | Figure: VENTILATION DES REVENUS PAR PRODUIT
+,Revenue — AUTRES,0.2,%,Rapport_Annuel_steg_2020_fr | p. 73 | Figure: VENTILATION DES REVENUS PAR PRODUIT
+2018,Revenue — Haute Tension,259,MDT,Rapport_Annuel_steg_2020_fr | p. 74 | Table: Chiffre d'affaire electricite
+2019,Revenue — Haute Tension,351,MDT,Rapport_Annuel_steg_2020_fr | p. 74 | Table: Chiffre d'affaire electricite
+2020,Revenue — Haute Tension,468,MDT,Rapport_Annuel_steg_2020_fr | p. 74 | Table: Chiffre d'affaire electricite
+2019-2020,Revenue — Haute Tension — Var 2020/2019 En valeur,117,MDT,Rapport_Annuel_steg_2020_fr | p. 74 | Table: Chiffre d'affaire electricite
+2019-2020,Revenue — Haute Tension — Var 2020/2019 En %,33.3,%,Rapport_Annuel_steg_2020_fr | p. 74 | Table: Chiffre d'affaire electricite
+2018,Revenue — Moyenne Tension,1457,MDT,Rapport_Annuel_steg_2020_fr | p. 74 | Table: Chiffre d'affaire electricite
+2019,Revenue — Moyenne Tension,1867,MDT,Rapport_Annuel_steg_2020_fr | p. 74 | Table: Chiffre d'affaire electricite
+2020,Revenue — Moyenne Tension,1754,MDT,Rapport_Annuel_steg_2020_fr | p. 74 | Table: Chiffre d'affaire electricite
+2019-2020,Revenue — Moyenne Tension — Var 2020/2019 En valeur,-113,MDT,Rapport_Annuel_steg_2020_fr | p. 74 | Table: Chiffre d'affaire electricite
+2019-2020,Revenue — Moyenne Tension — Var 2020/2019 En %,-6.1,%,Rapport_Annuel_steg_2020_fr | p. 74 | Table: Chiffre d'affaire electricite
+2018,Revenue — Basse Tension,1526,MDT,Rapport_Annuel_steg_2020_fr | p. 74 | Table: Chiffre d'affaire electricite
+2019,Revenue — Basse Tension,1851,MDT,Rapport_Annuel_steg_2020_fr | p. 74 | Table: Chiffre d'affaire electricite
+2020,Revenue — Basse Tension,1767,MDT,Rapport_Annuel_steg_2020_fr | p. 74 | Table: Chiffre d'affaire electricite
+2019-2020,Revenue — Basse Tension — Var 2020/2019 En valeur,-84,MDT,Rapport_Annuel_steg_2020_fr | p. 74 | Table: Chiffre d'affaire electricite
+2019-2020,Revenue — Basse Tension — Var 2020/2019 En %,-4.5,%,Rapport_Annuel_steg_2020_fr | p. 74 | Table: Chiffre d'affaire electricite
+2018,Revenue — TOTAL,3242,MDT,Rapport_Annuel_steg_2020_fr | p. 74 | Table: Chiffre d'affaire electricite
+2019,Revenue — TOTAL,4069,MDT,Rapport_Annuel_steg_2020_fr | p. 74 | Table: Chiffre d'affaire electricite
+2020,Revenue — TOTAL,3989,MDT,Rapport_Annuel_steg_2020_fr | p. 74 | Table: Chiffre d'affaire electricite
+2019-2020,Revenue — TOTAL — Var 2020/2019 En valeur,-80,MDT,Rapport_Annuel_steg_2020_fr | p. 74 | Table: Chiffre d'affaire electricite
+2019-2020,Revenue — TOTAL — Var 2020/2019 En %,-2,%,Rapport_Annuel_steg_2020_fr | p. 74 | Table: Chiffre d'affaire electricite
+2018,Revenue — Ventes Gaz naturel — Subtotal,1144,MDT,Rapport_Annuel_steg_2020_fr | p. 74 | Table: Chiffre d'affaires gaz naturel et produit gpl
+2019,Revenue — Ventes Gaz naturel — Subtotal,1268,MDT,Rapport_Annuel_steg_2020_fr | p. 74 | Table: Chiffre d'affaires gaz naturel et produit gpl
+2020,Revenue — Ventes Gaz naturel — Subtotal,1217,MDT,Rapport_Annuel_steg_2020_fr | p. 74 | Table: Chiffre d'affaires gaz naturel et produit gpl
+2019-2020,Revenue — Ventes Gaz naturel — Var 2020/2019 En valeur — Subtotal,-51,MDT,Rapport_Annuel_steg_2020_fr | p. 74 | Table: Chiffre d'affaires gaz naturel et produit gpl
+2019-2020,Revenue — Ventes Gaz naturel — Var 2020/2019 En % — Subtotal,-4,%,Rapport_Annuel_steg_2020_fr | p. 74 | Table: Chiffre d'affaires gaz naturel et produit gpl
+2018,Revenue — Haute Pression — Ventes Gaz naturel > Haute Pression — Ventes Gaz naturel,639,MDT,Rapport_Annuel_steg_2020_fr | p. 74 | Table: Chiffre d'affaires gaz naturel et produit gpl
+2019,Revenue — Haute Pression — Ventes Gaz naturel > Haute Pression — Ventes Gaz naturel,667,MDT,Rapport_Annuel_steg_2020_fr | p. 74 | Table: Chiffre d'affaires gaz naturel et produit gpl
+2020,Revenue — Haute Pression — Ventes Gaz naturel > Haute Pression — Ventes Gaz naturel,646,MDT,Rapport_Annuel_steg_2020_fr | p. 74 | Table: Chiffre d'affaires gaz naturel et produit gpl
+2019-2020,Revenue — Haute Pression — Ventes Gaz naturel > Haute Pression — Ventes Gaz naturel — Var 2020/2019 En valeur,-21,MDT,Rapport_Annuel_steg_2020_fr | p. 74 | Table: Chiffre d'affaires gaz naturel et produit gpl
+2019-2020,Revenue — Haute Pression — Ventes Gaz naturel > Haute Pression — Ventes Gaz naturel — Var 2020/2019 En %,-3.1,%,Rapport_Annuel_steg_2020_fr | p. 74 | Table: Chiffre d'affaires gaz naturel et produit gpl
+2018,Revenue — Moyenne Pression — Ventes Gaz naturel > Moyenne Pression — Ventes Gaz naturel,263,MDT,Rapport_Annuel_steg_2020_fr | p. 74 | Table: Chiffre d'affaires gaz naturel et produit gpl
+2019,Revenue — Moyenne Pression — Ventes Gaz naturel > Moyenne Pression — Ventes Gaz naturel,313,MDT,Rapport_Annuel_steg_2020_fr | p. 74 | Table: Chiffre d'affaires gaz naturel et produit gpl
+2020,Revenue — Moyenne Pression — Ventes Gaz naturel > Moyenne Pression — Ventes Gaz naturel,301,MDT,Rapport_Annuel_steg_2020_fr | p. 74 | Table: Chiffre d'affaires gaz naturel et produit gpl
+2019-2020,Revenue — Moyenne Pression — Ventes Gaz naturel > Moyenne Pression — Ventes Gaz naturel — Var 2020/2019 En valeur,-12,MDT,Rapport_Annuel_steg_2020_fr | p. 74 | Table: Chiffre d'affaires gaz naturel et produit gpl
+2019-2020,Revenue — Moyenne Pression — Ventes Gaz naturel > Moyenne Pression — Ventes Gaz naturel — Var 2020/2019 En %,-3.8,%,Rapport_Annuel_steg_2020_fr | p. 74 | Table: Chiffre d'affaires gaz naturel et produit gpl
+2018,Revenue — Basse Pression — Ventes Gaz naturel > Basse Pression — Ventes Gaz naturel,242,MDT,Rapport_Annuel_steg_2020_fr | p. 74 | Table: Chiffre d'affaires gaz naturel et produit gpl
+2019,Revenue — Basse Pression — Ventes Gaz naturel > Basse Pression — Ventes Gaz naturel,288,MDT,Rapport_Annuel_steg_2020_fr | p. 74 | Table: Chiffre d'affaires gaz naturel et produit gpl
+2020,Revenue — Basse Pression — Ventes Gaz naturel > Basse Pression — Ventes Gaz naturel,270,MDT,Rapport_Annuel_steg_2020_fr | p. 74 | Table: Chiffre d'affaires gaz naturel et produit gpl
+2019-2020,Revenue — Basse Pression — Ventes Gaz naturel > Basse Pression — Ventes Gaz naturel — Var 2020/2019 En valeur,-18,MDT,Rapport_Annuel_steg_2020_fr | p. 74 | Table: Chiffre d'affaires gaz naturel et produit gpl
+2019-2020,Revenue — Basse Pression — Ventes Gaz naturel > Basse Pression — Ventes Gaz naturel — Var 2020/2019 En %,-6,%,Rapport_Annuel_steg_2020_fr | p. 74 | Table: Chiffre d'affaires gaz naturel et produit gpl
+2018,Revenue — Ventes Produits GPL — Subtotal,132,MDT,Rapport_Annuel_steg_2020_fr | p. 74 | Table: Chiffre d'affaires gaz naturel et produit gpl
+2019,Revenue — Ventes Produits GPL — Subtotal,111,MDT,Rapport_Annuel_steg_2020_fr | p. 74 | Table: Chiffre d'affaires gaz naturel et produit gpl
+2020,Revenue — Ventes Produits GPL — Subtotal,65,MDT,Rapport_Annuel_steg_2020_fr | p. 74 | Table: Chiffre d'affaires gaz naturel et produit gpl
+2019-2020,Revenue — Ventes Produits GPL — Var 2020/2019 En valeur — Subtotal,-46,MDT,Rapport_Annuel_steg_2020_fr | p. 74 | Table: Chiffre d'affaires gaz naturel et produit gpl
+2019-2020,Revenue — Ventes Produits GPL — Var 2020/2019 En % — Subtotal,-41.4,%,Rapport_Annuel_steg_2020_fr | p. 74 | Table: Chiffre d'affaires gaz naturel et produit gpl
+2018,Revenue — Butane — Ventes Produits GPL > Butane — Ventes Produits GPL,45,MDT,Rapport_Annuel_steg_2020_fr | p. 74 | Table: Chiffre d'affaires gaz naturel et produit gpl
+2019,Revenue — Butane — Ventes Produits GPL > Butane — Ventes Produits GPL,39,MDT,Rapport_Annuel_steg_2020_fr | p. 74 | Table: Chiffre d'affaires gaz naturel et produit gpl
+2020,Revenue — Butane — Ventes Produits GPL > Butane — Ventes Produits GPL,26,MDT,Rapport_Annuel_steg_2020_fr | p. 74 | Table: Chiffre d'affaires gaz naturel et produit gpl
+2019-2020,Revenue — Butane — Ventes Produits GPL > Butane — Ventes Produits GPL — Var 2020/2019 En valeur,-13,MDT,Rapport_Annuel_steg_2020_fr | p. 74 | Table: Chiffre d'affaires gaz naturel et produit gpl
+2019-2020,Revenue — Butane — Ventes Produits GPL > Butane — Ventes Produits GPL — Var 2020/2019 En %,-33.3,%,Rapport_Annuel_steg_2020_fr | p. 74 | Table: Chiffre d'affaires gaz naturel et produit gpl
+2018,Revenue — Propane — Ventes Produits GPL > Propane — Ventes Produits GPL,51,MDT,Rapport_Annuel_steg_2020_fr | p. 74 | Table: Chiffre d'affaires gaz naturel et produit gpl
+2019,Revenue — Propane — Ventes Produits GPL > Propane — Ventes Produits GPL,42,MDT,Rapport_Annuel_steg_2020_fr | p. 74 | Table: Chiffre d'affaires gaz naturel et produit gpl
+2020,Revenue — Propane — Ventes Produits GPL > Propane — Ventes Produits GPL,26,MDT,Rapport_Annuel_steg_2020_fr | p. 74 | Table: Chiffre d'affaires gaz naturel et produit gpl
+2019-2020,Revenue — Propane — Ventes Produits GPL > Propane — Ventes Produits GPL — Var 2020/2019 En valeur,-16,MDT,Rapport_Annuel_steg_2020_fr | p. 74 | Table: Chiffre d'affaires gaz naturel et produit gpl
+2019-2020,Revenue — Propane — Ventes Produits GPL > Propane — Ventes Produits GPL — Var 2020/2019 En %,-38.1,%,Rapport_Annuel_steg_2020_fr | p. 74 | Table: Chiffre d'affaires gaz naturel et produit gpl
+2018,Revenue — Gazoline — Ventes Produits GPL > Gazoline — Ventes Produits GPL,36,MDT,Rapport_Annuel_steg_2020_fr | p. 74 | Table: Chiffre d'affaires gaz naturel et produit gpl
+2019,Revenue — Gazoline — Ventes Produits GPL > Gazoline — Ventes Produits GPL,30,MDT,Rapport_Annuel_steg_2020_fr | p. 74 | Table: Chiffre d'affaires gaz naturel et produit gpl
+2020,Revenue — Gazoline — Ventes Produits GPL > Gazoline — Ventes Produits GPL,13,MDT,Rapport_Annuel_steg_2020_fr | p. 74 | Table: Chiffre d'affaires gaz naturel et produit gpl
+2019-2020,Revenue — Gazoline — Ventes Produits GPL > Gazoline — Ventes Produits GPL — Var 2020/2019 En valeur,-17,MDT,Rapport_Annuel_steg_2020_fr | p. 74 | Table: Chiffre d'affaires gaz naturel et produit gpl
+2019-2020,Revenue — Gazoline — Ventes Produits GPL > Gazoline — Ventes Produits GPL — Var 2020/2019 En %,-56.7,%,Rapport_Annuel_steg_2020_fr | p. 74 | Table: Chiffre d'affaires gaz naturel et produit gpl
+2018,Revenue — TOTAL,1276,MDT,Rapport_Annuel_steg_2020_fr | p. 74 | Table: Chiffre d'affaires gaz naturel et produit gpl
+2019,Revenue — TOTAL,1379,MDT,Rapport_Annuel_steg_2020_fr | p. 74 | Table: Chiffre d'affaires gaz naturel et produit gpl
+2020,Revenue — TOTAL,1282,MDT,Rapport_Annuel_steg_2020_fr | p. 74 | Table: Chiffre d'affaires gaz naturel et produit gpl
+2019-2020,Revenue — TOTAL — Var 2020/2019 En valeur,-97,MDT,Rapport_Annuel_steg_2020_fr | p. 74 | Table: Chiffre d'affaires gaz naturel et produit gpl
+2019-2020,Revenue — TOTAL — Var 2020/2019 En %,-7,%,Rapport_Annuel_steg_2020_fr | p. 74 | Table: Chiffre d'affaires gaz naturel et produit gpl
+2021,Revenue,5425,MDT,Rapport_Annuel_steg_2025_fr | p. 13 | Figure: Chiffres d'affaires
+2022,Revenue,5970,MDT,Rapport_Annuel_steg_2025_fr | p. 13 | Figure: Chiffres d'affaires
+2023,Revenue,6130,MDT,Rapport_Annuel_steg_2025_fr | p. 13 | Figure: Chiffres d'affaires
+2024,Revenue,6069,MDT,Rapport_Annuel_steg_2025_fr | p. 13 | Figure: Chiffres d'affaires
+2025,Revenue,6211,MDT,Rapport_Annuel_steg_2025_fr | p. 13 | Figure: Chiffres d'affaires
+,Revenue — Electricité,82.2,%,Rapport_Annuel_steg_2025_fr | p. 55 | Figure: Répartition des revenus par source d'énergie
+,Revenue — Gaz,15,%,Rapport_Annuel_steg_2025_fr | p. 55 | Figure: Répartition des revenus par source d'énergie
+,Revenue — GPL,2.2,%,Rapport_Annuel_steg_2025_fr | p. 55 | Figure: Répartition des revenus par source d'énergie
+,Revenue — Autres,0.6,%,Rapport_Annuel_steg_2025_fr | p. 55 | Figure: Répartition des revenus par source d'énergie
+2023,Revenue — Haute Tension,376,,Rapport_Annuel_steg_2025_fr | p. 56 | Table: Chiffres d'affaires electricite
+2024,Revenue — Haute Tension,388,,Rapport_Annuel_steg_2025_fr | p. 56 | Table: Chiffres d'affaires electricite
+2025,Revenue — Haute Tension,415,,Rapport_Annuel_steg_2025_fr | p. 56 | Table: Chiffres d'affaires electricite
+2024-2025,Revenue — Haute Tension — Variations 2025/2024 En valeur,27,,Rapport_Annuel_steg_2025_fr | p. 56 | Table: Chiffres d'affaires electricite
+2024-2025,Revenue — Haute Tension — Variations 2025/2024 En %,7,%,Rapport_Annuel_steg_2025_fr | p. 56 | Table: Chiffres d'affaires electricite
+2023,Revenue — Moyenne Tension,2253,,Rapport_Annuel_steg_2025_fr | p. 56 | Table: Chiffres d'affaires electricite
+2024,Revenue — Moyenne Tension,2243,,Rapport_Annuel_steg_2025_fr | p. 56 | Table: Chiffres d'affaires electricite
+2025,Revenue — Moyenne Tension,2252,,Rapport_Annuel_steg_2025_fr | p. 56 | Table: Chiffres d'affaires electricite
+2024-2025,Revenue — Moyenne Tension — Variations 2025/2024 En valeur,9,,Rapport_Annuel_steg_2025_fr | p. 56 | Table: Chiffres d'affaires electricite
+2024-2025,Revenue — Moyenne Tension — Variations 2025/2024 En %,0.4,%,Rapport_Annuel_steg_2025_fr | p. 56 | Table: Chiffres d'affaires electricite
+2023,Revenue — Basse Tension,2425,,Rapport_Annuel_steg_2025_fr | p. 56 | Table: Chiffres d'affaires electricite
+2024,Revenue — Basse Tension,2369,,Rapport_Annuel_steg_2025_fr | p. 56 | Table: Chiffres d'affaires electricite
+2025,Revenue — Basse Tension,2436,,Rapport_Annuel_steg_2025_fr | p. 56 | Table: Chiffres d'affaires electricite
+2024-2025,Revenue — Basse Tension — Variations 2025/2024 En valeur,67,,Rapport_Annuel_steg_2025_fr | p. 56 | Table: Chiffres d'affaires electricite
+2024-2025,Revenue — Basse Tension — Variations 2025/2024 En %,2.8,%,Rapport_Annuel_steg_2025_fr | p. 56 | Table: Chiffres d'affaires electricite
+2023,Revenue — TOTAL,5054,,Rapport_Annuel_steg_2025_fr | p. 56 | Table: Chiffres d'affaires electricite
+2024,Revenue — TOTAL,5000,,Rapport_Annuel_steg_2025_fr | p. 56 | Table: Chiffres d'affaires electricite
+2025,Revenue — TOTAL,5103,,Rapport_Annuel_steg_2025_fr | p. 56 | Table: Chiffres d'affaires electricite
+2024-2025,Revenue — TOTAL — Variations 2025/2024 En valeur,103,,Rapport_Annuel_steg_2025_fr | p. 56 | Table: Chiffres d'affaires electricite
+2024-2025,Revenue — TOTAL — Variations 2025/2024 En %,2.1,%,Rapport_Annuel_steg_2025_fr | p. 56 | Table: Chiffres d'affaires electricite
+2023,Revenue — Ventes Gaz naturel — Subtotal,941,MDT,Rapport_Annuel_steg_2025_fr | p. 56 | Table: Chiffres d'affaires gaz naturel et produits gpl (en mdt)
+2024,Revenue — Ventes Gaz naturel — Subtotal,923,MDT,Rapport_Annuel_steg_2025_fr | p. 56 | Table: Chiffres d'affaires gaz naturel et produits gpl (en mdt)
+2025,Revenue — Ventes Gaz naturel — Subtotal,932,MDT,Rapport_Annuel_steg_2025_fr | p. 56 | Table: Chiffres d'affaires gaz naturel et produits gpl (en mdt)
+2024-2025,Revenue — Ventes Gaz naturel — En valeur — Subtotal,9,MDT,Rapport_Annuel_steg_2025_fr | p. 56 | Table: Chiffres d'affaires gaz naturel et produits gpl (en mdt)
+2024-2025,Revenue — Ventes Gaz naturel — En % — Subtotal,1,%,Rapport_Annuel_steg_2025_fr | p. 56 | Table: Chiffres d'affaires gaz naturel et produits gpl (en mdt)
+2023,Revenue — Haute Pression — Ventes Gaz naturel > Haute Pression — Ventes Gaz naturel,336,MDT,Rapport_Annuel_steg_2025_fr | p. 56 | Table: Chiffres d'affaires gaz naturel et produits gpl (en mdt)
+2024,Revenue — Haute Pression — Ventes Gaz naturel > Haute Pression — Ventes Gaz naturel,249,MDT,Rapport_Annuel_steg_2025_fr | p. 56 | Table: Chiffres d'affaires gaz naturel et produits gpl (en mdt)
+2025,Revenue — Haute Pression — Ventes Gaz naturel > Haute Pression — Ventes Gaz naturel,253,MDT,Rapport_Annuel_steg_2025_fr | p. 56 | Table: Chiffres d'affaires gaz naturel et produits gpl (en mdt)
+2024-2025,Revenue — Haute Pression — Ventes Gaz naturel > Haute Pression — Ventes Gaz naturel — En valeur,4,MDT,Rapport_Annuel_steg_2025_fr | p. 56 | Table: Chiffres d'affaires gaz naturel et produits gpl (en mdt)
+2024-2025,Revenue — Haute Pression — Ventes Gaz naturel > Haute Pression — Ventes Gaz naturel — En %,1.6,%,Rapport_Annuel_steg_2025_fr | p. 56 | Table: Chiffres d'affaires gaz naturel et produits gpl (en mdt)
+2023,Revenue — Moyenne Pression — Ventes Gaz naturel > Moyenne Pression — Ventes Gaz naturel,328,MDT,Rapport_Annuel_steg_2025_fr | p. 56 | Table: Chiffres d'affaires gaz naturel et produits gpl (en mdt)
+2024,Revenue — Moyenne Pression — Ventes Gaz naturel > Moyenne Pression — Ventes Gaz naturel,336,MDT,Rapport_Annuel_steg_2025_fr | p. 56 | Table: Chiffres d'affaires gaz naturel et produits gpl (en mdt)
+2025,Revenue — Moyenne Pression — Ventes Gaz naturel > Moyenne Pression — Ventes Gaz naturel,315,MDT,Rapport_Annuel_steg_2025_fr | p. 56 | Table: Chiffres d'affaires gaz naturel et produits gpl (en mdt)
+2024-2025,Revenue — Moyenne Pression — Ventes Gaz naturel > Moyenne Pression — Ventes Gaz naturel — En valeur,-21,MDT,Rapport_Annuel_steg_2025_fr | p. 56 | Table: Chiffres d'affaires gaz naturel et produits gpl (en mdt)
+2024-2025,Revenue — Moyenne Pression — Ventes Gaz naturel > Moyenne Pression — Ventes Gaz naturel — En %,-6.3,%,Rapport_Annuel_steg_2025_fr | p. 56 | Table: Chiffres d'affaires gaz naturel et produits gpl (en mdt)
+2023,Revenue — Basse Pression — Ventes Gaz naturel > Basse Pression — Ventes Gaz naturel,277,MDT,Rapport_Annuel_steg_2025_fr | p. 56 | Table: Chiffres d'affaires gaz naturel et produits gpl (en mdt)
+2024,Revenue — Basse Pression — Ventes Gaz naturel > Basse Pression — Ventes Gaz naturel,338,MDT,Rapport_Annuel_steg_2025_fr | p. 56 | Table: Chiffres d'affaires gaz naturel et produits gpl (en mdt)
+2025,Revenue — Basse Pression — Ventes Gaz naturel > Basse Pression — Ventes Gaz naturel,364,MDT,Rapport_Annuel_steg_2025_fr | p. 56 | Table: Chiffres d'affaires gaz naturel et produits gpl (en mdt)
+2024-2025,Revenue — Basse Pression — Ventes Gaz naturel > Basse Pression — Ventes Gaz naturel — En valeur,26,MDT,Rapport_Annuel_steg_2025_fr | p. 56 | Table: Chiffres d'affaires gaz naturel et produits gpl (en mdt)
+2024-2025,Revenue — Basse Pression — Ventes Gaz naturel > Basse Pression — Ventes Gaz naturel — En %,7.7,%,Rapport_Annuel_steg_2025_fr | p. 56 | Table: Chiffres d'affaires gaz naturel et produits gpl (en mdt)
+2023,Revenue — Ventes Produits GPL — Subtotal,102,MDT,Rapport_Annuel_steg_2025_fr | p. 56 | Table: Chiffres d'affaires gaz naturel et produits gpl (en mdt)
+2024,Revenue — Ventes Produits GPL — Subtotal,111,MDT,Rapport_Annuel_steg_2025_fr | p. 56 | Table: Chiffres d'affaires gaz naturel et produits gpl (en mdt)
+2025,Revenue — Ventes Produits GPL — Subtotal,134,MDT,Rapport_Annuel_steg_2025_fr | p. 56 | Table: Chiffres d'affaires gaz naturel et produits gpl (en mdt)
+2024-2025,Revenue — Ventes Produits GPL — En valeur — Subtotal,23,MDT,Rapport_Annuel_steg_2025_fr | p. 56 | Table: Chiffres d'affaires gaz naturel et produits gpl (en mdt)
+2024-2025,Revenue — Ventes Produits GPL — En % — Subtotal,20.7,%,Rapport_Annuel_steg_2025_fr | p. 56 | Table: Chiffres d'affaires gaz naturel et produits gpl (en mdt)
+2023,Revenue — Butane — Ventes Produits GPL > Butane — Ventes Produits GPL,40,MDT,Rapport_Annuel_steg_2025_fr | p. 56 | Table: Chiffres d'affaires gaz naturel et produits gpl (en mdt)
+2024,Revenue — Butane — Ventes Produits GPL > Butane — Ventes Produits GPL,40,MDT,Rapport_Annuel_steg_2025_fr | p. 56 | Table: Chiffres d'affaires gaz naturel et produits gpl (en mdt)
+2025,Revenue — Butane — Ventes Produits GPL > Butane — Ventes Produits GPL,47,MDT,Rapport_Annuel_steg_2025_fr | p. 56 | Table: Chiffres d'affaires gaz naturel et produits gpl (en mdt)
+2024-2025,Revenue — Butane — Ventes Produits GPL > Butane — Ventes Produits GPL — En valeur,7,MDT,Rapport_Annuel_steg_2025_fr | p. 56 | Table: Chiffres d'affaires gaz naturel et produits gpl (en mdt)
+2024-2025,Revenue — Butane — Ventes Produits GPL > Butane — Ventes Produits GPL — En %,17.5,%,Rapport_Annuel_steg_2025_fr | p. 56 | Table: Chiffres d'affaires gaz naturel et produits gpl (en mdt)
+2023,Revenue — Propane — Ventes Produits GPL > Propane — Ventes Produits GPL,39,MDT,Rapport_Annuel_steg_2025_fr | p. 56 | Table: Chiffres d'affaires gaz naturel et produits gpl (en mdt)
+2024,Revenue — Propane — Ventes Produits GPL > Propane — Ventes Produits GPL,45,MDT,Rapport_Annuel_steg_2025_fr | p. 56 | Table: Chiffres d'affaires gaz naturel et produits gpl (en mdt)
+2025,Revenue — Propane — Ventes Produits GPL > Propane — Ventes Produits GPL,58,MDT,Rapport_Annuel_steg_2025_fr | p. 56 | Table: Chiffres d'affaires gaz naturel et produits gpl (en mdt)
+2024-2025,Revenue — Propane — Ventes Produits GPL > Propane — Ventes Produits GPL — En valeur,13,MDT,Rapport_Annuel_steg_2025_fr | p. 56 | Table: Chiffres d'affaires gaz naturel et produits gpl (en mdt)
+2024-2025,Revenue — Propane — Ventes Produits GPL > Propane — Ventes Produits GPL — En %,28.9,%,Rapport_Annuel_steg_2025_fr | p. 56 | Table: Chiffres d'affaires gaz naturel et produits gpl (en mdt)
+2023,Revenue — Gazoline — Ventes Produits GPL > Gazoline — Ventes Produits GPL,23,MDT,Rapport_Annuel_steg_2025_fr | p. 56 | Table: Chiffres d'affaires gaz naturel et produits gpl (en mdt)
+2024,Revenue — Gazoline — Ventes Produits GPL > Gazoline — Ventes Produits GPL,26,MDT,Rapport_Annuel_steg_2025_fr | p. 56 | Table: Chiffres d'affaires gaz naturel et produits gpl (en mdt)
+2025,Revenue — Gazoline — Ventes Produits GPL > Gazoline — Ventes Produits GPL,29,MDT,Rapport_Annuel_steg_2025_fr | p. 56 | Table: Chiffres d'affaires gaz naturel et produits gpl (en mdt)
+2024-2025,Revenue — Gazoline — Ventes Produits GPL > Gazoline — Ventes Produits GPL — En valeur,3,MDT,Rapport_Annuel_steg_2025_fr | p. 56 | Table: Chiffres d'affaires gaz naturel et produits gpl (en mdt)
+2024-2025,Revenue — Gazoline — Ventes Produits GPL > Gazoline — Ventes Produits GPL — En %,11.5,%,Rapport_Annuel_steg_2025_fr | p. 56 | Table: Chiffres d'affaires gaz naturel et produits gpl (en mdt)
+2023,Revenue — TOTAL,1043,MDT,Rapport_Annuel_steg_2025_fr | p. 56 | Table: Chiffres d'affaires gaz naturel et produits gpl (en mdt)
+2024,Revenue — TOTAL,1034,MDT,Rapport_Annuel_steg_2025_fr | p. 56 | Table: Chiffres d'affaires gaz naturel et produits gpl (en mdt)
+2025,Revenue — TOTAL,1066,MDT,Rapport_Annuel_steg_2025_fr | p. 56 | Table: Chiffres d'affaires gaz naturel et produits gpl (en mdt)
+2024-2025,Revenue — TOTAL — En valeur,32,MDT,Rapport_Annuel_steg_2025_fr | p. 56 | Table: Chiffres d'affaires gaz naturel et produits gpl (en mdt)
+2024-2025,Revenue — TOTAL — En %,3.1,%,Rapport_Annuel_steg_2025_fr | p. 56 | Table: Chiffres d'affaires gaz naturel et produits gpl (en mdt)
