@@ -1,0 +1,27 @@
+{
+  "consumption": {
+    "input_rows": 174,
+    "output_rows": 174,
+    "first_month": "2007-10",
+    "last_month": "2022-03",
+    "inserted_months": 0,
+    "invalid_or_missing_input_values": 0,
+    "estimated_values": 0,
+    "unfilled_values": 0,
+    "missing_source_references": 0,
+    "extreme_values_for_review": 2,
+    "corrected_unverified_values": 5
+  },
+  "production": {
+    "input_rows": 225,
+    "output_rows": 225,
+    "first_month": "2007-10",
+    "last_month": "2026-06",
+    "inserted_months": 0,
+    "invalid_or_missing_input_values": 0,
+    "estimated_values": 0,
+    "unfilled_values": 0,
+    "missing_source_references": 9,
+    "extreme_values_for_review": 0
+  }
+}

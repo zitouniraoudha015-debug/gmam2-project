@@ -1,7 +1,0 @@
-detector,magnitude_pct,alert_rule,threshold,n_draws,n_injected_per_draw,precision,recall,f1,false_alert_rate,run_id,dataset_version,model_version,status
-stl_robust_production,5,medium_or_strong,2.0,100,19,0.1617,0.2879,0.2071,0.1331,stl_20261114T124353Z,unversioned,stl_robust_p12_s13_o1_v1,SUCCEEDED
-stl_robust_production,5,strong,3.0,100,19,0.1661,0.1495,0.1573,0.0669,stl_20261114T124353Z,unversioned,stl_robust_p12_s13_o1_v1,SUCCEEDED
-stl_robust_production,10,medium_or_strong,2.0,100,19,0.3235,0.6179,0.4247,0.1153,stl_20261114T124353Z,unversioned,stl_robust_p12_s13_o1_v1,SUCCEEDED
-stl_robust_production,10,strong,3.0,100,19,0.375,0.3458,0.3598,0.0514,stl_20261114T124353Z,unversioned,stl_robust_p12_s13_o1_v1,SUCCEEDED
-stl_robust_production,20,medium_or_strong,2.0,100,19,0.4397,0.9495,0.601,0.1079,stl_20261114T124353Z,unversioned,stl_robust_p12_s13_o1_v1,SUCCEEDED
-stl_robust_production,20,strong,3.0,100,19,0.6456,0.8821,0.7456,0.0432,stl_20261114T124353Z,unversioned,stl_robust_p12_s13_o1_v1,SUCCEEDED

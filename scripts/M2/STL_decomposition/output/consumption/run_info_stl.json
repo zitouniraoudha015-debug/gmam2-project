@@ -1,0 +1,46 @@
+{
+  "run_id": "stl_20261129T185059040523Z",
+  "dataset_version": "combined-2026-11",
+  "model_version": "stl_robust_p12_s13_o1_combined_v3",
+  "profile": "consumption",
+  "input_file": "C:\\Users\\salim\\gmam2-project\\scripts\\M2\\STL_decomposition\\cleaned\\consumption_combined.csv",
+  "input_value_column": "consumption_gwh",
+  "status": "SUCCEEDED",
+  "n_months": 225,
+  "first_month": "2007-10",
+  "last_month": "2026-06",
+  "n_gap_months_interpolated_for_fit_only": 0,
+  "n_estimated_input_months": 0,
+  "n_corrected_unverified_input_months": 5,
+  "n_proxy_months": 51,
+  "measurement_break_months": [
+    "2022-04"
+  ],
+  "source_counts": {
+    "cleaned_consumption": 174,
+    "m1_oos_actual_gwh": 42,
+    "m1_master_demand_gwh": 9
+  },
+  "n_quality_flagged_months": 2,
+  "alerts": {
+    "strong": 14,
+    "medium": 21,
+    "none": 185,
+    "not_evaluated": 5
+  },
+  "trend_strength": 0.6672962506341118,
+  "seasonal_strength": 0.577701616862984,
+  "covid_window_covered": true,
+  "covid_months_flagged": [
+    "2020-03",
+    "2020-05"
+  ],
+  "stl": {
+    "period": 12,
+    "seasonal": 13,
+    "robust": true,
+    "inner_iter": 2,
+    "outer_iter": 1
+  },
+  "evaluation_draws": 100
+}
