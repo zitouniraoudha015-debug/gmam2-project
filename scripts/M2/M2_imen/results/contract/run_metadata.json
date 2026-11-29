@@ -3,7 +3,7 @@
   "dataset_version": "f8a04a7dd829",
   "model_version": "m2-isolation-forest-v1.1.0",
   "status": "PARTIAL",
-  "status_reason": "z_robust, explained_share and weather/event labels are not computed in this module (no weather or events_calendar data; MAD detector owned by another team member)",
+  "status_reason": "z_robust (MAD) and the STL detector are produced by other team members and merged at integration",
   "detector": "isolation_forest_v1",
   "alert_budget_c": 0.05,
   "main_seed": 42,

@@ -82,7 +82,7 @@ Cela suggère que la dispersion des résidus évolue dans le temps et qu'un seui
 - Un autre environnement logiciel peut donner des scores légèrement différents de ceux obtenus avec scikit-learn 1.9.1.
 
 ## 6. Test par injection d'anomalies et confinement de 2020
-Source : `results/contract/detection_performance.csv` et `known_events_check.csv` (graine 42, c = 5 %, 1000 tirages, 20 % des mois injectés ; chaque pic est injecté seul dans un historique propre).
+Source : `results/contract/detection_performance.csv` (graine 42, c = 5 %, 1000 tirages, 20 % des mois injectés ; chaque pic est injecté seul dans un historique propre).
 
 | Série | Injection | Rappel | Précision | Fausses alertes |
 |---|---|---|---|---|

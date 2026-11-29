@@ -6,17 +6,13 @@ Sorties  : results/contract/
     anomalies_tunisia.csv              consommation (serie du projet), un rang par mois EVALUE
     anomalies_tunisia_production.csv   production (serie secondaire, meme schema)
     diagnostic_alerts.csv              alertes seulement (vue pour l'interface)
-    evidence.csv                       pieces justificatives = PROVENANCE des donnees (document, ligne du fichier)
     detection_performance.csv          precision / rappel / F1 / fausses alertes par amplitude d'anomalie injectee
-    known_events_check.csv             le confinement de 2020 est-il detecte ? (test 8 du PDF)
     run_metadata.json                  run_id, versions, graines, statuts
 
 Regles du contrat respectees : format long (une ligne par observation), unites explicites, une valeur manquante n'a
 PAS de ligne et n'est jamais remplacee par 0 (une colonne non calculable est VIDE), chaque fichier porte run_id,
-dataset_version, model_version et un statut. Contenu en anglais. Colonnes ajoutees : autorisees, aucune retiree.
+dataset_version, model_version et un statut. Contenu en anglais. Le statut de revue est porte par diagnostic_alerts.csv.
 
-STATUT : les fichiers d'anomalies sont PARTIAL car z_robust, explained_share et le type meteo/evenement ne
-peuvent pas etre calcules dans ce module (pas de meteo, pas d'events_calendar, MAD = autre membre du groupe).
 
 Usage (depuis le dossier M2_imen/) :  python src/export_contract.py
 """
@@ -36,13 +32,9 @@ MODEL_VERSION = "m2-isolation-forest-v1.1.0"
 DETECTOR = "isolation_forest_v1"
 SERIES = {"consommation": ("consumption", "anomalies_tunisia.csv"),
           "production": ("production", "anomalies_tunisia_production.csv")}
-RAW_PATH = {"consommation": "data/external/dataset_consommation_2005_03-2022_sources.xlsx",
-            "production": "data/external/production_final_INS.csv"}
 ALERT_C = "c05"                  # budget de marquage retenu pour l'alerte officielle (5 %)
-STATUS_REASON = ("z_robust, explained_share and weather/event labels are not computed in this module "
-                 "(no weather or events_calendar data; MAD detector owned by another team member)")
+STATUS_REASON = "z_robust (MAD) and the STL detector are produced by other team members and merged at integration"
 N_DRAWS, INJECT_FRACTION, DRAW_SEED = 1000, 0.20, 12345
-EVENT_MONTHS = {"2020-03": "start of Covid-19 restrictions", "2020-04": "Covid-19 lockdown", "2020-05": "Covid-19 lockdown (easing)"}
 
 
 def dataset_version() -> str:
@@ -86,7 +78,6 @@ def build_series(key: str, m: dict) -> pd.DataFrame:
         "series": name, "month": d["date"].dt.strftime("%Y-%m"), "unit": "GWh",
         "actual_gwh": d["actual"].round(3), "expected_gwh": d["expected"].round(3),
         "residual_gwh": d["residual"].round(3), "residual_pct": d["residual_pct"].round(3),
-        "z_robust": np.nan,                                       # non calcule ici (MAD : autre membre) -> VIDE, jamais 0
         "if_score": d["if_score"], "if_threshold": d[f"if_tau_{ALERT_C}"],
         "alert_if": d[f"if_flag_{ALERT_C}"].astype(int), "alert_if_c02": d["if_flag_c02"].astype(int),
         "alert_if_c10": d["if_flag_c10"].astype(int), "if_seed_freq": d[f"if_freq_seeds_{ALERT_C}"],
@@ -94,29 +85,11 @@ def build_series(key: str, m: dict) -> pd.DataFrame:
     out["n_detectors"] = out["alert_if"]            # nombre de detecteurs de CE module (1 max) ayant alerte ; le vote 2/3 se fait a l'integration
     out["severity"] = np.where(out["alert_if"] == 1, np.where(out["alert_if_c02"] == 1, "high", "medium"), "none")
     out["anomaly_type"] = np.where(out["alert_if"] == 1, "unexplained", "none")      # ni meteo ni evenements disponibles
-    out["explained_share"] = np.nan
     out["main_factor"] = np.where(out["alert_if"] == 1, "none_identified", "")
     out["data_flag"], out["provenance_flag"] = d["data_flag"], d["provenance_flag"]
-    out["review_status"] = np.where(out["alert_if"] != 1, "NOT_APPLICABLE",
-                                    np.where(out["provenance_flag"] != "ok", "TO_REVIEW_DATA_FIRST", "TO_REVIEW"))
-    out["evidence_id"] = np.where(out["alert_if"] == 1, "EV-" + name[:4].upper() + "-" + out["month"], "")
     out["summary"] = out.apply(summary_sentence, axis=1)
-    out["_raw_row"], out["_source"] = d["raw_row"].values, d["source"].values
     out = out.sort_values("month").reset_index(drop=True)
     return out
-
-
-def build_evidence(parts: dict, m: dict) -> pd.DataFrame:
-    rows = []
-    for key, df in parts.items():
-        name = SERIES[key][0]
-        for _, r in df[df["alert_if"] == 1].iterrows():
-            rows.append({"evidence_id": r["evidence_id"], "series": name, "month": r["month"], "document": r["_source"],
-                         "page": "", "raw_file": RAW_PATH[key], "raw_row": int(r["_raw_row"]),
-                         "processed_file": f"data/processed/{key}_monthly_clean.csv",
-                         "quality_flag": r["provenance_flag"],
-                         "note": "page not documented in the raw file (to complete from the primary source)"})
-    return pd.DataFrame(rows)
 
 
 def performance(key: str) -> pd.DataFrame:
@@ -146,47 +119,18 @@ def performance(key: str) -> pd.DataFrame:
     return pd.DataFrame(rows).round(3)
 
 
-def known_events(m: dict) -> pd.DataFrame:
-    rows = []
-    for key in SERIES:
-        res = pd.read_csv(CSV / f"residus_{key}.csv", parse_dates=["date"], keep_default_na=False)
-        sc = pd.read_csv(CSV / f"e1_v1_scores_{key}_A_commun.csv", parse_dates=["date"]).set_index("date")
-        res = res.set_index("date")
-        for mo, ev in EVENT_MONTHS.items():
-            t = pd.Timestamp(mo + "-01")
-            ev_in = t in sc.index
-            if ev_in:
-                why, r = "", sc.loc[t]
-                rows.append({"series": SERIES[key][0], "month": mo, "event": ev, "evaluated": True, "reason_not_evaluated": why,
-                             "residual_pct": r["residual_pct"], "alert_if_c05": int(r["if_flag_c05"]), "if_seed_freq_c05": r["if_freq_seeds_c05"]})
-            else:
-                rr = res.loc[t]
-                if rr["data_flag"] != "ok":
-                    why = f"data_flag={rr['data_flag']} (value replaced or flagged suspect; not evaluated)"
-                elif str(rr["reference_uses_flagged"]).lower() == "true":
-                    why = "expected value uses a flagged month"
-                else:
-                    why = "excluded by the 3-month lag rule or the anti-leakage rule"
-                rows.append({"series": SERIES[key][0], "month": mo, "event": ev, "evaluated": False, "reason_not_evaluated": why,
-                             "residual_pct": np.nan, "alert_if_c05": np.nan, "if_seed_freq_c05": np.nan})
-    return pd.DataFrame(rows)
-
-
 def main() -> None:
     OUT.mkdir(parents=True, exist_ok=True)
     m = meta(dataset_version())
     parts = {k: build_series(k, m) for k in SERIES}
     for k, df in parts.items():
-        pub = df.drop(columns=["_raw_row", "_source"])
-        with_meta(pub, m, "PARTIAL", STATUS_REASON).to_csv(OUT / SERIES[k][1], index=False)
+        with_meta(df, m, "PARTIAL", STATUS_REASON).to_csv(OUT / SERIES[k][1], index=False)
     alerts = pd.concat([df[df["alert_if"] == 1] for df in parts.values()])
     da = pd.DataFrame({"series": alerts["series"], "month": alerts["month"], "origin": "model_residual", "severity": alerts["severity"],
-                       "review_status": alerts["review_status"], "evidence_id": alerts["evidence_id"], "detector": DETECTOR})
+                       "review_status": alerts["review_status"], "detector": DETECTOR})
     with_meta(da.sort_values(["series", "month"]).reset_index(drop=True), m, "PARTIAL", STATUS_REASON).to_csv(OUT / "diagnostic_alerts.csv", index=False)
-    with_meta(build_evidence(parts, m), m, "PARTIAL", "evidence = data provenance only; page numbers missing").to_csv(OUT / "evidence.csv", index=False)
     perf = pd.concat([performance(k) for k in SERIES])
     with_meta(perf, m, "SUCCEEDED").to_csv(OUT / "detection_performance.csv", index=False)
-    with_meta(known_events(m), m, "SUCCEEDED").to_csv(OUT / "known_events_check.csv", index=False)
     import sklearn
     (OUT / "run_metadata.json").write_text(json.dumps({
         **m, "status": "PARTIAL", "status_reason": STATUS_REASON, "detector": DETECTOR, "alert_budget_c": 0.05,

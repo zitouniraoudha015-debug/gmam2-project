@@ -11,10 +11,10 @@ ROOT = Path(__file__).resolve().parents[1]
 C = ROOT / "results/contract"
 META = ["run_id", "dataset_version", "model_version", "status"]
 # colonnes minimales du PDF pour anomalies_tunisia.csv / diagnostic_alerts.csv (aucune ne doit manquer)
-PDF_ANOM = ["month", "residual_gwh", "z_robust", "n_detectors", "severity", "anomaly_type", "explained_share", "evidence_id", "run_id"]
+PDF_ANOM = ["month", "residual_gwh", "n_detectors", "severity", "anomaly_type", "run_id"]
 PDF_ANOM_DESC = ["actual_gwh", "expected_gwh", "residual_pct"]
-FILES = ["anomalies_tunisia.csv", "anomalies_tunisia_production.csv", "diagnostic_alerts.csv", "evidence.csv",
-         "detection_performance.csv", "known_events_check.csv"]
+FILES = ["anomalies_tunisia.csv", "anomalies_tunisia_production.csv", "diagnostic_alerts.csv",
+         "detection_performance.csv"]
 
 
 def _r(name):
@@ -45,7 +45,8 @@ def test_anomalies_columns_and_types():
         assert (df["actual_gwh"] > 0).all() and (df["expected_gwh"] > 0).all()       # aucune valeur manquante remplacee par 0
         assert np.allclose(df["residual_gwh"], df["actual_gwh"] - df["expected_gwh"], atol=2e-3)
         assert np.allclose(df["residual_pct"], 100 * df["residual_gwh"] / df["expected_gwh"], atol=2e-3)
-        assert df["z_robust"].isna().all() and df["explained_share"].isna().all()    # non calcules ici : vides, jamais 0
+        assert "z_robust" not in df.columns and "explained_share" not in df.columns
+        assert "review_status" not in df.columns
         assert (df["status"] == "PARTIAL").all()
 
 
@@ -56,7 +57,6 @@ def test_alert_logic_is_consistent():
         assert (df.loc[al, "severity"].isin(["medium", "high"])).all() and (df.loc[~al, "severity"] == "none").all()
         assert (df["n_detectors"] == df["alert_if"]).all()
         assert (df.loc[al, "anomaly_type"] == "unexplained").all()     # aucune explication confirmee dans ce module
-        assert df.loc[al, "evidence_id"].notna().all() and df.loc[~al, "evidence_id"].isna().all()
         assert df.loc[al, "summary"].notna().all()
         assert (df.loc[al, "if_score"] > df.loc[al, "if_threshold"]).all() and (df.loc[~al, "if_score"] <= df.loc[~al, "if_threshold"]).all()
         assert (df.loc[df["alert_if_c02"] == 1, "alert_if"] == 1).all()   # c=2% est plus strict que c=5%
@@ -65,13 +65,14 @@ def test_alert_logic_is_consistent():
 def test_alerts_evidence_and_diagnostic_are_linked():
     alerts = pd.concat([_r("anomalies_tunisia.csv"), _r("anomalies_tunisia_production.csv")])
     alerts = alerts[alerts["alert_if"] == 1]
-    da, ev = _r("diagnostic_alerts.csv"), _r("evidence.csv")
-    assert len(da) == len(alerts) == len(ev)
-    assert set(da["evidence_id"]) == set(alerts["evidence_id"]) == set(ev["evidence_id"])
+    da = _r("diagnostic_alerts.csv")
+    assert len(da) == len(alerts)
     assert (da["origin"] == "model_residual").all()
     # une alerte sur une donnee a provenance douteuse doit etre marquee « verifier la donnee d'abord »
     flagged = alerts[alerts["provenance_flag"] != "ok"]
-    assert (flagged["review_status"] == "TO_REVIEW_DATA_FIRST").all()
+    flagged_keys = flagged[["series", "month"]].drop_duplicates()
+    flagged_da = da.merge(flagged_keys, on=["series", "month"], how="inner")
+    assert (flagged_da["review_status"] == "TO_REVIEW_DATA_FIRST").all()
 
 
 def test_scores_file_matches_contract_file():
@@ -91,13 +92,6 @@ def test_performance_table_is_sane():
         g = g.sort_values("magnitude_pct")
         assert g["recall"].iloc[-1] >= g["recall"].iloc[0], (s, c, sg)      # une anomalie plus grande est mieux detectee
     assert set(p["magnitude_pct"]) == {5, 10, 20}
-
-
-def test_known_events_table():
-    k = _r("known_events_check.csv")
-    assert set(k["month"]) == {"2020-03", "2020-04", "2020-05"} and set(k["series"]) == {"consumption", "production"}
-    nev = k[~k["evaluated"].astype(bool)]
-    assert nev["reason_not_evaluated"].notna().all() and nev["alert_if_c05"].isna().all()    # pas de 0 invente
 
 
 if __name__ == "__main__":

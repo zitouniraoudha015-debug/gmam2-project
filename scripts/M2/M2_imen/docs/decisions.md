@@ -58,11 +58,9 @@
 - Vérification : après ce changement, résidus et scores d'E1 sont **identiques** à la version précédente (seule la colonne `provenance_flag` est ajoutée aux fichiers de scores).
 
 ## D9 — Sorties au format du contrat de l'équipe (PDF du 4 nov. 2026)
-- `src/export_contract.py` produit `results/contract/` (voir `docs/data_dictionary.md` et `docs/pdf_compliance.md`) : `anomalies_tunisia.csv` (consommation), `anomalies_tunisia_production.csv`, `diagnostic_alerts.csv`, `evidence.csv`, `detection_performance.csv`, `known_events_check.csv`, `run_metadata.json`.
+- `src/export_contract.py` produit `results/contract/` (voir `docs/data_dictionary.md` et `docs/pdf_compliance.md`) : `anomalies_tunisia.csv` (consommation), `anomalies_tunisia_production.csv`, `diagnostic_alerts.csv`, `detection_performance.csv`, `run_metadata.json`.
 - `run_id = m2if-<hash des fichiers bruts>-s42` ; `dataset_version` = SHA-256 (12 car.) des deux fichiers bruts ; `model_version = m2-isolation-forest-v1.1.0`.
-- Statut PARTIAL pour les fichiers d'anomalies, d'alertes et de preuves : `z_robust`, `explained_share` et le type météo/événement ne peuvent pas être calculés ici. Les colonnes non calculables sont **vides**, jamais 0.
 - Alerte officielle = IF à c = 5 % (graine 42). Gravité : `high` si marqué aussi à c = 2 %, `medium` sinon. `n_detectors` ne compte que ce module (0 ou 1) ; le vote 2 sur 3 se fera à l'intégration. `energy_balance.csv` n'est pas produit (pas de données STEG).
-- Les preuves (`evidence.csv`) sont la **provenance** des données (document, ligne du fichier brut) ; la page n'est pas documentée.
 
 ## D10 — Test par injection d'anomalies synthétiques
 - Pour chaque mois évalué (ensemble A, graine 42), la valeur réelle est aussi scorée multipliée par (1 ± 5, 10, 20 %) avec le modèle et le seuil appris sur le passé propre. 1000 tirages : 20 % des mois reçoivent l'injection, les autres restent réels ; précision, rappel, F1 et taux de fausses alertes sont moyennés (`detection_performance.csv`).

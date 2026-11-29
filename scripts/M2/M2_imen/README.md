@@ -5,9 +5,8 @@ Isolation Forest (IF) applied to the monthly **relative residual** (`residual_pc
 walk-forward (model and threshold of each month use earlier months only), with an anti-leakage rule.
 Flagged months are **candidates to investigate**, not confirmed anomalies, not proven faults, not identified causes.
 
-> This folder covers Isolation Forest only. The MAD detector belongs to another team member and is neither implemented
-> nor compared here. The dataset is the project's own monthly series, **not** the Ember 78-month window described in the
-> team PDF (see `docs/pdf_compliance.md` for what that implies).
+> This folder covers Isolation Forest only. The MAD detector (`z_robust`) and the STL detector are produced by other
+> team members. The dataset is the project's own monthly series, **not** the Ember 78-month
 
 ## Run (from `M2_imen/`, Python 3.12)
 ```bash
@@ -24,17 +23,16 @@ Scripts overwrite `data/processed/` and `results/`. All paths are resolved from 
 ## Team-contract outputs (`results/contract/`, English, long format, ISO dates `YYYY-MM`)
 | File | Content |
 |---|---|
-| `anomalies_tunisia.csv` | **Consumption** (the project series): one row per evaluated month, actual/expected/residual, IF score/threshold/alert, severity, type, evidence id |
+| `anomalies_tunisia.csv` | **Consumption** (the project series): one row per evaluated month, actual/expected/residual, IF score/threshold/alert, severity and type |
 | `anomalies_tunisia_production.csv` | Same schema for production (secondary series — filter on `series`) |
-| `diagnostic_alerts.csv` | Alerts only (both series): origin, severity, review status, evidence id |
-| `evidence.csv` | Evidence = data provenance of each alerted month (document, raw file, raw row; page left empty when unknown) |
+| `diagnostic_alerts.csv` | Alerts only (both series): origin, severity and review status |
 | `detection_performance.csv` | Precision / recall / F1 / false-alarm rate on **injected** anomalies (±5, 10, 20 %) |
-| `known_events_check.csv` | Is the March–May 2020 Covid period detected? (and if not, why) |
 | `run_metadata.json` | `run_id`, `dataset_version` (hash of raw files), `model_version`, seeds, library versions |
 
-Every contract file carries `run_id`, `dataset_version`, `model_version`, `status`. Anomaly/alert/evidence files are
-**PARTIAL** on purpose (no weather, no events calendar, no `z_robust` here). Columns that cannot be computed are left
-**empty**, never 0. Column meanings: `docs/data_dictionary.md`.
+## Input Data Path (`data/external/`)
+The raw input files required by the pipeline are located in the external data directory:
+* `data/external/dataset_consommation_2005_03-2022_sources.xlsx` — Raw consumption sources and dataset
+* `data/external/production_final_INS.csv` — Final INS production dataset
 
 ## Other outputs
 `results/csv/` — `residus_*.csv` (expected, residuals, quality flags), `e1_v1_scores_*` (A: 20 seeds, B: 1 seed),

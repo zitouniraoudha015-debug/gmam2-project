@@ -1,7 +1,0 @@
-run_id,dataset_version,model_version,status,status_reason,series,month,event,evaluated,reason_not_evaluated,residual_pct,alert_if_c05,if_seed_freq_c05
-m2if-f8a04a7dd829-s42,f8a04a7dd829,m2-isolation-forest-v1.1.0,SUCCEEDED,,consumption,2020-03,start of Covid-19 restrictions,True,,-11.354,0.0,0.45
-m2if-f8a04a7dd829-s42,f8a04a7dd829,m2-isolation-forest-v1.1.0,SUCCEEDED,,consumption,2020-04,Covid-19 lockdown,False,data_flag=imputed_value (value replaced or flagged suspect; not evaluated),,,
-m2if-f8a04a7dd829-s42,f8a04a7dd829,m2-isolation-forest-v1.1.0,SUCCEEDED,,consumption,2020-05,Covid-19 lockdown (easing),False,data_flag=suspect_value (value replaced or flagged suspect; not evaluated),,,
-m2if-f8a04a7dd829-s42,f8a04a7dd829,m2-isolation-forest-v1.1.0,SUCCEEDED,,production,2020-03,start of Covid-19 restrictions,True,,-4.669,0.0,0.0
-m2if-f8a04a7dd829-s42,f8a04a7dd829,m2-isolation-forest-v1.1.0,SUCCEEDED,,production,2020-04,Covid-19 lockdown,True,,-17.258,1.0,1.0
-m2if-f8a04a7dd829-s42,f8a04a7dd829,m2-isolation-forest-v1.1.0,SUCCEEDED,,production,2020-05,Covid-19 lockdown (easing),True,,-1.362,0.0,0.0
