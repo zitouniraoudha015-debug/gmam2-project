@@ -1,0 +1,3 @@
+type_serie,"Z: |Z|>3,5 reproduit Anomalie",STL: |z|>2 reproduit alert_stl,STL: |z|>3 <=> niveau strong
+consommation,207/207,220/220,220/220
+production,225/225,225/225,225/225

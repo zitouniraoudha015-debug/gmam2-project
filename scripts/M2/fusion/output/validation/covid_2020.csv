@@ -1,0 +1,13 @@
+type_serie,month,final_status,candidate_type,signalants,disponibles,stl_z,z_robust
+consommation,2020-02,aucune_anomalie_detectee,,,IF;STL;Z,1.3773,0.8654
+consommation,2020-03,anomalie_candidate,signal_unique_STL,STL,IF;STL;Z,-2.1705,-2.8551
+consommation,2020-04,aucune_anomalie_detectee,,,Z,,-3.374
+consommation,2020-05,anomalie_candidate,paire_STL_Z_IF_indispo,STL;Z,STL;Z,19.2456,16.6224
+consommation,2020-06,aucune_anomalie_detectee,,,STL;Z,-1.0632,0.2673
+consommation,2020-07,anomalie_candidate,signal_unique_STL,STL,STL;Z,-5.1268,-0.1816
+production,2020-02,anomalie_candidate,signal_unique_STL,STL,IF;STL;Z,2.3135,2.1214
+production,2020-03,aucune_anomalie_detectee,,,IF;STL;Z,-1.574,-0.9645
+production,2020-04,anomalie_confirmee,,IF;STL;Z,IF;STL;Z,-6.0628,-4.0845
+production,2020-05,aucune_anomalie_detectee,,,IF;STL;Z,-0.2426,0.0962
+production,2020-06,aucune_anomalie_detectee,,,IF;STL;Z,0.1919,0.0268
+production,2020-07,aucune_anomalie_detectee,,,IF;STL;Z,-0.813,-0.4863

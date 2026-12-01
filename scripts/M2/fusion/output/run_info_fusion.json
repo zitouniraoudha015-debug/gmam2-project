@@ -1,0 +1,57 @@
+{
+  "fusion_version": "1.0.0",
+  "generated_utc": "2026-12-01T09:11:37+00:00",
+  "weights_final_score": {
+    "IF": 0.3333,
+    "STL": 0.3333,
+    "Z": 0.3333
+  },
+  "rule": "n=0 non_evaluable; IF=1 & k>=2 confirmee; k>=1 candidate; k=0 aucune_anomalie_detectee",
+  "series": {
+    "consumption": {
+      "output": "anomalies_finales_consommation.csv",
+      "n_months": 258,
+      "period": [
+        "2005-01",
+        "2026-06"
+      ],
+      "status_counts": {
+        "aucune_anomalie_detectee": 214,
+        "anomalie_candidate": 43,
+        "anomalie_confirmee": 1
+      },
+      "sources_sha256": {
+        "if_csv": "1d9def4fd1cf62a57e27cc411d0c2d5506bdfa0380a9d1af46d3da30cfcdcaaa",
+        "stl_csv": "accd6e1909dfb82f20e238be0a5f3f781ed20edc5d6613153a056d6c7261bfae",
+        "z_xlsx": "1d09369bd2432bf1867369706c3d60e6332f0ce90884d7289e9f8f4238f9c3fc"
+      }
+    },
+    "production": {
+      "output": "anomalies_finales_production.csv",
+      "n_months": 225,
+      "period": [
+        "2007-10",
+        "2026-06"
+      ],
+      "status_counts": {
+        "aucune_anomalie_detectee": 190,
+        "anomalie_candidate": 22,
+        "anomalie_confirmee": 13
+      },
+      "sources_sha256": {
+        "if_csv": "acadc0732f3a111831b6603fdc1391a8ab20a2f59a7ac0244c58cb6b13a0db5c",
+        "stl_csv": "5b469bab388023694746ba12a33fb7ed2edb10e0fc9e5008e8e058308e39cf30",
+        "z_xlsx": "347670088245b1f606d88e8ead6c3ccf421023db1d886d7220e6a8eaa5b5feed"
+      }
+    }
+  },
+  "to_diagnose": {
+    "n_rows": 79,
+    "by_series_status": {
+      "consommation|anomalie_candidate": 43,
+      "consommation|anomalie_confirmee": 1,
+      "production|anomalie_candidate": 22,
+      "production|anomalie_confirmee": 13
+    }
+  }
+}

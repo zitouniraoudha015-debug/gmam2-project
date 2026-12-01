@@ -1,0 +1,9 @@
+type_serie,paire,n_mois,flags_A,flags_B,les_deux,jaccard,kappa
+consommation,IF-STL (3 dispo),71,3,11,1,0.077,0.082
+consommation,IF-Z (3 dispo),71,3,4,0,0.0,-0.051
+consommation,STL-Z (3 dispo),71,11,4,2,0.154,0.201
+consommation,STL-Z (tous mois communs),169,25,15,8,0.25,0.325
+production,IF-STL (3 dispo),150,20,26,13,0.394,0.488
+production,IF-Z (3 dispo),150,20,6,5,0.238,0.344
+production,STL-Z (3 dispo),150,26,6,6,0.231,0.332
+production,STL-Z (tous mois communs),225,28,6,6,0.214,0.323

@@ -1,0 +1,6 @@
+type,1,2,3,5,6,7,8,9,10,11,12
+paire_STL_Z_IF_indispo,0,1,1,2,0,0,0,0,0,1,1
+paire_STL_Z_IF_silencieux,0,0,0,0,0,0,0,0,0,1,1
+signal_unique_IF,0,0,0,0,1,0,1,0,0,0,0
+signal_unique_STL,1,0,1,1,4,4,6,2,3,4,0
+signal_unique_Z,0,0,3,2,0,0,0,0,0,0,2

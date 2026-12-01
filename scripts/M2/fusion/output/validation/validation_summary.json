@@ -1,0 +1,8 @@
+{
+  "consumption_base_recompute_equals_final": true,
+  "production_base_recompute_equals_final": true,
+  "consumption_stl_z_reproduit_par_formule_GWh": true,
+  "consumption_z_reproduit_par_formule_Residu": true,
+  "production_stl_z_reproduit_par_formule_GWh": true,
+  "production_z_reproduit_par_formule_Residu": true
+}
