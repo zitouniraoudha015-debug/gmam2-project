@@ -1,0 +1,2 @@
+factor_a,factor_b,interaction_gwh,status,reason,run_id,dataset_version
+cooling,heating,,NOT_ESTIMATED_IN_ADDITIVE_V4,Prevent unstable pairwise effects in short monthly data,m1whatif-20261112T233808Z-d1b36d52ae6f,d1b36d52ae6f

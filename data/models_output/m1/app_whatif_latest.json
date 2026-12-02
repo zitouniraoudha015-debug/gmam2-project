@@ -1,0 +1,36 @@
+{
+  "run_id": "M1-WHATIF-20261112T235652-20edba21",
+  "forecast_run_id": "M1-FC-20261112T235652-d925d9c6",
+  "status": "SUCCEEDED",
+  "demo": false,
+  "target_month": "2027-11",
+  "model_version": "sarimax_v1_plus_whatif_weather_delta",
+  "forecast_baseline_gwh": 1347.1588267566217,
+  "whatif_model_baseline_gwh": 1318.8536019121448,
+  "whatif_model_scenario_gwh": 1314.4271270162044,
+  "scenario_forecast_gwh": 1342.7323518606813,
+  "delta_gwh": -4.426474895940373,
+  "delta_pct_vs_forecast": -0.32857854679224563,
+  "contributions": [
+    {
+      "factor": "cdd_18",
+      "factor_group": "cooling",
+      "delta_gwh": -4.426474895940373,
+      "method": "exact_scenario_shapley"
+    }
+  ],
+  "warnings": [
+    "Future weather uses historical month means, not a meteorological forecast",
+    "cdd_18: outside historical observations for month 11; extrapolation warning",
+    "Weather response is observational and conditional on held-constant weather features, not a causal estimate",
+    "Scenario forecast = SARIMAX forecast + weather-response delta; exploratory, not causal",
+    "SARIMAX and the response model use different baselines; the response delta is anchored to SARIMAX for display"
+  ],
+  "applied_changes": {
+    "cdd_18": {
+      "baseline": 20.984722166666668,
+      "scenario": 10.0,
+      "mode": "LEARNED_MODEL_RESPONSE"
+    }
+  }
+}

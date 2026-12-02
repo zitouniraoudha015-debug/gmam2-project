@@ -1,0 +1,266 @@
+run_id,country,section,field,label,value,unit,rank,n_countries,trend_pct_per_year,latest_year,latest_value,distance_to_tun,text
+m3-20261113T002613Z-2186a691,TUN,identity,country_name,Pays,,,,,,,,,Tunisie
+m3-20261113T002613Z-2186a691,TUN,identity,region,Région,,,,,,,,,Afrique du Nord
+m3-20261113T002613Z-2186a691,TUN,identity,role,Rôle dans la comparaison,,,,,,,,,pays étudié
+m3-20261113T002613Z-2186a691,TUN,identity,window,Fenêtre de comparaison,,,,,,,,,2010-2024
+m3-20261113T002613Z-2186a691,TUN,identity,data_gate,Couverture des données dans la fenêtre,,,,,,,,,PASS (100%)
+m3-20261113T002613Z-2186a691,TUN,key_indicators,gdp_per_capita_constant_usd,PIB par habitant,3969.804033,constant_USD,11,14,0.145319,2024,4006.205883,0.0,
+m3-20261113T002613Z-2186a691,TUN,key_indicators,industry_value_added_share_gdp,Part de l'industrie dans le PIB,25.559511,percent_of_GDP,9,14,-2.122576,2024,22.557251,0.0,
+m3-20261113T002613Z-2186a691,TUN,key_indicators,electricity_demand_per_capita,Demande d'électricité par habitant,1744.711905,kWh_per_person,12,14,1.948065,2024,1951.600471,0.0,
+m3-20261113T002613Z-2186a691,TUN,key_indicators,primary_energy_per_capita,Énergie primaire par habitant,9440.422786,kWh_per_person,13,14,1.70114,2023,9892.207,0.0,
+m3-20261113T002613Z-2186a691,TUN,key_indicators,electricity_intensity_of_gdp,Électricité par unité de PIB,0.439422,kWh_per_constant_usd,7,14,1.822386,2024,0.487144,0.0,
+m3-20261113T002613Z-2186a691,TUN,key_indicators,electricity_demand_growth,Croissance de la demande d'électricité,3.101204,percent_per_year,7,14,-6.101201,2024,0.756939,0.0,
+m3-20261113T002613Z-2186a691,TUN,key_indicators,gas_share_electricity,Part du gaz dans l'électricité,96.069933,percent_of_generation,2,14,-0.236015,2024,94.525,0.0,
+m3-20261113T002613Z-2186a691,TUN,key_indicators,renewables_share_electricity,Part des renouvelables dans l'électricité,2.792067,percent_of_generation,12,14,6.324936,2024,4.399,0.0,
+m3-20261113T002613Z-2186a691,TUN,key_indicators,fossil_share_electricity,Part des fossiles dans l'électricité,97.207933,percent_of_generation,3,14,-0.181669,2024,95.601,0.0,
+m3-20261113T002613Z-2186a691,TUN,key_indicators,power_co2_intensity,CO2 par kWh d'électricité,566.662133,gCO2_per_kWh,9,14,-0.161132,2024,558.119,0.0,
+m3-20261113T002613Z-2186a691,TUN,key_indicators,net_electricity_imports_share_demand,Part des importations nettes dans la demande,2.004219,percent_of_demand,5,14,36.609962,2024,10.809683,0.0,
+m3-20261113T002613Z-2186a691,TUN,highlights,rank_extreme,Énergie primaire par habitant,,,,,,,,,L'énergie primaire par habitant : la 2e plus faible des 14 pays (moyenne 2010-2024)
+m3-20261113T002613Z-2186a691,TUN,highlights,rank_extreme,Part du gaz dans l'électricité,,,,,,,,,La part du gaz dans l'électricité : la 2e plus élevée des 14 pays (moyenne 2010-2024)
+m3-20261113T002613Z-2186a691,TUN,highlights,rank_extreme,Demande d'électricité par habitant,,,,,,,,,La demande d'électricité par habitant : la 3e plus faible des 14 pays (moyenne 2010-2024)
+m3-20261113T002613Z-2186a691,TUN,highlights,rank_extreme,Part des renouvelables dans l'électricité,,,,,,,,,La part des renouvelables dans l'électricité : la 3e plus faible des 14 pays (moyenne 2010-2024)
+m3-20261113T002613Z-2186a691,DZA,identity,country_name,Pays,,,,,,,,,Algérie
+m3-20261113T002613Z-2186a691,DZA,identity,region,Région,,,,,,,,,Afrique du Nord
+m3-20261113T002613Z-2186a691,DZA,identity,role,Rôle dans la comparaison,,,,,,,,,pays de comparaison
+m3-20261113T002613Z-2186a691,DZA,identity,window,Fenêtre de comparaison,,,,,,,,,2010-2024
+m3-20261113T002613Z-2186a691,DZA,identity,data_gate,Couverture des données dans la fenêtre,,,,,,,,,PASS (100%)
+m3-20261113T002613Z-2186a691,DZA,key_indicators,gdp_per_capita_constant_usd,PIB par habitant,4602.075514,constant_USD,9,14,0.156339,2024,4765.729002,0.0566,
+m3-20261113T002613Z-2186a691,DZA,key_indicators,industry_value_added_share_gdp,Part de l'industrie dans le PIB,37.481798,percent_of_GDP,3,14,-1.364591,2024,36.195679,1.083622,
+m3-20261113T002613Z-2186a691,DZA,key_indicators,electricity_demand_per_capita,Demande d'électricité par habitant,1732.367336,kWh_per_person,13,14,2.764633,2024,2004.515629,0.006482,
+m3-20261113T002613Z-2186a691,DZA,key_indicators,primary_energy_per_capita,Énergie primaire par habitant,14955.123,kWh_per_person,9,14,1.840421,2024,16237.188,0.534751,
+m3-20261113T002613Z-2186a691,DZA,key_indicators,electricity_intensity_of_gdp,Électricité par unité de PIB,0.376177,kWh_per_constant_usd,8,14,2.640671,2024,0.42061,0.445198,
+m3-20261113T002613Z-2186a691,DZA,key_indicators,electricity_demand_growth,Croissance de la demande d'électricité,6.242535,percent_per_year,1,14,-13.038093,2024,0.428082,1.520705,
+m3-20261113T002613Z-2186a691,DZA,key_indicators,gas_share_electricity,Part du gaz dans l'électricité,98.196733,percent_of_generation,1,14,0.104622,2024,98.589,0.071484,
+m3-20261113T002613Z-2186a691,DZA,key_indicators,renewables_share_electricity,Part des renouvelables dans l'électricité,0.810333,percent_of_generation,13,14,4.335958,2024,1.069,0.155778,
+m3-20261113T002613Z-2186a691,DZA,key_indicators,fossil_share_electricity,Part des fossiles dans l'électricité,99.189667,percent_of_generation,2,14,-0.035423,2024,98.931,0.079466,
+m3-20261113T002613Z-2186a691,DZA,key_indicators,power_co2_intensity,CO2 par kWh d'électricité,634.4374,gCO2_per_kWh,4,14,-0.034675,2024,632.846,0.375562,
+m3-20261113T002613Z-2186a691,DZA,key_indicators,net_electricity_imports_share_demand,Part des importations nettes dans la demande,-0.781437,percent_of_demand,11,14,-22.837885,2024,-2.685422,0.47268,
+m3-20261113T002613Z-2186a691,DZA,highlights,rank_extreme,Croissance de la demande d'électricité,,,,,,,,,La croissance de la demande d'électricité : la plus élevée des 14 pays (moyenne 2010-2024)
+m3-20261113T002613Z-2186a691,DZA,highlights,rank_extreme,Part du gaz dans l'électricité,,,,,,,,,La part du gaz dans l'électricité : la plus élevée des 14 pays (moyenne 2010-2024)
+m3-20261113T002613Z-2186a691,DZA,highlights,rank_extreme,Demande d'électricité par habitant,,,,,,,,,La demande d'électricité par habitant : la 2e plus faible des 14 pays (moyenne 2010-2024)
+m3-20261113T002613Z-2186a691,DZA,highlights,rank_extreme,Part des renouvelables dans l'électricité,,,,,,,,,La part des renouvelables dans l'électricité : la 2e plus faible des 14 pays (moyenne 2010-2024)
+m3-20261113T002613Z-2186a691,EGY,identity,country_name,Pays,,,,,,,,,Égypte
+m3-20261113T002613Z-2186a691,EGY,identity,region,Région,,,,,,,,,Afrique du Nord
+m3-20261113T002613Z-2186a691,EGY,identity,role,Rôle dans la comparaison,,,,,,,,,pays de comparaison
+m3-20261113T002613Z-2186a691,EGY,identity,window,Fenêtre de comparaison,,,,,,,,,2010-2024
+m3-20261113T002613Z-2186a691,EGY,identity,data_gate,Couverture des données dans la fenêtre,,,,,,,,,PASS (100%)
+m3-20261113T002613Z-2186a691,EGY,key_indicators,gdp_per_capita_constant_usd,PIB par habitant,3561.809731,constant_USD,12,14,2.082533,2024,4137.609292,0.036523,
+m3-20261113T002613Z-2186a691,EGY,key_indicators,industry_value_added_share_gdp,Part de l'industrie dans le PIB,35.131174,percent_of_GDP,5,14,-1.328213,2024,32.562479,0.869972,
+m3-20261113T002613Z-2186a691,EGY,key_indicators,electricity_demand_per_capita,Demande d'électricité par habitant,1816.747029,kWh_per_person,11,14,1.266135,2024,2021.696635,0.037823,
+m3-20261113T002613Z-2186a691,EGY,key_indicators,primary_energy_per_capita,Énergie primaire par habitant,9919.2898,kWh_per_person,12,14,-0.566377,2024,9660.864,0.046435,
+m3-20261113T002613Z-2186a691,EGY,key_indicators,electricity_intensity_of_gdp,Électricité par unité de PIB,0.512097,kWh_per_constant_usd,3,14,-0.763933,2024,0.488615,0.511575,
+m3-20261113T002613Z-2186a691,EGY,key_indicators,electricity_demand_growth,Croissance de la demande d'électricité,3.904251,percent_per_year,2,14,-4.648359,2024,6.838227,0.388752,
+m3-20261113T002613Z-2186a691,EGY,key_indicators,gas_share_electricity,Part du gaz dans l'électricité,79.0692,percent_of_generation,5,14,0.800181,2024,78.115,0.571409,
+m3-20261113T002613Z-2186a691,EGY,key_indicators,renewables_share_electricity,Part des renouvelables dans l'électricité,9.9296,percent_of_generation,9,14,2.225057,2024,11.766,0.561061,
+m3-20261113T002613Z-2186a691,EGY,key_indicators,fossil_share_electricity,Part des fossiles dans l'électricité,90.0704,percent_of_generation,6,14,-0.245296,2024,88.234,0.286209,
+m3-20261113T002613Z-2186a691,EGY,key_indicators,power_co2_intensity,CO2 par kWh d'électricité,582.6344,gCO2_per_kWh,7,14,-0.253091,2024,571.41,0.088507,
+m3-20261113T002613Z-2186a691,EGY,key_indicators,net_electricity_imports_share_demand,Part des importations nettes dans la demande,-0.51496,percent_of_demand,10,14,0.073669,2024,-0.594215,0.427463,
+m3-20261113T002613Z-2186a691,EGY,highlights,rank_extreme,Croissance de la demande d'électricité,,,,,,,,,La croissance de la demande d'électricité : la 2e plus élevée des 14 pays (moyenne 2010-2024)
+m3-20261113T002613Z-2186a691,EGY,highlights,rank_extreme,PIB par habitant,,,,,,,,,Le PIB par habitant : le 3e plus faible des 14 pays (moyenne 2010-2024)
+m3-20261113T002613Z-2186a691,EGY,highlights,rank_extreme,Énergie primaire par habitant,,,,,,,,,L'énergie primaire par habitant : la 3e plus faible des 14 pays (moyenne 2010-2024)
+m3-20261113T002613Z-2186a691,EGY,highlights,rank_extreme,Électricité par unité de PIB,,,,,,,,,L'intensité électrique du PIB : la 3e plus élevée des 14 pays (moyenne 2010-2024)
+m3-20261113T002613Z-2186a691,LBY,identity,country_name,Pays,,,,,,,,,Libye
+m3-20261113T002613Z-2186a691,LBY,identity,region,Région,,,,,,,,,Afrique du Nord
+m3-20261113T002613Z-2186a691,LBY,identity,role,Rôle dans la comparaison,,,,,,,,,pays de comparaison
+m3-20261113T002613Z-2186a691,LBY,identity,window,Fenêtre de comparaison,,,,,,,,,2010-2024
+m3-20261113T002613Z-2186a691,LBY,identity,data_gate,Couverture des données dans la fenêtre,,,,,,,,,PASS (100%)
+m3-20261113T002613Z-2186a691,LBY,key_indicators,gdp_per_capita_constant_usd,PIB par habitant,8595.75626,constant_USD,6,14,-2.781357,2024,7696.080782,0.414112,
+m3-20261113T002613Z-2186a691,LBY,key_indicators,industry_value_added_share_gdp,Part de l'industrie dans le PIB,55.660757,percent_of_GDP,1,14,0.964822,2024,73.49714,2.735915,
+m3-20261113T002613Z-2186a691,LBY,key_indicators,electricity_demand_per_capita,Demande d'électricité par habitant,5056.526694,kWh_per_person,4,14,-0.829877,2024,4686.33845,1.73893,
+m3-20261113T002613Z-2186a691,LBY,key_indicators,primary_energy_per_capita,Énergie primaire par habitant,32500.656714,kWh_per_person,3,14,-1.425453,2023,29554.363,2.236113,
+m3-20261113T002613Z-2186a691,LBY,key_indicators,electricity_intensity_of_gdp,Électricité par unité de PIB,0.60967,kWh_per_constant_usd,2,14,1.338849,2024,0.608925,1.198411,
+m3-20261113T002613Z-2186a691,LBY,key_indicators,electricity_demand_growth,Croissance de la demande d'électricité,1.618754,percent_per_year,10,14,-21.510219,2024,2.488889,0.717648,
+m3-20261113T002613Z-2186a691,LBY,key_indicators,gas_share_electricity,Part du gaz dans l'électricité,65.431,percent_of_generation,7,14,2.753326,2024,74.53,1.029801,
+m3-20261113T002613Z-2186a691,LBY,key_indicators,renewables_share_electricity,Part des renouvelables dans l'électricité,0.029867,percent_of_generation,14,14,-0.394611,2024,0.029,0.217129,
+m3-20261113T002613Z-2186a691,LBY,key_indicators,fossil_share_electricity,Part des fossiles dans l'électricité,99.970133,percent_of_generation,1,14,0.000118,2024,99.971,0.110762,
+m3-20261113T002613Z-2186a691,LBY,key_indicators,power_co2_intensity,CO2 par kWh d'électricité,806.274133,gCO2_per_kWh,1,14,0.507013,2024,826.915,1.327758,
+m3-20261113T002613Z-2186a691,LBY,key_indicators,net_electricity_imports_share_demand,Part des importations nettes dans la demande,0.934008,percent_of_demand,7,14,14.037937,2024,0.0,0.181597,
+m3-20261113T002613Z-2186a691,LBY,highlights,rank_extreme,Part de l'industrie dans le PIB,,,,,,,,,La part de l'industrie dans le PIB : la plus élevée des 14 pays (moyenne 2010-2024)
+m3-20261113T002613Z-2186a691,LBY,highlights,rank_extreme,Part des renouvelables dans l'électricité,,,,,,,,,La part des renouvelables dans l'électricité : la plus faible des 14 pays (moyenne 2010-2024)
+m3-20261113T002613Z-2186a691,LBY,highlights,rank_extreme,Part des fossiles dans l'électricité,,,,,,,,,La part des fossiles dans l'électricité : la plus élevée des 14 pays (moyenne 2010-2024)
+m3-20261113T002613Z-2186a691,LBY,highlights,rank_extreme,CO2 par kWh d'électricité,,,,,,,,,Le CO2 par kWh d'électricité : le plus élevé des 14 pays (moyenne 2010-2024)
+m3-20261113T002613Z-2186a691,MAR,identity,country_name,Pays,,,,,,,,,Maroc
+m3-20261113T002613Z-2186a691,MAR,identity,region,Région,,,,,,,,,Afrique du Nord
+m3-20261113T002613Z-2186a691,MAR,identity,role,Rôle dans la comparaison,,,,,,,,,pays de comparaison
+m3-20261113T002613Z-2186a691,MAR,identity,window,Fenêtre de comparaison,,,,,,,,,2010-2024
+m3-20261113T002613Z-2186a691,MAR,identity,data_gate,Couverture des données dans la fenêtre,,,,,,,,,PASS (100%)
+m3-20261113T002613Z-2186a691,MAR,key_indicators,gdp_per_capita_constant_usd,PIB par habitant,3165.916862,constant_USD,13,14,1.406782,2024,3516.154053,0.071963,
+m3-20261113T002613Z-2186a691,MAR,key_indicators,industry_value_added_share_gdp,Part de l'industrie dans le PIB,25.246627,percent_of_GDP,10,14,0.483574,2024,25.637979,0.028438,
+m3-20261113T002613Z-2186a691,MAR,key_indicators,electricity_demand_per_capita,Demande d'électricité par habitant,1035.510641,kWh_per_person,14,14,2.178342,2024,1180.110614,0.372379,
+m3-20261113T002613Z-2186a691,MAR,key_indicators,primary_energy_per_capita,Énergie primaire par habitant,6668.9646,kWh_per_person,14,14,1.384921,2024,7256.846,0.268744,
+m3-20261113T002613Z-2186a691,MAR,key_indicators,electricity_intensity_of_gdp,Électricité par unité de PIB,0.326467,kWh_per_constant_usd,9,14,0.797646,2024,0.335625,0.795115,
+m3-20261113T002613Z-2186a691,MAR,key_indicators,electricity_demand_growth,Croissance de la demande d'électricité,3.865685,percent_per_year,3,14,-7.639274,2024,1.421801,0.370082,
+m3-20261113T002613Z-2186a691,MAR,key_indicators,gas_share_electricity,Part du gaz dans l'électricité,14.3324,percent_of_generation,13,14,-6.480073,2024,10.212,2.747269,
+m3-20261113T002613Z-2186a691,MAR,key_indicators,renewables_share_electricity,Part des renouvelables dans l'électricité,17.438133,percent_of_generation,6,14,3.757201,2024,24.41,1.151285,
+m3-20261113T002613Z-2186a691,MAR,key_indicators,fossil_share_electricity,Part des fossiles dans l'électricité,82.561867,percent_of_generation,9,14,-0.793569,2024,75.59,0.587294,
+m3-20261113T002613Z-2186a691,MAR,key_indicators,power_co2_intensity,CO2 par kWh d'électricité,633.2674,gCO2_per_kWh,5,14,-0.104948,2024,595.307,0.369079,
+m3-20261113T002613Z-2186a691,MAR,key_indicators,net_electricity_imports_share_demand,Part des importations nettes dans la demande,9.623302,percent_of_demand,2,14,-13.091247,2024,5.65198,1.292832,
+m3-20261113T002613Z-2186a691,MAR,highlights,rank_extreme,Demande d'électricité par habitant,,,,,,,,,La demande d'électricité par habitant : la plus faible des 14 pays (moyenne 2010-2024)
+m3-20261113T002613Z-2186a691,MAR,highlights,rank_extreme,Énergie primaire par habitant,,,,,,,,,L'énergie primaire par habitant : la plus faible des 14 pays (moyenne 2010-2024)
+m3-20261113T002613Z-2186a691,MAR,highlights,rank_extreme,PIB par habitant,,,,,,,,,Le PIB par habitant : le 2e plus faible des 14 pays (moyenne 2010-2024)
+m3-20261113T002613Z-2186a691,MAR,highlights,rank_extreme,Part du gaz dans l'électricité,,,,,,,,,La part du gaz dans l'électricité : la 2e plus faible des 14 pays (moyenne 2010-2024)
+m3-20261113T002613Z-2186a691,JOR,identity,country_name,Pays,,,,,,,,,Jordanie
+m3-20261113T002613Z-2186a691,JOR,identity,region,Région,,,,,,,,,Moyen-Orient
+m3-20261113T002613Z-2186a691,JOR,identity,role,Rôle dans la comparaison,,,,,,,,,pays de comparaison
+m3-20261113T002613Z-2186a691,JOR,identity,window,Fenêtre de comparaison,,,,,,,,,2010-2024
+m3-20261113T002613Z-2186a691,JOR,identity,data_gate,Couverture des données dans la fenêtre,,,,,,,,,PASS (100%)
+m3-20261113T002613Z-2186a691,JOR,key_indicators,gdp_per_capita_constant_usd,PIB par habitant,4554.323461,constant_USD,10,14,-1.376537,2024,4441.039749,0.052326,
+m3-20261113T002613Z-2186a691,JOR,key_indicators,industry_value_added_share_gdp,Part de l'industrie dans le PIB,27.259409,percent_of_GDP,8,14,-0.554336,2024,26.866507,0.154504,
+m3-20261113T002613Z-2186a691,JOR,key_indicators,electricity_demand_per_capita,Demande d'électricité par habitant,2058.413803,kWh_per_person,9,14,-0.717852,2024,2054.032391,0.164715,
+m3-20261113T002613Z-2186a691,JOR,key_indicators,primary_energy_per_capita,Énergie primaire par habitant,11066.752357,kWh_per_person,11,14,-2.511957,2023,9644.626,0.157703,
+m3-20261113T002613Z-2186a691,JOR,key_indicators,electricity_intensity_of_gdp,Électricité par unité de PIB,0.452869,kWh_per_constant_usd,5,14,0.624187,2024,0.462512,0.094654,
+m3-20261113T002613Z-2186a691,JOR,key_indicators,electricity_demand_growth,Croissance de la demande d'électricité,3.35861,percent_per_year,6,14,-7.919267,2024,-0.461409,0.124609,
+m3-20261113T002613Z-2186a691,JOR,key_indicators,gas_share_electricity,Part du gaz dans l'électricité,58.165867,percent_of_generation,9,14,5.404679,2024,61.977,1.273989,
+m3-20261113T002613Z-2186a691,JOR,key_indicators,renewables_share_electricity,Part des renouvelables dans l'électricité,10.0312,percent_of_generation,8,14,20.897336,2024,24.081,0.569048,
+m3-20261113T002613Z-2186a691,JOR,key_indicators,fossil_share_electricity,Part des fossiles dans l'électricité,89.9688,percent_of_generation,7,14,-2.329978,2024,75.919,0.290283,
+m3-20261113T002613Z-2186a691,JOR,key_indicators,power_co2_intensity,CO2 par kWh d'électricité,615.718,gCO2_per_kWh,6,14,-1.944418,2024,529.7,0.271832,
+m3-20261113T002613Z-2186a691,JOR,key_indicators,net_electricity_imports_share_demand,Part des importations nettes dans la demande,1.996434,percent_of_demand,6,14,-20.541233,2024,0.252845,0.001321,
+m3-20261113T002613Z-2186a691,TUR,identity,country_name,Pays,,,,,,,,,Turquie
+m3-20261113T002613Z-2186a691,TUR,identity,region,Région,,,,,,,,,Europe / Asie
+m3-20261113T002613Z-2186a691,TUR,identity,role,Rôle dans la comparaison,,,,,,,,,pays de comparaison
+m3-20261113T002613Z-2186a691,TUR,identity,window,Fenêtre de comparaison,,,,,,,,,2010-2024
+m3-20261113T002613Z-2186a691,TUR,identity,data_gate,Couverture des données dans la fenêtre,,,,,,,,,PASS (100%)
+m3-20261113T002613Z-2186a691,TUR,key_indicators,gdp_per_capita_constant_usd,PIB par habitant,11843.231482,constant_USD,4,14,3.861042,2024,15395.027889,0.704823,
+m3-20261113T002613Z-2186a691,TUR,key_indicators,industry_value_added_share_gdp,Part de l'industrie dans le PIB,27.918928,percent_of_GDP,7,14,0.591029,2024,25.503568,0.214448,
+m3-20261113T002613Z-2186a691,TUR,key_indicators,electricity_demand_per_capita,Demande d'électricité par habitant,3444.083806,kWh_per_person,5,14,1.712085,2024,3889.621807,0.892287,
+m3-20261113T002613Z-2186a691,TUR,key_indicators,primary_energy_per_capita,Énergie primaire par habitant,20564.340533,kWh_per_person,5,14,2.106037,2024,23927.826,1.078668,
+m3-20261113T002613Z-2186a691,TUR,key_indicators,electricity_intensity_of_gdp,Électricité par unité de PIB,0.29546,kWh_per_constant_usd,10,14,-2.148643,2024,0.252654,1.013381,
+m3-20261113T002613Z-2186a691,TUR,key_indicators,electricity_demand_growth,Croissance de la demande d'électricité,3.863449,percent_per_year,4,14,-9.758075,2024,5.073963,0.368999,
+m3-20261113T002613Z-2186a691,TUR,key_indicators,gas_share_electricity,Part du gaz dans l'électricité,33.334067,percent_of_generation,11,14,-6.544549,2024,18.545,2.108607,
+m3-20261113T002613Z-2186a691,TUR,key_indicators,renewables_share_electricity,Part des renouvelables dans l'électricité,33.732267,percent_of_generation,3,14,4.460661,2024,45.614,2.432121,
+m3-20261113T002613Z-2186a691,TUR,key_indicators,fossil_share_electricity,Part des fossiles dans l'électricité,66.267733,percent_of_generation,11,14,-2.270611,2024,54.386,1.240674,
+m3-20261113T002613Z-2186a691,TUR,key_indicators,power_co2_intensity,CO2 par kWh d'électricité,513.868467,gCO2_per_kWh,11,14,-0.798282,2024,470.788,0.292545,
+m3-20261113T002613Z-2186a691,TUR,key_indicators,net_electricity_imports_share_demand,Part des importations nettes dans la demande,0.629178,percent_of_demand,8,14,-11.616856,2024,-0.290971,0.233322,
+m3-20261113T002613Z-2186a691,TUR,highlights,rank_extreme,Part des renouvelables dans l'électricité,,,,,,,,,La part des renouvelables dans l'électricité : la 3e plus élevée des 14 pays (moyenne 2010-2024)
+m3-20261113T002613Z-2186a691,AZE,identity,country_name,Pays,,,,,,,,,Azerbaïdjan
+m3-20261113T002613Z-2186a691,AZE,identity,region,Région,,,,,,,,,Caucase
+m3-20261113T002613Z-2186a691,AZE,identity,role,Rôle dans la comparaison,,,,,,,,,pays de comparaison
+m3-20261113T002613Z-2186a691,AZE,identity,window,Fenêtre de comparaison,,,,,,,,,2010-2024
+m3-20261113T002613Z-2186a691,AZE,identity,data_gate,Couverture des données dans la fenêtre,,,,,,,,,PASS (100%)
+m3-20261113T002613Z-2186a691,AZE,key_indicators,gdp_per_capita_constant_usd,PIB par habitant,5384.650554,constant_USD,8,14,0.483721,2024,5876.032955,0.126656,
+m3-20261113T002613Z-2186a691,AZE,key_indicators,industry_value_added_share_gdp,Part de l'industrie dans le PIB,51.355458,percent_of_GDP,2,14,-2.018522,2024,42.457332,2.344604,
+m3-20261113T002613Z-2186a691,AZE,key_indicators,electricity_demand_per_capita,Demande d'électricité par habitant,2407.077269,kWh_per_person,8,14,1.091012,2024,2574.353193,0.347787,
+m3-20261113T002613Z-2186a691,AZE,key_indicators,primary_energy_per_capita,Énergie primaire par habitant,17666.1552,kWh_per_person,8,14,2.352721,2024,20137.387,0.797636,
+m3-20261113T002613Z-2186a691,AZE,key_indicators,electricity_intensity_of_gdp,Électricité par unité de PIB,0.447043,kWh_per_constant_usd,6,14,0.628488,2024,0.438111,0.053647,
+m3-20261113T002613Z-2186a691,AZE,key_indicators,electricity_demand_growth,Croissance de la demande d'électricité,2.514825,percent_per_year,9,14,-11.697823,2024,2.110514,0.283864,
+m3-20261113T002613Z-2186a691,AZE,key_indicators,gas_share_electricity,Part du gaz dans l'électricité,89.648933,percent_of_generation,4,14,0.523869,2024,88.003,0.215815,
+m3-20261113T002613Z-2186a691,AZE,key_indicators,renewables_share_electricity,Part des renouvelables dans l'électricité,8.297867,percent_of_generation,10,14,-4.274894,2024,11.746,0.432795,
+m3-20261113T002613Z-2186a691,AZE,key_indicators,fossil_share_electricity,Part des fossiles dans l'électricité,91.702133,percent_of_generation,5,14,0.386823,2024,88.254,0.220778,
+m3-20261113T002613Z-2186a691,AZE,key_indicators,power_co2_intensity,CO2 par kWh d'électricité,657.063267,gCO2_per_kWh,3,14,0.390229,2024,634.411,0.500938,
+m3-20261113T002613Z-2186a691,AZE,key_indicators,net_electricity_imports_share_demand,Part des importations nettes dans la demande,-4.593036,percent_of_demand,13,14,-11.33149,2024,-4.622322,1.119445,
+m3-20261113T002613Z-2186a691,AZE,highlights,rank_extreme,Part de l'industrie dans le PIB,,,,,,,,,La part de l'industrie dans le PIB : la 2e plus élevée des 14 pays (moyenne 2010-2024)
+m3-20261113T002613Z-2186a691,AZE,highlights,rank_extreme,Part des importations nettes dans la demande,,,,,,,,,La part des importations nettes dans la demande : la 2e plus faible des 14 pays (moyenne 2010-2024)
+m3-20261113T002613Z-2186a691,AZE,highlights,rank_extreme,CO2 par kWh d'électricité,,,,,,,,,Le CO2 par kWh d'électricité : le 3e plus élevé des 14 pays (moyenne 2010-2024)
+m3-20261113T002613Z-2186a691,MDA,identity,country_name,Pays,,,,,,,,,Moldavie
+m3-20261113T002613Z-2186a691,MDA,identity,region,Région,,,,,,,,,Europe de l'Est
+m3-20261113T002613Z-2186a691,MDA,identity,role,Rôle dans la comparaison,,,,,,,,,pays de comparaison
+m3-20261113T002613Z-2186a691,MDA,identity,window,Fenêtre de comparaison,,,,,,,,,2010-2024
+m3-20261113T002613Z-2186a691,MDA,identity,data_gate,Couverture des données dans la fenêtre,,,,,,,,,PASS (100%)
+m3-20261113T002613Z-2186a691,MDA,key_indicators,gdp_per_capita_constant_usd,PIB par habitant,3063.92485,constant_USD,14,14,3.818415,2024,3855.569404,0.081094,
+m3-20261113T002613Z-2186a691,MDA,key_indicators,industry_value_added_share_gdp,Part de l'industrie dans le PIB,20.675127,percent_of_GDP,12,14,-0.883776,2024,16.80134,0.443944,
+m3-20261113T002613Z-2186a691,MDA,key_indicators,electricity_demand_per_capita,Demande d'électricité par habitant,1936.056732,kWh_per_person,10,14,1.431823,2024,1996.726818,0.100469,
+m3-20261113T002613Z-2186a691,MDA,key_indicators,primary_energy_per_capita,Énergie primaire par habitant,12069.078214,kWh_per_person,10,14,1.767379,2023,11903.726,0.254896,
+m3-20261113T002613Z-2186a691,MDA,key_indicators,electricity_intensity_of_gdp,Électricité par unité de PIB,0.643507,kWh_per_constant_usd,1,14,-2.453064,2024,0.517881,1.436592,
+m3-20261113T002613Z-2186a691,MDA,key_indicators,electricity_demand_growth,Croissance de la demande d'électricité,-1.26943,percent_per_year,14,14,28.971612,2024,-5.754277,2.115805,
+m3-20261113T002613Z-2186a691,MDA,key_indicators,gas_share_electricity,Part du gaz dans l'électricité,92.314867,percent_of_generation,3,14,-0.552538,2024,85.667,0.126211,
+m3-20261113T002613Z-2186a691,MDA,key_indicators,renewables_share_electricity,Part des renouvelables dans l'électricité,6.657067,percent_of_generation,11,14,4.234008,2024,10.708,0.303817,
+m3-20261113T002613Z-2186a691,MDA,key_indicators,fossil_share_electricity,Part des fossiles dans l'électricité,93.342933,percent_of_generation,4,14,-0.301963,2024,89.292,0.154983,
+m3-20261113T002613Z-2186a691,MDA,key_indicators,power_co2_intensity,CO2 par kWh d'électricité,665.915067,gCO2_per_kWh,2,14,-0.300872,2024,636.738,0.549989,
+m3-20261113T002613Z-2186a691,MDA,key_indicators,net_electricity_imports_share_demand,Part des importations nettes dans la demande,8.261066,percent_of_demand,4,14,-5.913443,2024,-0.165017,1.061683,
+m3-20261113T002613Z-2186a691,MDA,highlights,rank_extreme,PIB par habitant,,,,,,,,,Le PIB par habitant : le plus faible des 14 pays (moyenne 2010-2024)
+m3-20261113T002613Z-2186a691,MDA,highlights,rank_extreme,Électricité par unité de PIB,,,,,,,,,L'intensité électrique du PIB : la plus élevée des 14 pays (moyenne 2010-2024)
+m3-20261113T002613Z-2186a691,MDA,highlights,rank_extreme,Croissance de la demande d'électricité,,,,,,,,,La croissance de la demande d'électricité : la plus faible des 14 pays (moyenne 2010-2024)
+m3-20261113T002613Z-2186a691,MDA,highlights,rank_extreme,CO2 par kWh d'électricité,,,,,,,,,Le CO2 par kWh d'électricité : le 2e plus élevé des 14 pays (moyenne 2010-2024)
+m3-20261113T002613Z-2186a691,ITA,identity,country_name,Pays,,,,,,,,,Italie
+m3-20261113T002613Z-2186a691,ITA,identity,region,Région,,,,,,,,,Europe du Sud
+m3-20261113T002613Z-2186a691,ITA,identity,role,Rôle dans la comparaison,,,,,,,,,pays de comparaison
+m3-20261113T002613Z-2186a691,ITA,identity,window,Fenêtre de comparaison,,,,,,,,,2010-2024
+m3-20261113T002613Z-2186a691,ITA,identity,data_gate,Couverture des données dans la fenêtre,,,,,,,,,PASS (100%)
+m3-20261113T002613Z-2186a691,ITA,key_indicators,gdp_per_capita_constant_usd,PIB par habitant,31828.861375,constant_USD,2,14,0.617081,2024,34508.123519,2.493922,
+m3-20261113T002613Z-2186a691,ITA,key_indicators,industry_value_added_share_gdp,Part de l'industrie dans le PIB,21.408573,percent_of_GDP,11,14,0.807463,2024,22.724941,0.37728,
+m3-20261113T002613Z-2186a691,ITA,key_indicators,electricity_demand_per_capita,Demande d'électricité par habitant,5430.635417,kWh_per_person,3,14,-0.349606,2024,5368.193348,1.935362,
+m3-20261113T002613Z-2186a691,ITA,key_indicators,primary_energy_per_capita,Énergie primaire par habitant,30496.030533,kWh_per_person,4,14,-1.108801,2024,28584.518,2.041728,
+m3-20261113T002613Z-2186a691,ITA,key_indicators,electricity_intensity_of_gdp,Électricité par unité de PIB,0.170923,kWh_per_constant_usd,14,14,-0.927952,2024,0.155563,1.890027,
+m3-20261113T002613Z-2186a691,ITA,key_indicators,electricity_demand_growth,Croissance de la demande d'électricité,-0.220113,percent_per_year,11,14,-14.018,2024,1.842711,1.607835,
+m3-20261113T002613Z-2186a691,ITA,key_indicators,gas_share_electricity,Part du gaz dans l'électricité,45.357,percent_of_generation,10,14,0.611774,2024,44.322,1.704506,
+m3-20261113T002613Z-2186a691,ITA,key_indicators,renewables_share_electricity,Part des renouvelables dans l'électricité,38.236667,percent_of_generation,2,14,2.797913,2024,50.173,2.786199,
+m3-20261113T002613Z-2186a691,ITA,key_indicators,fossil_share_electricity,Part des fossiles dans l'électricité,61.763333,percent_of_generation,12,14,-1.732142,2024,49.827,1.421296,
+m3-20261113T002613Z-2186a691,ITA,key_indicators,power_co2_intensity,CO2 par kWh d'électricité,377.573867,gCO2_per_kWh,12,14,-2.538119,2024,281.435,1.047791,
+m3-20261113T002613Z-2186a691,ITA,key_indicators,net_electricity_imports_share_demand,Part des importations nettes dans la demande,13.113014,percent_of_demand,1,14,0.829807,2024,16.009342,1.884978,
+m3-20261113T002613Z-2186a691,ITA,highlights,rank_extreme,Électricité par unité de PIB,,,,,,,,,L'intensité électrique du PIB : la plus faible des 14 pays (moyenne 2010-2024)
+m3-20261113T002613Z-2186a691,ITA,highlights,rank_extreme,Part des importations nettes dans la demande,,,,,,,,,La part des importations nettes dans la demande : la plus élevée des 14 pays (moyenne 2010-2024)
+m3-20261113T002613Z-2186a691,ITA,highlights,rank_extreme,PIB par habitant,,,,,,,,,Le PIB par habitant : le 2e plus élevé des 14 pays (moyenne 2010-2024)
+m3-20261113T002613Z-2186a691,ITA,highlights,rank_extreme,Part des renouvelables dans l'électricité,,,,,,,,,La part des renouvelables dans l'électricité : la 2e plus élevée des 14 pays (moyenne 2010-2024)
+m3-20261113T002613Z-2186a691,ESP,identity,country_name,Pays,,,,,,,,,Espagne
+m3-20261113T002613Z-2186a691,ESP,identity,region,Région,,,,,,,,,Europe du Sud
+m3-20261113T002613Z-2186a691,ESP,identity,role,Rôle dans la comparaison,,,,,,,,,pays de comparaison
+m3-20261113T002613Z-2186a691,ESP,identity,window,Fenêtre de comparaison,,,,,,,,,2010-2024
+m3-20261113T002613Z-2186a691,ESP,identity,data_gate,Couverture des données dans la fenêtre,,,,,,,,,PASS (100%)
+m3-20261113T002613Z-2186a691,ESP,key_indicators,gdp_per_capita_constant_usd,PIB par habitant,26644.15048,constant_USD,3,14,1.004363,2024,29245.219245,2.029791,
+m3-20261113T002613Z-2186a691,ESP,key_indicators,industry_value_added_share_gdp,Part de l'industrie dans le PIB,20.398576,percent_of_GDP,13,14,-0.564181,2024,19.453752,0.469079,
+m3-20261113T002613Z-2186a691,ESP,key_indicators,electricity_demand_per_capita,Demande d'électricité par habitant,5843.30274,kWh_per_person,2,14,-0.657602,2024,5649.94758,2.152041,
+m3-20261113T002613Z-2186a691,ESP,key_indicators,primary_energy_per_capita,Énergie primaire par habitant,33672.310667,kWh_per_person,2,14,-0.598523,2024,33901.656,2.349727,
+m3-20261113T002613Z-2186a691,ESP,key_indicators,electricity_intensity_of_gdp,Électricité par unité de PIB,0.220142,kWh_per_constant_usd,12,14,-1.639881,2024,0.193192,1.543562,
+m3-20261113T002613Z-2186a691,ESP,key_indicators,electricity_demand_growth,Croissance de la demande d'électricité,-0.262181,percent_per_year,12,14,3.821593,2024,2.090138,1.6282,
+m3-20261113T002613Z-2186a691,ESP,key_indicators,gas_share_electricity,Part du gaz dans l'électricité,24.202067,percent_of_generation,12,14,-0.387349,2024,18.632,2.415541,
+m3-20261113T002613Z-2186a691,ESP,key_indicators,renewables_share_electricity,Part des renouvelables dans l'électricité,39.7142,percent_of_generation,1,14,3.680395,2024,57.333,2.902343,
+m3-20261113T002613Z-2186a691,ESP,key_indicators,fossil_share_electricity,Part des fossiles dans l'électricité,39.496667,percent_of_generation,13,14,-3.696442,2024,23.256,2.314169,
+m3-20261113T002613Z-2186a691,ESP,key_indicators,power_co2_intensity,CO2 par kWh d'électricité,263.7594,gCO2_per_kWh,13,14,-4.695279,2024,146.258,1.67847,
+m3-20261113T002613Z-2186a691,ESP,key_indicators,net_electricity_imports_share_demand,Part des importations nettes dans la demande,-1.013913,percent_of_demand,12,14,-6.167854,2024,-3.779203,0.512127,
+m3-20261113T002613Z-2186a691,ESP,highlights,rank_extreme,Part des renouvelables dans l'électricité,,,,,,,,,La part des renouvelables dans l'électricité : la plus élevée des 14 pays (moyenne 2010-2024)
+m3-20261113T002613Z-2186a691,ESP,highlights,rank_extreme,Part de l'industrie dans le PIB,,,,,,,,,La part de l'industrie dans le PIB : la 2e plus faible des 14 pays (moyenne 2010-2024)
+m3-20261113T002613Z-2186a691,ESP,highlights,rank_extreme,Demande d'électricité par habitant,,,,,,,,,La demande d'électricité par habitant : la 2e plus élevée des 14 pays (moyenne 2010-2024)
+m3-20261113T002613Z-2186a691,ESP,highlights,rank_extreme,Énergie primaire par habitant,,,,,,,,,L'énergie primaire par habitant : la 2e plus élevée des 14 pays (moyenne 2010-2024)
+m3-20261113T002613Z-2186a691,THA,identity,country_name,Pays,,,,,,,,,Thaïlande
+m3-20261113T002613Z-2186a691,THA,identity,region,Région,,,,,,,,,Asie du Sud-Est
+m3-20261113T002613Z-2186a691,THA,identity,role,Rôle dans la comparaison,,,,,,,,,pays de comparaison
+m3-20261113T002613Z-2186a691,THA,identity,window,Fenêtre de comparaison,,,,,,,,,2010-2024
+m3-20261113T002613Z-2186a691,THA,identity,data_gate,Couverture des données dans la fenêtre,,,,,,,,,PASS (100%)
+m3-20261113T002613Z-2186a691,THA,key_indicators,gdp_per_capita_constant_usd,PIB par habitant,5895.706444,constant_USD,7,14,1.77087,2024,6616.585393,0.172405,
+m3-20261113T002613Z-2186a691,THA,key_indicators,industry_value_added_share_gdp,Part de l'industrie dans le PIB,35.483503,percent_of_GDP,4,14,-1.226952,2024,31.836773,0.901996,
+m3-20261113T002613Z-2186a691,THA,key_indicators,electricity_demand_per_capita,Demande d'électricité par habitant,2873.005624,kWh_per_person,6,14,2.450131,2024,3484.385851,0.592431,
+m3-20261113T002613Z-2186a691,THA,key_indicators,primary_energy_per_capita,Énergie primaire par habitant,19302.391933,kWh_per_person,6,14,0.701344,2024,19825.014,0.956299,
+m3-20261113T002613Z-2186a691,THA,key_indicators,electricity_intensity_of_gdp,Électricité par unité de PIB,0.48632,kWh_per_constant_usd,4,14,0.679456,2024,0.526614,0.330122,
+m3-20261113T002613Z-2186a691,THA,key_indicators,electricity_demand_growth,Croissance de la demande d'électricité,3.653093,percent_per_year,5,14,-5.529217,2024,5.908274,0.267167,
+m3-20261113T002613Z-2186a691,THA,key_indicators,gas_share_electricity,Part du gaz dans l'électricité,66.002,percent_of_generation,6,14,-1.466979,2024,62.755,1.010609,
+m3-20261113T002613Z-2186a691,THA,key_indicators,renewables_share_electricity,Part des renouvelables dans l'électricité,14.448333,percent_of_generation,7,14,8.95081,2024,21.813,0.916266,
+m3-20261113T002613Z-2186a691,THA,key_indicators,fossil_share_electricity,Part des fossiles dans l'électricité,85.551667,percent_of_generation,8,14,-1.511651,2024,78.187,0.467406,
+m3-20261113T002613Z-2186a691,THA,key_indicators,power_co2_intensity,CO2 par kWh d'électricité,568.5782,gCO2_per_kWh,8,14,-1.122531,2024,524.488,0.010617,
+m3-20261113T002613Z-2186a691,THA,key_indicators,net_electricity_imports_share_demand,Part des importations nettes dans la demande,9.503817,percent_of_demand,3,14,8.403301,2024,12.977787,1.272557,
+m3-20261113T002613Z-2186a691,THA,highlights,rank_extreme,Part des importations nettes dans la demande,,,,,,,,,La part des importations nettes dans la demande : la 3e plus élevée des 14 pays (moyenne 2010-2024)
+m3-20261113T002613Z-2186a691,MEX,identity,country_name,Pays,,,,,,,,,Mexique
+m3-20261113T002613Z-2186a691,MEX,identity,region,Région,,,,,,,,,Amérique latine
+m3-20261113T002613Z-2186a691,MEX,identity,role,Rôle dans la comparaison,,,,,,,,,pays de comparaison
+m3-20261113T002613Z-2186a691,MEX,identity,window,Fenêtre de comparaison,,,,,,,,,2010-2024
+m3-20261113T002613Z-2186a691,MEX,identity,data_gate,Couverture des données dans la fenêtre,,,,,,,,,PASS (100%)
+m3-20261113T002613Z-2186a691,MEX,key_indicators,gdp_per_capita_constant_usd,PIB par habitant,9907.68031,constant_USD,5,14,0.357499,2024,10284.033693,0.531554,
+m3-20261113T002613Z-2186a691,MEX,key_indicators,industry_value_added_share_gdp,Part de l'industrie dans le PIB,32.095679,percent_of_GDP,6,14,-0.264371,2024,30.98848,0.594075,
+m3-20261113T002613Z-2186a691,MEX,key_indicators,electricity_demand_per_capita,Demande d'électricité par habitant,2732.941258,kWh_per_person,7,14,0.998556,2024,2963.136435,0.518888,
+m3-20261113T002613Z-2186a691,MEX,key_indicators,primary_energy_per_capita,Énergie primaire par habitant,18234.785133,kWh_per_person,7,14,-0.747647,2024,17653.777,0.852775,
+m3-20261113T002613Z-2186a691,MEX,key_indicators,electricity_intensity_of_gdp,Électricité par unité de PIB,0.275962,kWh_per_constant_usd,11,14,0.644828,2024,0.28813,1.150635,
+m3-20261113T002613Z-2186a691,MEX,key_indicators,electricity_demand_growth,Croissance de la demande d'électricité,2.542672,percent_per_year,8,14,-6.525398,2024,0.962342,0.270383,
+m3-20261113T002613Z-2186a691,MEX,key_indicators,gas_share_electricity,Part du gaz dans l'électricité,61.858667,percent_of_generation,8,14,1.582825,2024,70.995,1.14987,
+m3-20261113T002613Z-2186a691,MEX,key_indicators,renewables_share_electricity,Part des renouvelables dans l'électricité,17.4446,percent_of_generation,5,14,2.5651,2024,19.72,1.151794,
+m3-20261113T002613Z-2186a691,MEX,key_indicators,fossil_share_electricity,Part des fossiles dans l'électricité,79.3208,percent_of_generation,10,14,-0.589581,2024,77.109,0.717258,
+m3-20261113T002613Z-2186a691,MEX,key_indicators,power_co2_intensity,CO2 par kWh d'électricité,518.998267,gCO2_per_kWh,10,14,-1.021857,2024,489.745,0.264119,
+m3-20261113T002613Z-2186a691,MEX,key_indicators,net_electricity_imports_share_demand,Part des importations nettes dans la demande,0.041496,percent_of_demand,9,14,29.227691,2024,-0.079173,0.333042,
+m3-20261113T002613Z-2186a691,FRA,identity,country_name,Pays,,,,,,,,,France
+m3-20261113T002613Z-2186a691,FRA,identity,region,Région,,,,,,,,,Europe de l'Ouest
+m3-20261113T002613Z-2186a691,FRA,identity,role,Rôle dans la comparaison,,,,,,,,,pays de comparaison
+m3-20261113T002613Z-2186a691,FRA,identity,window,Fenêtre de comparaison,,,,,,,,,2010-2024
+m3-20261113T002613Z-2186a691,FRA,identity,data_gate,Couverture des données dans la fenêtre,,,,,,,,,PASS (100%)
+m3-20261113T002613Z-2186a691,FRA,key_indicators,gdp_per_capita_constant_usd,PIB par habitant,37352.822968,constant_USD,1,14,0.675119,2024,39683.395349,2.988423,
+m3-20261113T002613Z-2186a691,FRA,key_indicators,industry_value_added_share_gdp,Part de l'industrie dans le PIB,17.04438,percent_of_GDP,14,14,-0.390043,2024,17.210148,0.773944,
+m3-20261113T002613Z-2186a691,FRA,key_indicators,electricity_demand_per_capita,Demande d'électricité par habitant,7746.035078,kWh_per_person,1,14,-1.050176,2024,7130.315061,3.151106,
+m3-20261113T002613Z-2186a691,FRA,key_indicators,primary_energy_per_capita,Énergie primaire par habitant,41619.8398,kWh_per_person,1,14,-1.891413,2024,37865.609,3.120385,
+m3-20261113T002613Z-2186a691,FRA,key_indicators,electricity_intensity_of_gdp,Électricité par unité de PIB,0.207875,kWh_per_constant_usd,13,14,-1.707219,2024,0.17968,1.629908,
+m3-20261113T002613Z-2186a691,FRA,key_indicators,electricity_demand_growth,Croissance de la demande d'électricité,-0.330293,percent_per_year,13,14,-55.594925,2024,1.330828,1.661173,
+m3-20261113T002613Z-2186a691,FRA,key_indicators,gas_share_electricity,Part du gaz dans l'électricité,5.3272,percent_of_generation,14,14,3.707992,2024,3.206,3.049942,
+m3-20261113T002613Z-2186a691,FRA,key_indicators,renewables_share_electricity,Part des renouvelables dans l'électricité,19.240267,percent_of_generation,4,14,5.303851,2024,27.526,1.292946,
+m3-20261113T002613Z-2186a691,FRA,key_indicators,fossil_share_electricity,Part des fossiles dans l'électricité,9.198667,percent_of_generation,14,14,-1.080281,2024,5.077,3.529092,
+m3-20261113T002613Z-2186a691,FRA,key_indicators,power_co2_intensity,CO2 par kWh d'électricité,65.079533,gCO2_per_kWh,14,14,-2.434088,2024,40.337,2.779411,
+m3-20261113T002613Z-2186a691,FRA,key_indicators,net_electricity_imports_share_demand,Part des importations nettes dans la demande,-9.654321,percent_of_demand,14,14,-0.779345,2024,-18.96264,1.978261,
+m3-20261113T002613Z-2186a691,FRA,highlights,rank_extreme,PIB par habitant,,,,,,,,,Le PIB par habitant : le plus élevé des 14 pays (moyenne 2010-2024)
+m3-20261113T002613Z-2186a691,FRA,highlights,rank_extreme,Part de l'industrie dans le PIB,,,,,,,,,La part de l'industrie dans le PIB : la plus faible des 14 pays (moyenne 2010-2024)
+m3-20261113T002613Z-2186a691,FRA,highlights,rank_extreme,Demande d'électricité par habitant,,,,,,,,,La demande d'électricité par habitant : la plus élevée des 14 pays (moyenne 2010-2024)
+m3-20261113T002613Z-2186a691,FRA,highlights,rank_extreme,Énergie primaire par habitant,,,,,,,,,L'énergie primaire par habitant : la plus élevée des 14 pays (moyenne 2010-2024)

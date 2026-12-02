@@ -1,8 +1,26 @@
-# Python cache and environments
+
+# Python
 __pycache__/
-*.py[cod]
+*.pyc
 .venv/
 venv/
-raw/
-logs/
-.venv-1/
+.pytest_cache/
+
+# Frontend
+node_modules/
+dist/
+.vite/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+
+# Local caches and temporary files
+.cache/
+*.log
+.DS_Store
+Thumbs.db

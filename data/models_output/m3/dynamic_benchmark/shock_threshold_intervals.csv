@@ -1,0 +1,15 @@
+country,country_name,interval_lower_pct,interval_upper_pct,count,observations,definition,run_id,dataset_version,model_version,source_sarra_run,status
+AZE,Azerbaijan,2.0,4.0,6,20,Modal 2-percentage-point bin of annual growth excluding shock and rebound years,m3c-2186a6913499,2186a6913499,m3c-dynamic-1.1,m3-20261113T002613Z-2186a691,SUCCEEDED
+DZA,Algeria,4.0,6.0,5,19,Modal 2-percentage-point bin of annual growth excluding shock and rebound years,m3c-2186a6913499,2186a6913499,m3c-dynamic-1.1,m3-20261113T002613Z-2186a691,SUCCEEDED
+EGY,Egypt,6.0,8.0,9,20,Modal 2-percentage-point bin of annual growth excluding shock and rebound years,m3c-2186a6913499,2186a6913499,m3c-dynamic-1.1,m3-20261113T002613Z-2186a691,SUCCEEDED
+ESP,Spain,0.0,2.0,7,20,Modal 2-percentage-point bin of annual growth excluding shock and rebound years,m3c-2186a6913499,2186a6913499,m3c-dynamic-1.1,m3-20261113T002613Z-2186a691,SUCCEEDED
+FRA,France,0.0,2.0,7,20,Modal 2-percentage-point bin of annual growth excluding shock and rebound years,m3c-2186a6913499,2186a6913499,m3c-dynamic-1.1,m3-20261113T002613Z-2186a691,SUCCEEDED
+ITA,Italy,0.0,2.0,9,20,Modal 2-percentage-point bin of annual growth excluding shock and rebound years,m3c-2186a6913499,2186a6913499,m3c-dynamic-1.1,m3-20261113T002613Z-2186a691,SUCCEEDED
+JOR,Jordan,0.0,2.0,4,19,Modal 2-percentage-point bin of annual growth excluding shock and rebound years,m3c-2186a6913499,2186a6913499,m3c-dynamic-1.1,m3-20261113T002613Z-2186a691,SUCCEEDED
+LBY,Libya,2.0,4.0,4,19,Modal 2-percentage-point bin of annual growth excluding shock and rebound years,m3c-2186a6913499,2186a6913499,m3c-dynamic-1.1,m3-20261113T002613Z-2186a691,SUCCEEDED
+MAR,Morocco,4.0,6.0,5,20,Modal 2-percentage-point bin of annual growth excluding shock and rebound years,m3c-2186a6913499,2186a6913499,m3c-dynamic-1.1,m3-20261113T002613Z-2186a691,SUCCEEDED
+MDA,Moldova,4.0,6.0,6,20,Modal 2-percentage-point bin of annual growth excluding shock and rebound years,m3c-2186a6913499,2186a6913499,m3c-dynamic-1.1,m3-20261113T002613Z-2186a691,SUCCEEDED
+MEX,Mexico,2.0,4.0,11,20,Modal 2-percentage-point bin of annual growth excluding shock and rebound years,m3c-2186a6913499,2186a6913499,m3c-dynamic-1.1,m3-20261113T002613Z-2186a691,SUCCEEDED
+THA,Thailand,4.0,6.0,6,20,Modal 2-percentage-point bin of annual growth excluding shock and rebound years,m3c-2186a6913499,2186a6913499,m3c-dynamic-1.1,m3-20261113T002613Z-2186a691,SUCCEEDED
+TUN,Tunisia,4.0,6.0,7,20,Modal 2-percentage-point bin of annual growth excluding shock and rebound years,m3c-2186a6913499,2186a6913499,m3c-dynamic-1.1,m3-20261113T002613Z-2186a691,SUCCEEDED
+TUR,Turkiye,4.0,6.0,6,20,Modal 2-percentage-point bin of annual growth excluding shock and rebound years,m3c-2186a6913499,2186a6913499,m3c-dynamic-1.1,m3-20261113T002613Z-2186a691,SUCCEEDED

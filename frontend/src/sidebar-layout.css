@@ -1,0 +1,71 @@
+/* TEIP app-wide chrome: no global topbar, collapsible navigation. */
+.teip-app-shell { min-height: 100vh; }
+.teip-app-shell .sidebar { transition: flex-basis .23s ease, width .23s ease, transform .23s ease; }
+.teip-app-shell.teip-sidebar-collapsed > .sidebar {
+  flex: 0 0 0 !important;
+  width: 0 !important;
+  min-width: 0;
+  overflow: hidden;
+  border: 0;
+  box-shadow: none;
+}
+.teip-app-shell .workspace { min-width: 0; flex: 1 1 0; }
+.teip-workspace-no-topbar { position: relative; }
+.teip-app-shell .main-content { padding-top: 18px; }
+.teip-brand-row { display: flex; align-items: center; gap: 10px; padding-right: 12px; }
+.teip-brand-copy { flex: 1; min-width: 0; }
+.teip-sidebar-toggle {
+  display: grid;
+  place-items: center;
+  height: 36px;
+  width: 36px;
+  padding: 0;
+  border-radius: 10px;
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: background .15s ease, border-color .15s ease;
+}
+.teip-sidebar-toggle-inside {
+  flex-shrink: 0;
+  background: rgba(255,255,255,.08);
+  color: #e7f7f3;
+  border-color: rgba(255,255,255,.15);
+}
+.teip-sidebar-toggle-inside:hover { background: rgba(255,255,255,.20); }
+.teip-sidebar-toggle-floating {
+  position: fixed;
+  left: 16px;
+  top: 14px;
+  z-index: 45;
+  color: #065e54;
+  background: #fff;
+  border: 1px solid #d5e5df;
+  box-shadow: 0 3px 14px rgba(0,42,38,.1);
+}
+.teip-sidebar-toggle-floating:hover { background: #eef8f4; border-color: #8ccbb7; }
+.teip-sidebar-toggle:focus-visible { outline: 3px solid #9fe1c7; outline-offset: 3px; }
+.teip-sidebar-collapsed .main-content { padding-top: 58px; }
+.teip-sidebar-backdrop { display: none; }
+/* The old global header and mobile hamburger are no longer rendered. */
+@media (max-width: 800px) {
+  .teip-app-shell .sidebar {
+    position: fixed;
+    z-index: 62;
+    width: 250px;
+    flex: none;
+    transform: translateX(-100%);
+  }
+  .teip-app-shell.teip-sidebar-expanded .sidebar { transform: translateX(0); }
+  .teip-app-shell.teip-sidebar-collapsed > .sidebar { transform: translateX(-100%); }
+  .teip-sidebar-backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 61;
+    display: block;
+    border: 0;
+    border-radius: 0;
+    background: rgba(0,30,28,.38);
+  }
+  .teip-sidebar-toggle-floating { z-index: 60; }
+  .teip-app-shell .main-content { padding-top: 62px; }
+}

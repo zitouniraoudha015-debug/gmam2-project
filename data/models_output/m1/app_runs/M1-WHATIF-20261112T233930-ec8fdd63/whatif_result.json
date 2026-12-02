@@ -1,0 +1,35 @@
+{
+  "run_id": "M1-WHATIF-20261112T233930-ec8fdd63",
+  "forecast_run_id": "M1-FC-20261112T233930-14eb7f78",
+  "status": "SUCCEEDED",
+  "demo": false,
+  "target_month": "2027-08",
+  "model_version": "sarimax_v1_plus_whatif_v6_weather_delta",
+  "forecast_baseline_gwh": 2039.3506215085288,
+  "whatif_model_baseline_gwh": 2232.5394260826306,
+  "whatif_model_scenario_gwh": 2178.9090485101387,
+  "scenario_forecast_gwh": 1985.720243936037,
+  "delta_gwh": -53.63037757249185,
+  "delta_pct_vs_forecast": -2.6297771950965894,
+  "contributions": [
+    {
+      "factor": "precipitation_mm",
+      "factor_group": "rainfall",
+      "delta_gwh": -53.63037757249185,
+      "method": "exact_scenario_shapley"
+    }
+  ],
+  "warnings": [
+    "Future weather uses historical month means, not a meteorological forecast",
+    "precipitation_mm: outside historical observations for month 8; extrapolation warning",
+    "Scenario forecast = SARIMAX forecast + v6 weather-response delta; exploratory, not causal",
+    "SARIMAX and the response model use different baselines; the response delta is anchored to SARIMAX for display"
+  ],
+  "applied_changes": {
+    "precipitation_mm": {
+      "baseline": 3.9874999999999994,
+      "scenario": 45.0,
+      "mode": "LEARNED_MODEL_RESPONSE"
+    }
+  }
+}

@@ -1,3 +1,0 @@
-Input: Ecart_conso_prod.xlsx, Dataset sheet, Consommation column.
-The workbook has no source sheet and does not document the provenance or correction method of its values.
-Five values differ from the previously supplied consumption workbook and are marked corrected_unverified.

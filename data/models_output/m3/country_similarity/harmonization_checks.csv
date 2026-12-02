@@ -1,0 +1,15 @@
+check,passed,detail
+single_run_id_in_source,True,m3-20261113T002613Z-2186a691
+single_dataset_version,True,2186a6913499
+same_window_for_all_rows,True,2010-2024
+2025_provisional_values_outside_window,True,window_end=2024
+one_unit_per_indicator,True,all consistent
+countries_match_reference,True,14 countries
+no_missing_mean_window,True,0 missing
+min_years_with_value_per_row,True,13 of 15
+no_duplicate_country_indicator,True,0 duplicates
+data_gate_all_PASS,True,14/14 PASS
+variables_used_complete_for_14_countries,True,10/10 variables
+countries_energy_sha256_equals_dataset_version,True,2186a6913499 vs 2186a6913499
+window_means_recomputed_from_countries_energy,True,max abs difference = 4.7e-07 over 512 rows
+indicators_missing_for_TUN_(not_used),True,"demand_gdp_elasticity_5y, electricity_share_primary_energy, fossil_share_primary_energy, gas_consumption_twh, oil_consumption_twh"

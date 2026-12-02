@@ -1,0 +1,24 @@
+{
+  "run_id": "M1-FC-20261112T233930-14eb7f78",
+  "status": "SUCCEEDED",
+  "model_version": "sarimax_baseline_v1",
+  "demo": false,
+  "target_month": "2027-08",
+  "last_observed_month": "2026-06",
+  "horizon": 14,
+  "target_forecast_gwh": 2039.3506215085288,
+  "interval_note": "SARIMAX model-based intervals; not independently calibrated",
+  "model_spec": {
+    "order": [
+      1,
+      1,
+      0
+    ],
+    "seasonal_order": [
+      1,
+      0,
+      0,
+      12
+    ]
+  }
+}

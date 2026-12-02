@@ -1,0 +1,21 @@
+{
+  "run_id": "MAIN-20261113T021559Z-14e12c",
+  "status": "SUCCEEDED",
+  "dataset_version": "cb023ed43747ae4a",
+  "model_version": "teammate-six-kpi-v1-teip-integration",
+  "updated_utc": "2026-11-13T02:15:59.149561+00:00",
+  "years": [
+    2000,
+    2025
+  ],
+  "inputs": [
+    "C:\\Users\\Adam\\Desktop\\TEIP\\data\\main_dashboard\\raw\\electricity_mix.csv",
+    "C:\\Users\\Adam\\Desktop\\TEIP\\data\\main_dashboard\\raw\\energy_tunisia.csv",
+    "C:\\Users\\Adam\\Desktop\\TEIP\\data\\main_dashboard\\raw\\macro_tunisia.csv",
+    "C:\\Users\\Adam\\Desktop\\TEIP\\data\\main_dashboard\\raw\\countries_energy.csv",
+    "C:\\Users\\Adam\\Desktop\\TEIP\\data\\main_dashboard\\raw\\countries_reference.csv",
+    "C:\\Users\\Adam\\Desktop\\TEIP\\data\\main_dashboard\\external\\steg_peak_demand.csv"
+  ],
+  "output_dir": "C:\\Users\\Adam\\Desktop\\TEIP\\data\\models_output\\main_dashboard",
+  "message": "Computed from local main_dashboard raw/external CSV inputs; no synthetic data."
+}

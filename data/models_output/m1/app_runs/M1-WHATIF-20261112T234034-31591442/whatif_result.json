@@ -1,0 +1,35 @@
+{
+  "run_id": "M1-WHATIF-20261112T234034-31591442",
+  "forecast_run_id": "M1-FC-20261112T234033-e0a0975f",
+  "status": "SUCCEEDED",
+  "demo": false,
+  "target_month": "2027-08",
+  "model_version": "sarimax_v1_plus_whatif_v6_weather_delta",
+  "forecast_baseline_gwh": 2039.3506215085288,
+  "whatif_model_baseline_gwh": 2232.5394260826306,
+  "whatif_model_scenario_gwh": 2254.315097269386,
+  "scenario_forecast_gwh": 2061.126292695284,
+  "delta_gwh": 21.775671186755517,
+  "delta_pct_vs_forecast": 1.0677747591362112,
+  "contributions": [
+    {
+      "factor": "heatwave_days",
+      "factor_group": "heatwaves",
+      "delta_gwh": 21.775671186755517,
+      "method": "exact_scenario_shapley"
+    }
+  ],
+  "warnings": [
+    "Future weather uses historical month means, not a meteorological forecast",
+    "Weather response is observational and conditional on held-constant weather features, not a causal estimate",
+    "Scenario forecast = SARIMAX forecast + v6 weather-response delta; exploratory, not causal",
+    "SARIMAX and the response model use different baselines; the response delta is anchored to SARIMAX for display"
+  ],
+  "applied_changes": {
+    "heatwave_days": {
+      "baseline": 7.333333333333333,
+      "scenario": 3.0,
+      "mode": "LEARNED_MODEL_RESPONSE"
+    }
+  }
+}
