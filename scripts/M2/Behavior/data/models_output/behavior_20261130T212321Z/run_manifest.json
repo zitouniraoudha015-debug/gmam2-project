@@ -1,0 +1,216 @@
+{
+  "created_at": "2026-11-30T21:23:22Z",
+  "run_id": "behavior_20261130T212321Z",
+  "dataset_version": "sha256-f2be45c4a9c8",
+  "model_version": "behavior_v1",
+  "source_id": "data_gov_tn_conso_monthly_v1",
+  "concept": "consumption",
+  "config_sha256": "88c5311f2211f49616bd076776f8d1a52b0b5b5d66c68f2e214c9f9d5fd9ad84",
+  "input_snapshot": {
+    "sha256": "f2be45c4a9c8958f077ab004a3119c29894acb5a26516c2a5f3b29f9e146843d",
+    "path": "C:\\Users\\ASUS GAMMING I5\\OneDrive\\Bureau\\je dashboard rh\\gmam2-project\\scripts\\M2\\Behavior\\data\\models_output\\snapshots\\f2be45c4a9c8_consommation_monthly_clean.csv",
+    "state": "reused"
+  },
+  "python": "3.12.10",
+  "packages": {
+    "pandas": "3.1.1",
+    "numpy": "2.5.5",
+    "pyyaml": "6.0.4"
+  },
+  "stages": {
+    "01_ingest_validate": {
+      "status": "SUCCEEDED",
+      "started_at": "2026-11-30T21:23:21Z",
+      "finished_at": "2026-11-30T21:23:22Z",
+      "warnings": [],
+      "errors": [],
+      "additional_inputs": {
+        "weather_monthly": {
+          "status": "PARTIAL",
+          "reason": "additional input not provided (enabled: false)",
+          "sha256": null,
+          "output": null
+        },
+        "macro_annual": {
+          "status": "PARTIAL",
+          "reason": "additional input not provided (enabled: false)",
+          "sha256": null,
+          "output": null
+        },
+        "peak_hourly": {
+          "status": "PARTIAL",
+          "reason": "additional input not provided (enabled: false)",
+          "sha256": null,
+          "output": null
+        },
+        "production_context": {
+          "status": "PARTIAL",
+          "reason": "additional input not provided (enabled: false)",
+          "sha256": null,
+          "output": null
+        },
+        "covid_stringency": {
+          "status": "PARTIAL",
+          "reason": "additional input not provided (enabled: false)",
+          "sha256": null,
+          "output": null
+        }
+      },
+      "outputs": [
+        "C:\\Users\\ASUS GAMMING I5\\OneDrive\\Bureau\\je dashboard rh\\gmam2-project\\scripts\\M2\\Behavior\\data\\models_output\\behavior_20261130T212321Z\\features\\validated_monthly.csv",
+        "C:\\Users\\ASUS GAMMING I5\\OneDrive\\Bureau\\je dashboard rh\\gmam2-project\\scripts\\M2\\Behavior\\data\\models_output\\behavior_20261130T212321Z\\metrics\\ingest_validate.json"
+      ]
+    },
+    "02_feature_base": {
+      "status": "SUCCEEDED",
+      "started_at": "2026-11-30T21:30:40Z",
+      "finished_at": "2026-11-30T21:30:41Z",
+      "warnings": [],
+      "errors": [],
+      "additional_inputs": {
+        "weather_monthly": "not provided",
+        "macro_annual": "not provided",
+        "peak_hourly": "not provided",
+        "production_context": "not provided",
+        "covid_stringency": "not provided"
+      },
+      "leakage_check": "PASSED",
+      "outputs": [
+        "C:\\Users\\ASUS GAMMING I5\\OneDrive\\Bureau\\je dashboard rh\\gmam2-project\\scripts\\M2\\Behavior\\data\\models_output\\behavior_20261130T212321Z\\features\\feature_base.csv",
+        "C:\\Users\\ASUS GAMMING I5\\OneDrive\\Bureau\\je dashboard rh\\gmam2-project\\scripts\\M2\\Behavior\\data\\models_output\\behavior_20261130T212321Z\\metrics\\feature_base.json"
+      ]
+    },
+    "04_seasonality_analysis": {
+      "status": "SUCCEEDED",
+      "started_at": "2026-12-02T20:13:28Z",
+      "finished_at": "2026-12-02T20:13:32Z",
+      "warnings": [
+        "main_full: 6 month(s) interpolated to let STL run",
+        "main_masked: 27 month(s) interpolated to let STL run",
+        "sensitivity_full: 10 month(s) interpolated to let STL run",
+        "sensitivity_full: 3 masked month(s) at the start or end are outside the fit",
+        "sensitivity_masked: 8 month(s) interpolated to let STL run",
+        "sensitivity_masked: 25 masked month(s) at the start or end are outside the fit"
+      ],
+      "errors": [],
+      "primary_run": "main_full",
+      "stl_settings_id": "dbe413d14a",
+      "outputs": [
+        "C:\\Users\\ASUS GAMMING I5\\OneDrive\\Bureau\\je dashboard rh\\gmam2-project\\scripts\\M2\\Behavior\\data\\models_output\\behavior_20261130T212321Z\\features\\seasonality_analysis.csv",
+        "C:\\Users\\ASUS GAMMING I5\\OneDrive\\Bureau\\je dashboard rh\\gmam2-project\\scripts\\M2\\Behavior\\data\\models_output\\behavior_20261130T212321Z\\features\\seasonality_indices.csv",
+        "C:\\Users\\ASUS GAMMING I5\\OneDrive\\Bureau\\je dashboard rh\\gmam2-project\\scripts\\M2\\Behavior\\data\\models_output\\behavior_20261130T212321Z\\features\\seasonality_components.csv",
+        "C:\\Users\\ASUS GAMMING I5\\OneDrive\\Bureau\\je dashboard rh\\gmam2-project\\scripts\\M2\\Behavior\\data\\models_output\\behavior_20261130T212321Z\\features\\seasonality_baseline_check.csv",
+        "C:\\Users\\ASUS GAMMING I5\\OneDrive\\Bureau\\je dashboard rh\\gmam2-project\\scripts\\M2\\Behavior\\data\\models_output\\behavior_20261130T212321Z\\figures\\seasonality_analysis_seasonal_indices.png",
+        "C:\\Users\\ASUS GAMMING I5\\OneDrive\\Bureau\\je dashboard rh\\gmam2-project\\scripts\\M2\\Behavior\\data\\models_output\\behavior_20261130T212321Z\\figures\\seasonality_analysis_stl_panels.png",
+        "C:\\Users\\ASUS GAMMING I5\\OneDrive\\Bureau\\je dashboard rh\\gmam2-project\\scripts\\M2\\Behavior\\data\\models_output\\behavior_20261130T212321Z\\figures\\seasonality_analysis_year_overlays.png",
+        "C:\\Users\\ASUS GAMMING I5\\OneDrive\\Bureau\\je dashboard rh\\gmam2-project\\scripts\\M2\\Behavior\\data\\models_output\\behavior_20261130T212321Z\\metrics\\seasonality_analysis.json"
+      ]
+    },
+    "03_descriptive_statistics": {
+      "status": "PARTIAL",
+      "started_at": "2026-12-03T15:47:59Z",
+      "finished_at": "2026-12-03T15:48:01Z",
+      "warnings": [
+        "main: the linear trend explains 74% of the variance, so the raw variance and CV mostly measure growth: use the rel_to_trend statistics",
+        "sensitivity: the linear trend explains 74% of the variance, so the raw variance and CV mostly measure growth: use the rel_to_trend statistics",
+        "covid_masked: the linear trend explains 75% of the variance, so the raw variance and CV mostly measure growth: use the rel_to_trend statistics"
+      ],
+      "errors": [],
+      "leakage_check": "PASSED",
+      "partial_reason": "covariate(s) not provided: ['weather', 'gdp']",
+      "outputs": [
+        "C:\\Users\\ASUS GAMMING I5\\OneDrive\\Bureau\\je dashboard rh\\gmam2-project\\scripts\\M2\\Behavior\\data\\models_output\\behavior_20261130T212321Z\\features\\descriptive_statistics.csv",
+        "C:\\Users\\ASUS GAMMING I5\\OneDrive\\Bureau\\je dashboard rh\\gmam2-project\\scripts\\M2\\Behavior\\data\\models_output\\behavior_20261130T212321Z\\features\\descriptive_statistics_monthly.csv",
+        "C:\\Users\\ASUS GAMMING I5\\OneDrive\\Bureau\\je dashboard rh\\gmam2-project\\scripts\\M2\\Behavior\\data\\models_output\\behavior_20261130T212321Z\\features\\descriptive_statistics_annual.csv",
+        "C:\\Users\\ASUS GAMMING I5\\OneDrive\\Bureau\\je dashboard rh\\gmam2-project\\scripts\\M2\\Behavior\\data\\models_output\\behavior_20261130T212321Z\\figures\\descriptive_statistics_distribution.png",
+        "C:\\Users\\ASUS GAMMING I5\\OneDrive\\Bureau\\je dashboard rh\\gmam2-project\\scripts\\M2\\Behavior\\data\\models_output\\behavior_20261130T212321Z\\figures\\descriptive_statistics_detrended.png",
+        "C:\\Users\\ASUS GAMMING I5\\OneDrive\\Bureau\\je dashboard rh\\gmam2-project\\scripts\\M2\\Behavior\\data\\models_output\\behavior_20261130T212321Z\\metrics\\descriptive_statistics.json"
+      ]
+    },
+    "05_trend_growth": {
+      "status": "SUCCEEDED",
+      "started_at": "2026-12-03T17:00:30Z",
+      "finished_at": "2026-12-03T17:00:40Z",
+      "warnings": [],
+      "errors": [],
+      "primary_variant": "main",
+      "time_safe_feature_check": "PASSED",
+      "outputs": [
+        "C:\\Users\\ASUS GAMMING I5\\OneDrive\\Bureau\\je dashboard rh\\gmam2-project\\scripts\\M2\\Behavior\\data\\models_output\\behavior_20261130T212321Z\\features\\trend_growth.csv",
+        "C:\\Users\\ASUS GAMMING I5\\OneDrive\\Bureau\\je dashboard rh\\gmam2-project\\scripts\\M2\\Behavior\\data\\models_output\\behavior_20261130T212321Z\\features\\trend_growth_summary.csv",
+        "C:\\Users\\ASUS GAMMING I5\\OneDrive\\Bureau\\je dashboard rh\\gmam2-project\\scripts\\M2\\Behavior\\data\\models_output\\behavior_20261130T212321Z\\figures\\trend_growth_trend.png",
+        "C:\\Users\\ASUS GAMMING I5\\OneDrive\\Bureau\\je dashboard rh\\gmam2-project\\scripts\\M2\\Behavior\\data\\models_output\\behavior_20261130T212321Z\\figures\\trend_growth_yoy.png",
+        "C:\\Users\\ASUS GAMMING I5\\OneDrive\\Bureau\\je dashboard rh\\gmam2-project\\scripts\\M2\\Behavior\\data\\models_output\\behavior_20261130T212321Z\\figures\\trend_growth_residuals.png",
+        "C:\\Users\\ASUS GAMMING I5\\OneDrive\\Bureau\\je dashboard rh\\gmam2-project\\scripts\\M2\\Behavior\\data\\models_output\\behavior_20261130T212321Z\\figures\\trend_growth_rolling_slopes.png",
+        "C:\\Users\\ASUS GAMMING I5\\OneDrive\\Bureau\\je dashboard rh\\gmam2-project\\scripts\\M2\\Behavior\\data\\models_output\\behavior_20261130T212321Z\\metrics\\trend_growth.json"
+      ]
+    },
+    "06_volatility_analysis": {
+      "status": "SUCCEEDED",
+      "started_at": "2026-12-03T17:30:42Z",
+      "finished_at": "2026-12-03T17:30:44Z",
+      "warnings": [
+        "main_full: ARCH-LM considered 5 contiguous segments; 1 had enough observations. P-values are segment-specific, not pooled",
+        "main_full: 6 missing/masked month(s) interpolated for STL only",
+        "main_masked: ARCH-LM considered 5 contiguous segments; 1 had enough observations. P-values are segment-specific, not pooled",
+        "main_masked: 27 missing/masked month(s) interpolated for STL only",
+        "sensitivity_full: ARCH-LM considered 6 contiguous segments; 1 had enough observations. P-values are segment-specific, not pooled",
+        "sensitivity_full: 10 missing/masked month(s) interpolated for STL only",
+        "sensitivity_full: masked month(s) outside STL fit span have no components",
+        "sensitivity_masked: ARCH-LM considered 5 contiguous segments; 1 had enough observations. P-values are segment-specific, not pooled",
+        "sensitivity_masked: 8 missing/masked month(s) interpolated for STL only",
+        "sensitivity_masked: masked month(s) outside STL fit span have no components"
+      ],
+      "errors": [],
+      "stl_settings_id": "dbe413d14a",
+      "outputs": [
+        "C:\\Users\\ASUS GAMMING I5\\OneDrive\\Bureau\\je dashboard rh\\gmam2-project\\scripts\\M2\\Behavior\\data\\models_output\\behavior_20261130T212321Z\\features\\volatility_analysis.csv",
+        "C:\\Users\\ASUS GAMMING I5\\OneDrive\\Bureau\\je dashboard rh\\gmam2-project\\scripts\\M2\\Behavior\\data\\models_output\\behavior_20261130T212321Z\\features\\volatility_analysis_summary.csv",
+        "C:\\Users\\ASUS GAMMING I5\\OneDrive\\Bureau\\je dashboard rh\\gmam2-project\\scripts\\M2\\Behavior\\data\\models_output\\behavior_20261130T212321Z\\features\\volatility_analysis_arch_segments.csv",
+        "C:\\Users\\ASUS GAMMING I5\\OneDrive\\Bureau\\je dashboard rh\\gmam2-project\\scripts\\M2\\Behavior\\data\\models_output\\behavior_20261130T212321Z\\figures\\volatility_analysis_level_cv.png",
+        "C:\\Users\\ASUS GAMMING I5\\OneDrive\\Bureau\\je dashboard rh\\gmam2-project\\scripts\\M2\\Behavior\\data\\models_output\\behavior_20261130T212321Z\\figures\\volatility_analysis_residual_sd.png",
+        "C:\\Users\\ASUS GAMMING I5\\OneDrive\\Bureau\\je dashboard rh\\gmam2-project\\scripts\\M2\\Behavior\\data\\models_output\\behavior_20261130T212321Z\\figures\\volatility_analysis_robust_deviations.png",
+        "C:\\Users\\ASUS GAMMING I5\\OneDrive\\Bureau\\je dashboard rh\\gmam2-project\\scripts\\M2\\Behavior\\data\\models_output\\behavior_20261130T212321Z\\metrics\\volatility_analysis.json"
+      ]
+    },
+    "07_temporal_dependence": {
+      "status": "SUCCEEDED",
+      "started_at": "2026-12-03T17:42:27Z",
+      "finished_at": "2026-12-03T17:42:29Z",
+      "warnings": [
+        "main_full: 6 missing/masked month(s) interpolated for STL only",
+        "main_masked: 27 missing/masked month(s) interpolated for STL only",
+        "sensitivity_full: 10 missing/masked month(s) interpolated for STL only",
+        "sensitivity_full: months outside STL fit span are not included in diagnostics",
+        "sensitivity_masked: 8 missing/masked month(s) interpolated for STL only",
+        "sensitivity_masked: months outside STL fit span are not included in diagnostics"
+      ],
+      "errors": [],
+      "stl_settings_id": "dbe413d14a",
+      "outputs": [
+        "C:\\Users\\ASUS GAMMING I5\\OneDrive\\Bureau\\je dashboard rh\\gmam2-project\\scripts\\M2\\Behavior\\data\\models_output\\behavior_20261130T212321Z\\features\\temporal_dependence_acf_pacf.csv",
+        "C:\\Users\\ASUS GAMMING I5\\OneDrive\\Bureau\\je dashboard rh\\gmam2-project\\scripts\\M2\\Behavior\\data\\models_output\\behavior_20261130T212321Z\\features\\temporal_dependence_components.csv",
+        "C:\\Users\\ASUS GAMMING I5\\OneDrive\\Bureau\\je dashboard rh\\gmam2-project\\scripts\\M2\\Behavior\\data\\models_output\\behavior_20261130T212321Z\\figures\\temporal_dependence_acf_comparison.png",
+        "C:\\Users\\ASUS GAMMING I5\\OneDrive\\Bureau\\je dashboard rh\\gmam2-project\\scripts\\M2\\Behavior\\data\\models_output\\behavior_20261130T212321Z\\figures\\temporal_dependence_pacf_comparison.png",
+        "C:\\Users\\ASUS GAMMING I5\\OneDrive\\Bureau\\je dashboard rh\\gmam2-project\\scripts\\M2\\Behavior\\data\\models_output\\behavior_20261130T212321Z\\metrics\\temporal_dependence.json"
+      ]
+    },
+    "11_change_point_detection": {
+      "status": "SUCCEEDED",
+      "started_at": "2026-12-03T19:23:58Z",
+      "finished_at": "2026-12-03T19:24:07Z",
+      "warnings": [],
+      "errors": [],
+      "primary_variant": "main",
+      "outputs": [
+        "C:\\Users\\ASUS GAMMING I5\\OneDrive\\Bureau\\je dashboard rh\\gmam2-project\\scripts\\M2\\Behavior\\data\\models_output\\behavior_20261130T212321Z\\features\\change_point_detection.csv",
+        "C:\\Users\\ASUS GAMMING I5\\OneDrive\\Bureau\\je dashboard rh\\gmam2-project\\scripts\\M2\\Behavior\\data\\models_output\\behavior_20261130T212321Z\\features\\change_point_detection_breaks.csv",
+        "C:\\Users\\ASUS GAMMING I5\\OneDrive\\Bureau\\je dashboard rh\\gmam2-project\\scripts\\M2\\Behavior\\data\\models_output\\behavior_20261130T212321Z\\features\\change_point_detection_sensitivity.csv",
+        "C:\\Users\\ASUS GAMMING I5\\OneDrive\\Bureau\\je dashboard rh\\gmam2-project\\scripts\\M2\\Behavior\\data\\models_output\\behavior_20261130T212321Z\\figures\\change_point_detection.png",
+        "C:\\Users\\ASUS GAMMING I5\\OneDrive\\Bureau\\je dashboard rh\\gmam2-project\\scripts\\M2\\Behavior\\data\\models_output\\behavior_20261130T212321Z\\figures\\change_point_detection_sensitivity.png",
+        "C:\\Users\\ASUS GAMMING I5\\OneDrive\\Bureau\\je dashboard rh\\gmam2-project\\scripts\\M2\\Behavior\\data\\models_output\\behavior_20261130T212321Z\\figures\\change_point_detection_null.png",
+        "C:\\Users\\ASUS GAMMING I5\\OneDrive\\Bureau\\je dashboard rh\\gmam2-project\\scripts\\M2\\Behavior\\data\\models_output\\behavior_20261130T212321Z\\metrics\\change_point_detection.json"
+      ]
+    }
+  }
+}

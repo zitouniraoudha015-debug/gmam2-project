@@ -1,0 +1,544 @@
+{
+  "stage": "07_temporal_dependence",
+  "status": "SUCCEEDED",
+  "errors": [],
+  "warnings": [
+    "main_full: 6 missing/masked month(s) interpolated for STL only",
+    "main_masked: 27 missing/masked month(s) interpolated for STL only",
+    "sensitivity_full: 10 missing/masked month(s) interpolated for STL only",
+    "sensitivity_full: months outside STL fit span are not included in diagnostics",
+    "sensitivity_masked: 8 missing/masked month(s) interpolated for STL only",
+    "sensitivity_masked: months outside STL fit span are not included in diagnostics"
+  ],
+  "run_id": "behavior_20261130T212321Z",
+  "primary_run": "main_full",
+  "runs": {
+    "main_full": {
+      "raw": {
+        "lag_1": {
+          "correlation": 0.8188189581529591,
+          "n_pairs": 196
+        },
+        "lag_12": {
+          "correlation": 0.8956697308000539,
+          "n_pairs": 183
+        },
+        "acf_status": {
+          "status": "OK",
+          "n_observed": 201,
+          "n_used_longest_segment": 85,
+          "longest_contiguous_segment": 85,
+          "max_lag_used": 24
+        },
+        "ljung_box": {
+          "status": "OK",
+          "n_used": 85,
+          "tests": [
+            {
+              "lag": 12,
+              "lb_stat": 227.7245311640123,
+              "pvalue": 5.91952553756753e-42
+            },
+            {
+              "lag": 24,
+              "lb_stat": 315.8305241544701,
+              "pvalue": 1.07379553568612e-52
+            }
+          ]
+        },
+        "periodogram": {
+          "status": "OK",
+          "n_used": 85,
+          "top_frequencies_cycles_per_year": [
+            0.9882352941176471,
+            1.9764705882352942,
+            4.094117647058823,
+            2.1176470588235294,
+            3.9529411764705884
+          ],
+          "top_periods_months": [
+            12.142857142857142,
+            6.071428571428571,
+            2.931034482758621,
+            5.666666666666667,
+            3.0357142857142856
+          ],
+          "top_spectral_power": [
+            3.2968812497668027,
+            0.512237546525459,
+            0.3415103774297295,
+            0.2222778004151875,
+            0.16302999476383018
+          ]
+        }
+      },
+      "residual": {
+        "lag_1": {
+          "correlation": -0.2880983029427576,
+          "n_pairs": 196
+        },
+        "lag_12": {
+          "correlation": 0.11157838172110533,
+          "n_pairs": 183
+        },
+        "acf_status": {
+          "status": "OK",
+          "n_observed": 201,
+          "n_used_longest_segment": 85,
+          "longest_contiguous_segment": 85,
+          "max_lag_used": 24
+        },
+        "ljung_box": {
+          "status": "OK",
+          "n_used": 85,
+          "tests": [
+            {
+              "lag": 12,
+              "lb_stat": 28.70014880684484,
+              "pvalue": 0.00436434480159483
+            },
+            {
+              "lag": 24,
+              "lb_stat": 62.01050403671016,
+              "pvalue": 3.3049627207812605e-05
+            }
+          ]
+        },
+        "periodogram": {
+          "status": "OK",
+          "n_used": 85,
+          "top_frequencies_cycles_per_year": [
+            4.094117647058823,
+            4.235294117647059,
+            2.8235294117647056,
+            5.223529411764706,
+            4.8
+          ],
+          "top_periods_months": [
+            2.931034482758621,
+            2.8333333333333335,
+            4.25,
+            2.2972972972972974,
+            2.5
+          ],
+          "top_spectral_power": [
+            0.26790375342886497,
+            0.16496593007283022,
+            0.12764374386955762,
+            0.10221587499717684,
+            0.09171940504037085
+          ]
+        }
+      },
+      "n_months": 207,
+      "n_observed": 201,
+      "n_interpolated_for_fit": 6
+    },
+    "main_masked": {
+      "raw": {
+        "lag_1": {
+          "correlation": 0.8334028019785119,
+          "n_pairs": 175
+        },
+        "lag_12": {
+          "correlation": 0.8958016186872129,
+          "n_pairs": 160
+        },
+        "acf_status": {
+          "status": "OK",
+          "n_observed": 180,
+          "n_used_longest_segment": 85,
+          "longest_contiguous_segment": 85,
+          "max_lag_used": 24
+        },
+        "ljung_box": {
+          "status": "OK",
+          "n_used": 85,
+          "tests": [
+            {
+              "lag": 12,
+              "lb_stat": 227.7245311640123,
+              "pvalue": 5.91952553756753e-42
+            },
+            {
+              "lag": 24,
+              "lb_stat": 315.8305241544701,
+              "pvalue": 1.07379553568612e-52
+            }
+          ]
+        },
+        "periodogram": {
+          "status": "OK",
+          "n_used": 85,
+          "top_frequencies_cycles_per_year": [
+            0.9882352941176471,
+            1.9764705882352942,
+            4.094117647058823,
+            2.1176470588235294,
+            3.9529411764705884
+          ],
+          "top_periods_months": [
+            12.142857142857142,
+            6.071428571428571,
+            2.931034482758621,
+            5.666666666666667,
+            3.0357142857142856
+          ],
+          "top_spectral_power": [
+            3.2968812497668027,
+            0.512237546525459,
+            0.3415103774297295,
+            0.2222778004151875,
+            0.16302999476383018
+          ]
+        }
+      },
+      "residual": {
+        "lag_1": {
+          "correlation": -0.11760031643722998,
+          "n_pairs": 175
+        },
+        "lag_12": {
+          "correlation": 0.12031395275388594,
+          "n_pairs": 160
+        },
+        "acf_status": {
+          "status": "OK",
+          "n_observed": 180,
+          "n_used_longest_segment": 85,
+          "longest_contiguous_segment": 85,
+          "max_lag_used": 24
+        },
+        "ljung_box": {
+          "status": "OK",
+          "n_used": 85,
+          "tests": [
+            {
+              "lag": 12,
+              "lb_stat": 28.410538390208643,
+              "pvalue": 0.00481550078995503
+            },
+            {
+              "lag": 24,
+              "lb_stat": 61.72115212662209,
+              "pvalue": 3.636115843540466e-05
+            }
+          ]
+        },
+        "periodogram": {
+          "status": "OK",
+          "n_used": 85,
+          "top_frequencies_cycles_per_year": [
+            4.094117647058823,
+            4.235294117647059,
+            2.8235294117647056,
+            5.223529411764706,
+            4.8
+          ],
+          "top_periods_months": [
+            2.931034482758621,
+            2.8333333333333335,
+            4.25,
+            2.2972972972972974,
+            2.5
+          ],
+          "top_spectral_power": [
+            0.26312809629114764,
+            0.16628013557550014,
+            0.12847983290946308,
+            0.10243773257475203,
+            0.09201479977560724
+          ]
+        }
+      },
+      "n_months": 207,
+      "n_observed": 180,
+      "n_interpolated_for_fit": 27
+    },
+    "sensitivity_full": {
+      "raw": {
+        "lag_1": {
+          "correlation": 0.8234246873029419,
+          "n_pairs": 188
+        },
+        "lag_12": {
+          "correlation": 0.8890960296344642,
+          "n_pairs": 172
+        },
+        "acf_status": {
+          "status": "OK",
+          "n_observed": 194,
+          "n_used_longest_segment": 85,
+          "longest_contiguous_segment": 85,
+          "max_lag_used": 24
+        },
+        "ljung_box": {
+          "status": "OK",
+          "n_used": 85,
+          "tests": [
+            {
+              "lag": 12,
+              "lb_stat": 227.7245311640123,
+              "pvalue": 5.91952553756753e-42
+            },
+            {
+              "lag": 24,
+              "lb_stat": 315.8305241544701,
+              "pvalue": 1.07379553568612e-52
+            }
+          ]
+        },
+        "periodogram": {
+          "status": "OK",
+          "n_used": 85,
+          "top_frequencies_cycles_per_year": [
+            0.9882352941176471,
+            1.9764705882352942,
+            4.094117647058823,
+            2.1176470588235294,
+            3.9529411764705884
+          ],
+          "top_periods_months": [
+            12.142857142857142,
+            6.071428571428571,
+            2.931034482758621,
+            5.666666666666667,
+            3.0357142857142856
+          ],
+          "top_spectral_power": [
+            3.2968812497668027,
+            0.512237546525459,
+            0.3415103774297295,
+            0.2222778004151875,
+            0.16302999476383018
+          ]
+        }
+      },
+      "residual": {
+        "lag_1": {
+          "correlation": -0.23932467867692828,
+          "n_pairs": 188
+        },
+        "lag_12": {
+          "correlation": 0.04302099885304694,
+          "n_pairs": 172
+        },
+        "acf_status": {
+          "status": "OK",
+          "n_observed": 194,
+          "n_used_longest_segment": 85,
+          "longest_contiguous_segment": 85,
+          "max_lag_used": 24
+        },
+        "ljung_box": {
+          "status": "OK",
+          "n_used": 85,
+          "tests": [
+            {
+              "lag": 12,
+              "lb_stat": 28.62400630266069,
+              "pvalue": 0.004478875969509188
+            },
+            {
+              "lag": 24,
+              "lb_stat": 61.85038178286431,
+              "pvalue": 3.4843964785710054e-05
+            }
+          ]
+        },
+        "periodogram": {
+          "status": "OK",
+          "n_used": 85,
+          "top_frequencies_cycles_per_year": [
+            4.094117647058823,
+            4.235294117647059,
+            2.8235294117647056,
+            5.223529411764706,
+            4.8
+          ],
+          "top_periods_months": [
+            2.931034482758621,
+            2.8333333333333335,
+            4.25,
+            2.2972972972972974,
+            2.5
+          ],
+          "top_spectral_power": [
+            0.26309316284241197,
+            0.16597727141695479,
+            0.12784343920782318,
+            0.10190621970390791,
+            0.09163957404457444
+          ]
+        }
+      },
+      "n_months": 207,
+      "n_observed": 194,
+      "n_interpolated_for_fit": 10
+    },
+    "sensitivity_masked": {
+      "raw": {
+        "lag_1": {
+          "correlation": 0.8372446900344295,
+          "n_pairs": 169
+        },
+        "lag_12": {
+          "correlation": 0.8887105599646554,
+          "n_pairs": 154
+        },
+        "acf_status": {
+          "status": "OK",
+          "n_observed": 174,
+          "n_used_longest_segment": 85,
+          "longest_contiguous_segment": 85,
+          "max_lag_used": 24
+        },
+        "ljung_box": {
+          "status": "OK",
+          "n_used": 85,
+          "tests": [
+            {
+              "lag": 12,
+              "lb_stat": 227.7245311640123,
+              "pvalue": 5.91952553756753e-42
+            },
+            {
+              "lag": 24,
+              "lb_stat": 315.8305241544701,
+              "pvalue": 1.07379553568612e-52
+            }
+          ]
+        },
+        "periodogram": {
+          "status": "OK",
+          "n_used": 85,
+          "top_frequencies_cycles_per_year": [
+            0.9882352941176471,
+            1.9764705882352942,
+            4.094117647058823,
+            2.1176470588235294,
+            3.9529411764705884
+          ],
+          "top_periods_months": [
+            12.142857142857142,
+            6.071428571428571,
+            2.931034482758621,
+            5.666666666666667,
+            3.0357142857142856
+          ],
+          "top_spectral_power": [
+            3.2968812497668027,
+            0.512237546525459,
+            0.3415103774297295,
+            0.2222778004151875,
+            0.16302999476383018
+          ]
+        }
+      },
+      "residual": {
+        "lag_1": {
+          "correlation": -0.215696883395583,
+          "n_pairs": 169
+        },
+        "lag_12": {
+          "correlation": 0.029089303974129604,
+          "n_pairs": 154
+        },
+        "acf_status": {
+          "status": "OK",
+          "n_observed": 174,
+          "n_used_longest_segment": 85,
+          "longest_contiguous_segment": 85,
+          "max_lag_used": 24
+        },
+        "ljung_box": {
+          "status": "OK",
+          "n_used": 85,
+          "tests": [
+            {
+              "lag": 12,
+              "lb_stat": 28.542334218369508,
+              "pvalue": 0.004604919296103578
+            },
+            {
+              "lag": 24,
+              "lb_stat": 61.772897087373416,
+              "pvalue": 3.574606990101565e-05
+            }
+          ]
+        },
+        "periodogram": {
+          "status": "OK",
+          "n_used": 85,
+          "top_frequencies_cycles_per_year": [
+            4.094117647058823,
+            4.235294117647059,
+            2.8235294117647056,
+            5.223529411764706,
+            4.8
+          ],
+          "top_periods_months": [
+            2.931034482758621,
+            2.8333333333333335,
+            4.25,
+            2.2972972972972974,
+            2.5
+          ],
+          "top_spectral_power": [
+            0.2610505110243605,
+            0.16636019494493065,
+            0.12786702619759827,
+            0.10220086233879051,
+            0.09157796658046835
+          ]
+        }
+      },
+      "n_months": 207,
+      "n_observed": 174,
+      "n_interpolated_for_fit": 8
+    }
+  },
+  "settings_used": {
+    "module": {
+      "primary_run": "main_full",
+      "run_modes": [
+        "full",
+        "masked"
+      ],
+      "include_sensitivity_series": true,
+      "max_lag": 24,
+      "pacf_method": "ywm",
+      "ljung_box_lags": [
+        12,
+        24
+      ],
+      "min_corr_pairs": 24,
+      "periodogram_enabled": true
+    },
+    "stl": {
+      "period": 12,
+      "seasonal": 13,
+      "robust": true,
+      "inner_iter": 2,
+      "outer_iter": 1,
+      "min_months": 36
+    },
+    "stl_settings_id": "dbe413d14a"
+  },
+  "methodology": {
+    "missing_months": "Never drop and concatenate separated months; ACF/PACF and Ljung-Box use the longest contiguous observed segment and report its length.",
+    "raw_series": "Observed consumption values on valid STL months; includes trend and seasonal structure.",
+    "residual_series": "STL remainder on resid_valid months only.",
+    "confidence_intervals": "Statsmodels 95% intervals; descriptive, approximate intervals.",
+    "interpretation": "Raw autocorrelation can be induced by trend/seasonality; residual diagnostics are used to assess remaining dependence.",
+    "warning": "Full-sample STL residual diagnostics are retrospective, not leakage-safe forecasts."
+  },
+  "outputs": [
+    "C:\\Users\\ASUS GAMMING I5\\OneDrive\\Bureau\\je dashboard rh\\gmam2-project\\scripts\\M2\\Behavior\\data\\models_output\\behavior_20261130T212321Z\\features\\temporal_dependence_acf_pacf.csv",
+    "C:\\Users\\ASUS GAMMING I5\\OneDrive\\Bureau\\je dashboard rh\\gmam2-project\\scripts\\M2\\Behavior\\data\\models_output\\behavior_20261130T212321Z\\features\\temporal_dependence_components.csv",
+    "C:\\Users\\ASUS GAMMING I5\\OneDrive\\Bureau\\je dashboard rh\\gmam2-project\\scripts\\M2\\Behavior\\data\\models_output\\behavior_20261130T212321Z\\figures\\temporal_dependence_acf_comparison.png",
+    "C:\\Users\\ASUS GAMMING I5\\OneDrive\\Bureau\\je dashboard rh\\gmam2-project\\scripts\\M2\\Behavior\\data\\models_output\\behavior_20261130T212321Z\\figures\\temporal_dependence_pacf_comparison.png"
+  ],
+  "started_at": "2026-12-03T17:42:27Z",
+  "finished_at": "2026-12-03T17:42:29Z"
+}

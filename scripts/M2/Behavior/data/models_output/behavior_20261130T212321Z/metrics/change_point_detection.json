@@ -1,0 +1,309 @@
+{
+  "stage": "11_change_point_detection",
+  "status": "SUCCEEDED",
+  "errors": [],
+  "warnings": [],
+  "run_id": "behavior_20261130T212321Z",
+  "primary_variant": "main",
+  "variants": {
+    "main": {
+      "variant": "main",
+      "status": "OK",
+      "n_months_total": 207,
+      "n_observed": 201,
+      "n_observations_seasonally_adjusted": 201,
+      "n_stl_interpolated": 6,
+      "n_short_gap_values_imputed_for_segmentation": 6,
+      "n_contiguous_blocks": 1,
+      "n_breaks": 3,
+      "n_blocks_testable": 1,
+      "first_observed_month": "2005-01",
+      "last_observed_month": "2022-03",
+      "block_details": [
+        {
+          "block": 1,
+          "start_month": "2005-01",
+          "end_month": "2022-03",
+          "n_months": 207,
+          "n_breaks": 3,
+          "rss_single": 953.5501802617327,
+          "rss_segmented": 681.8768129606391,
+          "rss_reduction": 271.67336730109366,
+          "noise_sigma": 1.6654863484678823,
+          "penalty": 14.792134171550956,
+          "status": "OK"
+        }
+      ]
+    },
+    "sensitivity": {
+      "variant": "sensitivity",
+      "status": "OK",
+      "n_months_total": 207,
+      "n_observed": 194,
+      "n_observations_seasonally_adjusted": 194,
+      "n_stl_interpolated": 10,
+      "n_short_gap_values_imputed_for_segmentation": 10,
+      "n_contiguous_blocks": 1,
+      "n_breaks": 3,
+      "n_blocks_testable": 1,
+      "first_observed_month": "2005-01",
+      "last_observed_month": "2021-12",
+      "block_details": [
+        {
+          "block": 1,
+          "start_month": "2005-01",
+          "end_month": "2021-12",
+          "n_months": 204,
+          "n_breaks": 3,
+          "rss_single": 979.9044734026284,
+          "rss_segmented": 695.5555231836717,
+          "rss_reduction": 284.3489502189567,
+          "noise_sigma": 1.6311189767749856,
+          "penalty": 14.149119450507344,
+          "status": "OK"
+        }
+      ]
+    },
+    "covid_masked": {
+      "variant": "covid_masked",
+      "status": "OK",
+      "n_months_total": 207,
+      "n_observed": 180,
+      "n_observations_seasonally_adjusted": 177,
+      "n_stl_interpolated": 5,
+      "n_short_gap_values_imputed_for_segmentation": 5,
+      "n_contiguous_blocks": 1,
+      "n_breaks": 2,
+      "n_blocks_testable": 1,
+      "first_observed_month": "2005-01",
+      "last_observed_month": "2022-03",
+      "block_details": [
+        {
+          "block": 1,
+          "start_month": "2005-01",
+          "end_month": "2020-02",
+          "n_months": 182,
+          "n_breaks": 2,
+          "rss_single": 720.8515129107573,
+          "rss_segmented": 574.0387810723158,
+          "rss_reduction": 146.81273183844144,
+          "noise_sigma": 1.5873429049136778,
+          "penalty": 13.112314467589227,
+          "status": "OK"
+        }
+      ]
+    }
+  },
+  "n_primary_breaks": 3,
+  "primary_breaks": [
+    {
+      "variant": "main",
+      "block": 1,
+      "break_month": "2012-01",
+      "pre_start_month": "2005-01",
+      "pre_end_month": "2011-12",
+      "post_start_month": "2012-01",
+      "post_end_month": "2017-11",
+      "n_pre_months": 84,
+      "n_post_months": 71,
+      "pre_slope_gwh_day_per_year": 1.299960883162454,
+      "post_slope_gwh_day_per_year": 0.8078618481878217,
+      "slope_change_gwh_day_per_year": -0.4920990349746325,
+      "estimated_level_shift_gwh_per_day": 1.50785800984859,
+      "estimated_level_shift_pct": 4.099195485594571,
+      "nearest_known_source_change": "2021-01",
+      "source_change_distance_months": 108,
+      "near_known_source_change": false,
+      "source_change_caution": null,
+      "penalty_multiplier": 1.0,
+      "min_segment_months": 24,
+      "penalty": 14.792134171550956,
+      "noise_sigma_gwh_per_day": 1.6654863484678823,
+      "robustness_parameter_sets_supporting_break": 6,
+      "robustness_parameter_sets_tested": 6,
+      "robustness_support_fraction": 1.0,
+      "robustness_window_months": 6
+    },
+    {
+      "variant": "main",
+      "block": 1,
+      "break_month": "2017-12",
+      "pre_start_month": "2012-01",
+      "pre_end_month": "2017-11",
+      "post_start_month": "2017-12",
+      "post_end_month": "2020-02",
+      "n_pre_months": 71,
+      "n_post_months": 27,
+      "pre_slope_gwh_day_per_year": 0.8078618481878217,
+      "post_slope_gwh_day_per_year": 2.0641632197048274,
+      "slope_change_gwh_day_per_year": 1.256301371517006,
+      "estimated_level_shift_gwh_per_day": -2.0173630807044773,
+      "estimated_level_shift_pct": -4.683705030634301,
+      "nearest_known_source_change": "2021-01",
+      "source_change_distance_months": 37,
+      "near_known_source_change": false,
+      "source_change_caution": null,
+      "penalty_multiplier": 1.0,
+      "min_segment_months": 24,
+      "penalty": 14.792134171550956,
+      "noise_sigma_gwh_per_day": 1.6654863484678823,
+      "robustness_parameter_sets_supporting_break": 2,
+      "robustness_parameter_sets_tested": 6,
+      "robustness_support_fraction": 0.3333333333333333,
+      "robustness_window_months": 6
+    },
+    {
+      "variant": "main",
+      "block": 1,
+      "break_month": "2020-03",
+      "pre_start_month": "2017-12",
+      "pre_end_month": "2020-02",
+      "post_start_month": "2020-03",
+      "post_end_month": "2022-03",
+      "n_pre_months": 27,
+      "n_post_months": 25,
+      "pre_slope_gwh_day_per_year": 2.0641632197048274,
+      "post_slope_gwh_day_per_year": 2.3195197034325252,
+      "slope_change_gwh_day_per_year": 0.2553564837276976,
+      "estimated_level_shift_gwh_per_day": -3.857116196029992,
+      "estimated_level_shift_pct": -8.440272390182086,
+      "nearest_known_source_change": "2021-01",
+      "source_change_distance_months": 10,
+      "near_known_source_change": false,
+      "source_change_caution": null,
+      "penalty_multiplier": 1.0,
+      "min_segment_months": 24,
+      "penalty": 14.792134171550956,
+      "noise_sigma_gwh_per_day": 1.6654863484678823,
+      "robustness_parameter_sets_supporting_break": 3,
+      "robustness_parameter_sets_tested": 6,
+      "robustness_support_fraction": 0.5,
+      "robustness_window_months": 6
+    }
+  ],
+  "sensitivity_grid": [
+    {
+      "penalty_multiplier": 0.5,
+      "min_segment_months": 24,
+      "n_testable_blocks": 1,
+      "n_breaks": 4,
+      "break_months": "2009-12;2012-01;2017-12;2020-03",
+      "total_rss_reduction": 284.2942844623309,
+      "variant": "main"
+    },
+    {
+      "penalty_multiplier": 0.5,
+      "min_segment_months": 36,
+      "n_testable_blocks": 1,
+      "n_breaks": 2,
+      "break_months": "2012-01;2018-08",
+      "total_rss_reduction": 224.55164362432095,
+      "variant": "main"
+    },
+    {
+      "penalty_multiplier": 1.0,
+      "min_segment_months": 24,
+      "n_testable_blocks": 1,
+      "n_breaks": 3,
+      "break_months": "2012-01;2017-12;2020-03",
+      "total_rss_reduction": 271.67336730109366,
+      "variant": "main"
+    },
+    {
+      "penalty_multiplier": 1.0,
+      "min_segment_months": 36,
+      "n_testable_blocks": 1,
+      "n_breaks": 1,
+      "break_months": "2012-01",
+      "total_rss_reduction": 212.70215362205374,
+      "variant": "main"
+    },
+    {
+      "penalty_multiplier": 2.0,
+      "min_segment_months": 24,
+      "n_testable_blocks": 1,
+      "n_breaks": 2,
+      "break_months": "2012-01;2020-03",
+      "total_rss_reduction": 247.9634728353809,
+      "variant": "main"
+    },
+    {
+      "penalty_multiplier": 2.0,
+      "min_segment_months": 36,
+      "n_testable_blocks": 1,
+      "n_breaks": 1,
+      "break_months": "2012-01",
+      "total_rss_reduction": 212.70215362205374,
+      "variant": "main"
+    }
+  ],
+  "null_diagnostic": {
+    "status": "OK",
+    "simulations": 99,
+    "observed_rss_reduction": 271.67336730109366,
+    "null_rss_reduction_95th_percentile": 263.6035682634718,
+    "empirical_pvalue": 0.05,
+    "bootstrap_block_months": 6,
+    "interpretation": "exploratory moving-block-bootstrap diagnostic; not a standalone confirmatory test"
+  },
+  "settings_used": {
+    "variants": [
+      "main",
+      "sensitivity",
+      "covid_masked"
+    ],
+    "primary_variant": "main",
+    "min_observations": 60,
+    "min_segment_months": 24,
+    "penalty_multiplier": 1.0,
+    "penalty_sensitivity": [
+      0.5,
+      1.0,
+      2.0
+    ],
+    "min_segment_sensitivity": [
+      24,
+      36
+    ],
+    "robustness_match_window_months": 6,
+    "seasonal_period": 12,
+    "seasonal_window": 13,
+    "robust_stl": true,
+    "stl_inner_iter": 2,
+    "stl_outer_iter": 1,
+    "max_interpolated_gap_months": 2,
+    "null_simulations": 99,
+    "bootstrap_block_months": 6,
+    "source_change_tolerance_months": 2,
+    "figure_dpi": 150,
+    "figure_size": [
+      11,
+      5
+    ]
+  },
+  "known_source_changes": [
+    "2021-01",
+    "2022-01"
+  ],
+  "methodology": {
+    "seasonal_adjustment": "robust STL; detected changes are estimated on trend + remainder",
+    "segmentation": "PELT penalized optimal partitioning with piecewise-linear least-squares segment cost",
+    "penalty": "penalty_multiplier * robust_first_difference_sigma^2 * log(segment_months)",
+    "missing_data": "calendar positions preserved; short internal gaps may be interpolated for segmentation; long gaps split the series",
+    "flagged_observations": "retained in primary series if Stage 01 kept them; no automatic anomaly masking",
+    "source_changes": "candidate break dates within the configured tolerance are annotated, not removed",
+    "uncertainty": "robustness is summarized over penalty/minimum-length settings; no formal breakpoint confidence interval is claimed",
+    "null_check": "moving-block-bootstrap diagnostic under a no-break linear-trend null; exploratory rather than confirmatory",
+    "scope": "retrospective descriptive analysis; not a forecast and not causal attribution"
+  },
+  "outputs": [
+    "C:\\Users\\ASUS GAMMING I5\\OneDrive\\Bureau\\je dashboard rh\\gmam2-project\\scripts\\M2\\Behavior\\data\\models_output\\behavior_20261130T212321Z\\features\\change_point_detection.csv",
+    "C:\\Users\\ASUS GAMMING I5\\OneDrive\\Bureau\\je dashboard rh\\gmam2-project\\scripts\\M2\\Behavior\\data\\models_output\\behavior_20261130T212321Z\\features\\change_point_detection_breaks.csv",
+    "C:\\Users\\ASUS GAMMING I5\\OneDrive\\Bureau\\je dashboard rh\\gmam2-project\\scripts\\M2\\Behavior\\data\\models_output\\behavior_20261130T212321Z\\features\\change_point_detection_sensitivity.csv",
+    "C:\\Users\\ASUS GAMMING I5\\OneDrive\\Bureau\\je dashboard rh\\gmam2-project\\scripts\\M2\\Behavior\\data\\models_output\\behavior_20261130T212321Z\\figures\\change_point_detection.png",
+    "C:\\Users\\ASUS GAMMING I5\\OneDrive\\Bureau\\je dashboard rh\\gmam2-project\\scripts\\M2\\Behavior\\data\\models_output\\behavior_20261130T212321Z\\figures\\change_point_detection_sensitivity.png",
+    "C:\\Users\\ASUS GAMMING I5\\OneDrive\\Bureau\\je dashboard rh\\gmam2-project\\scripts\\M2\\Behavior\\data\\models_output\\behavior_20261130T212321Z\\figures\\change_point_detection_null.png"
+  ],
+  "started_at": "2026-12-03T19:23:58Z",
+  "finished_at": "2026-12-03T19:24:07Z"
+}

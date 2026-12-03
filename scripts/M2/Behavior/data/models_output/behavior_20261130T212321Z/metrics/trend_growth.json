@@ -1,0 +1,296 @@
+{
+  "stage": "05_trend_growth",
+  "status": "SUCCEEDED",
+  "errors": [],
+  "warnings": [],
+  "run_id": "behavior_20261130T212321Z",
+  "validation": {
+    "variant_sensitivity": {
+      "sensitivity": {
+        "slope_change_pct_vs_main": 1.5519576499618102,
+        "main_slope": 0.08763870967741967,
+        "variant_slope": 0.08899882533658621
+      },
+      "covid_masked": {
+        "slope_change_pct_vs_main": 7.722063576847857,
+        "main_slope": 0.08763870967741967,
+        "variant_slope": 0.09440622655663913
+      }
+    },
+    "rolling_window_comparison": {
+      "main": {
+        "36": {
+          "n_estimates": 172,
+          "median_slope": 0.08256784434203783,
+          "median_slope_change_pct_vs_full": -5.786102230448929,
+          "min_slope": -0.04690127077223849,
+          "max_slope": 0.2022696774193548
+        },
+        "60": {
+          "n_estimates": 148,
+          "median_slope": 0.09289459107201056,
+          "median_slope_change_pct_vs_full": 5.997214488822035,
+          "min_slope": 0.00853865847414231,
+          "max_slope": 0.15352534562211975
+        },
+        "84": {
+          "n_estimates": 124,
+          "median_slope": 0.09052026591709736,
+          "median_slope_change_pct_vs_full": 3.2879948258984095,
+          "min_slope": 0.030968877782826094,
+          "max_slope": 0.1324043010752689
+        }
+      },
+      "sensitivity": {
+        "36": {
+          "n_estimates": 172,
+          "median_slope": 0.08479388711646738,
+          "median_slope_change_pct_vs_full": -4.72471204447486,
+          "min_slope": -0.05954395807189779,
+          "max_slope": 0.2022696774193548
+        },
+        "60": {
+          "n_estimates": 148,
+          "median_slope": 0.09289459107201056,
+          "median_slope_change_pct_vs_full": 4.377322645204464,
+          "min_slope": 0.008525345622119675,
+          "max_slope": 0.15352534562211975
+        },
+        "84": {
+          "n_estimates": 124,
+          "median_slope": 0.08892832704929478,
+          "median_slope_change_pct_vs_full": -0.07921260423922477,
+          "min_slope": 0.03240698831982278,
+          "max_slope": 0.1324043010752689
+        }
+      },
+      "covid_masked": {
+        "36": {
+          "n_estimates": 154,
+          "median_slope": 0.08896835288367541,
+          "median_slope_change_pct_vs_full": -5.76007946859444,
+          "min_slope": -0.04690127077223849,
+          "max_slope": 0.2022696774193548
+        },
+        "60": {
+          "n_estimates": 136,
+          "median_slope": 0.09648247202106702,
+          "median_slope_change_pct_vs_full": 2.199267506134506,
+          "min_slope": 0.00853865847414231,
+          "max_slope": 0.15352534562211975
+        },
+        "84": {
+          "n_estimates": 117,
+          "median_slope": 0.09237908674803832,
+          "median_slope_change_pct_vs_full": -2.1472522338180986,
+          "min_slope": 0.03548236498900635,
+          "max_slope": 0.1324043010752689
+        }
+      }
+    },
+    "cagr": {
+      "main": {
+        "status": "computed",
+        "cagr_pct_per_year": 2.7646598207224926,
+        "start_month": "2005-01",
+        "end_month": "2022-01",
+        "elapsed_months": 204
+      },
+      "sensitivity": {
+        "status": "computed",
+        "cagr_pct_per_year": 2.5105916395159023,
+        "start_month": "2005-01",
+        "end_month": "2021-01",
+        "elapsed_months": 192
+      },
+      "covid_masked": {
+        "status": "computed",
+        "cagr_pct_per_year": 2.7646598207224926,
+        "start_month": "2005-01",
+        "end_month": "2022-01",
+        "elapsed_months": 204
+      }
+    }
+  },
+  "truncation_test": {
+    "status": "PASSED",
+    "cut_month": "2015-04",
+    "columns_checked": [
+      "yoy_growth_pct",
+      "yoy_growth_acceleration_pp",
+      "rolling_slope_36m_gwh_day_per_month",
+      "rolling_slope_60m_gwh_day_per_month",
+      "rolling_slope_84m_gwh_day_per_month"
+    ],
+    "failures": [],
+    "note": "Full-sample trend and detrended residuals are retrospective, not leakage-safe."
+  },
+  "primary_variant": "main",
+  "module_config": {
+    "variants": [
+      "main",
+      "sensitivity",
+      "covid_masked"
+    ],
+    "confidence_level": 0.95,
+    "min_trend_obs": 36,
+    "yoy_lag_months": 12,
+    "cagr_min_months": 12,
+    "rolling_windows": [
+      36,
+      60,
+      84
+    ],
+    "rolling_min_obs": 24,
+    "rolling_min_fraction": 0.75,
+    "rolling_step_months": 1,
+    "sensitivity_slope_warn_pct": 10.0,
+    "figure_dpi": 150,
+    "figure_size": [
+      10,
+      4.5
+    ]
+  },
+  "variant_summaries": [
+    {
+      "variant": "main",
+      "n_months_total": 207,
+      "n_observed": 201,
+      "first_observed_month": "2005-01",
+      "last_observed_month": "2022-03",
+      "mean_consumption_gwh_per_day": 37.923871512320275,
+      "theil_sen_slope_gwh_day_per_month": 0.08763870967741967,
+      "theil_sen_slope_gwh_day_per_year": 1.051664516129036,
+      "theil_sen_intercept_gwh_per_day": 29.680206451612868,
+      "slope_ci_low_gwh_day_per_month": 0.08019003730524468,
+      "slope_ci_high_gwh_day_per_month": 0.0952961124896609,
+      "confidence_level": 0.95,
+      "trend_variance_share": 0.7366340586061478,
+      "mean_yoy_growth_pct": 3.2045066179095074,
+      "median_yoy_growth_pct": 3.0257890326785386,
+      "sd_yoy_growth_pct": 7.016157051627649,
+      "mean_yoy_growth_acceleration_pp": -0.00659385794518208,
+      "residual_sd_gwh_per_day": 3.1642938714305537,
+      "residual_mad_gwh_per_day": 2.161258064516133,
+      "cagr_pct_per_year": 2.7646598207224926,
+      "cagr_status": "computed",
+      "cagr_start_month": "2005-01",
+      "cagr_end_month": "2022-01",
+      "cagr_elapsed_months": 204,
+      "rolling_36m_n_estimates": 172,
+      "rolling_36m_median_slope": 0.08256784434203783,
+      "rolling_36m_sd_slope": 0.05409190416474183,
+      "rolling_36m_min_slope": -0.04690127077223849,
+      "rolling_36m_max_slope": 0.2022696774193548,
+      "rolling_60m_n_estimates": 148,
+      "rolling_60m_median_slope": 0.09289459107201056,
+      "rolling_60m_sd_slope": 0.036043023940084205,
+      "rolling_60m_min_slope": 0.00853865847414231,
+      "rolling_60m_max_slope": 0.15352534562211975,
+      "rolling_84m_n_estimates": 124,
+      "rolling_84m_median_slope": 0.09052026591709736,
+      "rolling_84m_sd_slope": 0.03129870658946695,
+      "rolling_84m_min_slope": 0.030968877782826094,
+      "rolling_84m_max_slope": 0.1324043010752689
+    },
+    {
+      "variant": "sensitivity",
+      "n_months_total": 207,
+      "n_observed": 194,
+      "first_observed_month": "2005-01",
+      "last_observed_month": "2021-12",
+      "mean_consumption_gwh_per_day": 37.71311749773244,
+      "theil_sen_slope_gwh_day_per_month": 0.08899882533658621,
+      "theil_sen_slope_gwh_day_per_year": 1.0679859040390345,
+      "theil_sen_intercept_gwh_per_day": 29.60684151079787,
+      "slope_ci_low_gwh_day_per_month": 0.0812491247811953,
+      "slope_ci_high_gwh_day_per_month": 0.09662351443123937,
+      "confidence_level": 0.95,
+      "trend_variance_share": 0.7382945854943079,
+      "mean_yoy_growth_pct": 3.2092969290264306,
+      "median_yoy_growth_pct": 3.0743161864565938,
+      "sd_yoy_growth_pct": 7.216862257845191,
+      "mean_yoy_growth_acceleration_pp": -0.021731932868459994,
+      "residual_sd_gwh_per_day": 3.1460664884462037,
+      "residual_mad_gwh_per_day": 2.147892382759556,
+      "cagr_pct_per_year": 2.5105916395159023,
+      "cagr_status": "computed",
+      "cagr_start_month": "2005-01",
+      "cagr_end_month": "2021-01",
+      "cagr_elapsed_months": 192,
+      "rolling_36m_n_estimates": 172,
+      "rolling_36m_median_slope": 0.08479388711646738,
+      "rolling_36m_sd_slope": 0.0535233475028629,
+      "rolling_36m_min_slope": -0.05954395807189779,
+      "rolling_36m_max_slope": 0.2022696774193548,
+      "rolling_60m_n_estimates": 148,
+      "rolling_60m_median_slope": 0.09289459107201056,
+      "rolling_60m_sd_slope": 0.03549622267902478,
+      "rolling_60m_min_slope": 0.008525345622119675,
+      "rolling_60m_max_slope": 0.15352534562211975,
+      "rolling_84m_n_estimates": 124,
+      "rolling_84m_median_slope": 0.08892832704929478,
+      "rolling_84m_sd_slope": 0.031191049213116964,
+      "rolling_84m_min_slope": 0.03240698831982278,
+      "rolling_84m_max_slope": 0.1324043010752689
+    },
+    {
+      "variant": "covid_masked",
+      "n_months_total": 207,
+      "n_observed": 180,
+      "first_observed_month": "2005-01",
+      "last_observed_month": "2022-03",
+      "mean_consumption_gwh_per_day": 37.18404782606776,
+      "theil_sen_slope_gwh_day_per_month": 0.09440622655663913,
+      "theil_sen_slope_gwh_day_per_year": 1.1328747186796697,
+      "theil_sen_intercept_gwh_per_day": 29.21021736684171,
+      "slope_ci_low_gwh_day_per_month": 0.08619777895293496,
+      "slope_ci_high_gwh_day_per_month": 0.10288216383992903,
+      "confidence_level": 0.95,
+      "trend_variance_share": 0.7506244980273621,
+      "mean_yoy_growth_pct": 3.4306829762329185,
+      "median_yoy_growth_pct": 3.0743161864565938,
+      "sd_yoy_growth_pct": 6.815526141010049,
+      "mean_yoy_growth_acceleration_pp": 0.06642818178215566,
+      "residual_sd_gwh_per_day": 2.9565607049154368,
+      "residual_mad_gwh_per_day": 2.0887981995498865,
+      "cagr_pct_per_year": 2.7646598207224926,
+      "cagr_status": "computed",
+      "cagr_start_month": "2005-01",
+      "cagr_end_month": "2022-01",
+      "cagr_elapsed_months": 204,
+      "rolling_36m_n_estimates": 154,
+      "rolling_36m_median_slope": 0.08896835288367541,
+      "rolling_36m_sd_slope": 0.05171979477587964,
+      "rolling_36m_min_slope": -0.04690127077223849,
+      "rolling_36m_max_slope": 0.2022696774193548,
+      "rolling_60m_n_estimates": 136,
+      "rolling_60m_median_slope": 0.09648247202106702,
+      "rolling_60m_sd_slope": 0.033750976117245264,
+      "rolling_60m_min_slope": 0.00853865847414231,
+      "rolling_60m_max_slope": 0.15352534562211975,
+      "rolling_84m_n_estimates": 117,
+      "rolling_84m_median_slope": 0.09237908674803832,
+      "rolling_84m_sd_slope": 0.028917602367329424,
+      "rolling_84m_min_slope": 0.03548236498900635,
+      "rolling_84m_max_slope": 0.1324043010752689
+    }
+  ],
+  "interpretation_notes": [
+    "Theil-Sen full-sample trend and detrended residuals are retrospective descriptions, not forecasts.",
+    "YoY growth and trailing rolling slopes are time-safe: only current and previous observations are used.",
+    "CAGR compares the first and last valid observations from the same calendar month and uses actual elapsed calendar months.",
+    "Slope confidence intervals refer to the Theil-Sen slope, not a pointwise prediction interval.",
+    "All consumption levels and slopes use GWh/day because stage 02 provides per-day features."
+  ],
+  "outputs": [
+    "C:\\Users\\ASUS GAMMING I5\\OneDrive\\Bureau\\je dashboard rh\\gmam2-project\\scripts\\M2\\Behavior\\data\\models_output\\behavior_20261130T212321Z\\features\\trend_growth.csv",
+    "C:\\Users\\ASUS GAMMING I5\\OneDrive\\Bureau\\je dashboard rh\\gmam2-project\\scripts\\M2\\Behavior\\data\\models_output\\behavior_20261130T212321Z\\features\\trend_growth_summary.csv",
+    "C:\\Users\\ASUS GAMMING I5\\OneDrive\\Bureau\\je dashboard rh\\gmam2-project\\scripts\\M2\\Behavior\\data\\models_output\\behavior_20261130T212321Z\\figures\\trend_growth_trend.png",
+    "C:\\Users\\ASUS GAMMING I5\\OneDrive\\Bureau\\je dashboard rh\\gmam2-project\\scripts\\M2\\Behavior\\data\\models_output\\behavior_20261130T212321Z\\figures\\trend_growth_yoy.png",
+    "C:\\Users\\ASUS GAMMING I5\\OneDrive\\Bureau\\je dashboard rh\\gmam2-project\\scripts\\M2\\Behavior\\data\\models_output\\behavior_20261130T212321Z\\figures\\trend_growth_residuals.png",
+    "C:\\Users\\ASUS GAMMING I5\\OneDrive\\Bureau\\je dashboard rh\\gmam2-project\\scripts\\M2\\Behavior\\data\\models_output\\behavior_20261130T212321Z\\figures\\trend_growth_rolling_slopes.png"
+  ],
+  "started_at": "2026-12-03T17:00:30Z",
+  "finished_at": "2026-12-03T17:00:40Z"
+}

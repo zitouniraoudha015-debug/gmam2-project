@@ -1,0 +1,173 @@
+{
+  "stage": "03_descriptive_statistics",
+  "status": "PARTIAL",
+  "errors": [],
+  "warnings": [
+    "main: the linear trend explains 74% of the variance, so the raw variance and CV mostly measure growth: use the rel_to_trend statistics",
+    "sensitivity: the linear trend explains 74% of the variance, so the raw variance and CV mostly measure growth: use the rel_to_trend statistics",
+    "covid_masked: the linear trend explains 75% of the variance, so the raw variance and CV mostly measure growth: use the rel_to_trend statistics"
+  ],
+  "run_id": "behavior_20261130T212321Z",
+  "covariance_status": {
+    "weather": "not provided",
+    "gdp": "not provided"
+  },
+  "validation": {
+    "robust_vs_nonrobust": {
+      "main": {
+        "mean_minus_median_pct": -1.8008672835007857,
+        "mean_minus_trimmed_pct": 0.004655671315056916,
+        "sd_over_robust_sd": 1.0190809953187516
+      },
+      "sensitivity": {
+        "mean_minus_median_pct": -1.7202314761043396,
+        "mean_minus_trimmed_pct": 0.0987629666176095,
+        "sd_over_robust_sd": 0.9903927635871351
+      },
+      "covid_masked": {
+        "mean_minus_median_pct": -1.7552644159123216,
+        "mean_minus_trimmed_pct": 0.07545214160924638,
+        "sd_over_robust_sd": 0.9800042151621794
+      }
+    },
+    "variant_sensitivity": {
+      "sensitivity": {
+        "change_pct_vs_main": {
+          "mean": -0.5557291652551012,
+          "median": -0.6373204143000242,
+          "sd": -0.2611082726037153,
+          "cv": 0.29626733664826904
+        }
+      },
+      "covid_masked": {
+        "change_pct_vs_main": {
+          "mean": -1.9508126590191837,
+          "median": -1.9963247577681316,
+          "sd": -3.9797345371870483,
+          "cv": -2.069289846444083
+        }
+      }
+    },
+    "trend": {
+      "main": {
+        "slope_gwh_per_day_per_month": 0.08763870967741967,
+        "trend_share_of_variance": 0.7366340586061478,
+        "cv_per_day": 0.16258644607433295,
+        "sd_relative_to_trend": 0.08063670248275603
+      },
+      "sensitivity": {
+        "slope_gwh_per_day_per_month": 0.08899882533658621,
+        "trend_share_of_variance": 0.7382945854943079,
+        "cv_per_day": 0.16306813660786845,
+        "sd_relative_to_trend": 0.08028668382796089
+      },
+      "covid_masked": {
+        "slope_gwh_per_day_per_month": 0.09440622655663913,
+        "trend_share_of_variance": 0.7506244980273621,
+        "cv_per_day": 0.1592220612540225,
+        "sd_relative_to_trend": 0.07736776407984103
+      }
+    },
+    "month_coverage": {
+      "variant": "main",
+      "n_per_month": {
+        "1": 18,
+        "2": 16,
+        "3": 17,
+        "4": 17,
+        "5": 16,
+        "6": 17,
+        "7": 17,
+        "8": 17,
+        "9": 17,
+        "10": 17,
+        "11": 16,
+        "12": 16
+      },
+      "months_below_min_n": []
+    }
+  },
+  "leakage_check": {
+    "status": "PASSED",
+    "cut_month": "2015-04",
+    "columns_checked": [
+      "rel_to_past_same_month_median",
+      "past_same_month_n"
+    ],
+    "columns_failing": []
+  },
+  "variants": {
+    "main": {
+      "n_months": 201,
+      "mean_gwh_per_day": 37.923871512320275,
+      "cv": 0.16258644607433295,
+      "trend_variance_share": 0.7366340586061478
+    },
+    "sensitivity": {
+      "n_months": 194,
+      "mean_gwh_per_day": 37.71311749773244,
+      "cv": 0.16306813660786845,
+      "trend_variance_share": 0.7382945854943079
+    },
+    "covid_masked": {
+      "n_months": 180,
+      "mean_gwh_per_day": 37.18404782606776,
+      "cv": 0.1592220612540225,
+      "trend_variance_share": 0.7506244980273621
+    }
+  },
+  "masked_months_main": [
+    "2012-02",
+    "2012-03",
+    "2016-02",
+    "2018-11",
+    "2018-12",
+    "2020-05"
+  ],
+  "annual_profiles_complete": [
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2013,
+    2014,
+    2015,
+    2017,
+    2019,
+    2021
+  ],
+  "histogram_year_groups": [
+    "2005-2009",
+    "2010-2014",
+    "2015-2018",
+    "2019-2022"
+  ],
+  "partial_reason": "covariate(s) not provided: ['weather', 'gdp']",
+  "module_config": {
+    "variants": [
+      "main",
+      "sensitivity",
+      "covid_masked"
+    ],
+    "trim_fraction": 0.1,
+    "percentiles": [
+      10,
+      90
+    ],
+    "min_n": 8,
+    "robust_gap_warn_pct": 5.0,
+    "robust_sd_ratio_warn": 1.25,
+    "sensitivity_warn_pct": 5.0,
+    "trend_variance_warn": 0.5,
+    "min_past_years": 3,
+    "covariance_min_obs": 24,
+    "partial_if_covariates_missing": true,
+    "histogram_bins": 15,
+    "histogram_year_groups": 4
+  },
+  "started_at": "2026-12-03T15:47:59Z",
+  "finished_at": "2026-12-03T15:48:01Z"
+}

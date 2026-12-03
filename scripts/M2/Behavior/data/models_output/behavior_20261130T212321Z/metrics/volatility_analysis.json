@@ -1,0 +1,364 @@
+{
+  "stage": "06_volatility_analysis",
+  "status": "SUCCEEDED",
+  "errors": [],
+  "warnings": [
+    "main_full: ARCH-LM considered 5 contiguous segments; 1 had enough observations. P-values are segment-specific, not pooled",
+    "main_full: 6 missing/masked month(s) interpolated for STL only",
+    "main_masked: ARCH-LM considered 5 contiguous segments; 1 had enough observations. P-values are segment-specific, not pooled",
+    "main_masked: 27 missing/masked month(s) interpolated for STL only",
+    "sensitivity_full: ARCH-LM considered 6 contiguous segments; 1 had enough observations. P-values are segment-specific, not pooled",
+    "sensitivity_full: 10 missing/masked month(s) interpolated for STL only",
+    "sensitivity_full: masked month(s) outside STL fit span have no components",
+    "sensitivity_masked: ARCH-LM considered 5 contiguous segments; 1 had enough observations. P-values are segment-specific, not pooled",
+    "sensitivity_masked: 8 missing/masked month(s) interpolated for STL only",
+    "sensitivity_masked: masked month(s) outside STL fit span have no components"
+  ],
+  "run_id": "behavior_20261130T212321Z",
+  "primary_run": "main_full",
+  "runs": {
+    "main_full": {
+      "n_months": 207,
+      "n_observed": 201,
+      "n_interpolated_for_fit": 6,
+      "n_outside_fit_span": 0,
+      "level_mean_gwh_day": 37.923871512320275,
+      "level_sd_gwh_day": 6.165907490567792,
+      "level_cv": 0.16258644607433295,
+      "resid_sd_gwh_day": 1.8403285127492428,
+      "resid_mad_gwh_day": 0.9117447174602873,
+      "resid_robust_sd_gwh_day": 1.3517527181066218,
+      "resid_quantile_spread_gwh_day": 3.9902044701450237,
+      "median_rolling_resid_sd_12m": 1.6719244317271853,
+      "median_rolling_level_cv_12m": 0.07863122946592878,
+      "arch_lm": {
+        "status": "SEGMENTED_TESTS",
+        "n_observed": 201,
+        "n_segments": 5,
+        "n_tested_segments": 1,
+        "minimum_segment_observations": 60,
+        "lags": 12,
+        "p_values_are_segment_specific": true,
+        "multiple_testing_correction": "Holm within this run across its tested contiguous segments",
+        "segments": [
+          {
+            "segment_id": 1,
+            "start_month": "2005-01",
+            "end_month": "2012-01",
+            "n": 85,
+            "status": "OK",
+            "lags": 12,
+            "lm_statistic": 18.972609681187336,
+            "lm_pvalue": 0.08919160314856028,
+            "f_statistic": 1.7558325109940542,
+            "f_pvalue": 0.07719425774399491,
+            "lm_pvalue_holm": 0.08919160314856028,
+            "f_pvalue_holm": 0.07719425774399491
+          },
+          {
+            "segment_id": 2,
+            "start_month": "2012-04",
+            "end_month": "2016-01",
+            "n": 46,
+            "status": "INSUFFICIENT_DATA",
+            "required_observations": 60
+          },
+          {
+            "segment_id": 3,
+            "start_month": "2016-03",
+            "end_month": "2018-10",
+            "n": 32,
+            "status": "INSUFFICIENT_DATA",
+            "required_observations": 60
+          },
+          {
+            "segment_id": 4,
+            "start_month": "2019-01",
+            "end_month": "2020-04",
+            "n": 16,
+            "status": "INSUFFICIENT_DATA",
+            "required_observations": 60
+          },
+          {
+            "segment_id": 5,
+            "start_month": "2020-06",
+            "end_month": "2022-03",
+            "n": 22,
+            "status": "INSUFFICIENT_DATA",
+            "required_observations": 60
+          }
+        ]
+      }
+    },
+    "main_masked": {
+      "n_months": 207,
+      "n_observed": 180,
+      "n_interpolated_for_fit": 27,
+      "n_outside_fit_span": 0,
+      "level_mean_gwh_day": 37.18404782606776,
+      "level_sd_gwh_day": 5.920520740634663,
+      "level_cv": 0.1592220612540225,
+      "resid_sd_gwh_day": 1.899106457340182,
+      "resid_mad_gwh_day": 0.9261637367140061,
+      "resid_robust_sd_gwh_day": 1.3731303560521853,
+      "resid_quantile_spread_gwh_day": 3.8574816803547045,
+      "median_rolling_resid_sd_12m": 1.5134295706794407,
+      "median_rolling_level_cv_12m": 0.07795703315994057,
+      "arch_lm": {
+        "status": "SEGMENTED_TESTS",
+        "n_observed": 180,
+        "n_segments": 5,
+        "n_tested_segments": 1,
+        "minimum_segment_observations": 60,
+        "lags": 12,
+        "p_values_are_segment_specific": true,
+        "multiple_testing_correction": "Holm within this run across its tested contiguous segments",
+        "segments": [
+          {
+            "segment_id": 1,
+            "start_month": "2005-01",
+            "end_month": "2012-01",
+            "n": 85,
+            "status": "OK",
+            "lags": 12,
+            "lm_statistic": 18.90262431615952,
+            "lm_pvalue": 0.09090565941888815,
+            "f_statistic": 1.7470925416633438,
+            "f_pvalue": 0.07900481048018652,
+            "lm_pvalue_holm": 0.09090565941888815,
+            "f_pvalue_holm": 0.07900481048018652
+          },
+          {
+            "segment_id": 2,
+            "start_month": "2012-04",
+            "end_month": "2016-01",
+            "n": 46,
+            "status": "INSUFFICIENT_DATA",
+            "required_observations": 60
+          },
+          {
+            "segment_id": 3,
+            "start_month": "2016-03",
+            "end_month": "2018-10",
+            "n": 32,
+            "status": "INSUFFICIENT_DATA",
+            "required_observations": 60
+          },
+          {
+            "segment_id": 4,
+            "start_month": "2019-01",
+            "end_month": "2020-02",
+            "n": 14,
+            "status": "INSUFFICIENT_DATA",
+            "required_observations": 60
+          },
+          {
+            "segment_id": 5,
+            "start_month": "2022-01",
+            "end_month": "2022-03",
+            "n": 3,
+            "status": "INSUFFICIENT_DATA",
+            "required_observations": 60
+          }
+        ]
+      }
+    },
+    "sensitivity_full": {
+      "n_months": 207,
+      "n_observed": 194,
+      "n_interpolated_for_fit": 10,
+      "n_outside_fit_span": 3,
+      "level_mean_gwh_day": 37.71311749773244,
+      "level_sd_gwh_day": 6.149807796028828,
+      "level_cv": 0.16306813660786845,
+      "resid_sd_gwh_day": 1.8482374438240177,
+      "resid_mad_gwh_day": 0.896912843403463,
+      "resid_robust_sd_gwh_day": 1.329762981629974,
+      "resid_quantile_spread_gwh_day": 3.935868771944728,
+      "median_rolling_resid_sd_12m": 1.6279170190445735,
+      "median_rolling_level_cv_12m": 0.07813093312063185,
+      "arch_lm": {
+        "status": "SEGMENTED_TESTS",
+        "n_observed": 194,
+        "n_segments": 6,
+        "n_tested_segments": 1,
+        "minimum_segment_observations": 60,
+        "lags": 12,
+        "p_values_are_segment_specific": true,
+        "multiple_testing_correction": "Holm within this run across its tested contiguous segments",
+        "segments": [
+          {
+            "segment_id": 1,
+            "start_month": "2005-01",
+            "end_month": "2012-01",
+            "n": 85,
+            "status": "OK",
+            "lags": 12,
+            "lm_statistic": 18.95002075572407,
+            "lm_pvalue": 0.08974175141100926,
+            "f_statistic": 1.7530090687066207,
+            "f_pvalue": 0.07777487394638188,
+            "lm_pvalue_holm": 0.08974175141100926,
+            "f_pvalue_holm": 0.07777487394638188
+          },
+          {
+            "segment_id": 2,
+            "start_month": "2012-04",
+            "end_month": "2015-12",
+            "n": 45,
+            "status": "INSUFFICIENT_DATA",
+            "required_observations": 60
+          },
+          {
+            "segment_id": 3,
+            "start_month": "2016-03",
+            "end_month": "2016-07",
+            "n": 5,
+            "status": "INSUFFICIENT_DATA",
+            "required_observations": 60
+          },
+          {
+            "segment_id": 4,
+            "start_month": "2016-10",
+            "end_month": "2018-10",
+            "n": 25,
+            "status": "INSUFFICIENT_DATA",
+            "required_observations": 60
+          },
+          {
+            "segment_id": 5,
+            "start_month": "2019-01",
+            "end_month": "2020-03",
+            "n": 15,
+            "status": "INSUFFICIENT_DATA",
+            "required_observations": 60
+          },
+          {
+            "segment_id": 6,
+            "start_month": "2020-06",
+            "end_month": "2021-12",
+            "n": 19,
+            "status": "INSUFFICIENT_DATA",
+            "required_observations": 60
+          }
+        ]
+      }
+    },
+    "sensitivity_masked": {
+      "n_months": 207,
+      "n_observed": 174,
+      "n_interpolated_for_fit": 8,
+      "n_outside_fit_span": 25,
+      "level_mean_gwh_day": 36.94494959353974,
+      "level_sd_gwh_day": 5.851862295923875,
+      "level_cv": 0.1583941069159597,
+      "resid_sd_gwh_day": 1.8110488411885266,
+      "resid_mad_gwh_day": 0.8952111190177092,
+      "resid_robust_sd_gwh_day": 1.3272400050556556,
+      "resid_quantile_spread_gwh_day": 3.691004512996809,
+      "median_rolling_resid_sd_12m": 1.5582516734173488,
+      "median_rolling_level_cv_12m": 0.07662513858211505,
+      "arch_lm": {
+        "status": "SEGMENTED_TESTS",
+        "n_observed": 174,
+        "n_segments": 5,
+        "n_tested_segments": 1,
+        "minimum_segment_observations": 60,
+        "lags": 12,
+        "p_values_are_segment_specific": true,
+        "multiple_testing_correction": "Holm within this run across its tested contiguous segments",
+        "segments": [
+          {
+            "segment_id": 1,
+            "start_month": "2005-01",
+            "end_month": "2012-01",
+            "n": 85,
+            "status": "OK",
+            "lags": 12,
+            "lm_statistic": 18.99164200887903,
+            "lm_pvalue": 0.08873035041881967,
+            "f_statistic": 1.7582132391435852,
+            "f_pvalue": 0.07670783246802751,
+            "lm_pvalue_holm": 0.08873035041881967,
+            "f_pvalue_holm": 0.07670783246802751
+          },
+          {
+            "segment_id": 2,
+            "start_month": "2012-04",
+            "end_month": "2015-12",
+            "n": 45,
+            "status": "INSUFFICIENT_DATA",
+            "required_observations": 60
+          },
+          {
+            "segment_id": 3,
+            "start_month": "2016-03",
+            "end_month": "2016-07",
+            "n": 5,
+            "status": "INSUFFICIENT_DATA",
+            "required_observations": 60
+          },
+          {
+            "segment_id": 4,
+            "start_month": "2016-10",
+            "end_month": "2018-10",
+            "n": 25,
+            "status": "INSUFFICIENT_DATA",
+            "required_observations": 60
+          },
+          {
+            "segment_id": 5,
+            "start_month": "2019-01",
+            "end_month": "2020-02",
+            "n": 14,
+            "status": "INSUFFICIENT_DATA",
+            "required_observations": 60
+          }
+        ]
+      }
+    }
+  },
+  "settings_used": {
+    "module": {
+      "primary_run": "main_full",
+      "run_modes": [
+        "full",
+        "masked"
+      ],
+      "include_sensitivity_series": true,
+      "rolling_window": 12,
+      "rolling_min_obs": 9,
+      "quantile_low": 0.1,
+      "quantile_high": 0.9,
+      "arch_min_obs": 60,
+      "arch_lags": 12,
+      "arch_enabled": true
+    },
+    "stl": {
+      "period": 12,
+      "seasonal": 13,
+      "robust": true,
+      "inner_iter": 2,
+      "outer_iter": 1,
+      "min_months": 36
+    },
+    "stl_settings_id": "dbe413d14a"
+  },
+  "methodology": {
+    "rolling_window": "calendar-month rolling windows; missing/masked observations remain missing",
+    "level_cv": "rolling SD / rolling mean of positive observed consumption",
+    "residual_mad": "median absolute deviation around the residual median",
+    "arch_lm": "ARCH-LM is estimated independently on each sufficiently long contiguous observed-residual segment; missing months are never bridged. Raw and Holm-adjusted p-values are reported per segment, with no pooled p-value.",
+    "warning": "Full-sample STL residual diagnostics are retrospective, not leakage-safe forecasts."
+  },
+  "outputs": [
+    "C:\\Users\\ASUS GAMMING I5\\OneDrive\\Bureau\\je dashboard rh\\gmam2-project\\scripts\\M2\\Behavior\\data\\models_output\\behavior_20261130T212321Z\\features\\volatility_analysis.csv",
+    "C:\\Users\\ASUS GAMMING I5\\OneDrive\\Bureau\\je dashboard rh\\gmam2-project\\scripts\\M2\\Behavior\\data\\models_output\\behavior_20261130T212321Z\\features\\volatility_analysis_summary.csv",
+    "C:\\Users\\ASUS GAMMING I5\\OneDrive\\Bureau\\je dashboard rh\\gmam2-project\\scripts\\M2\\Behavior\\data\\models_output\\behavior_20261130T212321Z\\features\\volatility_analysis_arch_segments.csv",
+    "C:\\Users\\ASUS GAMMING I5\\OneDrive\\Bureau\\je dashboard rh\\gmam2-project\\scripts\\M2\\Behavior\\data\\models_output\\behavior_20261130T212321Z\\figures\\volatility_analysis_level_cv.png",
+    "C:\\Users\\ASUS GAMMING I5\\OneDrive\\Bureau\\je dashboard rh\\gmam2-project\\scripts\\M2\\Behavior\\data\\models_output\\behavior_20261130T212321Z\\figures\\volatility_analysis_residual_sd.png",
+    "C:\\Users\\ASUS GAMMING I5\\OneDrive\\Bureau\\je dashboard rh\\gmam2-project\\scripts\\M2\\Behavior\\data\\models_output\\behavior_20261130T212321Z\\figures\\volatility_analysis_robust_deviations.png"
+  ],
+  "started_at": "2026-12-03T17:30:42Z",
+  "finished_at": "2026-12-03T17:30:44Z"
+}

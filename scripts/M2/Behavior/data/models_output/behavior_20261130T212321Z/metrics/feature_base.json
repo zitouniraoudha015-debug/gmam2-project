@@ -1,0 +1,201 @@
+{
+  "stage": "02_feature_base",
+  "status": "SUCCEEDED",
+  "errors": [],
+  "warnings": [],
+  "run_id": "behavior_20261130T212321Z",
+  "additional_inputs": {
+    "weather_monthly": "not provided",
+    "macro_annual": "not provided",
+    "peak_hourly": "not provided",
+    "production_context": "not provided",
+    "covid_stringency": "not provided"
+  },
+  "leakage_check": {
+    "status": "PASSED",
+    "cut_month": "2015-04",
+    "columns_checked": [
+      "value_per_day_lag1",
+      "value_per_day_lag2",
+      "value_per_day_lag12",
+      "value_per_day_roll3"
+    ],
+    "columns_failing": []
+  },
+  "rows": 207,
+  "n_columns": 25,
+  "first_month": "2005-01",
+  "last_month": "2022-03",
+  "catalog": {
+    "value_gwh": {
+      "group": "carried",
+      "description": "stage-01 value as received (GWh)",
+      "n_missing": 0,
+      "first_valid_month": "2005-01"
+    },
+    "value_main": {
+      "group": "carried",
+      "description": "value used in the main run; empty = masked",
+      "n_missing": 6,
+      "first_valid_month": "2005-01"
+    },
+    "value_sensitivity": {
+      "group": "carried",
+      "description": "value used in the sensitivity run",
+      "n_missing": 13,
+      "first_valid_month": "2005-01"
+    },
+    "quality_policy": {
+      "group": "carried",
+      "description": "keep / flag / mask from the flag policy",
+      "n_missing": 0,
+      "first_valid_month": "2005-01"
+    },
+    "is_flagged": {
+      "group": "carried",
+      "description": "used but flagged",
+      "n_missing": 0,
+      "first_valid_month": "2005-01"
+    },
+    "is_masked": {
+      "group": "carried",
+      "description": "masked (never scored)",
+      "n_missing": 0,
+      "first_valid_month": "2005-01"
+    },
+    "in_covid_window": {
+      "group": "carried",
+      "description": "month inside the config COVID window",
+      "n_missing": 0,
+      "first_valid_month": "2005-01"
+    },
+    "year": {
+      "group": "calendar",
+      "description": "calendar year",
+      "n_missing": 0,
+      "first_valid_month": "2005-01"
+    },
+    "month_of_year": {
+      "group": "calendar",
+      "description": "1-12",
+      "n_missing": 0,
+      "first_valid_month": "2005-01"
+    },
+    "month_index": {
+      "group": "calendar",
+      "description": "0 for the first month",
+      "n_missing": 0,
+      "first_valid_month": "2005-01"
+    },
+    "month_sin": {
+      "group": "calendar",
+      "description": "sin(2*pi*month/12)",
+      "n_missing": 0,
+      "first_valid_month": "2005-01"
+    },
+    "month_cos": {
+      "group": "calendar",
+      "description": "cos(2*pi*month/12)",
+      "n_missing": 0,
+      "first_valid_month": "2005-01"
+    },
+    "days_in_month": {
+      "group": "calendar",
+      "description": "28-31",
+      "n_missing": 0,
+      "first_valid_month": "2005-01"
+    },
+    "weekend_days": {
+      "group": "calendar",
+      "description": "days on the config weekend",
+      "n_missing": 0,
+      "first_valid_month": "2005-01"
+    },
+    "public_holidays_weekday": {
+      "group": "calendar",
+      "description": "official holidays falling Mon-Fri",
+      "n_missing": 0,
+      "first_valid_month": "2005-01"
+    },
+    "working_days": {
+      "group": "calendar",
+      "description": "days - weekend - weekday holidays",
+      "n_missing": 0,
+      "first_valid_month": "2005-01"
+    },
+    "ramadan_share": {
+      "group": "religious",
+      "description": "share of the month's days in Ramadan",
+      "n_missing": 0,
+      "first_valid_month": "2005-01"
+    },
+    "eid_days": {
+      "group": "religious",
+      "description": "days of Eid al-Fitr and Eid al-Adha",
+      "n_missing": 0,
+      "first_valid_month": "2005-01"
+    },
+    "value_per_day": {
+      "group": "per-day",
+      "description": "value_main / days_in_month (GWh/day)",
+      "n_missing": 6,
+      "first_valid_month": "2005-01"
+    },
+    "value_per_day_sensitivity": {
+      "group": "per-day",
+      "description": "value_sensitivity / days_in_month",
+      "n_missing": 13,
+      "first_valid_month": "2005-01"
+    },
+    "value_per_day_lag1": {
+      "group": "lag",
+      "description": "per-day value k months earlier (empty if masked or too early)",
+      "n_missing": 7,
+      "first_valid_month": "2005-02"
+    },
+    "value_per_day_lag2": {
+      "group": "lag",
+      "description": "per-day value k months earlier (empty if masked or too early)",
+      "n_missing": 8,
+      "first_valid_month": "2005-03"
+    },
+    "value_per_day_lag12": {
+      "group": "lag",
+      "description": "per-day value k months earlier (empty if masked or too early)",
+      "n_missing": 18,
+      "first_valid_month": "2006-01"
+    },
+    "value_per_day_roll3": {
+      "group": "rolling",
+      "description": "rolling mean of the per-day value (needs a full window)",
+      "n_missing": 16,
+      "first_valid_month": "2005-03"
+    }
+  },
+  "output": "C:\\Users\\ASUS GAMMING I5\\OneDrive\\Bureau\\je dashboard rh\\gmam2-project\\scripts\\M2\\Behavior\\data\\models_output\\behavior_20261130T212321Z\\features\\feature_base.csv",
+  "calendar_summary": {
+    "ramadan_months": [
+      "2005-10",
+      "2006-10",
+      "2007-09",
+      "2008-09",
+      "2009-09",
+      "2010-08",
+      "2011-08",
+      "2012-08",
+      "2013-07",
+      "2014-07",
+      "2015-07",
+      "2016-06",
+      "2017-06",
+      "2018-05",
+      "2019-05",
+      "2020-05",
+      "2021-04"
+    ],
+    "min_working_days": 18,
+    "max_working_days": 23
+  },
+  "started_at": "2026-11-30T21:30:40Z",
+  "finished_at": "2026-11-30T21:30:41Z"
+}

@@ -1,0 +1,183 @@
+{
+  "stage": "01_ingest_validate",
+  "status": "SUCCEEDED",
+  "errors": [],
+  "warnings": [],
+  "input_file": "C:\\Users\\ASUS GAMMING I5\\OneDrive\\Bureau\\je dashboard rh\\gmam2-project\\scripts\\M2\\Behavior\\data\\models_input\\consommation_monthly_clean.csv",
+  "input_encoding": "utf-8-sig",
+  "empty_values": [],
+  "gap_months": [],
+  "first_month": "2005-01",
+  "last_month": "2022-03",
+  "months_total": 207,
+  "months_in_file": 207,
+  "months_usable": 201,
+  "value_min_gwh": 564.0,
+  "value_max_gwh": 2366.19,
+  "data_flag_counts": {
+    "ok": 197,
+    "suspect_value": 6,
+    "imputed_value": 4
+  },
+  "provenance_flag_counts": {
+    "ok": 192,
+    "non_raw_precision": 12,
+    "provisional_ins": 3
+  },
+  "policy_counts": {
+    "keep": 194,
+    "flag": 7,
+    "mask": 6
+  },
+  "masked_months": {
+    "2012-02": "data_flag:suspect_value",
+    "2012-03": "data_flag:suspect_value",
+    "2016-02": "data_flag:suspect_value",
+    "2018-11": "data_flag:suspect_value",
+    "2018-12": "data_flag:suspect_value",
+    "2020-05": "data_flag:suspect_value"
+  },
+  "flagged_months": {
+    "2016-01": "data_flag:imputed_value",
+    "2016-08": "data_flag:imputed_value",
+    "2016-09": "data_flag:imputed_value",
+    "2020-04": "data_flag:imputed_value",
+    "2022-01": "provenance_flag:provisional_ins",
+    "2022-02": "provenance_flag:provisional_ins",
+    "2022-03": "provenance_flag:provisional_ins"
+  },
+  "masked_leading_months": 0,
+  "masked_trailing_months": 0,
+  "masked_interior_months": 6,
+  "covid_window": [
+    "2020-03",
+    "2021-12"
+  ],
+  "known_source_changes": [
+    "2021-01",
+    "2022-01"
+  ],
+  "annual_profiles": {
+    "complete_years": [
+      2005,
+      2006,
+      2007,
+      2008,
+      2009,
+      2010,
+      2011,
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021
+    ],
+    "years_touching_covid": [
+      2020,
+      2021
+    ],
+    "years_with_masked_months": [
+      2012,
+      2016,
+      2018,
+      2020
+    ],
+    "eligible_years": [
+      2005,
+      2006,
+      2007,
+      2008,
+      2009,
+      2010,
+      2011,
+      2013,
+      2014,
+      2015,
+      2017,
+      2019
+    ],
+    "n_eligible": 12,
+    "min_profiles_to_cluster": 10,
+    "enough_to_cluster": true
+  },
+  "reference_comparison": [
+    {
+      "month": "2016-01",
+      "file": 1211.57,
+      "reference": 1218.5,
+      "match": false
+    },
+    {
+      "month": "2016-02",
+      "file": 2366.19,
+      "reference": 1185.3,
+      "match": false
+    },
+    {
+      "month": "2016-08",
+      "file": 1465.84,
+      "reference": 1359.1,
+      "match": false
+    },
+    {
+      "month": "2016-09",
+      "file": 1330.57,
+      "reference": 1316.6,
+      "match": false
+    },
+    {
+      "month": "2020-04",
+      "file": 1249.38,
+      "reference": 1013.19,
+      "match": false
+    }
+  ],
+  "additional_inputs": {
+    "weather_monthly": {
+      "status": "PARTIAL",
+      "reason": "additional input not provided (enabled: false)",
+      "errors": [],
+      "warnings": [],
+      "summary": {}
+    },
+    "macro_annual": {
+      "status": "PARTIAL",
+      "reason": "additional input not provided (enabled: false)",
+      "errors": [],
+      "warnings": [],
+      "summary": {}
+    },
+    "peak_hourly": {
+      "status": "PARTIAL",
+      "reason": "additional input not provided (enabled: false)",
+      "errors": [],
+      "warnings": [],
+      "summary": {}
+    },
+    "production_context": {
+      "status": "PARTIAL",
+      "reason": "additional input not provided (enabled: false)",
+      "errors": [],
+      "warnings": [],
+      "summary": {}
+    },
+    "covid_stringency": {
+      "status": "PARTIAL",
+      "reason": "additional input not provided (enabled: false)",
+      "errors": [],
+      "warnings": [],
+      "summary": {}
+    }
+  },
+  "run_id": "behavior_20261130T212321Z",
+  "dataset_version": "sha256-f2be45c4a9c8",
+  "source_id": "data_gov_tn_conso_monthly_v1",
+  "concept": "consumption",
+  "started_at": "2026-11-30T21:23:21Z",
+  "finished_at": "2026-11-30T21:23:22Z"
+}

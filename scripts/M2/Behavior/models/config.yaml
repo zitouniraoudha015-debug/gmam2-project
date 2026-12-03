@@ -1,0 +1,252 @@
+# =============================================================================
+# config.yaml - TEIP electricity behavior pipeline (stages 01-16)
+# Updated after the Step 0 audit of consommation_monthly_clean.csv
+# (207 rows, 2005-01 to 2022-03, no gaps, no duplicates, 17 complete years).
+# Nothing in the code hard-codes a date, a column name, a path or a threshold.
+# Sections marked [LATER] are defined but switched off until their data or
+# module exists.
+# =============================================================================
+
+# -----------------------------------------------------------------------------
+# 0. PATHS
+# -----------------------------------------------------------------------------
+# Every path below is relative to the project root, which is the Behavior
+# folder (it contains data/ and models/). The root is given relative to THIS
+# file (models/config.yaml), so the pipeline finds the data wherever you run it.
+paths:
+  project_root: ".."
+
+# -----------------------------------------------------------------------------
+# 1. DATASET
+# -----------------------------------------------------------------------------
+dataset:
+  source_id: "data_gov_tn_conso_monthly_v1"   
+  path: "data/models_input/consommation_monthly_clean.csv"
+  concept: "consumption"
+  unit: "GWh"
+  definition: >
+    Monthly national electricity consumption by voltage level (HT, MT, BT),
+    from data.gov.tn open data (2005-01 to 2021-12). The last three months
+    (2022-01 to 2022-03) come from INS, Bulletin Mensuel de Statistiques
+    (August 2022), section 6.3, and are provisional. Not verified whether
+    self-generation is included. Cleaning method behind 'conso_gwh_clean'
+    (imputation, corrections) is undocumented.
+  columns:
+    month: "date"                             # 2005-01-01 style, normalized to month start
+    value: "conso_gwh_clean"
+    data_flag: "data_flag"
+    provenance_flag: "provenance_flag"
+    note: "data_note"
+    source: "source"
+    raw_row: "raw_row"                        # carried to outputs for traceability
+  expected_first_month: "2005-01"
+  expected_last_month: "2022-03"
+  # Months where the source or provenance changes. Module 11 annotates any
+  # change point within 2 months of these dates instead of reading it as a
+  # demand shift.
+  #   2021-01: all of 2021 carries provenance 'non_raw_precision'
+  #   2022-01: source switches to INS (provisional), 2022-01 to 2022-03
+  known_source_changes: ["2021-01", "2022-01"]
+  start: null                                 # analysis window (null = whole file)
+  end: null
+
+# -----------------------------------------------------------------------------
+# 2. STEP 0 AUDIT CHECKS
+# -----------------------------------------------------------------------------
+audit:
+  plausible_range_gwh: [400, 2800]            # observed range was 564 to 2366.19
+  fail_on_duplicates: true
+  fail_on_nonpositive: true
+  fail_on_gaps: false                         # the file has none; gaps would be reported
+  min_months: 36
+  write_flag_value_counts: true
+  # Informational comparison with the team's cleaned workbook (a DIFFERENT
+  # series: its source is unspecified and it starts in 2007-10). This file
+  # differs in all five months, so a difference is not an error.
+  # Notably 2016-02 (file 2366.19 vs team 1185.3) and 2020-04 differ strongly.
+  reference_checks:
+    enabled: true
+    tolerance_gwh: 1.0
+    team_revised_values:
+      "2016-01": 1218.5
+      "2016-02": 1185.3
+      "2016-08": 1359.1
+      "2016-09": 1316.6
+      "2020-04": 1013.19
+    action_on_mismatch: "info"                # info = report only | warn | fail
+
+# -----------------------------------------------------------------------------
+# 3. QUALITY POLICY
+# -----------------------------------------------------------------------------
+quality:
+  # keep = normal observation
+  # flag = used, but marked (is_flagged = true) in every output
+  # mask = set to NaN: interpolated for the STL fit only, never scored
+  # Audit counts: data_flag ok 197 / suspect_value 6 / imputed_value 4;
+  #               provenance_flag ok 192 / non_raw_precision 12 / provisional_ins 3.
+  data_flag_policy:
+    ok: keep
+    # 6 months, forming two low/high pairs and two single high values:
+    #   2012-02 (564) / 2012-03 (2057), 2018-11 (856) / 2018-12 (1913),
+    #   2016-02 (2366), 2020-05 (2307). Cause unverified (see data_note).
+    suspect_value: mask
+    # 4 months: 2016-01, 2016-08, 2016-09, 2020-04. Already estimated, so they
+    # sit on the seasonal pattern; used and marked, masked in the sensitivity run.
+    imputed_value: flag
+  provenance_flag_policy:
+    ok: keep
+    # 12 months = all of 2021. Not scattered rounding: a whole year with a
+    # different provenance. TODO: find out what 'non_raw_precision' means.
+    non_raw_precision: keep
+    provisional_ins: flag                     # 2022-01 to 2022-03, INS, provisional
+  combine_rule: "most_severe"                 # mask > flag > keep when both flags apply
+  unmapped_value_action: "flag"
+  # Sensitivity run: rows with policy 'flag' are masked as well.
+  # Masked months at the very end of the series are dropped from the fit
+  # (never extrapolated).
+  sensitivity_run:
+    enabled: true
+    mask_policies: ["flag"]
+
+# -----------------------------------------------------------------------------
+# 4. COVID WINDOW (defined once, used by every module)
+# -----------------------------------------------------------------------------
+covid:
+  start: "2020-03"                            # TODO: confirm and justify in AUDIT.md
+  end: "2021-12"
+  run_modes: ["full", "masked"]
+  exclude_years_from_annual_branch: true      # 2020 and 2021 are not used as profiles
+
+# -----------------------------------------------------------------------------
+# 5. SHARED FEATURES (stage 02)
+# -----------------------------------------------------------------------------
+features:
+  per_day: true                               # must stay true: consumption / days_in_month
+  lags: [1, 2, 12]                            # lags of the per-day series (months)
+  rolling_windows: [3]
+  rolling_include_current: true              # true = current + previous months; false = previous only
+                                              # (use false for forecasting features)
+  weekend_days: [5, 6]                        # Monday = 0 ... Sunday = 6 (Tunisia: Saturday, Sunday)
+  calendar: ["year", "month_of_year", "month_index", "month_sin", "month_cos",
+             "days_in_month", "weekend_days", "public_holidays_weekday", "working_days"]
+  ramadan_eid:
+    enabled: true
+    library: "convertdate"                    # arithmetic Hijri calendar: can differ by 1-2 days
+                                              # from the moon-sighting dates announced in Tunisia
+    eid_fitr_days: 3                          # 1-3 Shawwal counted in eid_days
+    eid_adha_days: 2                          # 10-11 Dhu al-Hijjah counted in eid_days
+  # Official public holidays. 'from' / 'to' = first / last year the rule applies.
+  # Holidays that fall on a weekend are not moved (the government may move some
+  # to the next working day: not modelled). VERIFY this list against the Labour
+  # Code / official decrees before relying on working_days.
+  holidays:
+    enabled: true
+    fixed_national:
+      - {name: "New Year",                  month: 1,  day: 1}
+      - {name: "Revolution and Youth Day",  month: 1,  day: 14, from: 2011, to: 2021}
+      - {name: "Independence Day",          month: 3,  day: 20}
+      - {name: "Martyrs Day",               month: 4,  day: 9}
+      - {name: "Labour Day",                month: 5,  day: 1}
+      - {name: "Republic Day",              month: 7,  day: 25}
+      - {name: "Women's Day",               month: 8,  day: 13}
+      - {name: "Evacuation Day",            month: 10, day: 15}
+      - {name: "Anniversary of 7 November", month: 11, day: 7,  to: 2010}   # TODO verify
+      - {name: "Revolution and Youth Day",  month: 12, day: 17, from: 2022}
+    islamic:                                  # Hijri month / day, number of holiday days
+      - {name: "Islamic New Year", month: 1,  day: 1,  days: 1}
+      - {name: "Mawlid",           month: 3,  day: 12, days: 1}
+      - {name: "Eid al-Fitr",      month: 10, day: 1,  days: 2}
+      - {name: "Eid al-Adha",      month: 12, day: 10, days: 2}
+
+# -----------------------------------------------------------------------------
+# 6. ADDITIONAL INPUTS  [LATER] 
+# -----------------------------------------------------------------------------
+# Stage 01 validates each input below only when enabled: true.
+#   enabled: false -> status PARTIAL ("not provided"); nothing is invented
+#   enabled: true  -> the file must exist and pass its checks, otherwise FAILED
+# Paths are relative to the project root. Delimiters (, ; tab) are detected.
+additional_inputs:
+  weather_monthly:
+    enabled: false
+    path: "data/models_input/weather_monthly.csv"
+    columns: {month: "month", temp_c: "temp_c", climate_source: "climate_source"}
+    plausible_range_c: [-10, 55]              # catches Kelvin / Fahrenheit by mistake
+    min_coverage: 0.9                         # share of demand months that must be covered
+    cdd_base_c: 24                            # used by stage 02
+    hdd_base_c: 18
+    temp_anomaly_baseline: "past_years_only"  # or "full_sample" (descriptive only, not leakage-safe)
+    temp_anomaly_min_years: 3                 # earlier years needed before an anomaly is computed
+  macro_annual:
+    enabled: false
+    path: "data/models_input/macro_annual.csv"
+    columns: {year: "year", gdp_real: "gdp_real", population: "population",
+              source_id: "source_id", publication_date: "publication_date"}
+    min_years: 10                             # below this module 09 stays descriptive
+    max_yearly_change: 0.25                   # larger GDP jumps trigger a warning
+    join_level: "annual"                      # never repeated across months as independent data
+  peak_hourly:
+    enabled: false
+    path: "data/models_input/peak_hourly.csv"
+    columns: {timestamp: "timestamp", peak_mw: "peak_mw", source_id: "source_id"}
+    plausible_range_mw: [200, 10000]
+    min_coverage: 0.8
+  production_context:                         # supply-vs-consumption sanity check
+    enabled: false
+    path: "data/models_input/production_monthly_cleaned.csv"
+    columns: {month: "month", value: "production_gwh"}
+    plausible_range_gwh: [400, 3500]
+    ratio_range: [0.8, 1.5]                   # expected production / consumption
+    min_coverage: 0.8
+  covid_stringency:
+    enabled: false
+    path: "data/models_input/covid_stringency.csv"
+    columns: {month: "month", stringency: "covid_stringency"}
+    min_coverage: 0.8                         # checked over the COVID window only
+
+
+# -----------------------------------------------------------------------------
+# 8. VALIDATION SPLIT (shared by modules 04, 08 and stage 15)
+# -----------------------------------------------------------------------------
+split:
+  train_end: "2016-12"
+  test_start: "2017-01"
+  test_end: "2019-12"                         # stops before the COVID window
+  future_holdout_start: null
+  refit_per_fold: true
+
+# -----------------------------------------------------------------------------
+# 9. PIPELINE STAGES AND MODULE SETTINGS
+# -----------------------------------------------------------------------------
+pipeline:
+  stages:
+    ingest_validate:        {enabled: true,  number: "01"}
+    feature_base:           {enabled: true,  number: "02"}
+    descriptive_statistics: {enabled: true,  number: "03"}
+    seasonality_analysis:   {enabled: true,  number: "04"}
+    trend_growth:           {enabled: true,  number: "05"}
+    volatility_analysis:    {enabled: true,  number: "06"}
+    temporal_dependence:    {enabled: true,  number: "07"}
+    climate_sensitivity:    {enabled: false, number: "08", requires: "weather_monthly"}
+    economic_sensitivity:   {enabled: false, number: "09", requires: "macro_annual"}
+    peak_analysis:          {enabled: true,  number: "10"}
+    change_point_detection: {enabled: true,  number: "11"}
+    anomaly_detection:      {enabled: false, number: "12"}   # [LATER]
+    assemble_features:      {enabled: false, number: "13"}   # [LATER]
+    behavior_classification: {enabled: false, number: "14"}  # [LATER]
+    classification_validation: {enabled: false, number: "15"} # [LATER]
+    reporting:              {enabled: false, number: "16"}   # [LATER]
+
+# -----------------------------------------------------------------------------
+# 11. RUN AND OUTPUT
+# -----------------------------------------------------------------------------
+run:
+  output_root: "data/models_output"
+  snapshot_dir: "snapshots"                   # inside output_root; hash-named, read-only copies of the input
+  subfolders: ["features", "figures", "metrics", "classifications", "reports"]
+  seed: 42
+  dataset_version: "unversioned"
+  model_version: "behavior_v1"
+  matplotlib_backend: "Agg"
+  figure_dpi: 150
+  fail_fast: false
+  manifest_file: "run_manifest.json"
