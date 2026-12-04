@@ -29,6 +29,15 @@ def get_dataset(name: str, country: str | None = None, measure: str | None = Non
     return result
 
 
+@router.get('/reference-values')
+def reference_values():
+    """Start/end values of each reference's headline indicator, from the structured M3 input series."""
+    result = pipeline.reference_values()
+    if not result['available']:
+        raise HTTPException(status_code=404, detail='M3 reference values not available. See M3 run status.')
+    return result
+
+
 @router.post('/refresh', status_code=status.HTTP_202_ACCEPTED)
 def refresh_all():
     """Only user-facing execution action: rerun ALL three sections in order."""

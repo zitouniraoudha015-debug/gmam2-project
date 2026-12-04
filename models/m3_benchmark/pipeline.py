@@ -51,8 +51,9 @@ SOURCES = {
 }
 # Optional documentary references are separate from Sarra's country directory.
 OPTIONAL_SOURCES = {
-    'references': [OUTPUT / 'country_references.csv', OUTPUT / 'country_profiler' / 'country_references.csv'],
-    'reference_evidence': [OUTPUT / 'country_references_evidence.csv', OUTPUT / 'country_profiler' / 'country_references_evidence.csv'],
+    # Our curated copy (with *_en columns) comes first so a regenerated file elsewhere never overrides it.
+    'references': [OUTPUT / 'country_references' / 'country_references.csv', OUTPUT / 'country_references.csv', OUTPUT / 'country_profiler' / 'country_references.csv'],
+    'reference_evidence': [OUTPUT / 'country_references' / 'country_references_evidence.csv', OUTPUT / 'country_references_evidence.csv', OUTPUT / 'country_profiler' / 'country_references_evidence.csv'],
 }
 CORE = ('profiles', 'indicators', 'ranking', 'clusters', 'pca_loadings', 'shocks', 'elasticity', 'seasonality', 'forecast_errors')
 RUNS = OUTPUT / 'app_runs'
@@ -145,6 +146,55 @@ def latest_run() -> dict | None:
         except (ValueError, OSError):
             continue
     return None
+
+
+def reference_values() -> dict:
+    """Start/end values of each reference's headline indicator (the first entry of its `indicators`
+    column), read from the structured input series. Nothing is parsed from the French/English texts.
+    Tunisia's values for the same indicator and period are returned once, for the lever header."""
+    refs, _, _ = rows_from_csv(source_path('references'))
+    series = INPUT / 'countries_energy.csv'
+    plan, wanted = [], {}
+    for r in refs:
+        indicator = (r.get('indicators') or '').split(';')[0].strip() or None
+        try:
+            start, end = (int(x) for x in str(r.get('period') or '').split('-'))
+        except ValueError:
+            start = end = None
+        plan.append((r, indicator, start, end))
+        if indicator and start is not None:
+            for country in (r.get('country'), 'TUN'):
+                for year in (start, end):
+                    wanted[(country, indicator, year)] = None
+    units: dict[str, str | None] = {}
+    if series.is_file():
+        with series.open(encoding='utf-8-sig', newline='') as handle:
+            for row in csv.DictReader(handle):
+                try:
+                    key = (row['country'], row['indicator'], int(row['year']))
+                except (KeyError, ValueError):
+                    continue
+                if key in wanted:
+                    try:
+                        wanted[key] = float(row['value'])
+                    except (TypeError, ValueError):
+                        pass
+                    units[key[1]] = row.get('unit') or None
+
+    def point(country, indicator, start, end):
+        return {'indicator': indicator, 'unit': units.get(indicator) if indicator else None,
+                'start_year': start, 'end_year': end,
+                'start_value': wanted.get((country, indicator, start)) if indicator else None,
+                'end_value': wanted.get((country, indicator, end)) if indicator else None}
+
+    items, tunisia = [], {}
+    for r, indicator, start, end in plan:
+        items.append({'reference_id': r.get('reference_id'), 'country': r.get('country'),
+                      **point(r.get('country'), indicator, start, end)})
+        if indicator and start is not None:
+            tunisia[(indicator, start, end)] = point('TUN', indicator, start, end)
+    return {'name': 'reference_values', 'available': bool(refs) and series.is_file(),
+            'source': str(series), 'items': items, 'tunisia': list(tunisia.values())}
 
 
 def status(*, start_bootstrap: bool = False) -> dict:

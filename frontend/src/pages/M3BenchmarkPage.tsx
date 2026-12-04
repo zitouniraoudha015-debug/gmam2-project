@@ -1,7 +1,8 @@
-import { useCallback, useEffect, useMemo, useState } from 'react';
+import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import type { ReactNode } from 'react';
 import ReactECharts from 'echarts-for-react';
-import { ChevronDown, Database, Download, RefreshCw, Search, ShieldCheck } from 'lucide-react';
+import { ArrowLeftRight, ArrowRight, ChevronDown, CircleCheck, CircleDashed, Database, Download, FileText, Flame, Gauge, Layers,
+  Minus, RefreshCw, Search, ShieldCheck, Sun, TrendingDown, TrendingUp } from 'lucide-react';
 import { api, post } from '../lib/api';
 import { PageHeading, Panel } from '../components/UI';
 import '../m3-benchmark.css';
@@ -14,16 +15,16 @@ type Run = { run_id: string; status: string; reason?: string; created_utc?: stri
 type Overview = { input_available: boolean; input_changed_since_run: boolean; bootstrap_ready: boolean;
   latest_run: Run | null; reference_data_available: boolean; summary: {
     countries: number; indicators: number; window: string | null; groups: string[] } };
-type Section = 'clusters' | 'profiles' | 'similarity' | 'shocks' | 'forecast';
+type Section = 'clusters' | 'profiles' | 'similarity' | 'shocks' | 'forecast' | 'references';
 type DynamicView = 'shocks' | 'seasonality' | 'elasticity';
 type PairMode = 'structural' | 'trajectory';
 
 const keys = ['clusters','ranking','pca_loadings','indicators','profiles','data_quality','group_profiles',
   'shocks','shocks_stability','seasonality','seasonality_summary','elasticity','elasticity_summary',
-  'forecast_errors'] as const;
+  'forecast_errors','references','reference_evidence'] as const;
 const ISO_NAMES: Record<string,string> = {
   TUN:'Tunisia',DZA:'Algeria',EGY:'Egypt',LBY:'Libya',MAR:'Morocco',JOR:'Jordan',
-  TUR:'Turkey',AZE:'Azerbaijan',MDA:'Moldova',ITA:'Italy',ESP:'Spain',
+  TUR:'Turkiye',AZE:'Azerbaijan',MDA:'Moldova',ITA:'Italy',ESP:'Spain',
   THA:'Thailand',MEX:'Mexico',FRA:'France',
 };
 const COLORS = ['#00886d','#3678bb','#f6a546','#8d62d1','#e06174','#58a4a5','#9c794a'];
@@ -33,6 +34,7 @@ const tabList: { key: Section; title: string; subtitle: string }[] = [
   { key:'similarity',title:'Country Similarity',subtitle:'Structure and trajectory' },
   { key:'shocks',title:'Dynamic Benchmark',subtitle:'Shocks and seasonality' },
   { key:'forecast',title:'Forecast Error Analysis',subtitle:'Historical model accuracy' },
+  { key:'references',title:'Reference Countries',subtitle:'Documented peer examples' },
 ];
 const rget = (r: Row, ...names: string[]): string => {
   for (const name of names) { const x = r[name]; if (x !== undefined && x !== null && x.trim() !== '') return x; }
@@ -139,6 +141,227 @@ function Provenance({ data }: {data?:DS}) {
     {m.model_version&&<span>Model: {m.model_version}</span>}
     {(m.status||m.run_status)&&<span>Status: {m.status||m.run_status}</span>}
     {data.truncated&&<strong>Results truncated: narrow your filters</strong>}
+  </div>;
+}
+
+// --- Reference Countries tab -------------------------------------------------
+// English columns (*_en) are shown first; the French source column is the fallback when one is missing.
+type RefPoint = { indicator: string|null; unit: string|null; start_year: number|null; end_year: number|null;
+  start_value: number|null; end_value: number|null };
+type RefValues = { available: boolean; items: (RefPoint & { reference_id: string; country: string })[]; tunisia: RefPoint[] };
+
+const statusLabel = (s: string) => s==='VERIFIED'?'Verified':s==='REJECTED'?'Rejected':s==='CANDIDATE'?'Not yet decided':s||'—';
+const statusClass = (s: string) => s==='VERIFIED'?'m3-ref-ok':s==='REJECTED'?'m3-ref-bad':'m3-ref-wait';
+const measureLabel = (m: string) => m==='trajectory'?'Trajectory similarity':m==='structural'?'Structural similarity':englishChoice(m);
+// Number of countries ranked against Tunisia for a measure, computed from the similarity ranking data.
+const countCompared = (ranking: Row[], measure: string) =>
+  distinct(ranking.filter(x=>rget(x,'measure')===measure).map(countryOf)).length;
+const splitIds = (x: string) => x.split(';').map(s=>s.trim()).filter(Boolean);
+
+// direction: which way is "good" for the lever. null = no judgement (grey).
+const REF_LEVERS: { key:string; label:string; question:string; direction:'up'|'down'|null; context?:boolean; Icon:typeof Sun }[] = [
+  { key:'renewables_acceleration', label:'Renewables acceleration', direction:'up', Icon:Sun,
+    question:'Which countries scaled up renewable electricity, and how fast?' },
+  { key:'gas_dependence', label:'Gas dependence', direction:'down', Icon:Flame,
+    question:'Which countries reduced their reliance on gas for electricity?' },
+  { key:'efficiency', label:'Energy efficiency', direction:'down', Icon:Gauge,
+    question:'Which countries cut the electricity used per unit of GDP?' },
+  { key:'interconnection_imports', label:'Interconnection and imports', direction:null, Icon:ArrowLeftRight,
+    question:'How do peer countries use interconnection and electricity imports?' },
+  { key:'integration_flexibility', label:'Integration and flexibility', direction:null, context:true, Icon:Layers,
+    question:'Which countries integrate large shares of variable renewables?' },
+];
+const UNIT_LABELS: Record<string,string> = { percent_of_generation:'% of generation', percent_of_demand:'% of demand',
+  kWh_per_constant_usd:'kWh per constant USD' };
+// `context: true` = the headline indicator does not measure the lever itself (e.g. flexibility), so it is
+// shown in grey as background context with no good/bad judgement.
+const INDICATOR_LABELS: Record<string,string> = { renewables_share_electricity:'renewables share',
+  gas_share_electricity:'gas share', electricity_intensity_of_gdp:'electricity intensity of GDP',
+  net_electricity_imports_share_demand:'net imports share' };
+const ISO_TINTS = ['#00765e','#2d6ca8','#a85f0e','#7b4fc0','#c24458','#3f8788','#85642f'];
+const isoTint = (iso: string) => ISO_TINTS[Array.from(iso).reduce((a,c)=>a+c.charCodeAt(0),0) % ISO_TINTS.length];
+
+const fixed = (x: number, digits: number) => x.toLocaleString('en-US',{minimumFractionDigits:digits,maximumFractionDigits:digits});
+const unitLabel = (u: string|null) => u ? (UNIT_LABELS[u] || u.replaceAll('_',' ')) : '';
+const valueDigits = (u: string|null) => (u||'').startsWith('kWh') ? 2 : 1;
+const hasValues = (p?: RefPoint|null): p is RefPoint & {start_value:number;end_value:number} =>
+  !!p && p.start_value!==null && p.end_value!==null && Number.isFinite(p.start_value) && Number.isFinite(p.end_value);
+type Tone = 'good'|'bad'|'neutral';
+// Relative change in %, and whether it goes the right way for the lever (grey where direction is not a judgement).
+function change(p: RefPoint & {start_value:number;end_value:number}, direction: 'up'|'down'|null) {
+  const delta = p.end_value - p.start_value;
+  const pct = p.start_value!==0 ? delta/Math.abs(p.start_value)*100 : NaN;
+  const tone: Tone = direction===null || delta===0 ? 'neutral' : ((direction==='up')===(delta>0) ? 'good' : 'bad');
+  const points = (p.unit||'').startsWith('percent') ? delta : NaN;
+  return { delta, pct, tone, points };
+}
+function Trend({ delta }: { delta:number }) {
+  const Icon = delta>0 ? TrendingUp : delta<0 ? TrendingDown : Minus;
+  return <Icon size={15} aria-hidden="true"/>;
+}
+function ChangeLine({ p, direction }: { p:RefPoint & {start_value:number;end_value:number}; direction:'up'|'down'|null }) {
+  const c = change(p, direction);
+  const sign = c.delta>0 ? '+' : c.delta<0 ? '−' : '';
+  return <span className={`m3-ref-change m3-ref-tone-${c.tone}`}><Trend delta={c.delta}/>
+    {Number.isFinite(c.pct) ? `${sign}${Math.abs(c.pct)>=100?fixed(Math.abs(c.pct),0):fixed(Math.abs(c.pct),1)}%` : '—'}
+    {Number.isFinite(c.points)&&<small>({sign}{fixed(Math.abs(c.points),1)} pts)</small>}</span>;
+}
+function Figure({ p, direction, bad, context }: { p:RefPoint & {start_value:number;end_value:number}; direction:'up'|'down'|null; bad?:boolean; context?:boolean }) {
+  const d = valueDigits(p.unit), tone = context ? 'neutral' : change(p,direction).tone;
+  return <div className={`m3-ref-figure ${context?'m3-ref-context':''}`}>
+    {context&&<small className="m3-ref-context-label">Context: {p.indicator?(INDICATOR_LABELS[p.indicator]||p.indicator.replaceAll('_',' ')):'indicator'}</small>}
+    <div className="m3-ref-figure-row">
+      <span className="m3-ref-num">{fixed(p.start_value,d)}</span><ArrowRight size={18} aria-hidden="true"/>
+      <span className={`m3-ref-num ${bad&&!context?'m3-ref-tone-bad':`m3-ref-tone-${tone}`}`}>{fixed(p.end_value,d)}</span>
+      <ChangeLine p={p} direction={direction}/></div>
+    <small>{unitLabel(p.unit)} · {p.start_year} → {p.end_year}</small>
+  </div>;
+}
+
+// Text limited to three visible lines, with a "Show more" button only when it is actually cut.
+function ClampText({ children }: { children:string }) {
+  const ref = useRef<HTMLParagraphElement>(null);
+  const [open,setOpen] = useState(false);
+  const [clamped,setClamped] = useState(false);
+  useLayoutEffect(()=> {
+    const el = ref.current; if (!el) return;
+    const measure = () => { if (!open) setClamped(el.scrollHeight > el.clientHeight + 1); };
+    measure();
+    const observer = new ResizeObserver(measure); observer.observe(el);
+    return ()=>observer.disconnect();
+  },[children,open]);
+  return <>
+    <p ref={ref} className={open?'':'m3-ref-clamp'}>{children}</p>
+    {(clamped||open)&&<button type="button" className="m3-ref-link" onClick={()=>setOpen(o=>!o)}>{open?'Show less':'Show more'}</button>}
+  </>;
+}
+// "Verified: … Not verified: …" -> two lines. Text is split at the marker, never rewritten.
+function splitVerified(text: string): [string,string] {
+  for (const marker of ['Not verified:','Non vérifié :']) {
+    const i = text.indexOf(marker);
+    if (i>0) return [text.slice(0,i).trim(), text.slice(i).trim()];
+  }
+  return [text,''];
+}
+
+function EvidenceSource({ ev }: { ev: Row }) {
+  const pdf = rget(ev,'pdf_page'), printed = rget(ev,'printed_page_en','printed_page');
+  const original = rget(ev,'passage'), english = rget(ev,'passage_en');
+  const language = rget(ev,'passage_language');
+  const isSummary = rget(ev,'passage_type')==='summary'; // a summary is not a verbatim quote: no quote styling
+  // The original passage is always shown; the English translation only when the source is not already English.
+  const showTranslation = !!english && (language ? language!=='en' : english!==original);
+  const numeric = /^[\w.]{1,5}$/.test(printed);
+  const pages = [pdf&&`PDF p.${pdf}`, printed&&(numeric?`printed p.${printed}`:printed)].filter(Boolean).join(' · ')||'location not stated';
+  return <details className="m3-ref-source">
+    <summary><FileText size={15} aria-hidden="true"/>
+      <span className="m3-ref-doc-title" title={rget(ev,'document')}>{rget(ev,'document')}</span>
+      <span className="m3-ref-doc-pages">{pages}</span></summary>
+    <div className="m3-ref-source-body">
+      <p className="m3-ref-doc-full"><b>Document:</b> {rget(ev,'document')} <em>({pages})</em></p>
+      {original&&(isSummary
+        ?<div className="m3-ref-summary"><small>Summary of the source (not a direct quote)</small><p lang={language||undefined}>{original}</p></div>
+        :<blockquote lang={language||undefined}>{original}</blockquote>)}
+      {showTranslation&&<><small className="m3-ref-translation-label">English translation</small>
+        {isSummary?<div className="m3-ref-summary"><p>{english}</p></div>:<blockquote className="m3-ref-translation">{english}</blockquote>}</>}
+      {rget(ev,'supports_en','supports')&&<p><b>Supports:</b> {rget(ev,'supports_en','supports')}</p>}
+      {rget(ev,'limit_en','limit')&&<p><b>Source limit:</b> {rget(ev,'limit_en','limit')}</p>}
+    </div>
+  </details>;
+}
+
+function ReferencesTab({ refs, evidence, ranking }: { refs?: DS; evidence?: DS; ranking?: DS }) {
+  const [lever,setLever] = useState(REF_LEVERS[0].key);
+  const [values,setValues] = useState<RefValues|null>(null);
+  useEffect(()=> {
+    let mounted = true;
+    api<RefValues>('/m3/reference-values').then(v=>{if(mounted)setValues(v)}).catch(()=>{if(mounted)setValues(null)});
+    return ()=>{mounted=false};
+  },[]);
+  const rows = refs?.items ?? [];
+  if (!refs?.available || !rows.length) return <Empty name="Reference countries"/>;
+  const byEvidence = new Map((evidence?.items ?? []).map(e=>[rget(e,'evidence_id'),e]));
+  const verified = rows.filter(r=>rget(r,'status')==='VERIFIED').length;
+  const rejected = rows.filter(r=>rget(r,'status')==='REJECTED').length;
+  const countries = distinct(rows.map(r=>rget(r,'country'))).length;
+  const one = (c: string) => distinct(rows.map(r=>rget(r,c))).join(' / ') || '—';
+  const runStatus = one('run_status');
+  const comparedCount = (measure: string) => countCompared(ranking?.items ?? [], measure);
+  const current = REF_LEVERS.find(l=>l.key===lever) ?? REF_LEVERS[0];
+  const cards = rows.filter(r=>rget(r,'lever')===lever)
+    .sort((a,b)=>number(rget(a,'rank_in_measure'))-number(rget(b,'rank_in_measure')));
+  const pointOf = (id: string) => values?.items.find(i=>i.reference_id===id);
+  // Tunisia's value is shown once, in the lever header (same indicator and period as the lever's references).
+  const firstPoint = cards.map(r=>pointOf(rget(r,'reference_id'))).find(hasValues);
+  const tunisia = firstPoint ? values?.tunisia.find(t=>t.indicator===firstPoint.indicator &&
+    t.start_year===firstPoint.start_year && t.end_year===firstPoint.end_year) : undefined;
+  const tunisiaShown = hasValues(tunisia);
+  return <div className="m3-ref-tab">
+    <div className="m3-ref-status">
+      <span>References version <strong>{one('model_version')}</strong> · dataset <strong>{one('dataset_version')}</strong></span>
+      <span>Similarity run <strong>{one('source_similarity_run')}</strong></span>
+      <span>Execution <strong className={`m3-ref-badge ${runStatus==='SUCCEEDED'?'m3-ref-ok':'m3-ref-wait'}`}>{runStatus}</strong></span>
+    </div>
+    <div className="m3-ref-counters">
+      {[['Countries studied',countries],['References',rows.length],['Verified',verified],['Rejected',rejected]].map(([label,value])=>
+        <div className="m3-ref-counter" key={label}><span>{label}</span><strong>{value}</strong></div>)}
+    </div>
+    <div className="m3-ref-levers" role="group" aria-label="Levers">
+      {REF_LEVERS.map(l=>{
+        const inLever = rows.filter(r=>rget(r,'lever')===l.key);
+        const v = inLever.filter(r=>rget(r,'status')==='VERIFIED').length, x = inLever.filter(r=>rget(r,'status')==='REJECTED').length;
+        return <button type="button" key={l.key} className={`m3-ref-lever ${lever===l.key?'m3-ref-lever-on':''}`} onClick={()=>setLever(l.key)}>
+          <strong>{l.label}</strong><small>{v} verified · {x} rejected</small></button>;
+      })}
+    </div>
+    <section className="m3-ref-head" key={`head-${lever}`}>
+      <span className="m3-ref-head-icon"><current.Icon size={24} aria-hidden="true"/></span>
+      <div className="m3-ref-head-text"><h2>{current.label}</h2><p>{current.question}</p></div>
+      {tunisiaShown&&<div className="m3-ref-tunisia"><span>Tunisia</span><Figure p={tunisia} direction={current.direction} context={current.context}/></div>}
+    </section>
+    <div className="m3-warning">A plan proves a target, not an outcome. Always read the verified / not verified field.</div>
+    <div className="m3-ref-grid" key={lever}>
+      {cards.length?cards.map((r,index)=>{
+        const status = rget(r,'status'), isRejected = status==='REJECTED';
+        const ids = splitIds(rget(r,'evidence_id'));
+        const iso = rget(r,'country'), compared = comparedCount(rget(r,'distance_measure'));
+        const point = pointOf(rget(r,'reference_id'));
+        const scope = rget(r,'verified_scope_en','verified_scope_fr');
+        const [verifiedText, notVerifiedText] = splitVerified(scope);
+        const details = [
+          ['Similarity', `${measureLabel(rget(r,'distance_measure'))}: rank ${rget(r,'rank_in_measure')}${compared?` of ${compared}`:''} · distance ${pretty(number(rget(r,'distance')),3)} ${rget(r,'distance_unit_en','distance_unit')}`],
+          ['Evidence as written in the source file', rget(r,'data_evidence_en','data_evidence_fr')],
+          ['Transfer conditions', rget(r,'transfer_conditions_en','transfer_conditions_fr')],
+          ['Limit', rget(r,'limits_en','limits_fr')],
+          ['Verification to do', rget(r,'verification_todo_en','verification_todo_fr')],
+        ].filter(([,text])=>text);
+        return <article key={rget(r,'reference_id')} style={{animationDelay:`${index*45}ms`}}
+          className={`m3-ref-card ${isRejected?'m3-ref-card-rejected':''}`}>
+          <header>
+            <span className="m3-ref-iso" style={{background:isoTint(iso)}} aria-hidden="true">{iso}</span>
+            <div className="m3-ref-title"><h3>{rget(r,'country_name')||countryName(iso)}</h3>
+              <div className="m3-ref-pills">
+                <span className="m3-ref-pill">{rget(r,'role_en','role')}</span>
+                <span className="m3-ref-pill m3-ref-pill-rank" title={`${measureLabel(rget(r,'distance_measure'))}, rank ${rget(r,'rank_in_measure')}`}>
+                  #{rget(r,'rank_in_measure')}{compared?` of ${compared}`:''}</span></div></div>
+            <span className={`m3-ref-badge ${statusClass(status)}`}>{statusLabel(status)}</span>
+          </header>
+          {isRejected&&<div className="m3-ref-rejected"><strong>Not a model for this lever</strong><p>{scope}</p></div>}
+          <div className="m3-ref-field"><h4>Numerical evidence</h4>
+            {hasValues(point)?<Figure p={point} direction={current.direction} bad={isRejected} context={current.context}/>
+              :<p>{rget(r,'data_evidence_en','data_evidence_fr')}</p>}</div>
+          <div className="m3-ref-field"><h4>Document{ids.length>1?'s':''}</h4>
+            {ids.map(id=>{const ev=byEvidence.get(id);
+              return ev?<EvidenceSource key={id} ev={ev}/>:<p key={id} className="m3-ref-missing">Evidence {id} not found in the evidence file.</p>;})}</div>
+          {!isRejected&&<div className="m3-ref-field"><h4>Verified / not verified</h4>
+            <div className="m3-ref-check"><CircleCheck size={18} className="m3-ref-check-ok" aria-hidden="true"/><div><ClampText>{verifiedText}</ClampText></div></div>
+            {notVerifiedText&&<div className="m3-ref-check"><CircleDashed size={18} className="m3-ref-check-no" aria-hidden="true"/><div><ClampText>{notVerifiedText}</ClampText></div></div>}</div>}
+          {details.length>0&&<details className="m3-ref-more"><summary><span>Details</span><ChevronDown size={15} aria-hidden="true"/></summary>
+            <div className="m3-ref-more-body">{details.map(([label,text])=><div className="m3-ref-field" key={label}><h4>{label}</h4><p>{text}</p></div>)}</div></details>}
+        </article>;
+      }):<Empty name="References for this lever"/>}
+    </div>
+    <Provenance data={refs}/>
   </div>;
 }
 
@@ -407,7 +630,7 @@ export function M3BenchmarkPage() {
       </Panel><Panel title={`Details: ${countryName(country)}`}>
         {rankings.filter(r=>countryOf(r)===country).length?rankings.filter(r=>countryOf(r)===country).map((r,i)=><div className="m3-ranked-detail" key={i}>
           <small>{rget(r,'measure')==='structural'?'Structure':'Trajectory'}</small>
-          <strong>Rank {rget(r,'rank')} / 13</strong><p>{rget(r,'measure')==='structural'?'Standardized structural distance':'Demand-growth trajectory correlation'}: {pretty(number(rget(r,rget(r,'measure')==='structural'?'distance':'correlation')),3)}</p>
+          <strong>Rank {rget(r,'rank')}{countCompared(rankings,rget(r,'measure'))?` / ${countCompared(rankings,rget(r,'measure'))}`:''}</strong><p>{rget(r,'measure')==='structural'?'Standardized structural distance':'Demand-growth trajectory correlation'}: {pretty(number(rget(r,rget(r,'measure')==='structural'?'distance':'correlation')),3)}</p>
           {rget(r,'top5_share_tests')&&<span>Top-five stability: {rget(r,'top5_share_tests')}</span>}
         </div>):<p className="m3-note">Select a country on the chart. Tunisia is the comparison target and is not ranked among its own neighbors.</p>}
         <p className="m3-footnote">Structural distances and trajectory correlations use different units. No similarity percentage is calculated.</p>
@@ -480,6 +703,8 @@ export function M3BenchmarkPage() {
         {key:'best_true_forecast',title:'Best true forecast'},{key:'n_plis',title:'Folds'},
       ]}/></Panel>
     </>}
+
+    {section==='references'&&<ReferencesTab refs={data.references} evidence={data.reference_evidence} ranking={data.ranking}/>}
 
     <div className="m3-bottom-status"><ShieldCheck size={15}/>
       <span>Up to 14 countries · Indicative comparisons · No synthetic M3 data · Computations are performed by the models, not the browser</span>
