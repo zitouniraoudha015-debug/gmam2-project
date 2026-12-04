@@ -1,4 +1,4 @@
-"""TEIP M1 application adapter: model.py CSV outputs + unmodified what_if.py simulator.
+"""TEIP M1 application adapter: model.py CSV outputs + recursive XGBoost forecast + legacy What-If engine.
 
 All inputs/outputs live under TEIP/data. Importable from FastAPI and standalone.
 No synthetic numbers. No DB. No model fitting inside the frontend.
@@ -6,10 +6,7 @@ No synthetic numbers. No DB. No model fitting inside the frontend.
 from __future__ import annotations
 
 import argparse
-import subprocess
 import sys
-import tempfile
-import shutil
 import hashlib
 import csv
 import json
@@ -99,68 +96,32 @@ def _bundle(df, dataset_hash):
             'dataset_hash': dataset_hash}
 
 
-# Run the actual supplied interactive module in a separate process. Its paths
-# are overridden only inside that process; source files are never edited.
-_CHILD = """
-import importlib.util, sys
-from pathlib import Path
-spec = importlib.util.spec_from_file_location('teip_whatif_cli', sys.argv[1])
-module = importlib.util.module_from_spec(spec)
-spec.loader.exec_module(module)
-module.INPUT = Path(sys.argv[2])
-module.OUTPUT_DIR = Path(sys.argv[3])
-module.run_recursive_simulation()
-"""
-
-
+# Direct Python API: no stdin, subprocess, or temporary JSON dependency.
 def _engine(year, month, changes=None, *, publish_dir=None):
+    from .what_if import forecast_recursive
+    if changes:
+        raise ValueError('Use the legacy What-If engine for scenario changes')
+    digest = _dataset_hash()
+    forecast, base, model, feature_cols, _ = forecast_recursive(INPUT, year, month)
     target = f'{year:04d}-{month:02d}'
-    edits = changes or {}
-    lines = [target, 'oui' if edits else 'non']
-    for factor, value in edits.items():
-        lines.extend([factor, str(value)])
-    if edits:
-        lines.append('stop')
-    module = Path(__file__).resolve().with_name('what_if.py')
-    if not module.is_file():
-        raise FileNotFoundError(f'Missing simulator: {module}')
-    with tempfile.TemporaryDirectory(prefix='teip-m1-') as tmp:
-        folder = Path(tmp)
-        snapshot = folder / 'master_monthly.csv'
-        shutil.copyfile(INPUT, snapshot)
-        digest = hashlib.sha256(snapshot.read_bytes()).hexdigest()
-        if digest != _dataset_hash():
-            raise ValueError('Dataset changed while preparing simulator')
-        artifacts = folder / 'outputs'
-        try:
-            proc = subprocess.run([sys.executable, '-c', _CHILD, str(module), str(snapshot), str(artifacts)],
-                                  input='\n'.join(lines)+'\n', text=True, encoding='utf-8', errors='replace',
-                                  capture_output=True, timeout=180, cwd=str(module.parent),
-                                  env={**os.environ, 'PYTHONIOENCODING':'utf-8', 'MPLBACKEND':'Agg', 'OMP_NUM_THREADS':'2'})
-        except subprocess.TimeoutExpired as exc:
-            raise RuntimeError('what_if.py exceeded the 180-second execution timeout') from exc
-        if proc.returncode:
-            raise RuntimeError('what_if.py failed: '+(proc.stderr or proc.stdout)[-3000:])
-        result = json.loads((artifacts/'whatif_results.json').read_text(encoding='utf-8'))
-        forecast = pd.read_csv(artifacts/'recursive_forecast.csv')
-        base = pd.read_csv(artifacts/'baseline_features.csv').iloc[0].drop('month').to_dict()
-        if result['month'] != target or forecast.month.iloc[-1] != target:
-            raise RuntimeError('Simulator returned a different target month')
-        if not np.isfinite(forecast.forecast_gwh).all() or not np.isfinite([result['baseline_gwh'],result['scenario_gwh']]).all():
-            raise RuntimeError('Simulator produced nonfinite demand')
-        if not np.isclose(forecast.forecast_gwh.iloc[-1],result['baseline_gwh']):
-            raise RuntimeError('Simulator baseline outputs disagree')
-        for c,v in edits.items():
-            modified = pd.read_csv(artifacts/'scenario_features.csv').iloc[0]
-            if c not in modified or not np.isclose(float(modified[c]),v):
-                raise RuntimeError(f'Simulator did not apply {c}')
-        if digest != _dataset_hash():
-            raise ValueError('Dataset changed during simulation; retry')
-        if publish_dir is not None:
-            publish_dir.mkdir(parents=True, exist_ok=True)
-            for file in artifacts.iterdir():
-                if file.is_file(): shutil.copyfile(file,publish_dir/file.name)
-        return forecast, base, result
+    if forecast.empty or forecast.month.iloc[-1] != target:
+        raise RuntimeError('XGBoost returned a different target month')
+    if not np.isfinite(forecast.forecast_gwh).all():
+        raise RuntimeError('XGBoost produced nonfinite demand')
+    if digest != _dataset_hash():
+        raise ValueError('Dataset changed during forecasting; retry')
+    prediction = float(forecast.forecast_gwh.iloc[-1])
+    result = {'run_id': str(forecast.run_id.iloc[-1]), 'month': target,
+              'model': 'XGBoost', 'baseline_gwh': prediction,
+              'scenario_gwh': prediction, 'delta_gwh': 0.0,
+              'delta_pct': 0.0, 'changes': {}}
+    if publish_dir is not None:
+        publish_dir.mkdir(parents=True, exist_ok=True)
+        forecast.to_csv(publish_dir / 'recursive_forecast.csv', index=False)
+        pd.DataFrame([{'month': target, **base}]).to_csv(publish_dir / 'baseline_features.csv', index=False)
+        pd.DataFrame({'feature': feature_cols, 'importance': model.feature_importances_}).sort_values('importance', ascending=False).to_csv(publish_dir / 'feature_importance.csv', index=False)
+        _atomic_json(publish_dir / 'forecast_result.json', result)
+    return forecast, base, result
 
 
 def benchmark_outputs():
@@ -258,6 +219,24 @@ def latest_forecast() -> dict:
     return result
 
 
+def _v4_model_bundle(df, data_version: str):
+    from .whatif_engine.model_registry import load
+    from .whatif_engine.config import VERSION
+    from .whatif_engine.main import run as v4_run
+    model_path = OUTPUT / 'models' / 'whatif_response_model_v4.joblib'
+    stale = True
+    if model_path.is_file():
+        bundle = load(model_path)
+        stale = bundle.get('dataset_version') != data_version or bundle.get('model_version') != VERSION
+    if stale:
+        # Actual v4 trainer, not a replacement toy formula.
+        v4_run(['train', '--input', str(INPUT), '--output', str(OUTPUT)])
+    bundle = load(model_path)
+    if bundle.get('dataset_version') != data_version or bundle.get('model_version') != VERSION:
+        raise RuntimeError('Legacy response model provenance mismatch')
+    return bundle
+
+
 # Factor definitions reflect columns in master_monthly.csv. The heatwave
 # threshold/definition is source-dependent and is not inferred from column name.
 FACTOR_DETAILS = {
@@ -270,96 +249,108 @@ FACTOR_DETAILS = {
 
 
 def factors() -> dict:
-    df = _read_frame()
-    bundle = _bundle(df, _dataset_hash())
-    entries = []
-    for factor, (label, description, unit, integer) in FACTOR_DETAILS.items():
-        if factor not in bundle['features']:
+    from .whatif_engine.data_loader import load_data
+    from .whatif_engine.factor_registry import registry
+    frame, version, _ = load_data(INPUT)
+    entries = registry(frame)
+    for item in entries:
+        if item['factor'] not in FACTOR_DETAILS:
             continue
-        x = df[factor].dropna()
-        entries.append(dict(factor=factor, group={'temp_mean':'temperature','cdd_18':'cooling','hdd_18':'heating','heatwave_days':'heatwaves','precipitation_mm':'rainfall'}[factor], unit=unit, label=label, description=description, display_unit=unit, integer=integer, editable=True, observed_min=float(x.min()), observed_max=float(x.max()), status='ASSOCIATIONAL_MODEL_RESPONSE', evidence_type='learned_from_monthly_data', scenario_role='conditional_association'))
-    return {'demo':False,'model_version':MODEL_VERSION,'dataset_version':bundle['dataset_hash'],'factors':entries,'limitations':'Conditional XGBoost responses; not causal. Five app weather controls retained.'}
+        label, description, display_unit, integer = FACTOR_DETAILS[item['factor']]
+        item.update(label=label, description=description, display_unit=display_unit,
+                    integer=integer, scenario_role='conditional_association')
+    return {'demo': False, 'model_version': 'm1-whatif-weather',
+            'dataset_version': version, 'factors': entries,
+            'limitations': 'Five weather factors. Monthly observational associations, not causal effects.'}
 
 
 def factor_baseline(year: int, month: int) -> dict:
-    with _LOCK:
-        df = _read_frame()
-        bundle = _bundle(df, _dataset_hash())
-        target = pd.Timestamp(year=year, month=month, day=1)
-        if target > df.month.iloc[-1]:
-            _date_to_horizon(_series(df), year, month)
-        _, base, raw = _engine(year, month)
-        pred = raw['baseline_gwh']
-        values = {f:float(base[f]) for f in FACTOR_DETAILS if f in base}
-        observed = df[df.month.dt.month == month]
-        distribution = {}
-        for f,v in values.items():
-            x = observed[f].dropna()
-            distribution[f] = dict(min=float(x.min()),max=float(x.max()),mean=float(x.mean()),median=float(x.median()),count=len(x),default_edit_value=int(round(v)) if f=='heatwave_days' else v)
-        historical = target <= df.month.iloc[-1]
-        refs = df[(df.month.dt.year==2025)&(df.month.dt.month==month)]
-        source = 'HISTORICAL_OBSERVED_WEATHER' if historical else ('FUTURE_2025_REFERENCE' if not refs.empty else 'FUTURE_PREVIOUS_ROW_REFERENCE')
-        return _jsonable(dict(year=year,month=month,source=source,source_label='Recorded weather' if historical else '2025 reference or previous row fallback; not a weather forecast',values=values,month_support=distribution,reference_months=observed.month.dt.strftime('%Y-%m').tolist(),n_reference_months=len(observed),dataset_version=bundle['dataset_hash'],demo=False,baseline_gwh=pred))
+    """Expose the *same exact model baseline* with provenance and support ranges.
+
+    Future values are historical same-calendar-month climate averages, NOT a
+    meteorological forecast. Fractional heatwave-day baseline is valid as an
+    average only; selectable scenario values must be integers.
+    """
+    from .whatif_engine.data_loader import load_data
+    from .whatif_engine.feature_engineering import build_climatology
+    from .whatif_engine.baseline_builder import baseline
+    from .whatif_engine.config import SCENARIO_FACTORS
+    if not 1 <= month <= 12 or not 2020 <= year <= 2100:
+        raise ValueError('Invalid month/year')
+    df, version, _ = load_data(INPUT)
+    row, source = baseline(df, build_climatology(df), year, month)
+    values = {f: float(row[f].iloc[0]) for f in SCENARIO_FACTORS}
+    observed = df[df.month.dt.month == month]
+    reference_months = observed['month'].dt.strftime('%Y-%m').tolist()
+    distribution = {}
+    for f in SCENARIO_FACTORS:
+        x = pd.to_numeric(observed[f], errors='coerce').dropna()
+        distribution[f] = {
+            'min': float(x.min()), 'max': float(x.max()),
+            'mean': float(x.mean()), 'median': float(x.median()),
+            'count': int(len(x)),
+            'default_edit_value': int(round(values[f])) if f == 'heatwave_days' else values[f],
+        }
+    is_historical = source == 'HISTORICAL_OBSERVED_WEATHER'
+    return {'year': year, 'month': month, 'source': source,
+            'source_label': ('Recorded historical weather for selected month' if is_historical
+                             else 'Same-month historical averages; not a forecast for selected year'),
+            'values': values, 'month_support': distribution,
+            'reference_months': reference_months, 'n_reference_months': len(reference_months),
+            'dataset_version': version, 'demo': False}
 
 
-def run_whatif(year: int, month: int, changes: dict, *, allow_extrapolation: bool=False) -> dict:
+def run_whatif(year: int, month: int, changes: dict, *,
+                allow_extrapolation: bool = False) -> dict:
+    """Return XGBoost reference plus scenario-modified forecast, with honest model distinction.
+
+    v4 determines the delta, then the delta is applied to XGBoost target GWh.
+    The raw v4 baseline and forecast baseline are BOTH disclosed.
+    """
+    from .whatif_engine.data_loader import load_data
+    from .whatif_engine.scenario_simulator import simulate
     with _LOCK:
-        if not isinstance(changes,dict): raise ValueError('changes must be a JSON object')
         fc = run_forecast(year, month)
-        df = _read_frame()
-        bundle = _bundle(df, _dataset_hash())
-        if bundle['dataset_hash'] != fc['model_spec']['dataset_hash']:
-            raise ValueError('Dataset changed during forecast; retry')
-        base = fc['baseline_features']
-        baseline = fc['target_forecast_gwh']
-        warnings = ['Conditional XGBoost response, not causal. Future drivers copied from 2025 or previous row; calendar is approximate and Ramadan estimates cover 2026–2027 only.', 'Benchmark may include same-month target proxies. Future forecast accuracy is not established.']
-        applied = {}
-        edits = {}
-        groups = {'temp_mean':'temperature','cdd_18':'cooling','hdd_18':'heating','heatwave_days':'heatwaves','precipitation_mm':'rainfall'}
-        for f,v in changes.items():
-            if f not in FACTOR_DETAILS or f not in bundle['features']: raise ValueError(f'Unsupported app scenario factor: {f}')
-            v=float(v)
-            if not np.isfinite(v): raise ValueError(f'{f} must be finite')
-            if f!='temp_mean' and v<0: raise ValueError(f'{f} must be nonnegative')
-            if f=='heatwave_days' and (not v.is_integer() or v>pd.Period(year=year,month=month,freq='M').days_in_month): raise ValueError('Invalid heatwave days')
-            lo,hi=df[f].min(),df[f].max()
-            if not lo<=v<=hi:
-                if not allow_extrapolation: raise ValueError(f'{f} outside historical range [{lo},{hi}]')
-                warnings.append(f'{f} outside global historical range')
-            same=df.loc[df.month.dt.month==month,f]
-            if not same.min()<=v<=same.max(): warnings.append(f'{f} outside same-month historical range')
-            edits[f]=v
-            applied[f]=dict(baseline=_jsonable(base[f]),scenario=v,mode='LEARNED_MODEL_RESPONSE')
-        if set(edits)&{'temp_mean','cdd_18','hdd_18','heatwave_days'}:
-            warnings.append('Related weather features are held constant; check physical consistency of the scenario.')
+        df,version,_ = load_data(INPUT)
+        bundle = _v4_model_bundle(df, version)
+        if not isinstance(changes, dict):
+            raise ValueError('changes must be a JSON object')
+        from .whatif_engine.config import RAW_TO_DRIVER
+        unexpected = set(changes) - set(RAW_TO_DRIVER)
+        if unexpected:
+            raise ValueError(f'Unsupported scenario variables: {sorted(unexpected)}. Allowed: {list(RAW_TO_DRIVER)}')
+        raw, contributions = simulate(bundle, df, year, month, changes,
+                                      allow_extrapolation=allow_extrapolation)
+        delta = float(raw['delta_gwh'])
+        if not np.isfinite([delta, raw['baseline_gwh'], raw['scenario_gwh']]).all():
+            raise ValueError('Nonfinite legacy scenario output')
+        if not np.isclose(delta, float(raw['scenario_gwh']) - float(raw['baseline_gwh'])):
+            raise ValueError('Legacy scenario delta mismatch')
+        if _dataset_hash() != fc['model_spec']['dataset_hash']:
+            raise ValueError('Dataset changed during scenario; retry')
+        scenario_forecast = float(fc['target_forecast_gwh']) + delta
         run_id = _run_id('M1-WHATIF')
-        forecast, scenario_base, raw = _engine(year, month, edits, publish_dir=RUNS/run_id/'engine')
-        if not np.isclose(raw['baseline_gwh'],baseline):
-            raise RuntimeError('Forecast and scenario baselines disagree')
-        scenario = float(raw['scenario_gwh'])
-        delta = scenario-baseline
-        modified = {**scenario_base, **edits}
-        contributions = []
-        if len(edits)==1:
-            f=next(iter(edits))
-            contributions.append(dict(factor=f,factor_group=groups[f],delta_gwh=delta,method='single_factor_difference'))
-        elif len(edits)>1:
-            warnings.append('The standalone simulator returns a joint scenario effect, not individual Shapley contributions.')
-        result=dict(run_id=run_id,forecast_run_id=fc['run_id'],status='SUCCEEDED',demo=False,target_month=fc['target_month'],model_version=MODEL_VERSION,forecast_baseline_gwh=baseline,whatif_model_baseline_gwh=baseline,whatif_model_scenario_gwh=scenario,scenario_forecast_gwh=scenario,delta_gwh=delta,delta_pct_vs_forecast=100*delta/baseline if baseline else None,contributions=contributions,warnings=warnings,applied_changes=applied,points=[{**p,'scenario_gwh':scenario if p['month']==fc['target_month'] else None} for p in fc['points']])
-        run_dir=RUNS/run_id
-        _atomic_csv(run_dir/'whatif_contributions.csv',contributions or [dict(factor='joint_effect' if edits else 'no_changes',factor_group='none',delta_gwh=delta,method='joint_only' if edits else 'none')])
-        _atomic_csv(run_dir/'whatif_chart.csv',result['points'])
-        _atomic_json(run_dir/'whatif_result.json',{k:v for k,v in result.items() if k!='points'})
-        _atomic_csv(OUTPUT/'whatif_chart.csv',result['points'])
-        _atomic_json(OUTPUT/'app_whatif_latest.json',{k:v for k,v in result.items() if k!='points'})
-        # Publish exact shared-engine inputs and outputs separately from CLI files.
-        folder=OUTPUT/'what_if'/'app'
-        _atomic_csv(folder/'recursive_forecast.csv',forecast.to_dict('records'))
-        _atomic_csv(folder/'baseline_features.csv',[{'month':fc['target_month'],**base}])
-        _atomic_csv(folder/'scenario_features.csv',[{'month':fc['target_month'],**modified}])
-        summary=dict(run_id=run_id,month=fc['target_month'],model='XGBoost',baseline_gwh=baseline,scenario_gwh=scenario,delta_gwh=delta,delta_pct=result['delta_pct_vs_forecast'],changes=edits)
-        _atomic_json(folder/'whatif_results.json',summary)
-        _atomic_csv(folder/'whatif_results.csv',[{**summary,'changes':json.dumps(edits)}])
+        if scenario_forecast < 0: raise ValueError('Scenario produces negative forecast demand')
+        contribution_rows = contributions.to_dict(orient='records')
+        result = {'run_id': run_id, 'forecast_run_id': fc['run_id'], 'status': 'SUCCEEDED',
+                  'demo': False, 'target_month': fc['target_month'], 'model_version': 'xgboost_m1_cli_adapter_v1_plus_legacy_weather_delta',
+                  'forecast_baseline_gwh': float(fc['target_forecast_gwh']),
+                  'whatif_model_baseline_gwh': float(raw['baseline_gwh']),
+                  'whatif_model_scenario_gwh': float(raw['scenario_gwh']),
+                  'scenario_forecast_gwh': scenario_forecast, 'delta_gwh': delta,
+                  'delta_pct_vs_forecast': delta / float(fc['target_forecast_gwh']) * 100 if fc['target_forecast_gwh'] else None,
+                  'contributions': contribution_rows, 'warnings': raw['warnings'] + [
+                      'Scenario forecast = XGBoost forecast + weather-response delta; exploratory, not causal',
+                      'The separate v4 response model and M1 XGBoost use different baselines; its delta is anchored to M1 XGBoost for display'],
+                  'applied_changes': raw['applied_changes'],
+                  'points': [{**p, 'scenario_gwh': scenario_forecast if p['month'] == fc['target_month'] else None}
+                             for p in fc['points']]}
+        run_dir = RUNS / run_id
+        _atomic_csv(run_dir / 'whatif_contributions.csv', contribution_rows or [{'factor':'no_changes','factor_group':'none','delta_gwh':0.0,'method':'none'}])
+        _atomic_csv(run_dir / 'whatif_chart.csv', result['points'])
+        _atomic_json(run_dir / 'whatif_result.json', {k:v for k,v in result.items() if k != 'points'})
+        _atomic_csv(OUTPUT / 'whatif_chart.csv', result['points'])
+        _atomic_json(OUTPUT / 'app_whatif_latest.json', {k:v for k,v in result.items() if k != 'points'})
         return result
 
 
@@ -391,5 +382,8 @@ def main():
 
 
 if __name__=='__main__':
+    if not __package__:
+        sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+        __package__ = 'models.m1_forecast'
     # For direct execution, project root import works with -m from TEIP root.
     main()

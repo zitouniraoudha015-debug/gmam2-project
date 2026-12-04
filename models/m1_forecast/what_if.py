@@ -1,5 +1,6 @@
 """TEIP M1 recursive XGBoost simulator with CSV, JSON and PNG exports."""
 import os
+import sys
 import json
 from pathlib import Path
 from datetime import datetime, timezone
@@ -27,11 +28,11 @@ def save_plot(fig, name):
     plt.close(fig)
 
 
-def run_recursive_simulation():
-    OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
-    if not INPUT.is_file():
-        raise FileNotFoundError(f'Dataset introuvable : {INPUT}')
-    df = pd.read_csv(INPUT)
+def forecast_recursive(input_path, year, month):
+    """Pure programmatic forecast; same XGBoost training and recursive logic."""
+    if not Path(input_path).is_file():
+        raise FileNotFoundError(f'Dataset introuvable : {input_path}')
+    df = pd.read_csv(input_path)
     df['month'] = pd.to_datetime(df['month']).dt.to_period('M').dt.to_timestamp()
     df = df.sort_values('month').reset_index(drop=True)
     if df.month.duplicated().any() or len(pd.date_range(df.month.min(), df.month.max(), freq='MS')) != len(df):
@@ -44,12 +45,7 @@ def run_recursive_simulation():
     model_xgb = xgb.XGBRegressor(n_estimators=100, max_depth=3, learning_rate=0.05,
                                 subsample=0.8, colsample_bytree=0.8, random_state=42)
     model_xgb.fit(train_df[feature_cols], train_df.demand_gwh)
-    print('[OK] Modèle entraîné. Dernier mois:', df.month.max().strftime('%Y-%m'))
-    target_date_str = input('Mois cible (YYYY-MM) : ').strip()
-    try:
-        target_date = pd.Timestamp(datetime.strptime(target_date_str, '%Y-%m'))
-    except ValueError:
-        raise ValueError('Format attendu : YYYY-MM')
+    target_date = pd.Timestamp(year=int(year), month=int(month), day=1)
     last_hist_date = df.month.max()
     sim_df = df.copy()
     records = []
@@ -87,8 +83,21 @@ def run_recursive_simulation():
             records.append({'month':next_date.strftime('%Y-%m'), 'forecast_gwh':base_prediction,
                             'actual_gwh':None, 'is_future':True})
     run_id = datetime.now(timezone.utc).strftime('whatif_%Y%m%dT%H%M%SZ')
-    month = target_date.strftime('%Y-%m')
     forecast = pd.DataFrame(records).assign(run_id=run_id, model='XGBoost')
+    return forecast, base_data, model_xgb, feature_cols, df
+
+
+def run_recursive_simulation():
+    OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
+    target_date_str = input('Mois cible (YYYY-MM) : ').strip()
+    try:
+        target_date = pd.Timestamp(datetime.strptime(target_date_str, '%Y-%m'))
+    except ValueError:
+        raise ValueError('Format attendu : YYYY-MM')
+    forecast, base_data, model_xgb, feature_cols, df = forecast_recursive(INPUT, target_date.year, target_date.month)
+    base_prediction = float(forecast.forecast_gwh.iloc[-1])
+    run_id = str(forecast.run_id.iloc[-1])
+    month = target_date.strftime('%Y-%m')
     forecast.to_csv(OUTPUT_DIR/'recursive_forecast.csv', index=False)
     pd.DataFrame([{'month':month, **base_data}]).to_csv(OUTPUT_DIR/'baseline_features.csv', index=False)
     pd.DataFrame({'feature':feature_cols,'importance':model_xgb.feature_importances_}).sort_values('importance',ascending=False).to_csv(OUTPUT_DIR/'feature_importance.csv',index=False)
@@ -129,5 +138,19 @@ def run_recursive_simulation():
     print(f'[OK] Résultats : {OUTPUT_DIR}')
 
 
+def main(argv=None):
+    """No arguments: original interactive XGBoost. Legacy commands: old engine."""
+    argv = list(sys.argv[1:] if argv is None else argv)
+    if not argv or argv == ['forecast']:
+        return run_recursive_simulation()
+    if argv[0] not in {'validate', 'evaluate', 'train', 'analyze', 'simulate', 'all', '-h', '--help'}:
+        raise SystemExit('Expected forecast or legacy command: validate/evaluate/train/analyze/simulate/all')
+    if __package__:
+        from .whatif_engine.main import run
+    else:
+        from whatif_engine.main import run
+    return run(argv)
+
+
 if __name__ == '__main__':
-    run_recursive_simulation()
+    main()

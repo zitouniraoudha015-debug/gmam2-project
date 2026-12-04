@@ -1,2 +1,0 @@
-run_id,month,model,baseline_gwh,scenario_gwh,delta_gwh,delta_pct,changes
-M1-WHATIF-20261204T152335-ef80b329,2027-08,XGBoost,2258.89013671875,2281.73779296875,22.84765625,1.0114549565118898,"{""temp_mean"": 31.0}"

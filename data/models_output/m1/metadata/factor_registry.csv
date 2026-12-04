@@ -1,0 +1,6 @@
+factor,group,unit,observed_min,observed_max,status,editable,evidence_type
+temp_mean,temperature,°C,9.70672,32.176882,ASSOCIATIONAL_MODEL_RESPONSE,True,learned_from_monthly_data
+cdd_18,cooling,degree-days,0.0,439.483333,ASSOCIATIONAL_MODEL_RESPONSE,True,learned_from_monthly_data
+hdd_18,heating,degree-days,0.0,257.091667,ASSOCIATIONAL_MODEL_RESPONSE,True,learned_from_monthly_data
+heatwave_days,heatwaves,days,0.0,24.0,ASSOCIATIONAL_MODEL_RESPONSE,True,learned_from_monthly_data
+precipitation_mm,rainfall,mm,0.145833,99.616667,ASSOCIATIONAL_MODEL_RESPONSE,True,learned_from_monthly_data

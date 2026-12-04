@@ -1,0 +1,35 @@
+{
+  "run_id": "M1-WHATIF-20261204T170708-4031630d",
+  "forecast_run_id": "M1-FC-20261204T170708-685e24d4",
+  "status": "SUCCEEDED",
+  "demo": false,
+  "target_month": "2027-08",
+  "model_version": "xgboost_m1_cli_adapter_v1_plus_legacy_weather_delta",
+  "forecast_baseline_gwh": 2255.373046875,
+  "whatif_model_baseline_gwh": 2232.5394260826306,
+  "whatif_model_scenario_gwh": 2205.0622347692024,
+  "scenario_forecast_gwh": 2227.895855561572,
+  "delta_gwh": -27.477191313428193,
+  "delta_pct_vs_forecast": -1.2182991789983497,
+  "contributions": [
+    {
+      "factor": "precipitation_mm",
+      "factor_group": "rainfall",
+      "delta_gwh": -27.477191313428193,
+      "method": "exact_scenario_shapley"
+    }
+  ],
+  "warnings": [
+    "Future weather uses historical month means, not a meteorological forecast",
+    "precipitation_mm: outside historical observations for month 8; extrapolation warning",
+    "Scenario forecast = XGBoost forecast + weather-response delta; exploratory, not causal",
+    "The separate v4 response model and M1 XGBoost use different baselines; its delta is anchored to M1 XGBoost for display"
+  ],
+  "applied_changes": {
+    "precipitation_mm": {
+      "baseline": 3.9874999999999994,
+      "scenario": 25.0,
+      "mode": "LEARNED_MODEL_RESPONSE"
+    }
+  }
+}

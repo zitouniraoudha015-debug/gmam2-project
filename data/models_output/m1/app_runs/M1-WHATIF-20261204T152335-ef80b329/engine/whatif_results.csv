@@ -1,2 +1,0 @@
-run_id,month,model,baseline_gwh,scenario_gwh,delta_gwh,delta_pct,scenario_applied,changes,training_cutoff,assumptions
-whatif_20261204T152338Z,2027-08,XGBoost,2258.89013671875,2281.73779296875,22.84765625,1.0114549565118898,True,"{""temp_mean"": 31.0}",2026-01-01 (exclusive),"2025 reference rows; recursive lags; approximate calendar limited to 2026–2027; contextual values copied; conditional response, not causal"

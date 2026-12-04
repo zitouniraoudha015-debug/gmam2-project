@@ -1,2 +1,0 @@
-month,forecast_gwh,actual_gwh,is_future,run_id,model
-2026-06,1809.4453125,1811.0,False,whatif_20261204T150101Z,XGBoost
