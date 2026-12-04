@@ -91,4 +91,3 @@ month,demand_gwh,forecast_gwh,lower_80,upper_80,lower_95,upper_95,is_forecast
 2027-06,,1891.85888671875,,,,,True
 2027-07,,2421.60986328125,,,,,True
 2027-08,,2258.89013671875,,,,,True
-2027-09,,1865.7330322265625,,,,,True

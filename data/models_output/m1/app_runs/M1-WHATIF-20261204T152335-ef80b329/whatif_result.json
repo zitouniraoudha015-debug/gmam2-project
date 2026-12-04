@@ -1,0 +1,35 @@
+{
+  "run_id": "M1-WHATIF-20261204T152335-ef80b329",
+  "forecast_run_id": "M1-FC-20261204T152332-8a188a07",
+  "status": "SUCCEEDED",
+  "demo": false,
+  "target_month": "2027-08",
+  "model_version": "xgboost_m1_cli_adapter_v1",
+  "forecast_baseline_gwh": 2258.89013671875,
+  "whatif_model_baseline_gwh": 2258.89013671875,
+  "whatif_model_scenario_gwh": 2281.73779296875,
+  "scenario_forecast_gwh": 2281.73779296875,
+  "delta_gwh": 22.84765625,
+  "delta_pct_vs_forecast": 1.0114549565118898,
+  "contributions": [
+    {
+      "factor": "temp_mean",
+      "factor_group": "temperature",
+      "delta_gwh": 22.84765625,
+      "method": "single_factor_difference"
+    }
+  ],
+  "warnings": [
+    "Conditional XGBoost response, not causal. Future drivers copied from 2025 or previous row; calendar is approximate and Ramadan estimates cover 2026\u20132027 only.",
+    "Benchmark may include same-month target proxies. Future forecast accuracy is not established.",
+    "temp_mean outside same-month historical range",
+    "Related weather features are held constant; check physical consistency of the scenario."
+  ],
+  "applied_changes": {
+    "temp_mean": {
+      "baseline": 28.413844,
+      "scenario": 31.0,
+      "mode": "LEARNED_MODEL_RESPONSE"
+    }
+  }
+}

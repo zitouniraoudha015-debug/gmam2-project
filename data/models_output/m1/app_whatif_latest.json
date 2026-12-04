@@ -1,21 +1,21 @@
 {
-  "run_id": "M1-WHATIF-20261204T150720-248522c2",
-  "forecast_run_id": "M1-FC-20261204T150717-d806f2d2",
+  "run_id": "M1-WHATIF-20261204T152335-ef80b329",
+  "forecast_run_id": "M1-FC-20261204T152332-8a188a07",
   "status": "SUCCEEDED",
   "demo": false,
-  "target_month": "2027-09",
+  "target_month": "2027-08",
   "model_version": "xgboost_m1_cli_adapter_v1",
-  "forecast_baseline_gwh": 1865.7330322265625,
-  "whatif_model_baseline_gwh": 1865.7330322265625,
-  "whatif_model_scenario_gwh": 1905.283447265625,
-  "scenario_forecast_gwh": 1905.283447265625,
-  "delta_gwh": 39.5504150390625,
-  "delta_pct_vs_forecast": 2.119832492425945,
+  "forecast_baseline_gwh": 2258.89013671875,
+  "whatif_model_baseline_gwh": 2258.89013671875,
+  "whatif_model_scenario_gwh": 2281.73779296875,
+  "scenario_forecast_gwh": 2281.73779296875,
+  "delta_gwh": 22.84765625,
+  "delta_pct_vs_forecast": 1.0114549565118898,
   "contributions": [
     {
       "factor": "temp_mean",
       "factor_group": "temperature",
-      "delta_gwh": 39.5504150390625,
+      "delta_gwh": 22.84765625,
       "method": "single_factor_difference"
     }
   ],
@@ -27,7 +27,7 @@
   ],
   "applied_changes": {
     "temp_mean": {
-      "baseline": 25.992222,
+      "baseline": 28.413844,
       "scenario": 31.0,
       "mode": "LEARNED_MODEL_RESPONSE"
     }

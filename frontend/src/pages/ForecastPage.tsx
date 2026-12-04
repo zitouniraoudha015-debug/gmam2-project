@@ -19,8 +19,8 @@ type WhatIfResult = {
   warnings: string[]; points: MonthlyPoint[]; contributions: { factor: string; delta_gwh: number; method: string }[];
 };
 const names: Record<string, string> = {
-  temp_mean: 'Average temperature', cdd_18: 'Cooling degree days (>18°C)',
-  hdd_18: 'Heating degree days (<18°C)', heatwave_days: 'Heatwave days',
+  temp_mean: 'Average temperature', cdd_18: 'Cooling degree days (>18Â°C)',
+  hdd_18: 'Heating degree days (<18Â°C)', heatwave_days: 'Heatwave days',
   precipitation_mm: 'Rainfall',
 };
 const defaultDate = () => ({ year: 2027, month: 8 });
@@ -89,12 +89,12 @@ export function ForecastPage() {
   const latest = observed[observed.length - 1];
 
   return <>
-    <PageHeading title="M1 — Tunisia Electricity Demand" description="Historical measurements, on-demand SARIMAX forecasts, and What-If scenarios with five weather factors." />
+    <PageHeading title="M1 - Tunisia Electricity Demand" description="Historical measurements, on-demand XGBoost forecasts, and What-If scenarios with five weather factors." />
     <div className="stats-grid">
       <Stat label="Last observed month" value={last} subtitle="From master_monthly.csv" icon={Zap} />
-      <Stat label="Last observed demand" value={latest ? `${Number(latest.demand_gwh).toFixed(0)} GWh` : '—'} subtitle="Actual dataset; may include provisional readings" icon={TrendingUp} />
-      <Stat label="Forecast target" value={forecast.target_month || 'Not generated'} subtitle={forecast.run_id ? `Run ${forecast.run_id}` : 'Select a target month'} icon={BarChart3} tone="blue" />
-      <Stat label="Target forecast" value={forecast.target_forecast_gwh !== undefined ? `${forecast.target_forecast_gwh.toFixed(0)} GWh` : '—'} subtitle="SARIMAX model prediction" icon={TrendingUp} />
+      <Stat label="Last observed demand" value={latest ? `${Number(latest.demand_gwh).toFixed(0)} GWh` : '-'} subtitle="Actual dataset; may include provisional readings" icon={TrendingUp} />
+      <Stat label="Forecast target" value={forecast.target_month || 'Pending'} subtitle={forecast.run_id ? `Run ${forecast.run_id}` : 'Select a target month'} icon={BarChart3} tone="blue" />
+      <Stat label="Target forecast" value={forecast.target_forecast_gwh !== undefined ? `${forecast.target_forecast_gwh.toFixed(0)} GWh` : '-'} subtitle="XGBoost model prediction" icon={TrendingUp} />
     </div>
     <div className="forecast-layout">
       <Panel title="Observed demand and dynamic forecast" className="forecast-chart">
@@ -112,14 +112,14 @@ export function ForecastPage() {
           </select>
         </label>
         <button className="primary-button full" disabled={pending !== null} onClick={predict}>
-          <Play size={17}/>{pending === 'forecast' ? 'Running SARIMAX…' : 'Predict to selected month'}
+          <Play size={17}/>{pending === 'forecast' ? 'Running XGBoostâ€¦' : 'Predict to selected month'}
         </button>
         <p className="muted">Forecasts each intervening month from {last} to the selected target (maximum 60 months). Each click runs the actual M1 model and saves CSV results.</p>
         {forecast.run_id && <p className="muted">Last run: {forecast.run_id}</p>}
       </Panel>
     </div>
     <div className="forecast-layout">
-      <Panel title="What-If Engine — five weather factors">
+      <Panel title="What-If Engine - five weather factors">
         <p className="muted">Select a factor and enter its new absolute value. Leave other factors unchanged. Weather responses are learned from historical monthly data. These are conditional model associations, not causal effects.</p>
         {factorList.map((factor) => <div key={factor.factor} className="teip-factor-row">
           <label className="teip-factor-check">
@@ -132,23 +132,25 @@ export function ForecastPage() {
             onChange={e => setValues({ ...values, [factor.factor]: e.target.value })}/>
         </div>)}
         <button className="primary-button full" disabled={pending !== null} onClick={simulate}>
-          <RefreshCw size={17}/>{pending === 'scenario' ? 'Running What-If…' : 'Simulate selected factors'}
+          <RefreshCw size={17}/>{pending === 'scenario' ? 'Running What-Ifâ€¦' : 'Simulate selected factors'}
         </button>
-        <p className="muted">The weather-response delta is added to the SARIMAX target forecast. This is an exploratory hybrid scenario, not a causal prediction.</p>
+        <p className="muted">The scenario forecast is generated directly by XGBoost using modified weather features. This is a conditional model simulation, not a causal prediction.</p>
       </Panel>
       <Panel title="What-If results">
         {scenario ? <>
-          <div className="stats-grid"><div><strong>Baseline SARIMAX</strong><p>{scenario.forecast_baseline_gwh.toFixed(1)} GWh</p></div>
+          <div className="stats-grid"><div><strong>Baseline XGBoost</strong><p>{scenario.forecast_baseline_gwh.toFixed(1)} GWh</p></div>
           <div><strong>Scenario forecast</strong><p>{scenario.scenario_forecast_gwh.toFixed(1)} GWh</p></div>
           <div><strong>Demand change</strong><p>{scenario.delta_gwh >= 0 ? '+' : ''}{scenario.delta_gwh.toFixed(1)} GWh</p></div>
           <div><strong>Change (%)</strong><p>{scenario.delta_pct_vs_forecast.toFixed(2)}%</p></div></div>
           <p className="muted">Separate response-model baseline: {scenario.whatif_model_baseline_gwh.toFixed(1)} GWh.</p>
           <div className="table-scroll"><table><thead><tr><th>Factor</th><th>Attributed change (GWh)</th><th>Method</th></tr></thead>
           <tbody>{scenario.contributions.map((r) => <tr key={r.factor}><td>{names[r.factor] || r.factor}</td><td>{r.delta_gwh.toFixed(2)}</td><td>{r.method}</td></tr>)}</tbody></table></div>
-          {scenario.warnings.map((w,i) => <p key={i} className="muted">• {w}</p>)}
+          {scenario.warnings.map((w,i) => <p key={i} className="muted">â€¢ {w}</p>)}
         </> : <p className="muted">Choose your month and variables, then simulate. The chart will add a scenario marker on the selected target month.</p>}
       </Panel>
     </div>
     {error && <p className="form-error" role="alert">{error}</p>}
   </>;
 }
+
+
