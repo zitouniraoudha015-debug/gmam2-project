@@ -30,6 +30,11 @@ def test_m3_references_dataset_is_served():
     assert {r['run_status'] for r in refs} <= {'PARTIAL', 'SUCCEEDED'}
 
 
+def test_m3_run_status_is_a_single_value_for_the_file():
+    # the footer shows run_status (one value), never the per-row `status` column
+    assert len({r['run_status'] for r in _items('references')}) == 1
+
+
 def test_m3_rejected_reference_is_not_hidden():
     refs = _items('references')
     rejected = [r for r in refs if r['status'] == 'REJECTED']

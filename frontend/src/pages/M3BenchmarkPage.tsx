@@ -5,6 +5,7 @@ import { ArrowLeftRight, ArrowRight, ChevronDown, CircleCheck, CircleDashed, Dat
   Minus, RefreshCw, Search, ShieldCheck, Sun, TrendingDown, TrendingUp } from 'lucide-react';
 import { api, post } from '../lib/api';
 import { PageHeading, Panel } from '../components/UI';
+import { changeParts, fileName, otherVerifiedLevers, rankLabel } from '../lib/m3References';
 import '../m3-benchmark.css';
 
 type Row = Record<string, string | null>;
@@ -135,7 +136,7 @@ function Provenance({ data }: {data?:DS}) {
   if (!data?.available) return null;
   const m=data.metadata;
   return <div className="m3-provenance">
-    <span>Source: {data.source}</span>
+    <span>Source: {fileName(data.source)}</span>
     {m.run_id&&<span>Run: {m.run_id}</span>}
     {m.dataset_version&&<span>Dataset: {m.dataset_version}</span>}
     {m.model_version&&<span>Model: {m.model_version}</span>}
@@ -199,12 +200,16 @@ function Trend({ delta }: { delta:number }) {
   const Icon = delta>0 ? TrendingUp : delta<0 ? TrendingDown : Minus;
   return <Icon size={15} aria-hidden="true"/>;
 }
+// Shares: percentage points first and large, relative % small (hidden when the start value is below 2).
+// Other units (e.g. kWh per USD): the relative % is the main figure.
 function ChangeLine({ p, direction }: { p:RefPoint & {start_value:number;end_value:number}; direction:'up'|'down'|null }) {
-  const c = change(p, direction);
+  const c = change(p, direction), parts = changeParts(p.start_value, p.end_value, p.unit);
   const sign = c.delta>0 ? '+' : c.delta<0 ? '−' : '';
+  const pctText = Number.isFinite(parts.pct) ? `${sign}${Math.abs(parts.pct)>=100?fixed(Math.abs(parts.pct),0):fixed(Math.abs(parts.pct),1)}%` : '—';
+  const pointsFirst = Number.isFinite(parts.points);
   return <span className={`m3-ref-change m3-ref-tone-${c.tone}`}><Trend delta={c.delta}/>
-    {Number.isFinite(c.pct) ? `${sign}${Math.abs(c.pct)>=100?fixed(Math.abs(c.pct),0):fixed(Math.abs(c.pct),1)}%` : '—'}
-    {Number.isFinite(c.points)&&<small>({sign}{fixed(Math.abs(c.points),1)} pts)</small>}</span>;
+    {pointsFirst?`${sign}${fixed(Math.abs(parts.points),1)} pts`:pctText}
+    {pointsFirst&&parts.showPct&&<small>({pctText})</small>}</span>;
 }
 function Figure({ p, direction, bad, context }: { p:RefPoint & {start_value:number;end_value:number}; direction:'up'|'down'|null; bad?:boolean; context?:boolean }) {
   const d = valueDigits(p.unit), tone = context ? 'neutral' : change(p,direction).tone;
@@ -242,6 +247,14 @@ function splitVerified(text: string): [string,string] {
     if (i>0) return [text.slice(0,i).trim(), text.slice(i).trim()];
   }
   return [text,''];
+}
+
+// run_status is a single value for the whole file (never the per-row `status` column).
+function ExecutionBadge({ status }: { status: string }) {
+  const partial = status==='PARTIAL';
+  const label = partial ? 'Partial execution' : status==='SUCCEEDED' ? 'Execution succeeded' : `Execution: ${status}`;
+  return <strong className={`m3-ref-badge ${status==='SUCCEEDED'?'m3-ref-ok':'m3-ref-wait'}`}
+    title={partial?'Pagination of some documents is still to be confirmed.':undefined}>{label}</strong>;
 }
 
 function EvidenceSource({ ev }: { ev: Row }) {
@@ -300,7 +313,7 @@ function ReferencesTab({ refs, evidence, ranking }: { refs?: DS; evidence?: DS; 
     <div className="m3-ref-status">
       <span>References version <strong>{one('model_version')}</strong> · dataset <strong>{one('dataset_version')}</strong></span>
       <span>Similarity run <strong>{one('source_similarity_run')}</strong></span>
-      <span>Execution <strong className={`m3-ref-badge ${runStatus==='SUCCEEDED'?'m3-ref-ok':'m3-ref-wait'}`}>{runStatus}</strong></span>
+      <span><ExecutionBadge status={runStatus}/></span>
     </div>
     <div className="m3-ref-counters">
       {[['Countries studied',countries],['References',rows.length],['Verified',verified],['Rejected',rejected]].map(([label,value])=>
@@ -309,9 +322,10 @@ function ReferencesTab({ refs, evidence, ranking }: { refs?: DS; evidence?: DS; 
     <div className="m3-ref-levers" role="group" aria-label="Levers">
       {REF_LEVERS.map(l=>{
         const inLever = rows.filter(r=>rget(r,'lever')===l.key);
-        const v = inLever.filter(r=>rget(r,'status')==='VERIFIED').length, x = inLever.filter(r=>rget(r,'status')==='REJECTED').length;
+        const count = (s: string) => inLever.filter(r=>rget(r,'status')===s).length;
+        const undecided = inLever.filter(r=>!['VERIFIED','REJECTED'].includes(rget(r,'status'))).length;
         return <button type="button" key={l.key} className={`m3-ref-lever ${lever===l.key?'m3-ref-lever-on':''}`} onClick={()=>setLever(l.key)}>
-          <strong>{l.label}</strong><small>{v} verified · {x} rejected</small></button>;
+          <strong>{l.label}</strong><small>{count('VERIFIED')} verified · {count('REJECTED')} rejected{undecided>0&&` · ${undecided} not yet decided`}</small></button>;
       })}
     </div>
     <section className="m3-ref-head" key={`head-${lever}`}>
@@ -320,6 +334,7 @@ function ReferencesTab({ refs, evidence, ranking }: { refs?: DS; evidence?: DS; 
       {tunisiaShown&&<div className="m3-ref-tunisia"><span>Tunisia</span><Figure p={tunisia} direction={current.direction} context={current.context}/></div>}
     </section>
     <div className="m3-warning">A plan proves a target, not an outcome. Always read the verified / not verified field.</div>
+    <p className="m3-ref-legend">green = favourable change for this lever, red = unfavourable, grey = context</p>
     <div className="m3-ref-grid" key={lever}>
       {cards.length?cards.map((r,index)=>{
         const status = rget(r,'status'), isRejected = status==='REJECTED';
@@ -332,9 +347,10 @@ function ReferencesTab({ refs, evidence, ranking }: { refs?: DS; evidence?: DS; 
           ['Similarity', `${measureLabel(rget(r,'distance_measure'))}: rank ${rget(r,'rank_in_measure')}${compared?` of ${compared}`:''} · distance ${pretty(number(rget(r,'distance')),3)} ${rget(r,'distance_unit_en','distance_unit')}`],
           ['Evidence as written in the source file', rget(r,'data_evidence_en','data_evidence_fr')],
           ['Transfer conditions', rget(r,'transfer_conditions_en','transfer_conditions_fr')],
-          ['Limit', rget(r,'limits_en','limits_fr')],
-          ['Verification to do', rget(r,'verification_todo_en','verification_todo_fr')],
+          ['Transfer precautions', rget(r,'limits_en','limits_fr')],
+          // verification_todo is an internal team note: deliberately not shown.
         ].filter(([,text])=>text);
+        const stillVerified = isRejected ? otherVerifiedLevers(rows, r) : [];
         return <article key={rget(r,'reference_id')} style={{animationDelay:`${index*45}ms`}}
           className={`m3-ref-card ${isRejected?'m3-ref-card-rejected':''}`}>
           <header>
@@ -343,10 +359,13 @@ function ReferencesTab({ refs, evidence, ranking }: { refs?: DS; evidence?: DS; 
               <div className="m3-ref-pills">
                 <span className="m3-ref-pill">{rget(r,'role_en','role')}</span>
                 <span className="m3-ref-pill m3-ref-pill-rank" title={`${measureLabel(rget(r,'distance_measure'))}, rank ${rget(r,'rank_in_measure')}`}>
-                  #{rget(r,'rank_in_measure')}{compared?` of ${compared}`:''}</span></div></div>
+                  {rankLabel(rget(r,'rank_in_measure'),compared,rget(r,'distance_measure'))}</span></div></div>
             <span className={`m3-ref-badge ${statusClass(status)}`}>{statusLabel(status)}</span>
           </header>
-          {isRejected&&<div className="m3-ref-rejected"><strong>Not a model for this lever</strong><p>{scope}</p></div>}
+          {isRejected&&<div className="m3-ref-rejected"><strong>Not a model for this lever</strong><p>{scope}</p>
+            {stillVerified.length>0&&<p className="m3-ref-remains">{rget(r,'country_name')||countryName(iso)} remains verified for:{' '}
+              {stillVerified.map((key,i)=><span key={key}>{i>0&&', '}<button type="button" className="m3-ref-link" onClick={()=>setLever(key)}>
+                {REF_LEVERS.find(l=>l.key===key)?.label??key.replaceAll('_',' ')}</button></span>)}</p>}</div>}
           <div className="m3-ref-field"><h4>Numerical evidence</h4>
             {hasValues(point)?<Figure p={point} direction={current.direction} bad={isRejected} context={current.context}/>
               :<p>{rget(r,'data_evidence_en','data_evidence_fr')}</p>}</div>
@@ -361,7 +380,12 @@ function ReferencesTab({ refs, evidence, ranking }: { refs?: DS; evidence?: DS; 
         </article>;
       }):<Empty name="References for this lever"/>}
     </div>
-    <Provenance data={refs}/>
+    <div className="m3-provenance">
+      <span>Source: {fileName(refs.source)}</span>
+      {one('run_id')!=='—'&&<span>Run: {one('run_id')}</span>}
+      <span>Dataset: {one('dataset_version')}</span><span>Model: {one('model_version')}</span>
+      <ExecutionBadge status={runStatus}/>
+    </div>
   </div>;
 }
 
