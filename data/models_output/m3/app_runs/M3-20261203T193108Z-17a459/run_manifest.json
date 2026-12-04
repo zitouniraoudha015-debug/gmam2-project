@@ -1,0 +1,28 @@
+{
+  "run_id": "M3-20261203T193108Z-17a459",
+  "status": "SUCCEEDED",
+  "reason": "manual",
+  "created_utc": "2026-12-03T19:31:08.315032+00:00",
+  "finished_utc": "2026-12-03T19:34:18.845985+00:00",
+  "current_step": null,
+  "input_fingerprint": "281f23037e38b4f1",
+  "dataset_version": "281f23037e38b4f1",
+  "model_version": "M3 pipeline orchestration 2.0",
+  "scripts": [
+    {
+      "script": "country_profiler.py",
+      "log": "data\\models_output\\m3\\app_runs\\M3-20261203T193108Z-17a459\\country_profiler.log",
+      "status": "SUCCEEDED"
+    },
+    {
+      "script": "country_similarity.py",
+      "log": "data\\models_output\\m3\\app_runs\\M3-20261203T193108Z-17a459\\country_similarity.log",
+      "status": "SUCCEEDED"
+    },
+    {
+      "script": "dynamic_benchmark.py",
+      "log": "data\\models_output\\m3\\app_runs\\M3-20261203T193108Z-17a459\\dynamic_benchmark.log",
+      "status": "SUCCEEDED"
+    }
+  ]
+}

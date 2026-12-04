@@ -1,0 +1,15 @@
+{
+  "run_id": "whatif_20261204T150101Z",
+  "month": "2026-06",
+  "model": "XGBoost",
+  "baseline_gwh": 1809.4453125,
+  "scenario_gwh": 1864.5352783203125,
+  "delta_gwh": 55.0899658203125,
+  "delta_pct": 3.0445775531175387,
+  "scenario_applied": true,
+  "changes": {
+    "temp_mean": 33.0
+  },
+  "training_cutoff": "2026-01-01 (exclusive)",
+  "assumptions": "2025 reference rows; recursive lags; approximate calendar limited to 2026–2027; contextual values copied; conditional response, not causal"
+}

@@ -1,0 +1,12 @@
+{
+  "run_id": "M1-WHATIF-20261204T150720-248522c2",
+  "month": "2027-09",
+  "model": "XGBoost",
+  "baseline_gwh": 1865.7330322265625,
+  "scenario_gwh": 1905.283447265625,
+  "delta_gwh": 39.5504150390625,
+  "delta_pct": 2.119832492425945,
+  "changes": {
+    "temp_mean": 31.0
+  }
+}

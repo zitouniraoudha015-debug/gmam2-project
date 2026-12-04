@@ -1,9 +1,0 @@
-{
-  "run_id": "m1whatif-20261112T233808Z-d1b36d52ae6f",
-  "dataset_version": "d1b36d52ae6f",
-  "model_version": "m1-whatif-v6.0",
-  "alpha": 1.0,
-  "interpretation": "associational, not causal",
-  "economic_effects": "not identified",
-  "baseline": "seasonal controls + driver deviations"
-}
