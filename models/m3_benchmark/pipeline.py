@@ -248,8 +248,11 @@ def _execute(script: str, run_dir: Path, step: str = 'all', timeout: int = 1800)
     if script == 'dynamic_benchmark.py':
         args += ['--step', step]
     log = run_dir / f'{path.stem}.log'
+    # Group scripts print accented text; with stdout redirected to a file Python would otherwise use the
+    # Windows locale encoding (cp1252/cp1256) and crash with UnicodeEncodeError.
+    env = {**os.environ, 'PYTHONUTF8': '1', 'PYTHONIOENCODING': 'utf-8'}
     with log.open('w', encoding='utf-8') as handle:
-        completed = subprocess.run(args, cwd=str(HERE), stdout=handle,
+        completed = subprocess.run(args, cwd=str(HERE), stdout=handle, env=env,
                                    stderr=subprocess.STDOUT, timeout=timeout, check=False)
     if completed.returncode:
         tail = log.read_text(encoding='utf-8', errors='replace')[-2500:]
