@@ -135,6 +135,8 @@ def dataset(name: str, *, limit: int = 10000, country: str | None = None,
         'columns': cols, 'total': total, 'truncated': truncated or total > limit,
         'source': str(path.relative_to(ROOT)) if path.is_relative_to(ROOT) else str(path),
         'metadata': metadata, 'demo': False,
+        # when the results file was last written (the page shows it when the run id carries no date)
+        'modified_utc': datetime.fromtimestamp(path.stat().st_mtime, timezone.utc).isoformat() if path.is_file() else None,
     }
 
 

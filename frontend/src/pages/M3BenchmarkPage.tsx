@@ -8,12 +8,13 @@ import { PageHeading, Panel } from '../components/UI';
 import { changeParts, fileName, otherVerifiedLevers, rankLabel } from '../lib/m3References';
 import { clusterSentence, forecastSentence, isRetained, profileSentence, referencesSentence, robustnessSentence, shockAcrossCounts,
   shockSentence, similarityGroups, similaritySentence, stabilityByYear, translateGroupDescription } from '../lib/m3Insights';
-import { formatValue, indicatorLabel } from '../lib/m3Display';
+import { THEMES, formatNumber, formatValue, indicatorLabel, indicatorTheme, indicatorsByTheme, provenanceDetails, provenanceLine,
+  ROLE_LABELS, translateHighlight, unitDecimals, unitName } from '../lib/m3Display';
 import '../m3-benchmark.css';
 
 type Row = Record<string, string | null>;
 type DS = { name: string; available: boolean; items: Row[]; total: number; columns: string[]; source: string;
-  truncated: boolean; metadata: Record<string, string>; demo: false };
+  truncated: boolean; metadata: Record<string, string>; demo: false; modified_utc?: string | null };
 type Run = { run_id: string; status: string; reason?: string; created_utc?: string; finished_utc?: string;
   current_step?: string; input_fingerprint?: string; error?: string; warning?: string };
 type Overview = { input_available: boolean; input_changed_since_run: boolean; bootstrap_ready: boolean;
@@ -53,26 +54,6 @@ const pretty = (x: number, digits=2) => Number.isFinite(x) ? x.toLocaleString('e
 const countryOf = (r:Row) => rget(r,'country','pays');
 const countryName = (iso: string, _row?: Row) => ISO_NAMES[iso] || iso;
 
-// Dataset *_fr narrative fields remain intact in the CSVs. UI summaries do not
-// expose untranslated narratives or fabricate a translation at display time.
-const displayEnglishLabel = (raw: string): string => {
-  const known: Record<string,string> = {
-    region:'Region',role:'Country role',country_name:'Country',group:'Cluster',
-    electricity_demand:'Electricity demand',electricity_demand_gwh:'Electricity demand (GWh)',
-    population:'Population',gdp_per_capita:'GDP per capita',gas_share:'Gas share',
-    renewables_share:'Renewables share',carbon_intensity:'Carbon intensity'
-  };
-  return known[raw] || raw.replaceAll('_',' ').replace(/\b\w/g,c=>c.toUpperCase());
-};
-const displayEnglishText = (raw: string): string => {
-  const known: Record<string,string> = {
-    'Afrique du Nord':'North Africa','Europe':'Europe','Afrique':'Africa',
-    'Pays étudié':'Target country','Pays comparateur':'Comparison country',
-    'pays cible':'Target country','comparateur':'Comparison country'
-  };
-  return known[raw] || (raw ? 'Description available in source CSV' : '—');
-};
-
 const englishChoice = (v:string) => ({annuel:'Annual',mensuel:'Monthly',annual:'Annual',monthly:'Monthly',
   all_years:'All years',toutes_annees:'All years',toutes_periodes:'All periods',all_periods:'All periods',
   excl_2020_2022:'Excluding 2020 and 2022',hors_2020_2022:'Excluding 2020 and 2022'} as Record<string,string>)[v] || v.replaceAll('_',' ');
@@ -91,10 +72,13 @@ const SHOCK_METHODS: Record<string,string> = {pre_choc_8ans:'8 years before the 
 const DIR_COLORS: Record<string,string> = {baisse:'#5f86b0',hausse:'#d9a441',stable:'#c5d0d5'};
 const DIR_WORDS: Record<string,string> = {baisse:'below trend',hausse:'above trend',stable:'within trend'};
 const CLASS_COLORS: Record<string,string> = {global:'#3678bb',national:'#e5a146',partiel:'#8d62d1',partial:'#8d62d1',tunisia_stable:'#62b99f'};
-type Fmt = ((v:string)=>string) & { raw?: boolean };
+type Fmt = ((v:string,row?:Row)=>string) & { raw?: boolean };
 type Col = { key:string; title:string; format?:Fmt; exportFormat?:(v:string)=>string };  // exportFormat: label used in the CSV instead of the cell text
 // Number with a fixed number of decimals (consistent columns); exported raw, not rounded.
 const fx = (digits:number):Fmt => Object.assign((v:string)=>{const n=number(v);return Number.isFinite(n)?n.toLocaleString('en-US',{minimumFractionDigits:digits,maximumFractionDigits:digits}):v},{raw:true});
+// Number rounded for the unit of its row (shares 1 decimal, kWh per person 0, ratios 2…); exported raw.
+const byUnit = (getUnit:(row?:Row)=>string|null|undefined, minDecimals=0):Fmt => Object.assign((v:string,row?:Row)=>{const n=number(v);
+  return Number.isFinite(n)?formatNumber(n,Math.max(unitDecimals(getUnit(row)),minDecimals)):v},{raw:true});
 const pct0:Fmt = Object.assign((v:string)=>`${pretty(number(v)*100,0)} %`,{raw:true});
 const yesNo = (v:string) => ['True','true'].includes(v)?'Yes':['False','false'].includes(v)?'No':v;
 const qualityLabel = (v:string) => ({observed:'Observed',provisional:'Provisional'} as Record<string,string>)[v] || v;
@@ -135,7 +119,7 @@ function DownloadButton({ filename, rows, columns: shown }: { filename:string;ro
     const header = shown ? shown.map(c=>c.title) : columns;
     const cell = (row:Row,col:string) => { const raw=row[col]??''; const c=shown?.find(x=>x.key===col);
       if (c?.exportFormat && raw!=='') return c.exportFormat(String(raw));
-      return c?.format && !c.format.raw && raw!=='' ? c.format(String(raw)) : raw; };
+      return c?.format && !c.format.raw && raw!=='' ? c.format(String(raw),row) : raw; };
     const quote = (x:unknown) => `"${String(x??'').replaceAll('"','""')}"`;
     const csv = [header.map(quote).join(','), ...rows.map(row=>columns.map(col=>quote(cell(row,col))).join(','))].join('\r\n');
     const url = URL.createObjectURL(new Blob(['\ufeff'+csv],{type:'text/csv;charset=utf-8'}));
@@ -164,20 +148,15 @@ function DataGrid({ rows, columns, label }: {rows:Row[];columns:Col[];label:stri
     <div className="m3-table-scroll"><table className="m3-table"><thead><tr>{columns.map(c=><th key={c.key}>
       <button onClick={()=>{setDescending(sortKey===c.key?!descending:false);setSortKey(c.key)}}>
         {c.title}{sortKey===c.key?' ↕':''}</button></th>)}</tr></thead><tbody>
-      {data.slice(0,150).map((r,i)=><tr key={i}>{columns.map(c=><td key={c.key} title={r[c.key]??''}>{r[c.key]!=null&&r[c.key]!==''?(c.format?c.format(String(r[c.key])):r[c.key]):'—'}</td>)}</tr>)}
+      {data.slice(0,150).map((r,i)=><tr key={i}>{columns.map(c=><td key={c.key} title={r[c.key]??''}>{r[c.key]!=null&&r[c.key]!==''?(c.format?c.format(String(r[c.key]),r):r[c.key]):'—'}</td>)}</tr>)}
       </tbody></table></div>
     <p className="m3-footnote">{Math.min(data.length,150)} of {data.length} filtered rows · Click a column heading to sort.</p>
   </div>;
 }
 function Provenance({ data }: {data?:DS}) {
   if (!data?.available) return null;
-  const m=data.metadata;
   return <div className="m3-provenance">
-    <span>Source: {fileName(data.source)}</span>
-    {m.run_id&&<span>Run: {m.run_id}</span>}
-    {m.dataset_version&&<span>Dataset: {m.dataset_version}</span>}
-    {m.model_version&&<span>Model: {m.model_version}</span>}
-    {(m.status||m.run_status)&&<span>Status: {m.status||m.run_status}</span>}
+    <span className="m3-provenance-main" title={provenanceDetails(data.metadata,fileName(data.source))}>{provenanceLine(data.metadata,data.modified_utc??undefined)}</span>
     {data.truncated&&<strong>Results truncated: narrow your filters</strong>}
   </div>;
 }
@@ -188,10 +167,10 @@ type RefPoint = { indicator: string|null; unit: string|null; start_year: number|
   start_value: number|null; end_value: number|null };
 type RefValues = { available: boolean; items: (RefPoint & { reference_id: string; country: string })[]; tunisia: RefPoint[] };
 
-const INDICATOR_COLS: Col[] = [{key:'country',title:'Country',format:countryCell},
-  {key:'indicator',title:'Indicator',format:v=>v.replaceAll('_',' ')},{key:'mean_window',title:'2010–2024 average',format:fx(2)},
-  {key:'unit',title:'Unit',format:v=>unitLabel(v)},{key:'rank_high_to_low',title:'Rank'},
-  {key:'trend_per_year',title:'Trend / year',format:fx(2)},{key:'diff_vs_tun',title:'Difference vs Tunisia',format:fx(2)},
+const indicatorCols = (window:string): Col[] => [{key:'country',title:'Country',format:countryCell},
+  {key:'indicator',title:'Indicator',format:indicatorLabel},{key:'mean_window',title:`${window} average`,format:byUnit(r=>r?.unit)},
+  {key:'unit',title:'Unit',format:unitName},{key:'rank_high_to_low',title:'Rank (1 = highest)'},
+  {key:'trend_per_year',title:'Trend / year',format:byUnit(r=>r?.unit,1)},{key:'diff_vs_tun',title:'Difference vs Tunisia',format:byUnit(r=>r?.unit)},
   {key:'coverage',title:'Coverage',format:fx(2)}];
 const SIMILARITY_COLS: Col[] = [{key:'country',title:'Country',format:countryCell},{key:'measure',title:'Measure',format:v=>measureLabel(v)},
   {key:'rank',title:'Rank'},{key:'distance',title:'Distance',format:fx(3)},{key:'correlation',title:'Correlation',format:fx(3)},
@@ -267,7 +246,7 @@ function ChangeLine({ p, direction }: { p:RefPoint & {start_value:number;end_val
 function Figure({ p, direction, bad, context }: { p:RefPoint & {start_value:number;end_value:number}; direction:'up'|'down'|null; bad?:boolean; context?:boolean }) {
   const d = valueDigits(p.unit), tone = context ? 'neutral' : change(p,direction).tone;
   return <div className={`m3-ref-figure ${context?'m3-ref-context':''}`}>
-    {context&&<small className="m3-ref-context-label">Context: {p.indicator?(INDICATOR_LABELS[p.indicator]||p.indicator.replaceAll('_',' ')):'indicator'}</small>}
+    {context&&<small className="m3-ref-context-label">Context: {p.indicator?(INDICATOR_LABELS[p.indicator]||indicatorLabel(p.indicator).toLowerCase()):'indicator'}</small>}
     <div className="m3-ref-figure-row">
       <span className="m3-ref-num">{fixed(p.start_value,d)}</span><ArrowRight size={18} aria-hidden="true"/>
       <span className={`m3-ref-num ${bad&&!context?'m3-ref-tone-bad':`m3-ref-tone-${tone}`}`}>{fixed(p.end_value,d)}</span>
@@ -511,7 +490,18 @@ export function M3BenchmarkPage() {
   const indicatorNames=distinct(indicators.map(r=>rget(r,'indicator'))).sort();
   const metric=indicator||indicatorNames[0]||'';
   const metricRows=indicators.filter(r=>rget(r,'indicator')===metric && Number.isFinite(number(r.mean_window)));
+  const windowRow=metricRows[0]||indicators[0];
+  const windowLabel=windowRow&&rget(windowRow,'window_start')&&rget(windowRow,'window_end')?`${rget(windowRow,'window_start')}–${rget(windowRow,'window_end')}`:'';
   const countryProfile=profiles.filter(r=>countryOf(r)===country);
+  // Country profile card: identity from countries_reference.csv, values from country_profiles.csv (the window averages).
+  const refRow=vals(data,'data_quality').find(r=>countryOf(r)===country);
+  const identity:[string,string][]=refRow?([['Country',`${rget(refRow,'country_name')||countryName(country)} (${country})`],['Region',rget(refRow,'region')],
+    ['Role in the comparison',ROLE_LABELS[rget(refRow,'role')]||rget(refRow,'role')],['Comparison window',windowLabel],
+    ['Data check',[rget(refRow,'data_gate'),rget(refRow,'data_gate_reason')].filter(Boolean).join(' · ')]] as [string,string][]).filter(([,v])=>v):[];
+  const keyRows=countryProfile.filter(r=>rget(r,'section')==='key_indicators');
+  const keyThemes=([...THEMES,'Other'] as string[]).map(theme=>({theme,rows:keyRows.filter(r=>indicatorTheme(rget(r,'field'))===theme)})).filter(g=>g.rows.length);
+  const frenchKey=Object.fromEntries(profiles.filter(r=>rget(r,'section')==='key_indicators').map(r=>[rget(r,'label'),rget(r,'field')]));
+  const highlights=countryProfile.filter(r=>rget(r,'section')==='highlights').map(r=>translateHighlight(rget(r,'label'),rget(r,'text'),frenchKey)).filter((x):x is string=>!!x);
   const isRunning=refreshing||['RUNNING','QUEUED'].includes(runState||'');
   // Counts come from the loaded data (fall back to the run summary), never hard-coded.
   const nCountries=countryCodes.length||overview?.summary.countries||0;
@@ -555,12 +545,12 @@ export function M3BenchmarkPage() {
   };
   const metricUnit=rget(metricRows[0]||{},'unit');
   const indicatorsOption:Record<string,unknown>={
-    tooltip:{trigger:'axis',axisPointer:{type:'shadow'},valueFormatter:(v:unknown)=>`${pretty(Number(v),2)} ${metricUnit}`},
-    grid:{left:115,right:36,top:25,bottom:38},
-    xAxis:{type:'value',name:metricUnit,...axisStyle},
+    tooltip:{trigger:'axis',axisPointer:{type:'shadow'},valueFormatter:(v:unknown)=>formatValue(Number(v),metricUnit)},
+    grid:{left:115,right:36,top:25,bottom:56},
+    xAxis:{type:'value',name:unitName(metricUnit),nameLocation:'middle',nameGap:30,...axisStyle},
     yAxis:{type:'category',inverse:true,data:metricRows.map(r=>countryName(countryOf(r))),...axisStyle},
     dataZoom:[{type:'inside',yAxisIndex:0}],
-    series:[{name:metric,type:'bar',barWidth:15,data:metricRows.map(r=>({country:countryOf(r),
+    series:[{name:indicatorLabel(metric),type:'bar',barWidth:15,data:metricRows.map(r=>({country:countryOf(r),
       value:number(r.mean_window),itemStyle:{color:countryOf(r)==='TUN'?'#006f5d':
         countryOf(r)===country?'#eea44d':'#7cb9ad'}}))}],
   };
@@ -675,6 +665,7 @@ export function M3BenchmarkPage() {
     : referencesSentence(vals(data,'references'));
   const groupDescription=translateGroupDescription(rget(selectedCluster||{},'group_description_fr'));
   const groupK3Description=translateGroupDescription(rget(selectedCluster||{},'group_k3_description_fr'));
+  const unitByIndicator:Record<string,string>=Object.fromEntries(indicators.map(r=>[rget(r,'indicator'),rget(r,'unit')]));
   const groupRows=selectedCluster?vals(data,'group_profiles').filter(r=>rget(r,'k')===rget(selectedCluster,'k')&&rget(r,'group')===rget(selectedCluster,'group')):[];
 
   return <div className="m3-workspace">
@@ -726,8 +717,8 @@ export function M3BenchmarkPage() {
       </div>
       {groupRows.length>0&&<Panel title={`Cluster ${rget(selectedCluster||{},'group')} — average of each variable`}>
         <DataGrid label={`m3_cluster_${rget(selectedCluster||{},'group')}_averages`} rows={groupRows}
-          columns={[{key:'variable',title:'Variable',format:v=>v.replaceAll('_',' ').replace(/^./,c=>c.toUpperCase())},
-            {key:'mean',title:'Cluster average',format:fx(2)},{key:'mean_z',title:'Standardized (z-score)',format:fx(2)}]}/>
+          columns={[{key:'variable',title:'Variable',format:indicatorLabel},
+            {key:'mean',title:'Cluster average',format:(v,row)=>formatValue(number(v),unitByIndicator[rget(row||{},'variable')])},{key:'mean_z',title:'Standardized (z-score)',format:fx(2)}]}/>
         <p className="m3-footnote">Countries in this cluster: {rget(groupRows[0],'countries').split(';').filter(Boolean).map(c=>countryName(c)).join(', ')}. The z-score compares the cluster with the average of all countries: above 0 = above average, below 0 = below average.</p>
       </Panel>}
       <div className="m3-two-columns"><Panel title="Nearest countries — structural distance">
@@ -742,20 +733,28 @@ export function M3BenchmarkPage() {
 
     {section==='profiles'&&<>
       <div className="m3-toolbar">{countryPicker}<label className="m3-labeled-select m3-select-wide">Indicator
-        <select value={metric} onChange={e=>setIndicator(e.target.value)}>{indicatorNames.map(x=><option value={x} key={x}>{x.replaceAll('_',' ')}</option>)}</select></label>
-        <DownloadButton rows={metricRows} columns={INDICATOR_COLS} filename={`m3_indicator_${metric}.csv`}/></div>
-      <div className="m3-main-grid"><Panel title={`Compare countries · ${metric.replaceAll('_',' ')}`}>
+        <select value={metric} onChange={e=>setIndicator(e.target.value)}>{indicatorsByTheme(indicatorNames).map(g=><optgroup key={g.theme} label={g.theme}>{g.keys.map(x=><option value={x} key={x}>{indicatorLabel(x)}</option>)}</optgroup>)}</select></label>
+        <DownloadButton rows={metricRows} columns={indicatorCols(windowLabel)} filename={`m3_indicator_${metric}.csv`}/></div>
+      <div className="m3-main-grid"><Panel title={`Compare countries · ${indicatorLabel(metric)}`}>
         {metricRows.length?<Chart option={indicatorsOption} height={510} onClick={e=>{if(e.data?.country)setCountry(e.data.country)}}/>:<Empty name="Indicator benchmark"/>}
         <Provenance data={data.indicators}/>
       </Panel><Panel title={`Country profile — ${countryName(country)}`}>
-        {countryProfile.length?<div className="m3-profile-list">{countryProfile.slice(0,30).map((r,i)=><div className="m3-profile-item" key={i}>
-          <span>{displayEnglishLabel(rget(r,'field','label'))}</span><strong>{rget(r,'value') ? (Number.isFinite(number(rget(r,'value'))) ? [pretty(number(rget(r,'value')),2),unitLabel(rget(r,'unit'))].filter(Boolean).join(' ') : displayEnglishText(rget(r,'value'))) : displayEnglishText(rget(r,'text'))}</strong>
-          {rget(r,'rank')&&<small>Rank {rget(r,'rank')} / {rget(r,'n_countries')}</small>}
-        </div>)}</div>:<Empty name="Country profile"/>}
+        {identity.length||keyRows.length?<>
+          <div className="m3-profile-list">
+            {identity.map(([k,v])=><div className="m3-profile-item" key={k}><span>{k}</span><strong>{v}</strong></div>)}
+            {keyThemes.map(g=><div className="m3-profile-theme" key={g.theme}><h4>{g.theme}</h4>
+              {g.rows.map(r=><div className="m3-profile-item" key={rget(r,'field')}><span>{indicatorLabel(rget(r,'field'))}</span>
+                <strong>{formatValue(number(rget(r,'value')),rget(r,'unit'))}</strong>
+                {rget(r,'rank')&&<small>Rank {rget(r,'rank')} of {rget(r,'n_countries')} (1 = highest)</small>}</div>)}</div>)}
+          </div>
+          {keyRows.length>0&&<p className="m3-footnote">Values are {windowLabel||'window'} averages. Rank 1 = the highest value among the {rget(keyRows[0],'n_countries')||'compared'} countries.</p>}
+          {highlights.length>0&&<div className="m3-profile-highlights"><h4>Where {countryName(country)} stands out</h4>
+            <ul>{highlights.map(h=><li key={h}>{h}</li>)}</ul></div>}
+        </>:<Empty name="Country profile"/>}
         <Provenance data={data.profiles}/>
       </Panel></div>
       <Panel title="Comparison table — value, rank, trend and coverage"><DataGrid label="m3_indicator_comparison" rows={metricRows}
-        columns={INDICATOR_COLS}/>
+        columns={indicatorCols(windowLabel)}/>
         <p className="m3-footnote">Average values and coverage are read from country_benchmark.csv. Coverage below 0.8 is insufficient for a robust comparison.</p>
       </Panel>
     </>}
@@ -814,7 +813,7 @@ export function M3BenchmarkPage() {
       <Panel title="The same shock in all countries">
         <div className="m3-toolbar m3-toolbar-secondary"><div className="m3-chip-row">{shockYears.map(y=>
           <FilterButton key={y} selected={y===acrossYearEff} onClick={()=>setAcrossYear(y)}>{y}</FilterButton>)}</div>
-          <span className="m3-toolbar-hint">Retained configuration: eight years before the shock{acrossThreshold?`, ±${acrossThreshold} % threshold`:''}.</span></div>
+          <span className="m3-toolbar-hint">Retained configuration: eight years before the shock{acrossThreshold?`, ±${acrossThreshold} % threshold`:''}. This chart always shows all countries: the country selector at the top does not apply to it.</span></div>
         {acrossRows.length?<Chart option={acrossOption} height={Math.max(300,acrossRows.length*27+92)}/>:<Empty name="Cross-country shock comparison"/>}
         <div className="m3-ref-legend">
           <span className="m3-legend-item"><i style={{background:DIR_COLORS.baisse}}/>Below trend</span>
