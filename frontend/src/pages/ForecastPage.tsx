@@ -89,12 +89,12 @@ export function ForecastPage() {
   const latest = observed[observed.length - 1];
 
   return <>
-    <PageHeading title="M1 - Tunisia Electricity Demand" description="Historical measurements, on-demand XGBoost forecasts, and What-If scenarios with five weather factors." />
+    <PageHeading title="M1 - Tunisia Electricity Demand" description="Historical measurements, on-demand SARIMAX forecasts, and What-If scenarios with five weather factors." />
     <div className="stats-grid">
       <Stat label="Last observed month" value={last} subtitle="From master_monthly.csv" icon={Zap} />
       <Stat label="Last observed demand" value={latest ? `${Number(latest.demand_gwh).toFixed(0)} GWh` : '-'} subtitle="Actual dataset; may include provisional readings" icon={TrendingUp} />
       <Stat label="Forecast target" value={forecast.target_month || 'Pending'} subtitle={forecast.run_id ? `Run ${forecast.run_id}` : 'Select a target month'} icon={BarChart3} tone="blue" />
-      <Stat label="Target forecast" value={forecast.target_forecast_gwh !== undefined ? `${forecast.target_forecast_gwh.toFixed(0)} GWh` : '-'} subtitle="XGBoost model prediction" icon={TrendingUp} />
+      <Stat label="Target forecast" value={forecast.target_forecast_gwh !== undefined ? `${forecast.target_forecast_gwh.toFixed(0)} GWh` : '-'} subtitle="SARIMAX model prediction" icon={TrendingUp} />
     </div>
     <div className="forecast-layout">
       <Panel title="Observed demand and dynamic forecast" className="forecast-chart">
@@ -112,7 +112,7 @@ export function ForecastPage() {
           </select>
         </label>
         <button className="primary-button full" disabled={pending !== null} onClick={predict}>
-          <Play size={17}/>{pending === 'forecast' ? 'Running XGBoostâ€¦' : 'Predict to selected month'}
+          <Play size={17}/>{pending === 'forecast' ? 'Running SARIMAX...' : 'Predict to selected month'}
         </button>
         <p className="muted">Forecasts each intervening month from {last} to the selected target (maximum 60 months). Each click runs the actual M1 model and saves CSV results.</p>
         {forecast.run_id && <p className="muted">Last run: {forecast.run_id}</p>}
@@ -134,11 +134,11 @@ export function ForecastPage() {
         <button className="primary-button full" disabled={pending !== null} onClick={simulate}>
           <RefreshCw size={17}/>{pending === 'scenario' ? 'Running What-Ifâ€¦' : 'Simulate selected factors'}
         </button>
-        <p className="muted">The scenario forecast is generated directly by XGBoost using modified weather features. This is a conditional model simulation, not a causal prediction.</p>
+        <p className="muted">The weather-response delta is added to the SARIMAX target forecast. This is an exploratory hybrid scenario, not a causal prediction.</p>
       </Panel>
       <Panel title="What-If results">
         {scenario ? <>
-          <div className="stats-grid"><div><strong>Baseline XGBoost</strong><p>{scenario.forecast_baseline_gwh.toFixed(1)} GWh</p></div>
+          <div className="stats-grid"><div><strong>Baseline SARIMAX</strong><p>{scenario.forecast_baseline_gwh.toFixed(1)} GWh</p></div>
           <div><strong>Scenario forecast</strong><p>{scenario.scenario_forecast_gwh.toFixed(1)} GWh</p></div>
           <div><strong>Demand change</strong><p>{scenario.delta_gwh >= 0 ? '+' : ''}{scenario.delta_gwh.toFixed(1)} GWh</p></div>
           <div><strong>Change (%)</strong><p>{scenario.delta_pct_vs_forecast.toFixed(2)}%</p></div></div>

@@ -1,0 +1,28 @@
+{
+  "run_id": "m1_20261205T151736Z",
+  "status": "SUCCEEDED",
+  "input_path": "C:\\Users\\Adam\\Desktop\\TEIP\\data\\models_input\\m1\\master_monthly.csv",
+  "output_path": "C:\\Users\\Adam\\Desktop\\TEIP\\data\\models_output\\m1",
+  "source_period": [
+    "2020-01",
+    "2026-06"
+  ],
+  "observations": 78,
+  "holdout_months": 6,
+  "forecast_horizon_months": 12,
+  "model": "univariate SARIMAX",
+  "order": [
+    1,
+    1,
+    0
+  ],
+  "seasonal_order": [
+    1,
+    0,
+    0,
+    12
+  ],
+  "warning": "Prediction intervals are model-based and not independently calibrated. No exogenous covariates are modeled.",
+  "note": "The final holdout is excluded from backtest tuning. No missing months are imputed.",
+  "created_utc": "2026-12-05T15:17:38.546137+00:00"
+}

@@ -1,4 +1,4 @@
-﻿import ReactECharts from 'echarts-for-react';
+import ReactECharts from 'echarts-for-react';
 import type { Anomaly, Country, MixPart, MonthlyPoint, Scenario } from '../types';
 import { numeric } from '../types';
 
@@ -54,7 +54,7 @@ export function DemandChart({ points, anomalies = [], height = 255 }: {
         tooltip: { show: false }, silent: true },
       { name: 'Historical', type: 'line', data: observed, symbol: 'none', smooth: 0.22,
         lineStyle: { width: 2.6, color: '#005b51' }, z: 5 },
-      { name: 'XGBoost forecast', type: 'line', data: continuation,
+      { name: 'SARIMAX forecast', type: 'line', data: continuation,
         symbol: 'none', smooth: 0.25, lineStyle: { color: '#2fb44c', type: 'dashed', width: 2.5 }, z: 6 },
       { name: 'What-if target', type: 'scatter', symbolSize: 13, z: 9,
         data: points.filter((p) => Number.isFinite(numeric((p as MonthlyPoint & { scenario_gwh?: number | null }).scenario_gwh))).map((p) => ({

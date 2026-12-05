@@ -1,4 +1,4 @@
-﻿import {
+import {
   Activity,
   ArrowRight,
   BarChart3,
@@ -28,7 +28,7 @@ export function PredictionPage() {
       <div className="stats-grid">
         <Stat label="Analytical modules" value="4" subtitle="Independent model pipelines" icon={Zap} />
         <Stat label="Synthetic previews" value="0" subtitle="None: M1â€“M4 read real outputs" icon={BarChart3} />
-        <Stat label="M1 run support" value="Enabled" subtitle="Recursive XGBoost forecasting and What-If simulation" icon={CheckCircle2} tone="blue" />
+        <Stat label="M1 run support" value="Enabled" subtitle="SARIMAX forecasting and Ridge-based What-If simulation" icon={CheckCircle2} tone="blue" />
         <Stat label="RAG integration" value="Scaffold" subtitle="Source index not connected" icon={Database} tone="purple" />
       </div>
       <div className="model-launch-grid">
