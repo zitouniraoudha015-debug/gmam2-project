@@ -1,0 +1,37 @@
+# TEI search query templates for news/event discovery (skeleton).
+# Consumed by src/news_intelligence/discovery once implemented.
+# Languages: English, French, Arabic (original text preserved; extracted
+# fields normalized to English downstream — see docs/architecture.md).
+
+queries:
+  energy_general:
+    en: ["Tunisia electricity", "Tunisia power grid", "STEG Tunisia"]
+    fr: ["Tunisie électricité", "STEG Tunisie", "réseau électrique Tunisie"]
+    ar: ["كهرباء تونس", "الشركة التونسية للكهرباء والغاز"]
+
+  climate_events:
+    en: ["Tunisia heatwave", "Tunisia drought", "Tunisia storm"]
+    fr: ["canicule Tunisie", "sécheresse Tunisie", "tempête Tunisie"]
+    ar: ["موجة حر تونس", "جفاف تونس"]
+
+  regulatory_policy:
+    en: ["Tunisia energy subsidy", "Tunisia energy law", "Tunisia electricity tariff"]
+    fr: ["subvention énergie Tunisie", "loi énergie Tunisie", "tarif électricité Tunisie"]
+    ar: ["دعم الطاقة تونس", "تعريفة الكهرباء تونس"]
+
+  infrastructure:
+    en: ["Tunisia power plant", "Tunisia solar project", "Tunisia gas pipeline"]
+    fr: ["centrale électrique Tunisie", "projet solaire Tunisie", "gazoduc Tunisie"]
+    ar: ["محطة كهرباء تونس", "مشروع طاقة شمسية تونس"]
+
+  economic_shocks:
+    en: ["Tunisia economic crisis", "Tunisia currency devaluation", "Tunisia IMF"]
+    fr: ["crise économique Tunisie", "dévaluation dinar Tunisie", "Tunisie FMI"]
+    ar: ["أزمة اقتصادية تونس", "صندوق النقد الدولي تونس"]
+
+notes:
+  status: PLANNED
+  caveat: >
+    These are candidate query templates only. They have not been run
+    against any discovery source. Query effectiveness, language coverage,
+    and false-positive rates are all unverified.

@@ -1,0 +1,59 @@
+# TEI historical research configuration — mode C (full range, real sources).
+# This config is NOT used in this session (only `audit` runs). It exists so
+# the structure is ready when acquisition modules are implemented.
+
+run_mode: historical_research
+
+logging_level: INFO
+
+output_dir: outputs
+data_test_dir: data/test  # unused in this mode, kept for schema consistency
+
+network:
+  enabled: true
+  mocking: false
+  request_limit_per_source: 0  # 0 = no artificial cap; rate limiting is per-domain (see src/fetch)
+
+date_range:
+  start: "2011-01-01"
+  end: "TO_VERIFY"  # resolved at run time to latest available data
+
+enabled_sources:
+  - nasa_power
+  - open_meteo_historical
+  - era5_cds
+  - noaa_ghcn
+  - world_bank_api
+  - imf_sdmx
+  - ilostat
+  - fred
+  - world_bank_pink_sheet
+  - eia_open_data
+  - gdelt_doc
+  - gdelt_gkg
+  - media_cloud
+  - wayback_cdx
+  - common_crawl_news
+  - acled
+  - ins_tunisia
+  - bct
+  - steg
+  - ministry_industry_mines_energy
+  - jort
+  - tunisian_newspapers_fr_ar
+
+max_articles: 0  # 0 = no cap (full historical research mode)
+
+input_paths:
+  m1_master_monthly: ../scripts/modele_M1/master_monthly_tunisia.csv
+  m1_forecast_monthly: ../scripts/modele_M1/forecast_monthly_tunisia.csv
+  m2_consumption_clean: ../scripts/M2/M2_imen/data/processed/consommation_monthly_clean.csv
+  m2_production_clean: ../scripts/M2/M2_imen/data/processed/production_monthly_clean.csv
+  m3_country_benchmark: ../scripts/M3/country_benchmark.csv
+
+llm:
+  provider: ""  # set via TEI_LLM_PROVIDER env var, never hard-coded here
+  model: ""
+
+synthetic_data_allowed: false
+synthetic_data_label: SYNTHETIC

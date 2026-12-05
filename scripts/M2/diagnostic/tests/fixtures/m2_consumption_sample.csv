@@ -1,0 +1,3 @@
+date,conso_gwh_clean,data_flag,provenance_flag,data_note,source,raw_row
+2011-01-01,1200.5,OK,OBSERVED,,SYNTHETIC_FIXTURE,1
+2011-02-01,1150.2,OK,OBSERVED,,SYNTHETIC_FIXTURE,2

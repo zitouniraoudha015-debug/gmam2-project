@@ -1,0 +1,73 @@
+# TEI controlled taxonomy (Step 8 design rules, encoded here as config).
+# Consumed by src/news_intelligence/classification and src/event_analysis
+# once implemented. This is a controlled vocabulary — code must validate
+# against it, not invent new categories ad hoc.
+
+event_categories:
+  - CLIMATE
+  - ECONOMIC
+  - POLITICAL
+  - GEOPOLITICAL
+  - ENERGY_MARKET
+  - REGULATORY
+  - INFRASTRUCTURE
+  - INDUSTRIAL
+  - SOCIAL
+  - INTERNATIONAL_AGREEMENT
+  - OTHER
+
+tunisia_relevance_labels:
+  - DIRECT_TUNISIA_IMPACT
+  - REGIONAL_IMPACT
+  - GLOBAL_INDIRECT_IMPACT
+  - CONTEXTUAL_ONLY
+  - UNKNOWN
+
+verification_statuses:
+  - UNVERIFIED
+  - PARTIALLY_VERIFIED
+  - VERIFIED
+  - CONFLICTING_EVIDENCE
+  - REJECTED
+  # LLM output alone is NEVER sufficient to reach VERIFIED.
+
+event_lifecycle_stages:
+  - PROPOSAL
+  - ANNOUNCEMENT
+  - ADOPTION
+  - PUBLICATION
+  - IMPLEMENTATION
+  - CANCELLATION
+
+relationship_interpretation_statuses:
+  - HYPOTHESIS_ONLY
+  - TEMPORAL_ASSOCIATION
+  - STATISTICAL_ASSOCIATION
+  - ROBUST_ASSOCIATION
+  - CAUSAL_EVIDENCE
+  # CAUSAL_EVIDENCE requires a defensible causal identification strategy,
+  # documented in docs/limitations.md and the specific analysis output.
+
+data_type_labels:
+  - OBSERVED
+  - PREDICTED
+  - OPTIMIZED
+  - SIMULATED
+  - DERIVED
+
+impact_hypothesis_targets:
+  - CONSUMPTION
+  - PRODUCTION
+  # An event's hypothesized impact on consumption and production must be
+  # recorded and evaluated separately; one does not imply the other.
+
+source_fetch_statuses:
+  - OK
+  - UNAVAILABLE
+  - BLOCKED
+  - FAILED
+
+languages_supported:
+  - en
+  - fr
+  - ar

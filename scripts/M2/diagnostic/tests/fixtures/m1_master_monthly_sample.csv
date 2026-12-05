@@ -1,0 +1,4 @@
+month,demand_gwh,demand_provisional
+2024-01,1500.0,False
+2024-02,1400.0,False
+2024-03,1600.0,True

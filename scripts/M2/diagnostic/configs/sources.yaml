@@ -1,0 +1,409 @@
+# TEI source registry (Step 3).
+# Schema fields are defined in src/source_registry/schema.py.
+# All entries have status: PLANNED — no acquisition logic is implemented yet.
+# expected_start is TO_VERIFY unless a value has been explicitly confirmed
+# from the provider's own documentation (none have been in this session).
+# robots_txt_status is TO_CHECK for every scraper/API until the fetch layer
+# actually checks it at runtime.
+
+sources:
+  # --- Climate ---
+  - source_id: nasa_power
+    name: NASA POWER
+    category: climate
+    access_type: API
+    endpoint_or_url: https://power.larc.nasa.gov/api/
+    auth: none
+    env_var_name: ""
+    expected_variables: "temperature, precipitation, solar radiation, wind, humidity"
+    native_frequency: daily
+    units: "varies by parameter (NASA POWER docs)"
+    geographic_coverage: point/grid (Tunisia coordinates to be selected)
+    expected_start: TO_VERIFY
+    license_or_terms_note: "Public domain NASA data; verify current terms before bulk use"
+    robots_txt_status: TO_CHECK
+    reliability_tier: 2
+    status: PLANNED
+    notes: "No API key required; reliable baseline climate source"
+
+  - source_id: open_meteo_historical
+    name: Open-Meteo Historical Weather API
+    category: climate
+    access_type: API
+    endpoint_or_url: https://archive-api.open-meteo.com/v1/archive
+    auth: none
+    env_var_name: ""
+    expected_variables: "temperature, precipitation, wind, humidity, radiation"
+    native_frequency: daily/hourly
+    units: "metric (Open-Meteo docs)"
+    geographic_coverage: point/grid (Tunisia coordinates to be selected)
+    expected_start: TO_VERIFY
+    license_or_terms_note: "Free for non-commercial use per Open-Meteo terms; verify before production use"
+    robots_txt_status: TO_CHECK
+    reliability_tier: 2
+    status: PLANNED
+    notes: "Already used elsewhere in repo (data/dhia/openmeteo) as precedent, not reused as code"
+
+  - source_id: era5_cds
+    name: Copernicus ERA5 (Climate Data Store)
+    category: climate
+    access_type: API
+    endpoint_or_url: https://cds.climate.copernicus.eu/api/v2
+    auth: free_key
+    env_var_name: ERA5_CDS_API_KEY
+    expected_variables: "reanalysis temperature, precipitation, wind, radiation"
+    native_frequency: hourly/monthly
+    units: "SI units per ERA5 documentation"
+    geographic_coverage: global grid
+    expected_start: TO_VERIFY
+    license_or_terms_note: "Copernicus license; free registration required"
+    robots_txt_status: NOT_APPLICABLE
+    reliability_tier: 2
+    status: PLANNED
+    notes: "Optional per spec; heavier integration (cdsapi client)"
+
+  - source_id: noaa_ghcn
+    name: NOAA GHCN (Global Historical Climatology Network)
+    category: climate
+    access_type: FILE_DOWNLOAD
+    endpoint_or_url: https://www.ncei.noaa.gov/pub/data/ghcn/
+    auth: free_key
+    env_var_name: NOAA_GHCN_API_TOKEN
+    expected_variables: "daily temperature, precipitation extremes"
+    native_frequency: daily
+    units: "metric/imperial per station file"
+    geographic_coverage: station-level (nearest Tunisia stations TO_VERIFY)
+    expected_start: TO_VERIFY
+    license_or_terms_note: "Public domain US government data"
+    robots_txt_status: TO_CHECK
+    reliability_tier: 2
+    status: PLANNED
+    notes: "Optional per spec; station coverage in Tunisia needs verification"
+
+  # --- Economic ---
+  - source_id: world_bank_api
+    name: World Bank Open Data API
+    category: economic
+    access_type: API
+    endpoint_or_url: https://api.worldbank.org/v2/
+    auth: none
+    env_var_name: ""
+    expected_variables: "GDP, inflation, population, energy use indicators"
+    native_frequency: annual
+    units: "indicator-specific (World Bank docs)"
+    geographic_coverage: Tunisia + comparator countries
+    expected_start: TO_VERIFY
+    license_or_terms_note: "CC-BY 4.0 per World Bank Open Data terms"
+    robots_txt_status: TO_CHECK
+    reliability_tier: 1
+    status: PLANNED
+    notes: "Already present as cleaned exports in data/dhia/worldbank - TEI cross-checks, does not duplicate blindly"
+
+  - source_id: imf_sdmx
+    name: IMF Data API (SDMX)
+    category: economic
+    access_type: API
+    endpoint_or_url: https://www.imf.org/external/datamapper/api/v1/
+    auth: none
+    env_var_name: ""
+    expected_variables: "macroeconomic indicators (GDP, inflation, trade)"
+    native_frequency: annual/quarterly
+    units: "indicator-specific (IMF docs)"
+    geographic_coverage: Tunisia + comparator countries
+    expected_start: TO_VERIFY
+    license_or_terms_note: "IMF terms of use; verify redistribution rules"
+    robots_txt_status: TO_CHECK
+    reliability_tier: 1
+    status: PLANNED
+    notes: ""
+
+  - source_id: ilostat
+    name: ILOSTAT
+    category: economic
+    access_type: API
+    endpoint_or_url: https://www.ilo.org/shinyapps/bulkexplorer/
+    auth: none
+    env_var_name: ""
+    expected_variables: "employment, unemployment, labor market indicators"
+    native_frequency: annual
+    units: "indicator-specific (ILOSTAT docs)"
+    geographic_coverage: Tunisia + comparator countries
+    expected_start: TO_VERIFY
+    license_or_terms_note: "ILO open data terms; verify before use"
+    robots_txt_status: TO_CHECK
+    reliability_tier: 1
+    status: PLANNED
+    notes: ""
+
+  - source_id: fred
+    name: FRED (Federal Reserve Economic Data)
+    category: economic
+    access_type: API
+    endpoint_or_url: https://api.stlouisfed.org/fred/
+    auth: free_key
+    env_var_name: FRED_API_KEY
+    expected_variables: "global macro/financial indicators relevant to energy markets"
+    native_frequency: varies (daily/monthly/quarterly)
+    units: "series-specific (FRED docs)"
+    geographic_coverage: mostly US/global benchmark series
+    expected_start: TO_VERIFY
+    license_or_terms_note: "FRED terms of use; free API key required"
+    robots_txt_status: TO_CHECK
+    reliability_tier: 2
+    status: PLANNED
+    notes: "Used primarily for global benchmark series, not Tunisia-specific"
+
+  # --- Energy markets ---
+  - source_id: world_bank_pink_sheet
+    name: World Bank Commodity Markets (Pink Sheet)
+    category: energy_markets
+    access_type: FILE_DOWNLOAD
+    endpoint_or_url: https://www.worldbank.org/en/research/commodity-markets
+    auth: none
+    env_var_name: ""
+    expected_variables: "crude oil, natural gas, coal prices"
+    native_frequency: monthly
+    units: "USD per unit (commodity-specific, per Pink Sheet documentation)"
+    geographic_coverage: global benchmark prices
+    expected_start: TO_VERIFY
+    license_or_terms_note: "World Bank open data terms"
+    robots_txt_status: TO_CHECK
+    reliability_tier: 1
+    status: PLANNED
+    notes: "Monthly XLSX download; parser needed in acquisition/energy_markets"
+
+  - source_id: eia_open_data
+    name: EIA Open Data API
+    category: energy_markets
+    access_type: API
+    endpoint_or_url: https://api.eia.gov/v2/
+    auth: free_key
+    env_var_name: EIA_API_KEY
+    expected_variables: "oil, gas, electricity prices and production (international series)"
+    native_frequency: varies (monthly/annual)
+    units: "series-specific (EIA docs)"
+    geographic_coverage: global/international series relevant to Tunisia imports
+    expected_start: TO_VERIFY
+    license_or_terms_note: "EIA open data terms; free API key required"
+    robots_txt_status: TO_CHECK
+    reliability_tier: 1
+    status: PLANNED
+    notes: "A raw EIA international extract already exists at data/salim/nearby_countries_scraped_raw/data/eia_international_raw.csv - cross-check before re-fetching"
+
+  # --- Events discovery ---
+  - source_id: gdelt_doc
+    name: GDELT DOC 2.0 API
+    category: events_discovery
+    access_type: API
+    endpoint_or_url: https://api.gdeltproject.org/api/v2/doc/doc
+    auth: none
+    env_var_name: ""
+    expected_variables: "news article metadata matching query terms"
+    native_frequency: near-real-time (historical query supported)
+    units: not_applicable
+    geographic_coverage: global, filterable by country/language
+    expected_start: TO_VERIFY
+    license_or_terms_note: "GDELT terms of use; verify before bulk use"
+    robots_txt_status: TO_CHECK
+    reliability_tier: 3
+    status: PLANNED
+    notes: "Discovery only - verification happens in news_intelligence/verification"
+
+  - source_id: gdelt_gkg
+    name: GDELT Global Knowledge Graph (GKG)
+    category: events_discovery
+    access_type: FILE_DOWNLOAD
+    endpoint_or_url: http://data.gdeltproject.org/gkg/
+    auth: none
+    env_var_name: ""
+    expected_variables: "themes, entities, tone of news coverage"
+    native_frequency: 15-minute update files, aggregable
+    units: not_applicable
+    geographic_coverage: global
+    expected_start: TO_VERIFY
+    license_or_terms_note: "GDELT terms of use"
+    robots_txt_status: TO_CHECK
+    reliability_tier: 3
+    status: PLANNED
+    notes: "Large files; requires selective download strategy"
+
+  - source_id: media_cloud
+    name: Media Cloud
+    category: events_discovery
+    access_type: API
+    endpoint_or_url: https://api.mediacloud.org/api/v2/
+    auth: free_key
+    env_var_name: MEDIACLOUD_API_KEY
+    expected_variables: "news article search and collections metadata"
+    native_frequency: near-real-time (historical query supported)
+    units: not_applicable
+    geographic_coverage: global, with regional collections
+    expected_start: TO_VERIFY
+    license_or_terms_note: "Media Cloud terms of use; free account required"
+    robots_txt_status: TO_CHECK
+    reliability_tier: 3
+    status: PLANNED
+    notes: ""
+
+  - source_id: wayback_cdx
+    name: Wayback Machine CDX API
+    category: events_discovery
+    access_type: API
+    endpoint_or_url: https://web.archive.org/cdx/search/cdx
+    auth: none
+    env_var_name: ""
+    expected_variables: "archived snapshot URLs and timestamps for a given URL"
+    native_frequency: as_archived
+    units: not_applicable
+    geographic_coverage: global
+    expected_start: TO_VERIFY
+    license_or_terms_note: "Internet Archive terms of use"
+    robots_txt_status: TO_CHECK
+    reliability_tier: 3
+    status: PLANNED
+    notes: "Used to recover content from sources with no live access, or to verify historical state of a page"
+
+  - source_id: common_crawl_news
+    name: Common Crawl CC-News
+    category: events_discovery
+    access_type: FILE_DOWNLOAD
+    endpoint_or_url: https://commoncrawl.org/blog/news-dataset-available
+    auth: none
+    env_var_name: ""
+    expected_variables: "archived news article text and metadata"
+    native_frequency: daily crawl batches
+    units: not_applicable
+    geographic_coverage: global
+    expected_start: TO_VERIFY
+    license_or_terms_note: "Common Crawl terms of use"
+    robots_txt_status: TO_CHECK
+    reliability_tier: 3
+    status: PLANNED
+    notes: "Large dataset; selective retrieval strategy required"
+
+  - source_id: acled
+    name: ACLED (Armed Conflict Location & Event Data Project)
+    category: events_discovery
+    access_type: API
+    endpoint_or_url: https://acleddata.com/api/acled/read
+    auth: free_key
+    env_var_name: ACLED_API_KEY
+    expected_variables: "political/social/conflict event records with location and date"
+    native_frequency: event-level (irregular)
+    units: not_applicable
+    geographic_coverage: global, filterable by country
+    expected_start: TO_VERIFY
+    license_or_terms_note: "ACLED terms of use; free academic/registered access"
+    robots_txt_status: NOT_APPLICABLE
+    reliability_tier: 2
+    status: PLANNED
+    notes: "Used for validation of political/social events, not primary discovery"
+
+  # --- Local scraper / file sources (no API) ---
+  - source_id: ins_tunisia
+    name: Institut National de la Statistique (INS) Tunisia
+    category: local_sources
+    access_type: SCRAPER
+    endpoint_or_url: http://www.ins.tn/
+    auth: none
+    env_var_name: ""
+    expected_variables: "official Tunisian statistics (prices, demography, economy)"
+    native_frequency: varies by publication
+    units: TO_VERIFY
+    geographic_coverage: Tunisia (national + possibly regional)
+    expected_start: TO_VERIFY
+    license_or_terms_note: "TO_VERIFY - check INS terms before scraping"
+    robots_txt_status: TO_CHECK
+    reliability_tier: 1
+    status: PLANNED
+    notes: "Isolated parser required in acquisition/local_sources; one failure must not stop pipeline"
+
+  - source_id: bct
+    name: Banque Centrale de Tunisie (BCT)
+    category: local_sources
+    access_type: SCRAPER
+    endpoint_or_url: https://www.bct.gov.tn/
+    auth: none
+    env_var_name: ""
+    expected_variables: "monetary and financial statistics, exchange rates"
+    native_frequency: varies by publication
+    units: TO_VERIFY
+    geographic_coverage: Tunisia
+    expected_start: TO_VERIFY
+    license_or_terms_note: "TO_VERIFY - check BCT terms before scraping"
+    robots_txt_status: TO_CHECK
+    reliability_tier: 1
+    status: PLANNED
+    notes: ""
+
+  - source_id: steg
+    name: Societe Tunisienne de l'Electricite et du Gaz (STEG)
+    category: local_sources
+    access_type: SCRAPER
+    endpoint_or_url: https://www.steg.com.tn/
+    auth: none
+    env_var_name: ""
+    expected_variables: "official announcements, tariffs, outage/maintenance notices"
+    native_frequency: irregular
+    units: TO_VERIFY
+    geographic_coverage: Tunisia
+    expected_start: TO_VERIFY
+    license_or_terms_note: "TO_VERIFY - check STEG terms before scraping"
+    robots_txt_status: TO_CHECK
+    reliability_tier: 1
+    status: PLANNED
+    notes: "Relevant mainly for event discovery (outages, tariff changes), not primary electricity data (already covered by M1/M2/M3 adapters)"
+
+  - source_id: ministry_industry_mines_energy
+    name: Ministere de l'Industrie, des Mines et de l'Energie (Tunisia)
+    category: local_sources
+    access_type: SCRAPER
+    endpoint_or_url: TO_VERIFY
+    auth: none
+    env_var_name: ""
+    expected_variables: "energy policy announcements, regulatory decisions"
+    native_frequency: irregular
+    units: not_applicable
+    geographic_coverage: Tunisia
+    expected_start: TO_VERIFY
+    license_or_terms_note: "TO_VERIFY"
+    robots_txt_status: TO_CHECK
+    reliability_tier: 1
+    status: PLANNED
+    notes: "Exact current URL TO_VERIFY - ministry naming/URLs change over time"
+
+  - source_id: jort
+    name: "Journal Officiel de la Republique Tunisienne (JORT)"
+    category: local_sources
+    access_type: SCRAPER
+    endpoint_or_url: http://www.iort.gov.tn/
+    auth: none
+    env_var_name: ""
+    expected_variables: "official decrees, laws, regulatory texts (energy-relevant subset)"
+    native_frequency: irregular (per publication)
+    units: not_applicable
+    geographic_coverage: Tunisia
+    expected_start: TO_VERIFY
+    license_or_terms_note: "TO_VERIFY - official gazette, verify reuse terms"
+    robots_txt_status: TO_CHECK
+    reliability_tier: 1
+    status: PLANNED
+    notes: "Highest-authority source for REGULATORY taxonomy events; parsing PDFs/HTML likely required (pdfplumber)"
+
+  - source_id: tunisian_newspapers_fr_ar
+    name: "Tunisian newspapers (French/Arabic)"
+    category: local_sources
+    access_type: SCRAPER
+    endpoint_or_url: TO_VERIFY
+    auth: none
+    env_var_name: ""
+    expected_variables: "news articles relevant to energy, economy, politics in Tunisia"
+    native_frequency: daily
+    units: not_applicable
+    geographic_coverage: Tunisia
+    expected_start: TO_VERIFY
+    license_or_terms_note: "TO_VERIFY per outlet - respect paywalls and robots.txt strictly"
+    robots_txt_status: TO_CHECK
+    reliability_tier: 3
+    status: PLANNED
+    notes: "Specific outlets TO_VERIFY/TO_CHECK individually before implementation; one parser module per outlet"

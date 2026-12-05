@@ -1,0 +1,34 @@
+# TEI statistical analysis configuration (skeleton).
+# Consumed by src/statistical_analysis and src/econometrics once
+# implemented. Not currently enforced by any running code.
+
+significance_level: 0.05
+
+event_study:
+  pre_window_days: 30
+  post_window_days: 30
+  min_observations_required: 12
+
+mixed_frequency_policy:
+  # Never upsample annual data into independent monthly observations.
+  # Document and justify any mixed-frequency merge explicitly.
+  allow_annual_to_monthly_forward_fill: false
+  require_justification_note: true
+
+imputation:
+  enabled: false  # configurable, must be documented and stored separately
+  method: none
+  store_separately: true
+
+outlier_handling:
+  silent_deletion_allowed: false
+  flagging_method: none  # TO_VERIFY when statistical_analysis is implemented
+
+causal_inference:
+  # CAUSAL_EVIDENCE interpretation status requires a defensible identification
+  # strategy (e.g. event study with clean exogenous timing, diff-in-diff with
+  # parallel trends check). Not implemented. Placeholder only.
+  allowed_methods_not_yet_implemented:
+    - event_study
+    - difference_in_differences
+    - interrupted_time_series

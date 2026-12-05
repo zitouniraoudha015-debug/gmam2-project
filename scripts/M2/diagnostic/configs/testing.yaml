@@ -1,0 +1,44 @@
+# TEI testing configuration — offline/integration mode.
+# Rules: must never write outside TEI/data/test and TEI/outputs/test.
+# network.enabled=false => mode A (offline, fixtures + mocks only).
+# Set network.enabled=true with small samples for mode B (integration).
+
+run_mode: offline  # offline | integration | historical_research
+
+logging_level: INFO
+
+output_dir: outputs/test
+data_test_dir: data/test
+
+network:
+  enabled: false
+  mocking: true
+  request_limit_per_source: 5
+
+date_range:
+  start: "2024-01-01"
+  end: "2024-03-01"
+
+enabled_sources:
+  - nasa_power
+  - open_meteo_historical
+  - world_bank_api
+
+max_articles: 10
+
+input_paths:
+  # Paths to existing M1/M3 exports, relative to repository root (resolved
+  # by integration/shared_dataset_loader.py). Used in integration mode (B)
+  # only; offline mode (A) uses tests/fixtures/ instead.
+  m1_master_monthly: ../scripts/modele_M1/master_monthly_tunisia.csv
+  m1_forecast_monthly: ../scripts/modele_M1/forecast_monthly_tunisia.csv
+  m2_consumption_clean: ../scripts/M2/M2_imen/data/processed/consommation_monthly_clean.csv
+  m2_production_clean: ../scripts/M2/M2_imen/data/processed/production_monthly_clean.csv
+  m3_country_benchmark: ../scripts/M3/country_benchmark.csv
+
+llm:
+  provider: ""  # empty => LLM-dependent steps disabled, pipeline still runs
+  model: ""
+
+synthetic_data_allowed: true
+synthetic_data_label: SYNTHETIC

@@ -1,0 +1,2 @@
+run_id,dataset_version,model_version,country,indicator,unit,window_start,window_end,mean_window,median_window,trend_per_year,trend_pct_per_year,rank_high_to_low,n_countries,diff_vs_tun,distance_to_tun,n_years,coverage
+r1,v1,m1,TUN,gdp_per_capita,USD,2010,2024,5000,4900,100,2.0,3,14,0,0,14,1.0

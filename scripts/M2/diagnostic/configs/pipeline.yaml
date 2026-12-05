@@ -1,0 +1,37 @@
+# TEI pipeline stage configuration (skeleton).
+# Describes the order and enablement of pipeline stages. Consumed by
+# src/cli.py `run-all` once implemented. NOT currently enforced by any
+# running code beyond being loaded and validated as YAML.
+
+stages:
+  - name: audit
+    enabled: true
+    description: "Inventory existing repo data (read-only). IMPLEMENTED."
+  - name: acquire_numerical
+    enabled: false
+    description: "Climate, economic, energy market data acquisition. NOT IMPLEMENTED."
+  - name: acquire_news
+    enabled: false
+    description: "News/events discovery and collection. NOT IMPLEMENTED."
+  - name: extract_events
+    enabled: false
+    description: "NLP extraction of structured events from articles. NOT IMPLEMENTED."
+  - name: verify_events
+    enabled: false
+    description: "Cross-source verification of extracted events. NOT IMPLEMENTED."
+  - name: integrate
+    enabled: false
+    description: "Temporal alignment and merge of all factors with M1/M3 series. NOT IMPLEMENTED."
+  - name: analyze
+    enabled: false
+    description: "Statistical/econometric analysis and event studies. NOT IMPLEMENTED."
+  - name: report
+    enabled: false
+    description: "Generate final reports and figures. NOT IMPLEMENTED."
+
+retry_policy:
+  max_retries: 3
+  backoff_seconds: 2
+  backoff_multiplier: 2.0
+
+stop_on_first_failure: false  # isolate failures per source/stage where possible
