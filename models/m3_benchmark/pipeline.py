@@ -13,6 +13,7 @@ import csv
 import hashlib
 import json
 import os
+import shutil
 import subprocess
 import sys
 import threading
@@ -260,6 +261,13 @@ def _execute(script: str, run_dir: Path, step: str = 'all', timeout: int = 1800)
     return {'script': script, 'log': str(log.relative_to(ROOT)), 'status': 'SUCCEEDED'}
 
 
+def _publish_dynamic_outputs() -> None:
+    """The dynamic_benchmark scripts write to dynamic_benchmark/rawen/; the page reads dynamic_benchmark/."""
+    source = SECTIONS['dynamic_benchmark'] / 'rawen'
+    for csv_file in source.glob('*.csv'):
+        shutil.copy2(csv_file, SECTIONS['dynamic_benchmark'] / csv_file.name)
+
+
 def _claim_lock() -> bool:
     OUTPUT.mkdir(parents=True, exist_ok=True)
     try:
@@ -284,6 +292,8 @@ def _run_worker(manifest_path: Path) -> None:
             item['current_step'] = script
             _save_manifest(manifest_path, item)
             item['scripts'].append(_execute(script, run_dir))
+            if script == 'dynamic_benchmark.py':
+                _publish_dynamic_outputs()
             _save_manifest(manifest_path, item)
         item['status'] = 'SUCCEEDED' if all(source_path(key).is_file() for key in CORE) else 'PARTIAL'
         if item['status'] == 'PARTIAL':

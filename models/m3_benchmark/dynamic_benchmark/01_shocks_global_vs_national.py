@@ -61,18 +61,14 @@ for Y in SHOCKS:
             dom = "baisse" if nb >= nh else "hausse"
             nd = max(nb, nh)
             others = g[(g.pays != "TUN") & (g.sens != "stable")]
-            if tun.sens != "stable" and len(others) == 0:
-                lab = "national"                      # seule la Tunisie dévie
-            elif same / n >= 0.5 and tun.sens != "stable":
-                lab = "global"                        # >= moitié des pays dans le même sens que la Tunisie
-            elif tun.sens == "stable":
-                lab = "tunisia_stable"
-            elif nd / n >= 0.5 and tun.sens != dom:
-                lab = "partiel"                       # majorité d'un côté, Tunisie à part
-            elif nd == 0 and tun.sens == "stable":
-                lab = "aucun_choc"
+            if tun.sens == "stable":
+                lab = "tunisia_stable"                # la Tunisie reste dans le seuil
+            elif same / n >= 0.5:
+                lab = "global"                        # au moins la moitié des pays dans le même sens que la Tunisie
+            elif same == 1:
+                lab = "national"                      # la Tunisie est seule dans son sens
             else:
-                lab = "partiel"
+                lab = "partiel"                       # quelques pays dans son sens, mais moins de la moitié
             stab.append(dict(annee_choc=Y, methode_tendance=meth, seuil_pct=thr, classification=lab,
                              n_pays=n, n_baisse=nb, n_hausse=nh, part_meme_sens=round(same / n, 3),
                              tunisie_ecart_pct=round(tun.ecart_tendance_pct, 2), tunisie_sens=tun.sens))

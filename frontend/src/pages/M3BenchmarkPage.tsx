@@ -70,7 +70,23 @@ const displayEnglishText = (raw: string): string => {
   return known[raw] || (raw ? 'Description available in source CSV' : '—');
 };
 
-const englishChoice = (v:string) => ({annuel:'Annual',mensuel:'Monthly',annual:'Annual',monthly:'Monthly',all_years:'All years',excl_2020_2022:'Excluding 2020 and 2022'} as Record<string,string>)[v] || v.replaceAll('_',' ');
+const englishChoice = (v:string) => ({annuel:'Annual',mensuel:'Monthly',annual:'Annual',monthly:'Monthly',
+  all_years:'All years',toutes_annees:'All years',toutes_periodes:'All periods',all_periods:'All periods',
+  excl_2020_2022:'Excluding 2020 and 2022',hors_2020_2022:'Excluding 2020 and 2022'} as Record<string,string>)[v] || v.replaceAll('_',' ');
+const METHOD_LABELS: Record<string,string> = {
+  naif:'Naive',naif_derive:'Naive with drift',lissage_exponentiel:'Exponential smoothing',
+  arima_110_derive:'ARIMA(1,1,0) with drift',regression_pib_population:'GDP/population regression (ex post)',
+  naif_saisonnier:'Seasonal naive',regression_tendance_mois:'Trend + month regression',
+  naive:'Naive',naive_drift:'Naive with drift',exponential_smoothing:'Exponential smoothing',
+  arima_110_drift:'ARIMA(1,1,0) with drift',seasonal_naive:'Seasonal naive',trend_month_regression:'Trend + month regression'};
+const methodLabel = (v:string) => METHOD_LABELS[v] || v.replaceAll('_',' ');
+const CLASS_LABELS: Record<string,string> = {global:'Global',national:'National (Tunisia alone)',
+  partiel:'Partial',partial:'Partial',tunisia_stable:'Within trend'};
+const classLabel = (v:string) => CLASS_LABELS[v] || v;
+const CLASS_COLORS: Record<string,string> = {global:'#3678bb',national:'#e5a146',partiel:'#8d62d1',partial:'#8d62d1',tunisia_stable:'#62b99f'};
+const sourceLabel = (v:string) => ({fournie:'Published indicator',published_indicator:'Published indicator'} as Record<string,string>)[v] || v;
+const MONTHS = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const monthLabel = (v:string) => MONTHS[number(v)-1] || v;
 const distinct = (items: string[]) => Array.from(new Set(items.filter(Boolean)));
 const vals = (d: Record<string,DS|undefined>, key: string):Row[] => d[key]?.items ?? [];
 const chartCommon = {
@@ -107,7 +123,7 @@ function DownloadButton({ filename, rows }: { filename:string;rows:Row[] }) {
   return <button type="button" className="m3-action m3-action-quiet" onClick={exportCsv} disabled={!rows.length}>
     <Download size={15}/> Export CSV ({rows.length})</button>;
 }
-function DataGrid({ rows, columns, label }: {rows:Row[];columns: {key:string; title:string}[];label:string}) {
+function DataGrid({ rows, columns, label }: {rows:Row[];columns: {key:string; title:string; format?:(v:string)=>string}[];label:string}) {
   const [sortKey,setSortKey]=useState('');
   const [descending,setDescending]=useState(false);
   const [search,setSearch]=useState('');
@@ -127,7 +143,7 @@ function DataGrid({ rows, columns, label }: {rows:Row[];columns: {key:string; ti
     <div className="m3-table-scroll"><table className="m3-table"><thead><tr>{columns.map(c=><th key={c.key}>
       <button onClick={()=>{setDescending(sortKey===c.key?!descending:false);setSortKey(c.key)}}>
         {c.title}{sortKey===c.key?' ↕':''}</button></th>)}</tr></thead><tbody>
-      {data.slice(0,150).map((r,i)=><tr key={i}>{columns.map(c=><td key={c.key} title={r[c.key]??''}>{r[c.key]??'—'}</td>)}</tr>)}
+      {data.slice(0,150).map((r,i)=><tr key={i}>{columns.map(c=><td key={c.key} title={r[c.key]??''}>{r[c.key]!=null&&r[c.key]!==''?(c.format?c.format(String(r[c.key])):r[c.key]):'—'}</td>)}</tr>)}
       </tbody></table></div>
     <p className="m3-footnote">{Math.min(data.length,150)} of {data.length} filtered rows · Click a column heading to sort.</p>
   </div>;
@@ -524,13 +540,14 @@ export function M3BenchmarkPage() {
   const shockSorted=shockRows.slice().sort((a,b)=>number(rget(a,'annee_choc','shock_year'))-number(rget(b,'annee_choc','shock_year')));
   const shockOption:Record<string,unknown>={
     tooltip:{trigger:'item',formatter:(v:{data:{year:string;value:number;comment:string;classification:string}})=>
-      `${v.data.year} · ${pretty(v.data.value)} %<br/>${v.data.classification}<br/>${v.data.comment}`},
+      `${v.data.year} · ${pretty(v.data.value)} %<br/>${classLabel(v.data.classification)}${v.data.comment?`<br/>${v.data.comment}`:''}`},
     xAxis:{type:'category',data:shockSorted.map(r=>rget(r,'annee_choc','shock_year')),...axisStyle},
-    yAxis:{type:'value',name:'Deviation from trend (%)',...axisStyle},
+    yAxis:{type:'value',name:'Deviation from trend (%)',nameLocation:'middle',nameGap:42,...axisStyle},
+    grid:{left:72,right:26,top:44,bottom:61},
     series:[{type:'bar',barMaxWidth:60,data:shockSorted.map(r=>({year:rget(r,'annee_choc'),
       value:number(rget(r,'ecart_tendance_pct','trend_gap_pct')),
       comment:'',classification:rget(r,'classification'),
-      itemStyle:{color:rget(r,'classification')==='global'?'#3678bb':rget(r,'classification')==='national'?'#e5a146':'#62b99f'}})),
+      itemStyle:{color:CLASS_COLORS[rget(r,'classification')]||'#96bac0'}})),
       label:{show:true,position:'top',formatter:(v:{value:number})=>`${pretty(v.value)} %`}}],
   };
 
@@ -559,9 +576,9 @@ export function M3BenchmarkPage() {
     rget(r,'is_true_forecast')!=='false').sort((a,b)=>number(rget(a,forecastMetric))-number(rget(b,forecastMetric)));
   const forecastOption:Record<string,unknown>={
     tooltip:{trigger:'axis',axisPointer:{type:'shadow'}},
-    grid:{left:153,right:36,top:40,bottom:48},
-    xAxis:{type:'value',name:forecastMetric==='MASE'?'MASE (lower is better)':'MAPE (%)',...axisStyle},
-    yAxis:{type:'category',inverse:true,data:forecastRows.map(r=>englishChoice(rget(r,'method','methode'))),...axisStyle},
+    grid:{left:170,right:36,top:40,bottom:62},
+    xAxis:{type:'value',name:forecastMetric==='MASE'?'MASE (lower is better)':'MAPE (%)',nameLocation:'middle',nameGap:32,...axisStyle},
+    yAxis:{type:'category',inverse:true,data:forecastRows.map(r=>methodLabel(rget(r,'method','methode'))),...axisStyle},
     series:[{type:'bar',barMaxWidth:27,data:forecastRows.map(r=>({value:number(rget(r,forecastMetric)),
       itemStyle:{color:rget(r,'best_true_forecast')==='True'?'#00876c':'#96bac0'}})),
       label:{show:true,position:'right',formatter:(v:{value:number})=>pretty(v.value,3)}}],
@@ -674,12 +691,15 @@ export function M3BenchmarkPage() {
           {countryOptions.map(c=><option key={c.code} value={c.code}>{c.label}</option>)}</select></label></div>
       {dynamicView==='shocks'&&<><Panel title={`Deviation from trend · ${countryName(shockCountry)}`}>
         {shockSorted.length?<Chart option={shockOption} height={380}/>:<Empty name="Shock classification"/>}
-        <p className="m3-footnote">Rawen’s selected configuration uses the eight years before the shock and a ±2% threshold. Classification is relative to Tunisia even when another country is selected. Status and robustness come from model outputs.</p>
+        <div className="m3-ref-legend">{Array.from(new Set(shockSorted.map(r=>rget(r,'classification')))).map(k=>
+          <span key={k} className="m3-legend-item"><i style={{background:CLASS_COLORS[k]||'#96bac0'}}/>{classLabel(k)}</span>)}</div>
+        <p className="m3-footnote">The selected configuration uses the eight years before the shock and a ±2% threshold. Classification is relative to Tunisia even when another country is selected. Status and robustness come from model outputs.</p>
         <Provenance data={data.shocks}/>
       </Panel><Panel title="Shock diagnostics"><DataGrid label="m3_chocs" rows={shockSorted}
         columns={[{key:'annee_choc',title:'Year'},{key:'ecart_tendance_pct',title:'Deviation (%)'},
-          {key:'classification',title:'Classification'},{key:'part_pays_meme_sens',title:'Countries with same direction'},
-          {key:'data_quality',title:'Data quality'}]}/></Panel></>}
+          {key:'classification',title:'Classification',format:classLabel},
+          {key:'part_pays_meme_sens',title:'Countries with same direction',format:v=>`${pretty(number(v)*100,0)} %`},
+          {key:'qualite_donnees',title:'Data quality'}]}/></Panel></>}
       {dynamicView==='seasonality'&&<><div className="m3-toolbar m3-toolbar-secondary">
         <label className="m3-labeled-select">Period <select value={seasonPeriod} onChange={e=>setSeasonPeriod(e.target.value)}>
           <option value="2021_2025">2021–2025</option><option value="2020_2025">2020–2025</option></select></label>
@@ -690,16 +710,16 @@ export function M3BenchmarkPage() {
           {seasonality.length?<Chart option={seasonOption} height={425}/>:<Empty name="Seasonal profiles"/>}
           <Provenance data={data.seasonality}/><p className="m3-footnote">Index = daily demand in the month / average daily demand in the year. The dashboard does not recompute these indices.</p>
         </Panel><Panel title="Seasonality: country comparison"><DataGrid label="m3_saisonnalite" rows={vals(data,'seasonality_summary').filter(r=>rget(r,'periode')===seasonPeriod)}
-          columns={[{key:'pays',title:'Country'},{key:'mois_pic',title:'Peak month'},{key:'mois_creux',title:'Lowest month'},
+          columns={[{key:'pays',title:'Country'},{key:'mois_pic',title:'Peak month',format:monthLabel},{key:'mois_creux',title:'Lowest month',format:monthLabel},
             {key:'amplitude_pic_creux',title:'Amplitude'},{key:'correlation_avec_TUN',title:'Correlation with Tunisia'},
             {key:'annees_completes',title:'Complete years'}]}/></Panel></>}
       {dynamicView==='elasticity'&&<><Panel title={`Demand–GDP relationship · ${countryName(shockCountry)}`}>
         {elasticities.length?<Chart option={elasticityOption} height={415}/>:<Empty name="Historical elasticities"/>}
-        <p className="m3-footnote">Rawen estimates the five-year elasticity. It is neither a causal effect nor the M1 What-If elasticity.</p>
+        <p className="m3-footnote">The five-year elasticity is estimated by the M3 model. It is neither a causal effect nor the M1 What-If elasticity.</p>
         <Provenance data={data.elasticity}/></Panel><Panel title="Data and estimation quality"><DataGrid label="m3_elasticites" rows={elasticities}
           columns={[{key:'annee',title:'Year'},{key:'elasticite_5y',title:'Five-year elasticity'},
             {key:'cagr_demande_pct',title:'Demand (%/year)'},{key:'cagr_pib_pct',title:'GDP (%/year)'},
-            {key:'origine',title:'Source'},{key:'qualite_donnees',title:'Data quality'}]}/></Panel></>}
+            {key:'origine',title:'Source',format:sourceLabel},{key:'qualite_donnees',title:'Data quality'}]}/></Panel></>}
     </>}
 
     {section==='forecast'&&<>
@@ -720,11 +740,11 @@ export function M3BenchmarkPage() {
         <p className="m3-footnote">These results measure errors in historical predictions; M3 does not produce future forecasts. Methods using observed GDP/population ex post are excluded from the true-forecast ranking.</p>
       </Panel>
       <Panel title="Detailed methods and errors"><DataGrid label="m3_previsions" rows={forecastRows} columns={[
-        {key:'methode',title:'Method'},{key:'granularite',title:'Granularity'},
-        {key:'horizon',title:'Horizon'},{key:'perimetre',title:'Scope'},
+        {key:'methode',title:'Method',format:methodLabel},{key:'granularite',title:'Granularity',format:englishChoice},
+        {key:'horizon',title:'Horizon'},{key:'perimetre',title:'Scope',format:englishChoice},
         {key:'MASE',title:'MASE'},{key:'MAPE_pct',title:'MAPE (%)'},
-        {key:'mase_vs_reference',title:'Relative to naive'},
-        {key:'best_true_forecast',title:'Best true forecast'},{key:'n_plis',title:'Folds'},
+        {key:'mase_vs_reference',title:'Relative to naive',format:v=>pretty(number(v),2)},
+        {key:'best_true_forecast',title:'Best true forecast',format:v=>v==='True'?'Best':'—'},{key:'n_plis',title:'Folds'},
       ]}/></Panel>
     </>}
 
