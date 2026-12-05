@@ -85,7 +85,7 @@ const CLASS_LABELS: Record<string,string> = {global:'Global',national:'National 
 const classLabel = (v:string) => CLASS_LABELS[v] || v;
 const CLASS_COLORS: Record<string,string> = {global:'#3678bb',national:'#e5a146',partiel:'#8d62d1',partial:'#8d62d1',tunisia_stable:'#62b99f'};
 type Fmt = ((v:string)=>string) & { raw?: boolean };
-type Col = { key:string; title:string; format?:Fmt };
+type Col = { key:string; title:string; format?:Fmt; exportFormat?:(v:string)=>string };  // exportFormat: label used in the CSV instead of the cell text
 // Number with a fixed number of decimals (consistent columns); exported raw, not rounded.
 const fx = (digits:number):Fmt => Object.assign((v:string)=>{const n=number(v);return Number.isFinite(n)?n.toLocaleString('en-US',{minimumFractionDigits:digits,maximumFractionDigits:digits}):v},{raw:true});
 const pct0:Fmt = Object.assign((v:string)=>`${pretty(number(v)*100,0)} %`,{raw:true});
@@ -127,6 +127,7 @@ function DownloadButton({ filename, rows, columns: shown }: { filename:string;ro
     const columns = shown ? shown.map(c=>c.key) : distinct(rows.flatMap(row=>Object.keys(row)));
     const header = shown ? shown.map(c=>c.title) : columns;
     const cell = (row:Row,col:string) => { const raw=row[col]??''; const c=shown?.find(x=>x.key===col);
+      if (c?.exportFormat && raw!=='') return c.exportFormat(String(raw));
       return c?.format && !c.format.raw && raw!=='' ? c.format(String(raw)) : raw; };
     const quote = (x:unknown) => `"${String(x??'').replaceAll('"','""')}"`;
     const csv = [header.map(quote).join(','), ...rows.map(row=>columns.map(col=>quote(cell(row,col))).join(','))].join('\r\n');
@@ -192,7 +193,7 @@ const FORECAST_COLS: Col[] = [{key:'methode',title:'Method',format:methodLabel},
   {key:'horizon',title:'Horizon'},{key:'perimetre',title:'Scope',format:englishChoice},
   {key:'MASE',title:'MASE',format:fx(2)},{key:'MAPE_pct',title:'MAPE (%)',format:fx(1)},
   {key:'mase_vs_reference',title:'Relative to naive',format:fx(2)},
-  {key:'best_true_forecast',title:'Best true forecast',format:v=>v==='True'?'Best':'—'},{key:'n_plis',title:'Folds'}];
+  {key:'best_true_forecast',title:'Best true forecast',format:v=>v==='True'?'Best':'—',exportFormat:yesNo},{key:'n_plis',title:'Folds'}];
 const statusLabel = (s: string) => s==='VERIFIED'?'Verified':s==='REJECTED'?'Rejected':s==='CANDIDATE'?'Not yet decided':s||'—';
 const statusClass = (s: string) => s==='VERIFIED'?'m3-ref-ok':s==='REJECTED'?'m3-ref-bad':'m3-ref-wait';
 const measureLabel = (m: string) => m==='trajectory'?'Trajectory similarity':m==='structural'?'Structural similarity':englishChoice(m);
