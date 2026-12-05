@@ -40,14 +40,16 @@ export function clusterSentence(clusters: Row[], country: string, nameOf: (iso: 
   const group = text(sel, 'group');
   const mates = clusters.filter(r => text(r, 'group') === group && text(r, 'country') !== country).length;
   const stability = num(sel, 'stability');
-  let out = `${nameOf(country)} is in cluster ${group} with ${mates} other ${plural(mates, 'country', 'countries')}${Number.isFinite(stability) ? ` (stability ${fixed(stability, 2)})` : ''}.`;
+  let out = `${nameOf(country)} is in cluster ${group}, with ${mates} other ${plural(mates, 'country', 'countries')}${Number.isFinite(stability) ? `; its stability score is ${fixed(stability, 3)}` : ''}.`;
   const others = Array.from(new Set(clusters.map(r => text(r, 'group')).filter(g => g && g !== group))).sort();
-  for (const g of others) out += ` Cluster ${g}: ${joinList(clusters.filter(r => text(r, 'group') === g).map(r => nameOf(text(r, 'country'))))}.`;
+  const members = (g: string) => joinList(clusters.filter(r => text(r, 'group') === g).map(r => nameOf(text(r, 'country'))));
+  if (others.length === 1) out += ` The other cluster, ${others[0]}, groups ${members(others[0])}.`;
+  else if (others.length > 1) out += ` Other clusters: ${others.map(g => `${g} (${members(g)})`).join('; ')}.`;
   return out;
 }
 
 // rows = the indicator's rows of country_benchmark.csv (one per country); rank 1 = highest value.
-export function profileSentence(indicatorLabel: string, rows: Row[], nameOf: (iso: string) => string, unitOf: (u: string) => string): string {
+export function profileSentence(indicatorLabel: string, rows: Row[], nameOf: (iso: string) => string, format: (value: number, unit: string) => string): string {
   const tun = rows.find(r => text(r, 'country') === 'TUN');
   const valid = rows.filter(r => Number.isFinite(num(r, 'rank_high_to_low')));
   if (!tun || !valid.length || !Number.isFinite(num(tun, 'rank_high_to_low'))) return '';
@@ -57,14 +59,14 @@ export function profileSentence(indicatorLabel: string, rows: Row[], nameOf: (is
   const extreme = (pick: (a: number, b: number) => number) => {
     const best = withValue.map(value).reduce((a, b) => pick(a, b));
     const holders = withValue.filter(r => value(r) === best);
-    return holders.length === 1 ? `${nameOf(text(holders[0], 'country'))} (${fixed(best, 2)})` : `${holders.length} countries share ${fixed(best, 2)}`;
+    const unit = text(holders[0], 'unit');
+    return holders.length === 1 ? `${nameOf(text(holders[0], 'country'))} (${format(best, unit)})` : `${holders.length} countries share ${format(best, unit)}`;
   };
   if (!withValue.length) return '';
-  const unit = unitOf(text(tun, 'unit'));
-  const window = text(tun, 'window_start') && text(tun, 'window_end') ? `, ${text(tun, 'window_start')}–${text(tun, 'window_end')}` : '';
+  const window = text(tun, 'window_start') && text(tun, 'window_end') ? `${text(tun, 'window_start')}–${text(tun, 'window_end')} ` : '';
   const n = num(tun, 'n_countries') || valid.length;
   const tied = valid.filter(r => text(r, 'rank_high_to_low') === text(tun, 'rank_high_to_low')).length - 1;
-  return `${indicatorLabel}: Tunisia ranks ${text(tun, 'rank_high_to_low')} of ${n}${tied > 0 ? ` (tied with ${tied} ${plural(tied, 'other country', 'other countries')})` : ''}, with an average of ${fixed(value(tun), 2)}${unit ? ` ${unit}` : ''}${window}; rank 1 = highest. `
+  return `${indicatorLabel}: Tunisia ranks ${text(tun, 'rank_high_to_low')} of ${n}${tied > 0 ? ` (tied with ${tied} ${plural(tied, 'other country', 'other countries')})` : ''}, rank 1 = highest; its ${window}average is ${format(value(tun), text(tun, 'unit'))}. `
     + `Highest: ${extreme(Math.max)}; lowest: ${extreme(Math.min)}.`;
 }
 
@@ -100,12 +102,13 @@ export function shockSentence(retained: Row[]): string {
     const year = text(r, 'annee_choc'), cls = text(r, 'classification'), gap = `${signed(num(r, 'tunisie_ecart_pct'))} %`;
     const n = num(r, 'n_pays'), up = num(r, 'n_hausse'), down = num(r, 'n_baisse');
     const rose = text(r, 'tunisie_sens') === 'hausse';
-    const same = rose ? up : down, opposite = rose ? down : up, verb = rose ? 'rose' : 'fell';
+    const sameOthers = (rose ? up : down) - 1, oppositeOthers = rose ? down : up, others = n - 1;   // counts in the file include Tunisia itself
+    const verb = rose ? 'rose' : 'fell', otherVerb = rose ? 'fell' : 'rose';
     if (!year || !Number.isFinite(n)) return '';
-    if (cls === 'national') return `${year}: national shock (Tunisia ${gap}; only Tunisia ${verb}, while ${opposite} of ${n} countries went the other way)`;
-    if (cls === 'global') return `${year}: global shock (Tunisia ${gap}; ${same} of ${n} countries, Tunisia included, ${verb})`;
+    if (cls === 'national') return `${year}: national shock (Tunisia ${gap}; only Tunisia ${verb}, while ${oppositeOthers} of the ${others} other countries ${otherVerb})`;
+    if (cls === 'global') return `${year}: global shock (Tunisia ${gap}; ${sameOthers} of the ${others} other countries ${verb} too)`;
     if (cls === 'tunisia_stable') return `${year}: Tunisia within trend (${gap})`;
-    return `${year}: partial shock (Tunisia ${gap}; ${same} of ${n} countries moved the same way)`;
+    return `${year}: partial shock (Tunisia ${gap}; ${sameOthers} of the ${others} other countries moved the same way)`;
   }).filter(Boolean);
   return parts.length ? `${parts.join('; ')}.` : '';
 }

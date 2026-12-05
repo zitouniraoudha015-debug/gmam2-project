@@ -8,6 +8,7 @@ import { PageHeading, Panel } from '../components/UI';
 import { changeParts, fileName, otherVerifiedLevers, rankLabel } from '../lib/m3References';
 import { clusterSentence, forecastSentence, isRetained, profileSentence, referencesSentence, robustnessSentence, shockAcrossCounts,
   shockSentence, similarityGroups, similaritySentence, stabilityByYear, translateGroupDescription } from '../lib/m3Insights';
+import { formatValue, indicatorLabel } from '../lib/m3Display';
 import '../m3-benchmark.css';
 
 type Row = Record<string, string | null>;
@@ -667,7 +668,7 @@ export function M3BenchmarkPage() {
   const similarity=similarityGroups(rankings);
   const forecastContext=`${countryName(country)} (${englishChoice(effectiveGranularity).toLowerCase()}, ${effectiveHorizon}-${['mensuel','monthly'].includes(effectiveGranularity)?'month':'year'} horizon, ${englishChoice(effectiveScope).toLowerCase()})`;
   const insight = section==='clusters' ? clusterSentence(clusters,country,countryName)
-    : section==='profiles' ? profileSentence(metric.replaceAll('_',' ').replace(/^./,c=>c.toUpperCase()),indicators.filter(r=>rget(r,'indicator')===metric),countryName,unitLabel)
+    : section==='profiles' ? profileSentence(indicatorLabel(metric),indicators.filter(r=>rget(r,'indicator')===metric),countryName,formatValue)
     : section==='similarity' ? similaritySentence(rankings,countryName)
     : section==='shocks' ? shockSentence(stabilityRows.filter(isRetained))
     : section==='forecast' ? forecastSentence(forecastContext,forecastRows,methodLabel)

@@ -65,9 +65,22 @@ test('shock sentence matches the retained rows of shocks_stability.csv', () => {
   }
   assert.equal(shockSentence([]), '');
   assert.equal(shockSentence([{ annee_choc: '2009', classification: 'national', tunisie_ecart_pct: '4.99', tunisie_sens: 'hausse', n_pays: '14', n_baisse: '12', n_hausse: '1' }]),
-    '2009: national shock (Tunisia +4.99 %; only Tunisia rose, while 12 of 14 countries went the other way).');
+    '2009: national shock (Tunisia +4.99 %; only Tunisia rose, while 12 of the 13 other countries fell).');
   assert.equal(shockSentence([{ annee_choc: '2020', classification: 'global', tunisie_ecart_pct: '-6.64', tunisie_sens: 'baisse', n_pays: '14', n_baisse: '11', n_hausse: '1' }]),
-    '2020: global shock (Tunisia −6.64 %; 11 of 14 countries, Tunisia included, fell).');
+    '2020: global shock (Tunisia −6.64 %; 10 of the 13 other countries fell too).');
+});
+
+test('shock sentence counts agree with the per-country file (Tunisia excluded from "other countries")', () => {
+  const perCountry = csv('dynamic_benchmark/shocks_global_vs_national.csv').filter(isRetained);
+  for (const r of csv('dynamic_benchmark/shocks_stability.csv').filter(isRetained)) {
+    const others = perCountry.filter(p => p.annee_choc === r.annee_choc && p.pays !== 'TUN');
+    const tun = perCountry.find(p => p.annee_choc === r.annee_choc && p.pays === 'TUN');
+    const s = shockSentence([r]);
+    assert.ok(s.includes(`of the ${others.length} other countries`) || r.classification === 'tunisia_stable', s);
+    const same = others.filter(p => p.sens_ecart === tun.sens_ecart).length, opposite = others.filter(p => p.sens_ecart !== tun.sens_ecart && p.sens_ecart !== 'stable').length;
+    if (r.classification === 'global') assert.ok(s.includes(`${same} of the ${others.length} other countries`), s);
+    if (r.classification === 'national') assert.ok(s.includes(`while ${opposite} of the ${others.length} other countries`), s);
+  }
 });
 
 test('forecast sentence: the % is 1 - relative MASE and agrees with the MASE columns', () => {
@@ -107,18 +120,20 @@ test('cluster, profile and references sentences', () => {
   const clusters = csv('country_similarity/country_clusters.csv');
   const s = clusterSentence(clusters, 'TUN', nameOf);
   const g = clusters.find(r => r.country === 'TUN').group;
-  assert.ok(s.startsWith(`Tunisia is in cluster ${g} with ${clusters.filter(r => r.group === g).length - 1} other countries`), s);
+  const tun0 = clusters.find(r => r.country === 'TUN');
+  assert.ok(s.startsWith(`Tunisia is in cluster ${g}, with ${clusters.filter(r => r.group === g).length - 1} other countries; its stability score is ${Number(tun0.stability).toFixed(3)}.`), s);
+  assert.ok(s.includes('The other cluster, G2, groups Italy, Spain and France.'), s);
   const rows = csv('country_profiler/country_benchmark.csv').filter(r => r.indicator === 'electricity_intensity_of_gdp');
-  const p = profileSentence('Electricity intensity of gdp', rows, nameOf, u => u);
+  const p = profileSentence('Electricity intensity of GDP', rows, nameOf, (v, u) => `${v.toFixed(2)} ${u}`);
   const tun = rows.find(r => r.country === 'TUN');
   assert.ok(p.includes(`Tunisia ranks ${tun.rank_high_to_low} of ${tun.n_countries}`), p);
-  assert.equal(profileSentence('x', [], nameOf, u => u), '');
+  assert.equal(profileSentence('x', [], nameOf, v => String(v)), '');
   const tied = [{ country: 'TUN', rank_high_to_low: '3', n_countries: '4', mean_window: '0', unit: 'u' }, { country: 'EGY', rank_high_to_low: '3', n_countries: '4', mean_window: '0', unit: 'u' },
     { country: 'JOR', rank_high_to_low: '3', n_countries: '4', mean_window: '0', unit: 'u' }, { country: 'MAR', rank_high_to_low: '1', n_countries: '4', mean_window: '5', unit: 'u' }];
-  const ts = profileSentence('X', tied, nameOf, u => u);
+  const ts = profileSentence('X', tied, nameOf, v => v.toFixed(2));
   assert.ok(ts.includes('tied with 2 other countries') && ts.includes('Highest: Morocco (5.00)') && ts.includes('lowest: 3 countries share 0.00'), ts);
   const values = rows.map(r => Number(r.mean_window));   // highest / lowest are real extremes of the column
-  assert.ok(p.includes(`(${Math.max(...values).toFixed(2)})`), p);
+  assert.ok(p.includes(`(${Math.max(...values).toFixed(2)} `) && p.includes(`(${Math.min(...values).toFixed(2)} `), p);
   const refs = csv('country_references/country_references.csv');
   const r = referencesSentence(refs);
   assert.ok(r.startsWith(`${refs.length} references from `), r);
