@@ -1,0 +1,65 @@
+year,criteria,value,unit,source
+2000,Electricity customers — Low-voltage customers,2.22,millions,Rapport_Annuel_steg_2005_fr | p. 49 | Figure: Evolution du nombre de client basse tension
+2001,Electricity customers — Low-voltage customers,2.31,millions,Rapport_Annuel_steg_2005_fr | p. 49 | Figure: Evolution du nombre de client basse tension
+2002,Electricity customers — Low-voltage customers,2.42,millions,Rapport_Annuel_steg_2005_fr | p. 49 | Figure: Evolution du nombre de client basse tension
+2003,Electricity customers — Low-voltage customers,2.51,millions,Rapport_Annuel_steg_2005_fr | p. 49 | Figure: Evolution du nombre de client basse tension
+2004,Electricity customers — Low-voltage customers,2.59,millions,Rapport_Annuel_steg_2005_fr | p. 49 | Figure: Evolution du nombre de client basse tension
+2005,Electricity customers — Low-voltage customers,2.68,millions,Rapport_Annuel_steg_2005_fr | p. 49 | Figure: Evolution du nombre de client basse tension
+2006,Electricity customers — Customers,2.77,millions,Rapport_Annuel_steg_2010_fr | p. 14 | Figure: Evolution du nombre de clients electricite basse tension
+2007,Electricity customers — Customers,2.86,millions,Rapport_Annuel_steg_2010_fr | p. 14 | Figure: Evolution du nombre de clients electricite basse tension
+2008,Electricity customers — Customers,2.95,millions,Rapport_Annuel_steg_2010_fr | p. 14 | Figure: Evolution du nombre de clients electricite basse tension
+2009,Electricity customers — Customers,3.04,millions,Rapport_Annuel_steg_2010_fr | p. 14 | Figure: Evolution du nombre de clients electricite basse tension
+2010,Electricity customers — Customers,3.15,millions,Rapport_Annuel_steg_2010_fr | p. 14 | Figure: Evolution du nombre de clients electricite basse tension
+2011,Electricity customers — Customers,3.27,millions,Rapport_Annuel_steg_2015_fr | p. 13 | Figure: Evolution du nombre de clients electricite basse tension
+2012,Electricity customers — Customers,3.46,millions,Rapport_Annuel_steg_2015_fr | p. 13 | Figure: Evolution du nombre de clients electricite basse tension
+2013,Electricity customers — Customers,3.49,millions,Rapport_Annuel_steg_2015_fr | p. 13 | Figure: Evolution du nombre de clients electricite basse tension
+2014,Electricity customers — Customers,3.6,millions,Rapport_Annuel_steg_2015_fr | p. 13 | Figure: Evolution du nombre de clients electricite basse tension
+2015,Electricity customers — Customers,3.7,millions,Rapport_Annuel_steg_2015_fr | p. 13 | Figure: Evolution du nombre de clients electricite basse tension
+2013,Electricity customers — Tension — Haute tension,21,,Rapport_Annuel_steg_2015_fr | p. 30 | Table: Evolution du nombre de clients electricite
+2014,Electricity customers — Tension — Haute tension,21,,Rapport_Annuel_steg_2015_fr | p. 30 | Table: Evolution du nombre de clients electricite
+2015,Electricity customers — Tension — Haute tension,21,,Rapport_Annuel_steg_2015_fr | p. 30 | Table: Evolution du nombre de clients electricite
+2013,Electricity customers — Tension — Moyenne tension,16761,,Rapport_Annuel_steg_2015_fr | p. 30 | Table: Evolution du nombre de clients electricite
+2014,Electricity customers — Tension — Moyenne tension,17203,,Rapport_Annuel_steg_2015_fr | p. 30 | Table: Evolution du nombre de clients electricite
+2015,Electricity customers — Tension — Moyenne tension,17477,,Rapport_Annuel_steg_2015_fr | p. 30 | Table: Evolution du nombre de clients electricite
+2014-2015,Electricity customers — Tension — Moyenne tension — Variation 15/14 en %,1.6,%,Rapport_Annuel_steg_2015_fr | p. 30 | Table: Evolution du nombre de clients electricite
+2013,Electricity customers — Tension — Basse tension,3485308,,Rapport_Annuel_steg_2015_fr | p. 30 | Table: Evolution du nombre de clients electricite
+2014,Electricity customers — Tension — Basse tension,3598643,,Rapport_Annuel_steg_2015_fr | p. 30 | Table: Evolution du nombre de clients electricite
+2015,Electricity customers — Tension — Basse tension,3707977,,Rapport_Annuel_steg_2015_fr | p. 30 | Table: Evolution du nombre de clients electricite
+2014-2015,Electricity customers — Tension — Basse tension — Variation 15/14 en %,3,%,Rapport_Annuel_steg_2015_fr | p. 30 | Table: Evolution du nombre de clients electricite
+2013,Electricity customers — Tension — TOTAL,3502090,,Rapport_Annuel_steg_2015_fr | p. 30 | Table: Evolution du nombre de clients electricite
+2014,Electricity customers — Tension — TOTAL,3615867,,Rapport_Annuel_steg_2015_fr | p. 30 | Table: Evolution du nombre de clients electricite
+2015,Electricity customers — Tension — TOTAL,3725475,,Rapport_Annuel_steg_2015_fr | p. 30 | Table: Evolution du nombre de clients electricite
+2014-2015,Electricity customers — Tension — TOTAL — Variation 15/14 en %,3,%,Rapport_Annuel_steg_2015_fr | p. 30 | Table: Evolution du nombre de clients electricite
+2016,Electricity customers — Low-voltage customers,3.82,Millions,Rapport_Annuel_steg_2020_fr | p. 16 | Figure: Evolution du nombre de clients basse tension
+2017,Electricity customers — Low-voltage customers,3.91,Millions,Rapport_Annuel_steg_2020_fr | p. 16 | Figure: Evolution du nombre de clients basse tension
+2018,Electricity customers — Low-voltage customers,4.03,Millions,Rapport_Annuel_steg_2020_fr | p. 16 | Figure: Evolution du nombre de clients basse tension
+2019,Electricity customers — Low-voltage customers,4.12,Millions,Rapport_Annuel_steg_2020_fr | p. 16 | Figure: Evolution du nombre de clients basse tension
+2020,Electricity customers — Low-voltage customers,4.21,Millions,Rapport_Annuel_steg_2020_fr | p. 16 | Figure: Evolution du nombre de clients basse tension
+2019,Electricity customers — Haute Tension,21,customers,Rapport_Annuel_steg_2020_fr | p. 31 | Table: Evolution du nombre de clients electricite
+2020,Electricity customers — Haute Tension,21,customers,Rapport_Annuel_steg_2020_fr | p. 31 | Table: Evolution du nombre de clients electricite
+2019,Electricity customers — Moyenne Tension,19748,customers,Rapport_Annuel_steg_2020_fr | p. 31 | Table: Evolution du nombre de clients electricite
+2020,Electricity customers — Moyenne Tension,20008,customers,Rapport_Annuel_steg_2020_fr | p. 31 | Table: Evolution du nombre de clients electricite
+2019-2020,Electricity customers — Moyenne Tension — Var 2020/2019 en %,1.3,%,Rapport_Annuel_steg_2020_fr | p. 31 | Table: Evolution du nombre de clients electricite
+2019,Electricity customers — Basse Tension,4122600,customers,Rapport_Annuel_steg_2020_fr | p. 31 | Table: Evolution du nombre de clients electricite
+2020,Electricity customers — Basse Tension,4213725,customers,Rapport_Annuel_steg_2020_fr | p. 31 | Table: Evolution du nombre de clients electricite
+2019-2020,Electricity customers — Basse Tension — Var 2020/2019 en %,2.2,%,Rapport_Annuel_steg_2020_fr | p. 31 | Table: Evolution du nombre de clients electricite
+2019,Electricity customers — TOTAL,4142369,customers,Rapport_Annuel_steg_2020_fr | p. 31 | Table: Evolution du nombre de clients electricite
+2020,Electricity customers — TOTAL,4233754,customers,Rapport_Annuel_steg_2020_fr | p. 31 | Table: Evolution du nombre de clients electricite
+2019-2020,Electricity customers — TOTAL — Var 2020/2019 en %,2.2,%,Rapport_Annuel_steg_2020_fr | p. 31 | Table: Evolution du nombre de clients electricite
+2021,Electricity customers — Low-voltage customers,4.31,Millions,Rapport_Annuel_steg_2025_fr | p. 12 | Figure: Evolution du nombre de clients basse tension
+2022,Electricity customers — Low-voltage customers,4.4,Millions,Rapport_Annuel_steg_2025_fr | p. 12 | Figure: Evolution du nombre de clients basse tension
+2023,Electricity customers — Low-voltage customers,4.47,Millions,Rapport_Annuel_steg_2025_fr | p. 12 | Figure: Evolution du nombre de clients basse tension
+2024,Electricity customers — Low-voltage customers,4.56,Millions,Rapport_Annuel_steg_2025_fr | p. 12 | Figure: Evolution du nombre de clients basse tension
+2025,Electricity customers — Low-voltage customers,4.64,Millions,Rapport_Annuel_steg_2025_fr | p. 12 | Figure: Evolution du nombre de clients basse tension
+2024,Electricity customers — Haute Tension,22,customers,Rapport_Annuel_steg_2025_fr | p. 27 | Table: Nombre de clients electricite
+2025,Electricity customers — Haute Tension,24,customers,Rapport_Annuel_steg_2025_fr | p. 27 | Table: Nombre de clients electricite
+2024-2025,Electricity customers — Haute Tension — Variations 2025/2024 en %,9.1,%,Rapport_Annuel_steg_2025_fr | p. 27 | Table: Nombre de clients electricite
+2024,Electricity customers — Moyenne Tension,21602,customers,Rapport_Annuel_steg_2025_fr | p. 27 | Table: Nombre de clients electricite
+2025,Electricity customers — Moyenne Tension,21964,customers,Rapport_Annuel_steg_2025_fr | p. 27 | Table: Nombre de clients electricite
+2024-2025,Electricity customers — Moyenne Tension — Variations 2025/2024 en %,1.7,%,Rapport_Annuel_steg_2025_fr | p. 27 | Table: Nombre de clients electricite
+2024,Electricity customers — Basse Tension,4561070,customers,Rapport_Annuel_steg_2025_fr | p. 27 | Table: Nombre de clients electricite
+2025,Electricity customers — Basse Tension,4643685,customers,Rapport_Annuel_steg_2025_fr | p. 27 | Table: Nombre de clients electricite
+2024-2025,Electricity customers — Basse Tension — Variations 2025/2024 en %,1.8,%,Rapport_Annuel_steg_2025_fr | p. 27 | Table: Nombre de clients electricite
+2024,Electricity customers — TOTAL,4582694,customers,Rapport_Annuel_steg_2025_fr | p. 27 | Table: Nombre de clients electricite
+2025,Electricity customers — TOTAL,4665673,customers,Rapport_Annuel_steg_2025_fr | p. 27 | Table: Nombre de clients electricite
+2024-2025,Electricity customers — TOTAL — Variations 2025/2024 en %,1.8,%,Rapport_Annuel_steg_2025_fr | p. 27 | Table: Nombre de clients electricite

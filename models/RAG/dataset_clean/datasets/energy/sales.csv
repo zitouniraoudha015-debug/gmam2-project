@@ -1,0 +1,27 @@
+year,criteria,value,unit,source
+2024,Energy sales — Haute Tension,1175,GWh,Rapport_Annuel_steg_2025_fr | p. 27 | Table: VENTES
+2025,Energy sales — Haute Tension,1351,GWh,Rapport_Annuel_steg_2025_fr | p. 27 | Table: VENTES
+2024-2025,Energy sales — Haute Tension — Variation en %,15,%,Rapport_Annuel_steg_2025_fr | p. 27 | Table: VENTES
+2024,Energy sales — Moyenne Tension,7067,GWh,Rapport_Annuel_steg_2025_fr | p. 27 | Table: VENTES
+2025,Energy sales — Moyenne Tension,7107,GWh,Rapport_Annuel_steg_2025_fr | p. 27 | Table: VENTES
+2024-2025,Energy sales — Moyenne Tension — Variation en %,0.6,%,Rapport_Annuel_steg_2025_fr | p. 27 | Table: VENTES
+2024,Energy sales — Ventes HT/MT — Ventes HT — MT — Subtotal,8242,GWh,Rapport_Annuel_steg_2025_fr | p. 27 | Table: VENTES
+2025,Energy sales — Ventes HT/MT — Ventes HT — MT — Subtotal,8458,GWh,Rapport_Annuel_steg_2025_fr | p. 27 | Table: VENTES
+2024-2025,Energy sales — Ventes HT/MT — Ventes HT — MT — Variation en % — Subtotal,2.6,%,Rapport_Annuel_steg_2025_fr | p. 27 | Table: VENTES
+2024,Energy sales — Basse Tension,8868,GWh,Rapport_Annuel_steg_2025_fr | p. 27 | Table: VENTES
+2025,Energy sales — Basse Tension,9068,GWh,Rapport_Annuel_steg_2025_fr | p. 27 | Table: VENTES
+2024-2025,Energy sales — Basse Tension — Variation en %,2.3,%,Rapport_Annuel_steg_2025_fr | p. 27 | Table: VENTES
+2024,Energy sales — Sous-Total HT-MT-BT — Subtotal,17110,GWh,Rapport_Annuel_steg_2025_fr | p. 27 | Table: VENTES
+2025,Energy sales — Sous-Total HT-MT-BT — Subtotal,17526,GWh,Rapport_Annuel_steg_2025_fr | p. 27 | Table: VENTES
+2024-2025,Energy sales — Sous-Total HT-MT-BT — Variation en % — Subtotal,2.4,%,Rapport_Annuel_steg_2025_fr | p. 27 | Table: VENTES
+2024,Energy sales — Ventes GECOL,8,GWh,Rapport_Annuel_steg_2025_fr | p. 27 | Table: VENTES
+2025,Energy sales — Ventes GECOL,0,GWh,Rapport_Annuel_steg_2025_fr | p. 27 | Table: VENTES
+2024,Energy sales — TOTAL,17118,GWh,Rapport_Annuel_steg_2025_fr | p. 27 | Table: VENTES
+2025,Energy sales — TOTAL,17526,GWh,Rapport_Annuel_steg_2025_fr | p. 27 | Table: VENTES
+2024-2025,Energy sales — TOTAL — Variation en %,2.4,%,Rapport_Annuel_steg_2025_fr | p. 27 | Table: VENTES
+2024,Energy sales — Fraudes et Proratas,426,GWh,Rapport_Annuel_steg_2025_fr | p. 27 | Table: VENTES
+2025,Energy sales — Fraudes et Proratas,477,GWh,Rapport_Annuel_steg_2025_fr | p. 27 | Table: VENTES
+2024-2025,Energy sales — Fraudes et Proratas — Variation en %,12.1,%,Rapport_Annuel_steg_2025_fr | p. 27 | Table: VENTES
+2024,Energy sales — TOTAL GENERAL,17544,GWh,Rapport_Annuel_steg_2025_fr | p. 27 | Table: VENTES
+2025,Energy sales — TOTAL GENERAL,18003,GWh,Rapport_Annuel_steg_2025_fr | p. 27 | Table: VENTES
+2024-2025,Energy sales — TOTAL GENERAL — Variation en %,2.6,%,Rapport_Annuel_steg_2025_fr | p. 27 | Table: VENTES

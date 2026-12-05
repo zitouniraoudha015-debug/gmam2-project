@@ -1,0 +1,85 @@
+year,criteria,value,unit,source
+2003,LPG production — PROPANE,24.52,kTM,Rapport_Annuel_steg_2005_fr | p. 27 | Table: Production de l’usine g.p.l
+2004,LPG production — PROPANE,26.93,kTM,Rapport_Annuel_steg_2005_fr | p. 27 | Table: Production de l’usine g.p.l
+2005,LPG production — PROPANE,23.4,kTM,Rapport_Annuel_steg_2005_fr | p. 27 | Table: Production de l’usine g.p.l
+2004-2005,LPG production — PROPANE — VAR en %,-13,%,Rapport_Annuel_steg_2005_fr | p. 27 | Table: Production de l’usine g.p.l
+,LPG production — PROPANE — PART en % — share year ambiguous,31,%,Rapport_Annuel_steg_2005_fr | p. 27 | Table: Production de l’usine g.p.l
+2003,LPG production — BUTANE,29.95,kTM,Rapport_Annuel_steg_2005_fr | p. 27 | Table: Production de l’usine g.p.l
+2004,LPG production — BUTANE,31.14,kTM,Rapport_Annuel_steg_2005_fr | p. 27 | Table: Production de l’usine g.p.l
+2005,LPG production — BUTANE,27.5,kTM,Rapport_Annuel_steg_2005_fr | p. 27 | Table: Production de l’usine g.p.l
+2004-2005,LPG production — BUTANE — VAR en %,-11.7,%,Rapport_Annuel_steg_2005_fr | p. 27 | Table: Production de l’usine g.p.l
+,LPG production — BUTANE — PART en % — share year ambiguous,37,%,Rapport_Annuel_steg_2005_fr | p. 27 | Table: Production de l’usine g.p.l
+2003,LPG production — GAZOLINE,27.48,kTM,Rapport_Annuel_steg_2005_fr | p. 27 | Table: Production de l’usine g.p.l
+2004,LPG production — GAZOLINE,28.53,kTM,Rapport_Annuel_steg_2005_fr | p. 27 | Table: Production de l’usine g.p.l
+2005,LPG production — GAZOLINE,23.3,kTM,Rapport_Annuel_steg_2005_fr | p. 27 | Table: Production de l’usine g.p.l
+2004-2005,LPG production — GAZOLINE — VAR en %,-18,%,Rapport_Annuel_steg_2005_fr | p. 27 | Table: Production de l’usine g.p.l
+,LPG production — GAZOLINE — PART en % — share year ambiguous,32,%,Rapport_Annuel_steg_2005_fr | p. 27 | Table: Production de l’usine g.p.l
+2003,LPG production — TOTAL,81.95,kTM,Rapport_Annuel_steg_2005_fr | p. 27 | Table: Production de l’usine g.p.l
+2004,LPG production — TOTAL,86.6,kTM,Rapport_Annuel_steg_2005_fr | p. 27 | Table: Production de l’usine g.p.l
+2005,LPG production — TOTAL,74.2,kTM,Rapport_Annuel_steg_2005_fr | p. 27 | Table: Production de l’usine g.p.l
+2004-2005,LPG production — TOTAL — VAR en %,-14.3,%,Rapport_Annuel_steg_2005_fr | p. 27 | Table: Production de l’usine g.p.l
+,LPG production — TOTAL — PART en % — share year ambiguous,100,%,Rapport_Annuel_steg_2005_fr | p. 27 | Table: Production de l’usine g.p.l
+2008,LPG production — PROPANE,39.8,kTM,Rapport_Annuel_steg_2010_fr | p. 34 | Table: Production de l’usine g.p.l
+2009,LPG production — PROPANE,49.9,kTM,Rapport_Annuel_steg_2010_fr | p. 34 | Table: Production de l’usine g.p.l
+2010,LPG production — PROPANE,55,kTM,Rapport_Annuel_steg_2010_fr | p. 34 | Table: Production de l’usine g.p.l
+2009-2010,LPG production — PROPANE — Variation en %,10.2,%,Rapport_Annuel_steg_2010_fr | p. 34 | Table: Production de l’usine g.p.l
+,LPG production — PROPANE — PART en % — share year ambiguous,41,%,Rapport_Annuel_steg_2010_fr | p. 34 | Table: Production de l’usine g.p.l
+2008,LPG production — BUTANE,32.5,kTM,Rapport_Annuel_steg_2010_fr | p. 34 | Table: Production de l’usine g.p.l
+2009,LPG production — BUTANE,38.8,kTM,Rapport_Annuel_steg_2010_fr | p. 34 | Table: Production de l’usine g.p.l
+2010,LPG production — BUTANE,43.6,kTM,Rapport_Annuel_steg_2010_fr | p. 34 | Table: Production de l’usine g.p.l
+2009-2010,LPG production — BUTANE — Variation en %,12.4,%,Rapport_Annuel_steg_2010_fr | p. 34 | Table: Production de l’usine g.p.l
+,LPG production — BUTANE — PART en % — share year ambiguous,33,%,Rapport_Annuel_steg_2010_fr | p. 34 | Table: Production de l’usine g.p.l
+2008,LPG production — GAZOLINE,25,kTM,Rapport_Annuel_steg_2010_fr | p. 34 | Table: Production de l’usine g.p.l
+2009,LPG production — GAZOLINE,29.8,kTM,Rapport_Annuel_steg_2010_fr | p. 34 | Table: Production de l’usine g.p.l
+2010,LPG production — GAZOLINE,33.9,kTM,Rapport_Annuel_steg_2010_fr | p. 34 | Table: Production de l’usine g.p.l
+2009-2010,LPG production — GAZOLINE — Variation en %,13.8,%,Rapport_Annuel_steg_2010_fr | p. 34 | Table: Production de l’usine g.p.l
+,LPG production — GAZOLINE — PART en % — share year ambiguous,26,%,Rapport_Annuel_steg_2010_fr | p. 34 | Table: Production de l’usine g.p.l
+2008,LPG production — TOTAL,97.3,kTM,Rapport_Annuel_steg_2010_fr | p. 34 | Table: Production de l’usine g.p.l
+2009,LPG production — TOTAL,118.5,kTM,Rapport_Annuel_steg_2010_fr | p. 34 | Table: Production de l’usine g.p.l
+2010,LPG production — TOTAL,132.5,kTM,Rapport_Annuel_steg_2010_fr | p. 34 | Table: Production de l’usine g.p.l
+2009-2010,LPG production — TOTAL — Variation en %,11.8,%,Rapport_Annuel_steg_2010_fr | p. 34 | Table: Production de l’usine g.p.l
+,LPG production — TOTAL — PART en % — share year ambiguous,100,%,Rapport_Annuel_steg_2010_fr | p. 34 | Table: Production de l’usine g.p.l
+2014,LPG production — PROPANE,40.4,kTM,Rapport_Annuel_steg_2015_fr | p. 39 | Table: Production de l’usine g.p.l
+2015,LPG production — PROPANE,34.4,kTM,Rapport_Annuel_steg_2015_fr | p. 39 | Table: Production de l’usine g.p.l
+2014-2015,LPG production — PROPANE — Variation en %,-15,%,Rapport_Annuel_steg_2015_fr | p. 39 | Table: Production de l’usine g.p.l
+,LPG production — PROPANE — Part en % — share year ambiguous,38,%,Rapport_Annuel_steg_2015_fr | p. 39 | Table: Production de l’usine g.p.l
+2014,LPG production — BUTANE,37.6,kTM,Rapport_Annuel_steg_2015_fr | p. 39 | Table: Production de l’usine g.p.l
+2015,LPG production — BUTANE,31.4,kTM,Rapport_Annuel_steg_2015_fr | p. 39 | Table: Production de l’usine g.p.l
+2014-2015,LPG production — BUTANE — Variation en %,-16,%,Rapport_Annuel_steg_2015_fr | p. 39 | Table: Production de l’usine g.p.l
+,LPG production — BUTANE — Part en % — share year ambiguous,35,%,Rapport_Annuel_steg_2015_fr | p. 39 | Table: Production de l’usine g.p.l
+2014,LPG production — GAZOLINE,29.3,kTM,Rapport_Annuel_steg_2015_fr | p. 39 | Table: Production de l’usine g.p.l
+2015,LPG production — GAZOLINE,24.3,kTM,Rapport_Annuel_steg_2015_fr | p. 39 | Table: Production de l’usine g.p.l
+2014-2015,LPG production — GAZOLINE — Variation en %,-17,%,Rapport_Annuel_steg_2015_fr | p. 39 | Table: Production de l’usine g.p.l
+,LPG production — GAZOLINE — Part en % — share year ambiguous,27,%,Rapport_Annuel_steg_2015_fr | p. 39 | Table: Production de l’usine g.p.l
+2014,LPG production — TOTAL,107.3,kTM,Rapport_Annuel_steg_2015_fr | p. 39 | Table: Production de l’usine g.p.l
+2015,LPG production — TOTAL,90.1,kTM,Rapport_Annuel_steg_2015_fr | p. 39 | Table: Production de l’usine g.p.l
+2014-2015,LPG production — TOTAL — Variation en %,-16,%,Rapport_Annuel_steg_2015_fr | p. 39 | Table: Production de l’usine g.p.l
+,LPG production — TOTAL — Part en % — share year ambiguous,100,%,Rapport_Annuel_steg_2015_fr | p. 39 | Table: Production de l’usine g.p.l
+2019,LPG production — Propane,29.3,kTM,Rapport_Annuel_steg_2020_fr | p. 39 | Table: Production steg de l’usine g.p.l
+2020,LPG production — Propane,23.3,kTM,Rapport_Annuel_steg_2020_fr | p. 39 | Table: Production steg de l’usine g.p.l
+2019-2020,LPG production — Propane — Var en %,-20.5,%,Rapport_Annuel_steg_2020_fr | p. 39 | Table: Production steg de l’usine g.p.l
+,LPG production — Propane — Part en % — share year ambiguous,34,%,Rapport_Annuel_steg_2020_fr | p. 39 | Table: Production steg de l’usine g.p.l
+2019,LPG production — Butane,30.6,kTM,Rapport_Annuel_steg_2020_fr | p. 39 | Table: Production steg de l’usine g.p.l
+2020,LPG production — Butane,24,kTM,Rapport_Annuel_steg_2020_fr | p. 39 | Table: Production steg de l’usine g.p.l
+2019-2020,LPG production — Butane — Var en %,-21.6,%,Rapport_Annuel_steg_2020_fr | p. 39 | Table: Production steg de l’usine g.p.l
+,LPG production — Butane — Part en % — share year ambiguous,36,%,Rapport_Annuel_steg_2020_fr | p. 39 | Table: Production steg de l’usine g.p.l
+2019,LPG production — Gazoline,22.1,kTM,Rapport_Annuel_steg_2020_fr | p. 39 | Table: Production steg de l’usine g.p.l
+2020,LPG production — Gazoline,20.1,kTM,Rapport_Annuel_steg_2020_fr | p. 39 | Table: Production steg de l’usine g.p.l
+2019-2020,LPG production — Gazoline — Var en %,-9,%,Rapport_Annuel_steg_2020_fr | p. 39 | Table: Production steg de l’usine g.p.l
+,LPG production — Gazoline — Part en % — share year ambiguous,30,%,Rapport_Annuel_steg_2020_fr | p. 39 | Table: Production steg de l’usine g.p.l
+2019,LPG production — TOTAL,82,kTM,Rapport_Annuel_steg_2020_fr | p. 39 | Table: Production steg de l’usine g.p.l
+2020,LPG production — TOTAL,67.4,kTM,Rapport_Annuel_steg_2020_fr | p. 39 | Table: Production steg de l’usine g.p.l
+2019-2020,LPG production — TOTAL — Var en %,-17.8,%,Rapport_Annuel_steg_2020_fr | p. 39 | Table: Production steg de l’usine g.p.l
+,LPG production — TOTAL — Part en % — share year ambiguous,100,%,Rapport_Annuel_steg_2020_fr | p. 39 | Table: Production steg de l’usine g.p.l
+2024,LPG production — Propane,22.5,kTM,Rapport_Annuel_steg_2025_fr | p. 31 | Table: Production de l'usine g.p.l
+2025,LPG production — Propane,27.9,kTM,Rapport_Annuel_steg_2025_fr | p. 31 | Table: Production de l'usine g.p.l
+2025,LPG production — Propane — Part en % en 2025,39,%,Rapport_Annuel_steg_2025_fr | p. 31 | Table: Production de l'usine g.p.l
+2024,LPG production — Butane,22.1,kTM,Rapport_Annuel_steg_2025_fr | p. 31 | Table: Production de l'usine g.p.l
+2025,LPG production — Butane,25,kTM,Rapport_Annuel_steg_2025_fr | p. 31 | Table: Production de l'usine g.p.l
+2025,LPG production — Butane — Part en % en 2025,35,%,Rapport_Annuel_steg_2025_fr | p. 31 | Table: Production de l'usine g.p.l
+2024,LPG production — Gazoline,15,kTM,Rapport_Annuel_steg_2025_fr | p. 31 | Table: Production de l'usine g.p.l
+2025,LPG production — Gazoline,18.3,kTM,Rapport_Annuel_steg_2025_fr | p. 31 | Table: Production de l'usine g.p.l
+2025,LPG production — Gazoline — Part en % en 2025,26,%,Rapport_Annuel_steg_2025_fr | p. 31 | Table: Production de l'usine g.p.l
+2024,LPG production — TOTAL,59.6,kTM,Rapport_Annuel_steg_2025_fr | p. 31 | Table: Production de l'usine g.p.l
+2025,LPG production — TOTAL,71.2,kTM,Rapport_Annuel_steg_2025_fr | p. 31 | Table: Production de l'usine g.p.l
+2025,LPG production — TOTAL — Part en % en 2025,100,%,Rapport_Annuel_steg_2025_fr | p. 31 | Table: Production de l'usine g.p.l

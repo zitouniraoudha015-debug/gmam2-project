@@ -1,0 +1,94 @@
+year,criteria,value,unit,source
+2000,Gas customers — Low-pressure customers,120561,thousands,Rapport_Annuel_steg_2005_fr | p. 49 | Figure: Evolution du nombre de clients basse pression
+2001,Gas customers — Low-pressure customers,140394,thousands,Rapport_Annuel_steg_2005_fr | p. 49 | Figure: Evolution du nombre de clients basse pression
+2002,Gas customers — Low-pressure customers,159212,thousands,Rapport_Annuel_steg_2005_fr | p. 49 | Figure: Evolution du nombre de clients basse pression
+2003,Gas customers — Low-pressure customers,183,thousands,Rapport_Annuel_steg_2005_fr | p. 49 | Figure: Evolution du nombre de clients basse pression
+2004,Gas customers — Low-pressure customers,206734,thousands,Rapport_Annuel_steg_2005_fr | p. 49 | Figure: Evolution du nombre de clients basse pression
+2005,Gas customers — Low-pressure customers,237500,thousands,Rapport_Annuel_steg_2005_fr | p. 49 | Figure: Evolution du nombre de clients basse pression
+2003,Gas customers — NIVEAU DE PRESSION — HAUTE PRESSION — NIVEAU DE PRESSION > HAUTE PRESSION,16,count,Rapport_Annuel_steg_2005_fr | p. 31 | Table: Evolution du nombre de clients gaz
+2004,Gas customers — NIVEAU DE PRESSION — HAUTE PRESSION — NIVEAU DE PRESSION > HAUTE PRESSION,16,count,Rapport_Annuel_steg_2005_fr | p. 31 | Table: Evolution du nombre de clients gaz
+2005,Gas customers — NIVEAU DE PRESSION — HAUTE PRESSION — NIVEAU DE PRESSION > HAUTE PRESSION,17,count,Rapport_Annuel_steg_2005_fr | p. 31 | Table: Evolution du nombre de clients gaz
+2004-2005,Gas customers — NIVEAU DE PRESSION — HAUTE PRESSION — NIVEAU DE PRESSION > HAUTE PRESSION — VAR EN %,6,%,Rapport_Annuel_steg_2005_fr | p. 31 | Table: Evolution du nombre de clients gaz
+2003,Gas customers — NIVEAU DE PRESSION — MOYENNE PRESSION — NIVEAU DE PRESSION > MOYENNE PRESSION,783,count,Rapport_Annuel_steg_2005_fr | p. 31 | Table: Evolution du nombre de clients gaz
+2004,Gas customers — NIVEAU DE PRESSION — MOYENNE PRESSION — NIVEAU DE PRESSION > MOYENNE PRESSION,842,count,Rapport_Annuel_steg_2005_fr | p. 31 | Table: Evolution du nombre de clients gaz
+2005,Gas customers — NIVEAU DE PRESSION — MOYENNE PRESSION — NIVEAU DE PRESSION > MOYENNE PRESSION,893,count,Rapport_Annuel_steg_2005_fr | p. 31 | Table: Evolution du nombre de clients gaz
+2004-2005,Gas customers — NIVEAU DE PRESSION — MOYENNE PRESSION — NIVEAU DE PRESSION > MOYENNE PRESSION — VAR EN %,6,%,Rapport_Annuel_steg_2005_fr | p. 31 | Table: Evolution du nombre de clients gaz
+2003,Gas customers — NIVEAU DE PRESSION — BASSE PRESSION — NIVEAU DE PRESSION > BASSE PRESSION,182973,count,Rapport_Annuel_steg_2005_fr | p. 31 | Table: Evolution du nombre de clients gaz
+2004,Gas customers — NIVEAU DE PRESSION — BASSE PRESSION — NIVEAU DE PRESSION > BASSE PRESSION,206734,count,Rapport_Annuel_steg_2005_fr | p. 31 | Table: Evolution du nombre de clients gaz
+2005,Gas customers — NIVEAU DE PRESSION — BASSE PRESSION — NIVEAU DE PRESSION > BASSE PRESSION,237506,count,Rapport_Annuel_steg_2005_fr | p. 31 | Table: Evolution du nombre de clients gaz
+2004-2005,Gas customers — NIVEAU DE PRESSION — BASSE PRESSION — NIVEAU DE PRESSION > BASSE PRESSION — VAR EN %,15,%,Rapport_Annuel_steg_2005_fr | p. 31 | Table: Evolution du nombre de clients gaz
+2006,Gas customers — Clients gaz basse pression,283,thousands,Rapport_Annuel_steg_2010_fr | p. 14 | Figure: Evolution du nombre de clients gaz basse pression
+2007,Gas customers — Clients gaz basse pression,333,thousands,Rapport_Annuel_steg_2010_fr | p. 14 | Figure: Evolution du nombre de clients gaz basse pression
+2008,Gas customers — Clients gaz basse pression,393,thousands,Rapport_Annuel_steg_2010_fr | p. 14 | Figure: Evolution du nombre de clients gaz basse pression
+2009,Gas customers — Clients gaz basse pression,467,thousands,Rapport_Annuel_steg_2010_fr | p. 14 | Figure: Evolution du nombre de clients gaz basse pression
+2010,Gas customers — Clients gaz basse pression,538,thousands,Rapport_Annuel_steg_2010_fr | p. 14 | Figure: Evolution du nombre de clients gaz basse pression
+2008,Gas customers — HAUTE PRESSION (HP1+HP2),17,count,Rapport_Annuel_steg_2010_fr | p. 36 | Table: Evolution du nombre de clients gaz
+2009,Gas customers — HAUTE PRESSION (HP1+HP2),21,count,Rapport_Annuel_steg_2010_fr | p. 36 | Table: Evolution du nombre de clients gaz
+2010,Gas customers — HAUTE PRESSION (HP1+HP2),21,count,Rapport_Annuel_steg_2010_fr | p. 36 | Table: Evolution du nombre de clients gaz
+2008,Gas customers — MOYENNE PRESSION (MP1+MP2),160,count,Rapport_Annuel_steg_2010_fr | p. 36 | Table: Evolution du nombre de clients gaz
+2009,Gas customers — MOYENNE PRESSION (MP1+MP2),170,count,Rapport_Annuel_steg_2010_fr | p. 36 | Table: Evolution du nombre de clients gaz
+2010,Gas customers — MOYENNE PRESSION (MP1+MP2),180,count,Rapport_Annuel_steg_2010_fr | p. 36 | Table: Evolution du nombre de clients gaz
+2009-2010,Gas customers — MOYENNE PRESSION (MP1+MP2) — VAR en % 10/09,5.9,%,Rapport_Annuel_steg_2010_fr | p. 36 | Table: Evolution du nombre de clients gaz
+2008,Gas customers — BASSE PRESSION (BP1+BP2),394134,count,Rapport_Annuel_steg_2010_fr | p. 36 | Table: Evolution du nombre de clients gaz
+2009,Gas customers — BASSE PRESSION (BP1+BP2),468140,count,Rapport_Annuel_steg_2010_fr | p. 36 | Table: Evolution du nombre de clients gaz
+2010,Gas customers — BASSE PRESSION (BP1+BP2),537778,count,Rapport_Annuel_steg_2010_fr | p. 36 | Table: Evolution du nombre de clients gaz
+2009-2010,Gas customers — BASSE PRESSION (BP1+BP2) — VAR en % 10/09,14.9,%,Rapport_Annuel_steg_2010_fr | p. 36 | Table: Evolution du nombre de clients gaz
+2008,Gas customers — TOTAL,394311,count,Rapport_Annuel_steg_2010_fr | p. 36 | Table: Evolution du nombre de clients gaz
+2009,Gas customers — TOTAL,468331,count,Rapport_Annuel_steg_2010_fr | p. 36 | Table: Evolution du nombre de clients gaz
+2010,Gas customers — TOTAL,537979,count,Rapport_Annuel_steg_2010_fr | p. 36 | Table: Evolution du nombre de clients gaz
+2009-2010,Gas customers — TOTAL — VAR en % 10/09,14.9,%,Rapport_Annuel_steg_2010_fr | p. 36 | Table: Evolution du nombre de clients gaz
+2011,Gas customers — Clients gaz basse pression,594,thousands,Rapport_Annuel_steg_2015_fr | p. 13 | Figure: Evolution du nombre de clients gaz basse pression
+2012,Gas customers — Clients gaz basse pression,644,thousands,Rapport_Annuel_steg_2015_fr | p. 13 | Figure: Evolution du nombre de clients gaz basse pression
+2013,Gas customers — Clients gaz basse pression,687,thousands,Rapport_Annuel_steg_2015_fr | p. 13 | Figure: Evolution du nombre de clients gaz basse pression
+2014,Gas customers — Clients gaz basse pression,709,thousands,Rapport_Annuel_steg_2015_fr | p. 13 | Figure: Evolution du nombre de clients gaz basse pression
+2015,Gas customers — Clients gaz basse pression,773,thousands,Rapport_Annuel_steg_2015_fr | p. 13 | Figure: Evolution du nombre de clients gaz basse pression
+2013,Gas customers — HAUTE PRESSION,23,count,Rapport_Annuel_steg_2015_fr | p. 42 | Table: Evolution du nombre de clients gaz par type de pression
+2014,Gas customers — HAUTE PRESSION,23,count,Rapport_Annuel_steg_2015_fr | p. 42 | Table: Evolution du nombre de clients gaz par type de pression
+2015,Gas customers — HAUTE PRESSION,26,count,Rapport_Annuel_steg_2015_fr | p. 42 | Table: Evolution du nombre de clients gaz par type de pression
+2014-2015,Gas customers — HAUTE PRESSION — VAR en %,13,%,Rapport_Annuel_steg_2015_fr | p. 42 | Table: Evolution du nombre de clients gaz par type de pression
+2013,Gas customers — MOYENNE PRESSION,191,count,Rapport_Annuel_steg_2015_fr | p. 42 | Table: Evolution du nombre de clients gaz par type de pression
+2014,Gas customers — MOYENNE PRESSION,196,count,Rapport_Annuel_steg_2015_fr | p. 42 | Table: Evolution du nombre de clients gaz par type de pression
+2015,Gas customers — MOYENNE PRESSION,185,count,Rapport_Annuel_steg_2015_fr | p. 42 | Table: Evolution du nombre de clients gaz par type de pression
+2014-2015,Gas customers — MOYENNE PRESSION — VAR en %,-5.6,%,Rapport_Annuel_steg_2015_fr | p. 42 | Table: Evolution du nombre de clients gaz par type de pression
+2013,Gas customers — BASSE PRESSION,687001,count,Rapport_Annuel_steg_2015_fr | p. 42 | Table: Evolution du nombre de clients gaz par type de pression
+2014,Gas customers — BASSE PRESSION,708659,count,Rapport_Annuel_steg_2015_fr | p. 42 | Table: Evolution du nombre de clients gaz par type de pression
+2015,Gas customers — BASSE PRESSION,772777,count,Rapport_Annuel_steg_2015_fr | p. 42 | Table: Evolution du nombre de clients gaz par type de pression
+2014-2015,Gas customers — BASSE PRESSION — VAR en %,9,%,Rapport_Annuel_steg_2015_fr | p. 42 | Table: Evolution du nombre de clients gaz par type de pression
+2013,Gas customers — TOTAL,687215,count,Rapport_Annuel_steg_2015_fr | p. 42 | Table: Evolution du nombre de clients gaz par type de pression
+2014,Gas customers — TOTAL,708878,count,Rapport_Annuel_steg_2015_fr | p. 42 | Table: Evolution du nombre de clients gaz par type de pression
+2015,Gas customers — TOTAL,772988,count,Rapport_Annuel_steg_2015_fr | p. 42 | Table: Evolution du nombre de clients gaz par type de pression
+2014-2015,Gas customers — TOTAL — VAR en %,9,%,Rapport_Annuel_steg_2015_fr | p. 42 | Table: Evolution du nombre de clients gaz par type de pression
+2016,Gas customers — Clients basse pression,0.82,Millions,Rapport_Annuel_steg_2020_fr | p. 16 | Figure: Evolution du nombre de clients basse pression
+2017,Gas customers — Clients basse pression,0.85,Millions,Rapport_Annuel_steg_2020_fr | p. 16 | Figure: Evolution du nombre de clients basse pression
+2018,Gas customers — Clients basse pression,0.89,Millions,Rapport_Annuel_steg_2020_fr | p. 16 | Figure: Evolution du nombre de clients basse pression
+2019,Gas customers — Clients basse pression,0.93,Millions,Rapport_Annuel_steg_2020_fr | p. 16 | Figure: Evolution du nombre de clients basse pression
+2020,Gas customers — Clients basse pression,0.95,Millions,Rapport_Annuel_steg_2020_fr | p. 16 | Figure: Evolution du nombre de clients basse pression
+2019,Gas customers — Haute Pression,31,customers,Rapport_Annuel_steg_2020_fr | p. 42 | Table: Nombre de clients gaz par niveau de pression
+2020,Gas customers — Haute Pression,30,customers,Rapport_Annuel_steg_2020_fr | p. 42 | Table: Nombre de clients gaz par niveau de pression
+2019-2020,Gas customers — Haute Pression — Var en %,-3.3,%,Rapport_Annuel_steg_2020_fr | p. 42 | Table: Nombre de clients gaz par niveau de pression
+2019,Gas customers — Moyenne Pression,163,customers,Rapport_Annuel_steg_2020_fr | p. 42 | Table: Nombre de clients gaz par niveau de pression
+2020,Gas customers — Moyenne Pression,160,customers,Rapport_Annuel_steg_2020_fr | p. 42 | Table: Nombre de clients gaz par niveau de pression
+2019-2020,Gas customers — Moyenne Pression — Var en %,-1.8,%,Rapport_Annuel_steg_2020_fr | p. 42 | Table: Nombre de clients gaz par niveau de pression
+2019,Gas customers — Basse Pression,925826,customers,Rapport_Annuel_steg_2020_fr | p. 42 | Table: Nombre de clients gaz par niveau de pression
+2020,Gas customers — Basse Pression,955590,customers,Rapport_Annuel_steg_2020_fr | p. 42 | Table: Nombre de clients gaz par niveau de pression
+2019-2020,Gas customers — Basse Pression — Var en %,3.2,%,Rapport_Annuel_steg_2020_fr | p. 42 | Table: Nombre de clients gaz par niveau de pression
+2019,Gas customers — TOTAL,926020,customers,Rapport_Annuel_steg_2020_fr | p. 42 | Table: Nombre de clients gaz par niveau de pression
+2020,Gas customers — TOTAL,955780,customers,Rapport_Annuel_steg_2020_fr | p. 42 | Table: Nombre de clients gaz par niveau de pression
+2019-2020,Gas customers — TOTAL — Var en %,3.2,%,Rapport_Annuel_steg_2020_fr | p. 42 | Table: Nombre de clients gaz par niveau de pression
+2021,Gas customers — Low-pressure customers,0.99,Millions,Rapport_Annuel_steg_2025_fr | p. 12 | Figure: Evolution du nombre de clients basse pression
+2022,Gas customers — Low-pressure customers,1.02,Millions,Rapport_Annuel_steg_2025_fr | p. 12 | Figure: Evolution du nombre de clients basse pression
+2023,Gas customers — Low-pressure customers,1.05,Millions,Rapport_Annuel_steg_2025_fr | p. 12 | Figure: Evolution du nombre de clients basse pression
+2024,Gas customers — Low-pressure customers,1.07,Millions,Rapport_Annuel_steg_2025_fr | p. 12 | Figure: Evolution du nombre de clients basse pression
+2025,Gas customers — Low-pressure customers,1.09,Millions,Rapport_Annuel_steg_2025_fr | p. 12 | Figure: Evolution du nombre de clients basse pression
+2024,Gas customers — Haute Pression,45,customers,Rapport_Annuel_steg_2025_fr | p. 33 | Table: Nombre de clients gaz par niveau de pression
+2025,Gas customers — Haute Pression,46,customers,Rapport_Annuel_steg_2025_fr | p. 33 | Table: Nombre de clients gaz par niveau de pression
+2024-2025,Gas customers — Haute Pression — Var en %,2.2,%,Rapport_Annuel_steg_2025_fr | p. 33 | Table: Nombre de clients gaz par niveau de pression
+2024,Gas customers — Moyenne Pression,155,customers,Rapport_Annuel_steg_2025_fr | p. 33 | Table: Nombre de clients gaz par niveau de pression
+2025,Gas customers — Moyenne Pression,155,customers,Rapport_Annuel_steg_2025_fr | p. 33 | Table: Nombre de clients gaz par niveau de pression
+2024-2025,Gas customers — Moyenne Pression — Var en %,0,%,Rapport_Annuel_steg_2025_fr | p. 33 | Table: Nombre de clients gaz par niveau de pression
+2024,Gas customers — Basse Pression,1070160,customers,Rapport_Annuel_steg_2025_fr | p. 33 | Table: Nombre de clients gaz par niveau de pression
+2025,Gas customers — Basse Pression,1092682,customers,Rapport_Annuel_steg_2025_fr | p. 33 | Table: Nombre de clients gaz par niveau de pression
+2024-2025,Gas customers — Basse Pression — Var en %,2.1,%,Rapport_Annuel_steg_2025_fr | p. 33 | Table: Nombre de clients gaz par niveau de pression
+2024,Gas customers — TOTAL,1070360,customers,Rapport_Annuel_steg_2025_fr | p. 33 | Table: Nombre de clients gaz par niveau de pression
+2025,Gas customers — TOTAL,1092883,customers,Rapport_Annuel_steg_2025_fr | p. 33 | Table: Nombre de clients gaz par niveau de pression
+2024-2025,Gas customers — TOTAL — Var en %,2.1,%,Rapport_Annuel_steg_2025_fr | p. 33 | Table: Nombre de clients gaz par niveau de pression

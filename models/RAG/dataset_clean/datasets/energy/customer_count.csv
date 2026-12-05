@@ -1,0 +1,34 @@
+year,criteria,value,unit,source
+2001,Energy customers — TENSION — Haute tension,13,,Rapport_Annuel_steg_2005_fr | p. 20 | Table: Evolution du nombre de clients
+2002,Energy customers — TENSION — Haute tension,16,,Rapport_Annuel_steg_2005_fr | p. 20 | Table: Evolution du nombre de clients
+2003,Energy customers — TENSION — Haute tension,16,,Rapport_Annuel_steg_2005_fr | p. 20 | Table: Evolution du nombre de clients
+2004,Energy customers — TENSION — Haute tension,16,,Rapport_Annuel_steg_2005_fr | p. 20 | Table: Evolution du nombre de clients
+2005,Energy customers — TENSION — Haute tension,18,,Rapport_Annuel_steg_2005_fr | p. 20 | Table: Evolution du nombre de clients
+2004-2005,Energy customers — TENSION — Haute tension — Variation 05/04 en % — index base 2004,12.5,%,Rapport_Annuel_steg_2005_fr | p. 20 | Table: Evolution du nombre de clients
+2001,Energy customers — TENSION — Moyenne tension,11909,,Rapport_Annuel_steg_2005_fr | p. 20 | Table: Evolution du nombre de clients
+2002,Energy customers — TENSION — Moyenne tension,12361,,Rapport_Annuel_steg_2005_fr | p. 20 | Table: Evolution du nombre de clients
+2003,Energy customers — TENSION — Moyenne tension,12842,,Rapport_Annuel_steg_2005_fr | p. 20 | Table: Evolution du nombre de clients
+2004,Energy customers — TENSION — Moyenne tension,13336,,Rapport_Annuel_steg_2005_fr | p. 20 | Table: Evolution du nombre de clients
+2005,Energy customers — TENSION — Moyenne tension,13851,,Rapport_Annuel_steg_2005_fr | p. 20 | Table: Evolution du nombre de clients
+2004-2005,Energy customers — TENSION — Moyenne tension — Variation 05/04 en % — index base 2004,3.8,%,Rapport_Annuel_steg_2005_fr | p. 20 | Table: Evolution du nombre de clients
+2001,Energy customers — TENSION — Basse tension,2312424,,Rapport_Annuel_steg_2005_fr | p. 20 | Table: Evolution du nombre de clients
+2002,Energy customers — TENSION — Basse tension,2417775,,Rapport_Annuel_steg_2005_fr | p. 20 | Table: Evolution du nombre de clients
+2003,Energy customers — TENSION — Basse tension,2513153,,Rapport_Annuel_steg_2005_fr | p. 20 | Table: Evolution du nombre de clients
+2004,Energy customers — TENSION — Basse tension,2588376,,Rapport_Annuel_steg_2005_fr | p. 20 | Table: Evolution du nombre de clients
+2005,Energy customers — TENSION — Basse tension,2675059,,Rapport_Annuel_steg_2005_fr | p. 20 | Table: Evolution du nombre de clients
+2004-2005,Energy customers — TENSION — Basse tension — Variation 05/04 en % — index base 2004,3.3,%,Rapport_Annuel_steg_2005_fr | p. 20 | Table: Evolution du nombre de clients
+2008,Energy customers — Tension — Haute tension,17,customers,Rapport_Annuel_steg_2010_fr | p. 28 | Table: Evolution du nombre de clients
+2009,Energy customers — Tension — Haute tension,18,customers,Rapport_Annuel_steg_2010_fr | p. 28 | Table: Evolution du nombre de clients
+2010,Energy customers — Tension — Haute tension,18,customers,Rapport_Annuel_steg_2010_fr | p. 28 | Table: Evolution du nombre de clients
+2008,Energy customers — Tension — Moyenne tension,14848,customers,Rapport_Annuel_steg_2010_fr | p. 28 | Table: Evolution du nombre de clients
+2009,Energy customers — Tension — Moyenne tension,15106,customers,Rapport_Annuel_steg_2010_fr | p. 28 | Table: Evolution du nombre de clients
+2010,Energy customers — Tension — Moyenne tension,15653,customers,Rapport_Annuel_steg_2010_fr | p. 28 | Table: Evolution du nombre de clients
+2009-2010,Energy customers — Tension — Moyenne tension — Variation 10/09 en %,3.6,%,Rapport_Annuel_steg_2010_fr | p. 28 | Table: Evolution du nombre de clients
+2008,Energy customers — Tension — Basse tension,2949001,customers,Rapport_Annuel_steg_2010_fr | p. 28 | Table: Evolution du nombre de clients
+2009,Energy customers — Tension — Basse tension,3041233,customers,Rapport_Annuel_steg_2010_fr | p. 28 | Table: Evolution du nombre de clients
+2010,Energy customers — Tension — Basse tension,3145392,customers,Rapport_Annuel_steg_2010_fr | p. 28 | Table: Evolution du nombre de clients
+2009-2010,Energy customers — Tension — Basse tension — Variation 10/09 en %,3.4,%,Rapport_Annuel_steg_2010_fr | p. 28 | Table: Evolution du nombre de clients
+2008,Energy customers — Tension — TOTAL,2963866,customers,Rapport_Annuel_steg_2010_fr | p. 28 | Table: Evolution du nombre de clients
+2009,Energy customers — Tension — TOTAL,3056357,customers,Rapport_Annuel_steg_2010_fr | p. 28 | Table: Evolution du nombre de clients
+2010,Energy customers — Tension — TOTAL,3161063,customers,Rapport_Annuel_steg_2010_fr | p. 28 | Table: Evolution du nombre de clients
+2009-2010,Energy customers — Tension — TOTAL — Variation 10/09 en %,3.4,%,Rapport_Annuel_steg_2010_fr | p. 28 | Table: Evolution du nombre de clients

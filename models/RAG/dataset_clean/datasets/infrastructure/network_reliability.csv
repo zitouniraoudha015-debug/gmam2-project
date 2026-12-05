@@ -1,0 +1,164 @@
+year,criteria,value,unit,source
+2000,Network reliability — Taux,8.29,,Rapport_Annuel_steg_2005_fr | p. 43 | Figure: Evolution du taux de frequence
+2001,Network reliability — Taux,7.44,,Rapport_Annuel_steg_2005_fr | p. 43 | Figure: Evolution du taux de frequence
+2002,Network reliability — Taux,8.27,,Rapport_Annuel_steg_2005_fr | p. 43 | Figure: Evolution du taux de frequence
+2003,Network reliability — Taux,6.51,,Rapport_Annuel_steg_2005_fr | p. 43 | Figure: Evolution du taux de frequence
+2004,Network reliability — Taux,7.23,,Rapport_Annuel_steg_2005_fr | p. 43 | Figure: Evolution du taux de frequence
+2005,Network reliability — Taux,6.41,,Rapport_Annuel_steg_2005_fr | p. 43 | Figure: Evolution du taux de frequence
+2000,Network reliability — Taux,1.77,,Rapport_Annuel_steg_2005_fr | p. 43 | Figure: Evolution du taux de gravite
+2001,Network reliability — Taux,1.26,,Rapport_Annuel_steg_2005_fr | p. 43 | Figure: Evolution du taux de gravite
+2002,Network reliability — Taux,2.01,,Rapport_Annuel_steg_2005_fr | p. 43 | Figure: Evolution du taux de gravite
+2003,Network reliability — Taux,0.24,,Rapport_Annuel_steg_2005_fr | p. 43 | Figure: Evolution du taux de gravite
+2004,Network reliability — Taux,0.51,,Rapport_Annuel_steg_2005_fr | p. 43 | Figure: Evolution du taux de gravite
+2005,Network reliability — Taux,0.63,,Rapport_Annuel_steg_2005_fr | p. 43 | Figure: Evolution du taux de gravite
+2006,Network reliability — Dd,2.08,,Rapport_Annuel_steg_2010_fr | p. 27 | Figure: Dd aux 100 km par an
+2007,Network reliability — Dd,2.06,,Rapport_Annuel_steg_2010_fr | p. 27 | Figure: Dd aux 100 km par an
+2008,Network reliability — Dd,1.87,,Rapport_Annuel_steg_2010_fr | p. 27 | Figure: Dd aux 100 km par an
+2009,Network reliability — Dd,1.78,,Rapport_Annuel_steg_2010_fr | p. 27 | Figure: Dd aux 100 km par an
+2010,Network reliability — Dd,1.75,,Rapport_Annuel_steg_2010_fr | p. 27 | Figure: Dd aux 100 km par an
+2006,Network reliability — DRR,8.1,,Rapport_Annuel_steg_2010_fr | p. 27 | Figure: Drr aux 100km par an
+2007,Network reliability — DRR,7.25,,Rapport_Annuel_steg_2010_fr | p. 27 | Figure: Drr aux 100km par an
+2008,Network reliability — DRR,6.68,,Rapport_Annuel_steg_2010_fr | p. 27 | Figure: Drr aux 100km par an
+2009,Network reliability — DRR,7.33,,Rapport_Annuel_steg_2010_fr | p. 27 | Figure: Drr aux 100km par an
+2010,Network reliability — DRR,5.56,,Rapport_Annuel_steg_2010_fr | p. 27 | Figure: Drr aux 100km par an
+2006,Network reliability — Taux,6.39,,Rapport_Annuel_steg_2010_fr | p. 43 | Figure: Evolution du taux de frequence
+2007,Network reliability — Taux,7.3,,Rapport_Annuel_steg_2010_fr | p. 43 | Figure: Evolution du taux de frequence
+2008,Network reliability — Taux,7.25,,Rapport_Annuel_steg_2010_fr | p. 43 | Figure: Evolution du taux de frequence
+2009,Network reliability — Taux,6.98,,Rapport_Annuel_steg_2010_fr | p. 43 | Figure: Evolution du taux de frequence
+2010,Network reliability — Taux,5.95,,Rapport_Annuel_steg_2010_fr | p. 43 | Figure: Evolution du taux de frequence
+2006,Network reliability — Taux,0.28,,Rapport_Annuel_steg_2010_fr | p. 44 | Figure: Evolution du taux de gravite
+2007,Network reliability — Taux,0.27,,Rapport_Annuel_steg_2010_fr | p. 44 | Figure: Evolution du taux de gravite
+2008,Network reliability — Taux,0.34,,Rapport_Annuel_steg_2010_fr | p. 44 | Figure: Evolution du taux de gravite
+2009,Network reliability — Taux,0.3,,Rapport_Annuel_steg_2010_fr | p. 44 | Figure: Evolution du taux de gravite
+2010,Network reliability — Taux,0.32,,Rapport_Annuel_steg_2010_fr | p. 44 | Figure: Evolution du taux de gravite
+2008,Network reliability — En 2008 — Critère M(1),118,min,Rapport_Annuel_steg_2010_fr | p. 27 | Table: Programme d'assainissement de l’energie non distribuee
+2008,Network reliability — En 2008 — Critère B(2),141,min,Rapport_Annuel_steg_2010_fr | p. 27 | Table: Programme d'assainissement de l’energie non distribuee
+2008,Network reliability — En 2008 — incidents,2.129,GWh,Rapport_Annuel_steg_2010_fr | p. 27 | Table: Programme d'assainissement de l’energie non distribuee
+2008,Network reliability — En 2008 — Travaux,4.189,GWh,Rapport_Annuel_steg_2010_fr | p. 27 | Table: Programme d'assainissement de l’energie non distribuee
+2008,Network reliability — En 2008 — totale,6.318,GWh,Rapport_Annuel_steg_2010_fr | p. 27 | Table: Programme d'assainissement de l’energie non distribuee
+2008,Network reliability — En 2008 — %o,0.46,%,Rapport_Annuel_steg_2010_fr | p. 27 | Table: Programme d'assainissement de l’energie non distribuee
+2009,Network reliability — En 2009 — Critère M(1),104,min,Rapport_Annuel_steg_2010_fr | p. 27 | Table: Programme d'assainissement de l’energie non distribuee
+2009,Network reliability — En 2009 — Critère B(2),104,min,Rapport_Annuel_steg_2010_fr | p. 27 | Table: Programme d'assainissement de l’energie non distribuee
+2009,Network reliability — En 2009 — incidents,2.363,GWh,Rapport_Annuel_steg_2010_fr | p. 27 | Table: Programme d'assainissement de l’energie non distribuee
+2009,Network reliability — En 2009 — Travaux,3.589,GWh,Rapport_Annuel_steg_2010_fr | p. 27 | Table: Programme d'assainissement de l’energie non distribuee
+2009,Network reliability — En 2009 — totale,5.952,GWh,Rapport_Annuel_steg_2010_fr | p. 27 | Table: Programme d'assainissement de l’energie non distribuee
+2009,Network reliability — En 2009 — %o,0.49,%,Rapport_Annuel_steg_2010_fr | p. 27 | Table: Programme d'assainissement de l’energie non distribuee
+2010,Network reliability — En 2010 — Critère M(1),94,min,Rapport_Annuel_steg_2010_fr | p. 27 | Table: Programme d'assainissement de l’energie non distribuee
+2010,Network reliability — En 2010 — Critère B(2),123,min,Rapport_Annuel_steg_2010_fr | p. 27 | Table: Programme d'assainissement de l’energie non distribuee
+2010,Network reliability — En 2010 — incidents,1.994,GWh,Rapport_Annuel_steg_2010_fr | p. 27 | Table: Programme d'assainissement de l’energie non distribuee
+2010,Network reliability — En 2010 — Travaux,3.82,GWh,Rapport_Annuel_steg_2010_fr | p. 27 | Table: Programme d'assainissement de l’energie non distribuee
+2010,Network reliability — En 2010 — totale,5.814,GWh,Rapport_Annuel_steg_2010_fr | p. 27 | Table: Programme d'assainissement de l’energie non distribuee
+2010,Network reliability — En 2010 — %o,0.38,%,Rapport_Annuel_steg_2010_fr | p. 27 | Table: Programme d'assainissement de l’energie non distribuee
+2011,Network reliability — Taux de fréquence,6.64,,Rapport_Annuel_steg_2015_fr | p. 50 | Figure: Evolution du taux de frequence
+2012,Network reliability — Taux de fréquence,7.95,,Rapport_Annuel_steg_2015_fr | p. 50 | Figure: Evolution du taux de frequence
+2013,Network reliability — Taux de fréquence,8.78,,Rapport_Annuel_steg_2015_fr | p. 50 | Figure: Evolution du taux de frequence
+2014,Network reliability — Taux de fréquence,7.83,,Rapport_Annuel_steg_2015_fr | p. 50 | Figure: Evolution du taux de frequence
+2015,Network reliability — Taux de fréquence,8.27,,Rapport_Annuel_steg_2015_fr | p. 50 | Figure: Evolution du taux de frequence
+2011,Network reliability — Taux de gravité,0.27,,Rapport_Annuel_steg_2015_fr | p. 50 | Figure: Evolution du taux de gravite
+2012,Network reliability — Taux de gravité,0.31,,Rapport_Annuel_steg_2015_fr | p. 50 | Figure: Evolution du taux de gravite
+2013,Network reliability — Taux de gravité,0.29,,Rapport_Annuel_steg_2015_fr | p. 50 | Figure: Evolution du taux de gravite
+2014,Network reliability — Taux de gravité,0.31,,Rapport_Annuel_steg_2015_fr | p. 50 | Figure: Evolution du taux de gravite
+2015,Network reliability — Taux de gravité,0.35,,Rapport_Annuel_steg_2015_fr | p. 50 | Figure: Evolution du taux de gravite
+2013,Network reliability — DD** aux 100 km,2.27,,Rapport_Annuel_steg_2015_fr | p. 28 | Table: Indicateurs d’exploitation technique
+2014,Network reliability — DD** aux 100 km,2.14,,Rapport_Annuel_steg_2015_fr | p. 28 | Table: Indicateurs d’exploitation technique
+2015,Network reliability — DD** aux 100 km,1.99,,Rapport_Annuel_steg_2015_fr | p. 28 | Table: Indicateurs d’exploitation technique
+2013,Network reliability — DRR* aux 100 km,6.65,,Rapport_Annuel_steg_2015_fr | p. 28 | Table: Indicateurs d’exploitation technique
+2014,Network reliability — DRR* aux 100 km,6.64,,Rapport_Annuel_steg_2015_fr | p. 28 | Table: Indicateurs d’exploitation technique
+2015,Network reliability — DRR* aux 100 km,6.19,,Rapport_Annuel_steg_2015_fr | p. 28 | Table: Indicateurs d’exploitation technique
+2013,Network reliability — En 2013 — Critère M(1),100,min,Rapport_Annuel_steg_2015_fr | p. 29 | Table: Qualité de service rendu aux clients (incidents et travaux) et Energie non distribuée
+2013,Network reliability — En 2013 — Critère B(2),125,min,Rapport_Annuel_steg_2015_fr | p. 29 | Table: Qualité de service rendu aux clients (incidents et travaux) et Energie non distribuée
+2013,Network reliability — En 2013 — incidents,3.777,GWh,Rapport_Annuel_steg_2015_fr | p. 29 | Table: Qualité de service rendu aux clients (incidents et travaux) et Energie non distribuée
+2013,Network reliability — En 2013 — travaux,2.231,GWh,Rapport_Annuel_steg_2015_fr | p. 29 | Table: Qualité de service rendu aux clients (incidents et travaux) et Energie non distribuée
+2013,Network reliability — En 2013 — totale,6.008,GWh,Rapport_Annuel_steg_2015_fr | p. 29 | Table: Qualité de service rendu aux clients (incidents et travaux) et Energie non distribuée
+2013,Network reliability — En 2013 — ‰,0.05,‰,Rapport_Annuel_steg_2015_fr | p. 29 | Table: Qualité de service rendu aux clients (incidents et travaux) et Energie non distribuée
+2014,Network reliability — En 2014 — Critère M(1),128,min,Rapport_Annuel_steg_2015_fr | p. 29 | Table: Qualité de service rendu aux clients (incidents et travaux) et Energie non distribuée
+2014,Network reliability — En 2014 — Critère B(2),157,min,Rapport_Annuel_steg_2015_fr | p. 29 | Table: Qualité de service rendu aux clients (incidents et travaux) et Energie non distribuée
+2014,Network reliability — En 2014 — incidents,5.708,GWh,Rapport_Annuel_steg_2015_fr | p. 29 | Table: Qualité de service rendu aux clients (incidents et travaux) et Energie non distribuée
+2014,Network reliability — En 2014 — travaux,2.357,GWh,Rapport_Annuel_steg_2015_fr | p. 29 | Table: Qualité de service rendu aux clients (incidents et travaux) et Energie non distribuée
+2014,Network reliability — En 2014 — totale,8.065,GWh,Rapport_Annuel_steg_2015_fr | p. 29 | Table: Qualité de service rendu aux clients (incidents et travaux) et Energie non distribuée
+2014,Network reliability — En 2014 — ‰,0.06,‰,Rapport_Annuel_steg_2015_fr | p. 29 | Table: Qualité de service rendu aux clients (incidents et travaux) et Energie non distribuée
+2015,Network reliability — En 2015 — Critère M(1),137,min,Rapport_Annuel_steg_2015_fr | p. 29 | Table: Qualité de service rendu aux clients (incidents et travaux) et Energie non distribuée
+2015,Network reliability — En 2015 — Critère B(2),180,min,Rapport_Annuel_steg_2015_fr | p. 29 | Table: Qualité de service rendu aux clients (incidents et travaux) et Energie non distribuée
+2015,Network reliability — En 2015 — incidents,6.47,GWh,Rapport_Annuel_steg_2015_fr | p. 29 | Table: Qualité de service rendu aux clients (incidents et travaux) et Energie non distribuée
+2015,Network reliability — En 2015 — travaux,2.408,GWh,Rapport_Annuel_steg_2015_fr | p. 29 | Table: Qualité de service rendu aux clients (incidents et travaux) et Energie non distribuée
+2015,Network reliability — En 2015 — totale,8.878,GWh,Rapport_Annuel_steg_2015_fr | p. 29 | Table: Qualité de service rendu aux clients (incidents et travaux) et Energie non distribuée
+2015,Network reliability — En 2015 — ‰,0.07,‰,Rapport_Annuel_steg_2015_fr | p. 29 | Table: Qualité de service rendu aux clients (incidents et travaux) et Energie non distribuée
+2015,Network reliability — DRR/100 km,6.19,,Rapport_Annuel_steg_2020_fr | p. 30 | Figure: DRR/100 km
+2016,Network reliability — DRR/100 km,5.74,,Rapport_Annuel_steg_2020_fr | p. 30 | Figure: DRR/100 km
+2017,Network reliability — DRR/100 km,6.99,,Rapport_Annuel_steg_2020_fr | p. 30 | Figure: DRR/100 km
+2018,Network reliability — DRR/100 km,7.58,,Rapport_Annuel_steg_2020_fr | p. 30 | Figure: DRR/100 km
+2019,Network reliability — DRR/100 km,9,,Rapport_Annuel_steg_2020_fr | p. 30 | Figure: DRR/100 km
+2020,Network reliability — DRR/100 km,8.49,,Rapport_Annuel_steg_2020_fr | p. 30 | Figure: DRR/100 km
+2015,Network reliability — DD/100 km,1.99,,Rapport_Annuel_steg_2020_fr | p. 30 | Figure: DD/100 km
+2016,Network reliability — DD/100 km,2.1,,Rapport_Annuel_steg_2020_fr | p. 30 | Figure: DD/100 km
+2017,Network reliability — DD/100 km,2.24,,Rapport_Annuel_steg_2020_fr | p. 30 | Figure: DD/100 km
+2018,Network reliability — DD/100 km,2.15,,Rapport_Annuel_steg_2020_fr | p. 30 | Figure: DD/100 km
+2019,Network reliability — DD/100 km,2.47,,Rapport_Annuel_steg_2020_fr | p. 30 | Figure: DD/100 km
+2020,Network reliability — DD/100 km,2.25,,Rapport_Annuel_steg_2020_fr | p. 30 | Figure: DD/100 km
+2016,Network reliability — Taux de fréquence,8.42,,Rapport_Annuel_steg_2020_fr | p. 54 | Figure: Evolution du taux de frequence
+2017,Network reliability — Taux de fréquence,8.36,,Rapport_Annuel_steg_2020_fr | p. 54 | Figure: Evolution du taux de frequence
+2018,Network reliability — Taux de fréquence,7.42,,Rapport_Annuel_steg_2020_fr | p. 54 | Figure: Evolution du taux de frequence
+2019,Network reliability — Taux de fréquence,6.32,,Rapport_Annuel_steg_2020_fr | p. 54 | Figure: Evolution du taux de frequence
+2020,Network reliability — Taux de fréquence,6.3,,Rapport_Annuel_steg_2020_fr | p. 54 | Figure: Evolution du taux de frequence
+2016,Network reliability — Taux de gravité,0.27,,Rapport_Annuel_steg_2020_fr | p. 54 | Figure: Evolution du taux de gravite
+2017,Network reliability — Taux de gravité,0.22,,Rapport_Annuel_steg_2020_fr | p. 54 | Figure: Evolution du taux de gravite
+2018,Network reliability — Taux de gravité,0.26,,Rapport_Annuel_steg_2020_fr | p. 54 | Figure: Evolution du taux de gravite
+2019,Network reliability — Taux de gravité,0.25,,Rapport_Annuel_steg_2020_fr | p. 54 | Figure: Evolution du taux de gravite
+2020,Network reliability — Taux de gravité,0.27,,Rapport_Annuel_steg_2020_fr | p. 54 | Figure: Evolution du taux de gravite
+2018,Network reliability — DRR* aux 100 km,7.58,,Rapport_Annuel_steg_2020_fr | p. 30 | Table: Evolution des indicateurs d’exploitation technique
+2019,Network reliability — DRR* aux 100 km,9,,Rapport_Annuel_steg_2020_fr | p. 30 | Table: Evolution des indicateurs d’exploitation technique
+2020,Network reliability — DRR* aux 100 km,8.49,,Rapport_Annuel_steg_2020_fr | p. 30 | Table: Evolution des indicateurs d’exploitation technique
+2018,Network reliability — DD** aux 100 km,2.15,,Rapport_Annuel_steg_2020_fr | p. 30 | Table: Evolution des indicateurs d’exploitation technique
+2019,Network reliability — DD** aux 100 km,2.47,,Rapport_Annuel_steg_2020_fr | p. 30 | Table: Evolution des indicateurs d’exploitation technique
+2020,Network reliability — DD** aux 100 km,2.25,,Rapport_Annuel_steg_2020_fr | p. 30 | Table: Evolution des indicateurs d’exploitation technique
+2018,Network reliability — 2018 — Années,2018,GWh,Rapport_Annuel_steg_2020_fr | p. 31 | Table: Evolution de l'energie non distribuee
+2018,Network reliability — 2018 — Critère M(1),128,min,Rapport_Annuel_steg_2020_fr | p. 31 | Table: Evolution de l'energie non distribuee
+2018,Network reliability — 2018 — Critère B(2),172,min,Rapport_Annuel_steg_2020_fr | p. 31 | Table: Evolution de l'energie non distribuee
+2018,Network reliability — 2018 — Incidents,6.298,GWh,Rapport_Annuel_steg_2020_fr | p. 31 | Table: Evolution de l'energie non distribuee
+2018,Network reliability — 2018 — Travaux,3.052,GWh,Rapport_Annuel_steg_2020_fr | p. 31 | Table: Evolution de l'energie non distribuee
+2018,Network reliability — 2018 — Total,9.35,GWh,Rapport_Annuel_steg_2020_fr | p. 31 | Table: Evolution de l'energie non distribuee
+2018,Network reliability — 2018 — END/ED(3) ‰,0.65,‰,Rapport_Annuel_steg_2020_fr | p. 31 | Table: Evolution de l'energie non distribuee
+2019,Network reliability — 2019 — Années,2019,GWh,Rapport_Annuel_steg_2020_fr | p. 31 | Table: Evolution de l'energie non distribuee
+2019,Network reliability — 2019 — Critère M(1),170,min,Rapport_Annuel_steg_2020_fr | p. 31 | Table: Evolution de l'energie non distribuee
+2019,Network reliability — 2019 — Critère B(2),214,min,Rapport_Annuel_steg_2020_fr | p. 31 | Table: Evolution de l'energie non distribuee
+2019,Network reliability — 2019 — Incidents,10.046,GWh,Rapport_Annuel_steg_2020_fr | p. 31 | Table: Evolution de l'energie non distribuee
+2019,Network reliability — 2019 — Travaux,4.101,GWh,Rapport_Annuel_steg_2020_fr | p. 31 | Table: Evolution de l'energie non distribuee
+2019,Network reliability — 2019 — Total,14.147,GWh,Rapport_Annuel_steg_2020_fr | p. 31 | Table: Evolution de l'energie non distribuee
+2019,Network reliability — 2019 — END/ED(3) ‰,0.93,‰,Rapport_Annuel_steg_2020_fr | p. 31 | Table: Evolution de l'energie non distribuee
+2020,Network reliability — 2020 — Années,2020,GWh,Rapport_Annuel_steg_2020_fr | p. 31 | Table: Evolution de l'energie non distribuee
+2020,Network reliability — 2020 — Critère M(1),138,min,Rapport_Annuel_steg_2020_fr | p. 31 | Table: Evolution de l'energie non distribuee
+2020,Network reliability — 2020 — Critère B(2),176,min,Rapport_Annuel_steg_2020_fr | p. 31 | Table: Evolution de l'energie non distribuee
+2020,Network reliability — 2020 — Incidents,9.939,GWh,Rapport_Annuel_steg_2020_fr | p. 31 | Table: Evolution de l'energie non distribuee
+2020,Network reliability — 2020 — Travaux,2.567,GWh,Rapport_Annuel_steg_2020_fr | p. 31 | Table: Evolution de l'energie non distribuee
+2020,Network reliability — 2020 — Total,12.506,GWh,Rapport_Annuel_steg_2020_fr | p. 31 | Table: Evolution de l'energie non distribuee
+2020,Network reliability — 2020 — END/ED(3) ‰,0.88,‰,Rapport_Annuel_steg_2020_fr | p. 31 | Table: Evolution de l'energie non distribuee
+2020,Network reliability — DRR,8.49,,Rapport_Annuel_steg_2025_fr | p. 26 | Figure: Drr aux 100 km
+2021,Network reliability — DRR,10.33,,Rapport_Annuel_steg_2025_fr | p. 26 | Figure: Drr aux 100 km
+2022,Network reliability — DRR,9.98,,Rapport_Annuel_steg_2025_fr | p. 26 | Figure: Drr aux 100 km
+2023,Network reliability — DRR,9.72,,Rapport_Annuel_steg_2025_fr | p. 26 | Figure: Drr aux 100 km
+2024,Network reliability — DRR,10.61,,Rapport_Annuel_steg_2025_fr | p. 26 | Figure: Drr aux 100 km
+2025,Network reliability — DRR,7.57,,Rapport_Annuel_steg_2025_fr | p. 26 | Figure: Drr aux 100 km
+2020,Network reliability — Dd aux 100 km,2.25,,Rapport_Annuel_steg_2025_fr | p. 27 | Figure: Dd aux 100 km
+2021,Network reliability — Dd aux 100 km,2.66,,Rapport_Annuel_steg_2025_fr | p. 27 | Figure: Dd aux 100 km
+2022,Network reliability — Dd aux 100 km,2.5,,Rapport_Annuel_steg_2025_fr | p. 27 | Figure: Dd aux 100 km
+2023,Network reliability — Dd aux 100 km,2.88,,Rapport_Annuel_steg_2025_fr | p. 27 | Figure: Dd aux 100 km
+2024,Network reliability — Dd aux 100 km,2.72,,Rapport_Annuel_steg_2025_fr | p. 27 | Figure: Dd aux 100 km
+2025,Network reliability — Dd aux 100 km,2.76,,Rapport_Annuel_steg_2025_fr | p. 27 | Figure: Dd aux 100 km
+2021,Network reliability — Taux de fréquence,6.87,,Rapport_Annuel_steg_2025_fr | p. 43 | Figure: Evolution du taux de frequence
+2022,Network reliability — Taux de fréquence,6.88,,Rapport_Annuel_steg_2025_fr | p. 43 | Figure: Evolution du taux de frequence
+2023,Network reliability — Taux de fréquence,6.96,,Rapport_Annuel_steg_2025_fr | p. 43 | Figure: Evolution du taux de frequence
+2024,Network reliability — Taux de fréquence,5.65,,Rapport_Annuel_steg_2025_fr | p. 43 | Figure: Evolution du taux de frequence
+2025,Network reliability — Taux de fréquence,6.62,,Rapport_Annuel_steg_2025_fr | p. 43 | Figure: Evolution du taux de frequence
+2021,Network reliability — Taux de gravité,0.15,,Rapport_Annuel_steg_2025_fr | p. 44 | Figure: Evolution du taux de gravite
+2022,Network reliability — Taux de gravité,0.17,,Rapport_Annuel_steg_2025_fr | p. 44 | Figure: Evolution du taux de gravite
+2023,Network reliability — Taux de gravité,0.21,,Rapport_Annuel_steg_2025_fr | p. 44 | Figure: Evolution du taux de gravite
+2024,Network reliability — Taux de gravité,0.15,,Rapport_Annuel_steg_2025_fr | p. 44 | Figure: Evolution du taux de gravite
+2025,Network reliability — Taux de gravité,0.17,,Rapport_Annuel_steg_2025_fr | p. 44 | Figure: Evolution du taux de gravite
+2025,Network reliability — SAIDI (en minutes et par an),133,,Rapport_Annuel_steg_2025_fr | p. 26 | Table: Qualite de service reseau technique
+2025,Network reliability — SAIFI ( Interruptions par client et par an),1.47,,Rapport_Annuel_steg_2025_fr | p. 26 | Table: Qualite de service reseau technique
+2023,Network reliability — DRR aux 100 km,9.72,,Rapport_Annuel_steg_2025_fr | p. 26 | Table: Drr et dd aux 100 km
+2024,Network reliability — DRR aux 100 km,10.61,,Rapport_Annuel_steg_2025_fr | p. 26 | Table: Drr et dd aux 100 km
+2025,Network reliability — DRR aux 100 km,7.57,,Rapport_Annuel_steg_2025_fr | p. 26 | Table: Drr et dd aux 100 km
+2023,Network reliability — DD aux 100 km,2.88,,Rapport_Annuel_steg_2025_fr | p. 26 | Table: Drr et dd aux 100 km
+2024,Network reliability — DD aux 100 km,2.72,,Rapport_Annuel_steg_2025_fr | p. 26 | Table: Drr et dd aux 100 km
+2025,Network reliability — DD aux 100 km,2.5,,Rapport_Annuel_steg_2025_fr | p. 26 | Table: Drr et dd aux 100 km

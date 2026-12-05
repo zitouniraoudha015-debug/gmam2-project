@@ -1,0 +1,28 @@
+timestamp_utc,source,status,records,detail
+2026-12-05T20:12:18.779416+00:00,PDF extraction,SKIPPED,0,Install pypdf or pdfplumber to extract PDF text
+2026-12-05T20:12:18.780955+00:00,BCT_BSF,DOWNLOADED,1,4538050 bytes; extracted 0 characters
+2026-12-05T20:12:25.326090+00:00,INS,DISCOVERED,230,Relevant statistical pages and documents
+2026-12-05T20:12:34.800724+00:00,PDF extraction,SKIPPED,0,Install pypdf or pdfplumber to extract PDF text
+2026-12-05T20:12:34.800724+00:00,steg,DOWNLOADED,1,steg_3bdafc7b95f7e108fcba5b4d.pdf; extracted text characters=0
+2026-12-05T20:12:44.125664+00:00,PDF extraction,SKIPPED,0,Install pypdf or pdfplumber to extract PDF text
+2026-12-05T20:12:44.127216+00:00,steg,DOWNLOADED,1,steg_b0f118bcb8a8877d8599ad0e.pdf; extracted text characters=0
+2026-12-05T20:12:47.997514+00:00,PDF extraction,SKIPPED,0,Install pypdf or pdfplumber to extract PDF text
+2026-12-05T20:12:47.998027+00:00,steg,DOWNLOADED,1,steg_d299f19ff2d106d06ae2ea67.pdf; extracted text characters=0
+2026-12-05T20:12:52.849195+00:00,PDF extraction,SKIPPED,0,Install pypdf or pdfplumber to extract PDF text
+2026-12-05T20:12:52.850304+00:00,steg,DOWNLOADED,1,steg_6856a06d57d9483d0697851f.pdf; extracted text characters=0
+2026-12-05T20:13:10.188943+00:00,PDF extraction,SKIPPED,0,Install pypdf or pdfplumber to extract PDF text
+2026-12-05T20:13:10.189941+00:00,steg,DOWNLOADED,1,steg_26dd8071b756652b69aadb0e.pdf; extracted text characters=0
+2026-12-05T20:13:10.190953+00:00,STEG,DISCOVERED,5,Reports and statistical documents
+2026-12-05T20:13:14.268773+00:00,energy_ministry,FAILED,0,https://www.energiemines.gov.tn/ar/%D8%A7%D8%B3%D8%AA%D9%82%D8%A8%D8%A7%D9%84/fileadmin/docs-u1/synth%C3%A8se_strat%C3%A9gie_2035.pdf: 404 Client Error: Not Found for url: https://www.energiemines.gov.tn/ar/%D8%A7%D8%B3%D8%AA%D9%82%D8%A8%D8%A7%D9%84/fileadmin/docs-u1/synth%C3%A8se_strat%C3%A9gie_2035.pdf
+2026-12-05T20:13:14.330353+00:00,energy_ministry,FAILED,0,https://www.energiemines.gov.tn/ar/%D8%A7%D8%B3%D8%AA%D9%82%D8%A8%D8%A7%D9%84/fileadmin/docs-u1/%D9%88%D8%B6%D8%B9_%D9%82%D8%B7%D8%A7%D8%B9_%D8%A7%D9%84%D8%B7%D8%A7%D9%82%D8%A9_%D8%AE%D9%84%D8%A7%D9%84__%D8%B3%D8%A8%D8%AA%D9%85%D8%A8%D8%B1_2026.pdf: 404 Client Error: Not Found for url: https://www.energiemines.gov.tn/ar/%D8%A7%D8%B3%D8%AA%D9%82%D8%A8%D8%A7%D9%84/fileadmin/docs-u1/%D9%88%D8%B6%D8%B9_%D9%82%D8%B7%D8%A7%D8%B9_%D8%A7%D9%84%D8%B7%D8%A7%D9%82%D8%A9_%D8%AE%D9%84%D8%A7%D9%84__%D8%B3%D8%A8%D8%AA%D9%85%D8%A8%D8%B1_2026.pdf
+2026-12-05T20:13:14.333278+00:00,Energy_Ministry,DISCOVERED,92,Energy and mining pages/documents
+2026-12-05T20:13:14.441684+00:00,JORT,DISCOVERED,0,Portal and linked legal documents
+2026-12-05T20:13:16.822975+00:00,Mendeley CSV,DOWNLOADED,354,"03_IPI_mensuel_Tunisie_officiel_1993_2026.csv; shape=(354, 7)"
+2026-12-05T20:13:18.105620+00:00,Mendeley CSV,DOWNLOADED,765,"04_M2_TMM_mensuel_Tunisie_officiel_1962_2026.csv; shape=(765, 10)"
+2026-12-05T20:13:18.601504+00:00,Mendeley CSV,DOWNLOADED,256,"05_tunisie_officiel_trimestriel_1993_2026.csv; shape=(256, 8)"
+2026-12-05T20:13:18.932357+00:00,Mendeley CSV,DOWNLOADED,108,"07_tunisie_analysis_officiel_1994Q1_2020Q4.csv; shape=(108, 5)"
+2026-12-05T20:13:19.274611+00:00,Mendeley CSV,DOWNLOADED,108,"08_tunisie_levels_officiel_1994Q1_2020Q4.csv; shape=(108, 5)"
+2026-12-05T20:13:20.171560+00:00,Mendeley,COMPLETE,6,Downloaded public dataset files
+2026-12-05T20:13:31.368385+00:00,articles.jsonl,IMPORTED,50945,Existing dataset: C:\Users\salim\gmam2-project\scripts\M2\diagnostic\data\raw\news\articles.jsonl
+2026-12-05T20:13:31.368385+00:00,Existing news datasets,COMPLETE,50945,Imported=50945; skipped=0
+2026-12-05T20:13:31.944398+00:00,Evidence store,SAVED,31388,C:\Users\salim\gmam2-project\scripts\M2\diagnostic\data\interim\evidence_store.jsonl

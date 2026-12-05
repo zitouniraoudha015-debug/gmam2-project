@@ -1,0 +1,130 @@
+year,criteria,value,unit,source
+2003,Gas sales or use — HAUTE PRESSION,368.7,ktep,Rapport_Annuel_steg_2005_fr | p. 29 | Table: Utilisations hors - steg du gaz par niveau de pression
+2004,Gas sales or use — HAUTE PRESSION,414,ktep,Rapport_Annuel_steg_2005_fr | p. 29 | Table: Utilisations hors - steg du gaz par niveau de pression
+2005,Gas sales or use — HAUTE PRESSION,376.6,ktep,Rapport_Annuel_steg_2005_fr | p. 29 | Table: Utilisations hors - steg du gaz par niveau de pression
+2004-2005,Gas sales or use — HAUTE PRESSION — VAR en %,-9,%,Rapport_Annuel_steg_2005_fr | p. 29 | Table: Utilisations hors - steg du gaz par niveau de pression
+2003,Gas sales or use — MP1 — MOYENNE PRESSION > MP1 — MOYENNE PRESSION,32.5,ktep,Rapport_Annuel_steg_2005_fr | p. 29 | Table: Utilisations hors - steg du gaz par niveau de pression
+2004,Gas sales or use — MP1 — MOYENNE PRESSION > MP1 — MOYENNE PRESSION,36.7,ktep,Rapport_Annuel_steg_2005_fr | p. 29 | Table: Utilisations hors - steg du gaz par niveau de pression
+2005,Gas sales or use — MP1 — MOYENNE PRESSION > MP1 — MOYENNE PRESSION,36.5,ktep,Rapport_Annuel_steg_2005_fr | p. 29 | Table: Utilisations hors - steg du gaz par niveau de pression
+2004-2005,Gas sales or use — MP1 — MOYENNE PRESSION > MP1 — MOYENNE PRESSION — VAR en %,-0.5,%,Rapport_Annuel_steg_2005_fr | p. 29 | Table: Utilisations hors - steg du gaz par niveau de pression
+2003,Gas sales or use — MP2 — MOYENNE PRESSION > MP2 — MOYENNE PRESSION,107.8,ktep,Rapport_Annuel_steg_2005_fr | p. 29 | Table: Utilisations hors - steg du gaz par niveau de pression
+2004,Gas sales or use — MP2 — MOYENNE PRESSION > MP2 — MOYENNE PRESSION,117,ktep,Rapport_Annuel_steg_2005_fr | p. 29 | Table: Utilisations hors - steg du gaz par niveau de pression
+2005,Gas sales or use — MP2 — MOYENNE PRESSION > MP2 — MOYENNE PRESSION,131.5,ktep,Rapport_Annuel_steg_2005_fr | p. 29 | Table: Utilisations hors - steg du gaz par niveau de pression
+2004-2005,Gas sales or use — MP2 — MOYENNE PRESSION > MP2 — MOYENNE PRESSION — VAR en %,12.7,%,Rapport_Annuel_steg_2005_fr | p. 29 | Table: Utilisations hors - steg du gaz par niveau de pression
+2003,Gas sales or use — BP1 — BASSE PRESSION > BP1 — BASSE PRESSION,141.8,ktep,Rapport_Annuel_steg_2005_fr | p. 29 | Table: Utilisations hors - steg du gaz par niveau de pression
+2004,Gas sales or use — BP1 — BASSE PRESSION > BP1 — BASSE PRESSION,162,ktep,Rapport_Annuel_steg_2005_fr | p. 29 | Table: Utilisations hors - steg du gaz par niveau de pression
+2005,Gas sales or use — BP1 — BASSE PRESSION > BP1 — BASSE PRESSION,189.5,ktep,Rapport_Annuel_steg_2005_fr | p. 29 | Table: Utilisations hors - steg du gaz par niveau de pression
+2004-2005,Gas sales or use — BP1 — BASSE PRESSION > BP1 — BASSE PRESSION — VAR en %,17,%,Rapport_Annuel_steg_2005_fr | p. 29 | Table: Utilisations hors - steg du gaz par niveau de pression
+2003,Gas sales or use — BP2 — BASSE PRESSION > BP2 — BASSE PRESSION,110.5,ktep,Rapport_Annuel_steg_2005_fr | p. 29 | Table: Utilisations hors - steg du gaz par niveau de pression
+2004,Gas sales or use — BP2 — BASSE PRESSION > BP2 — BASSE PRESSION,120,ktep,Rapport_Annuel_steg_2005_fr | p. 29 | Table: Utilisations hors - steg du gaz par niveau de pression
+2005,Gas sales or use — BP2 — BASSE PRESSION > BP2 — BASSE PRESSION,127.1,ktep,Rapport_Annuel_steg_2005_fr | p. 29 | Table: Utilisations hors - steg du gaz par niveau de pression
+2004-2005,Gas sales or use — BP2 — BASSE PRESSION > BP2 — BASSE PRESSION — VAR en %,5.9,%,Rapport_Annuel_steg_2005_fr | p. 29 | Table: Utilisations hors - steg du gaz par niveau de pression
+2003,Gas sales or use — TOTAL,761.3,ktep,Rapport_Annuel_steg_2005_fr | p. 29 | Table: Utilisations hors - steg du gaz par niveau de pression
+2004,Gas sales or use — TOTAL,849,ktep,Rapport_Annuel_steg_2005_fr | p. 29 | Table: Utilisations hors - steg du gaz par niveau de pression
+2005,Gas sales or use — TOTAL,861.2,ktep,Rapport_Annuel_steg_2005_fr | p. 29 | Table: Utilisations hors - steg du gaz par niveau de pression
+2004-2005,Gas sales or use — TOTAL — VAR en %,1.4,%,Rapport_Annuel_steg_2005_fr | p. 29 | Table: Utilisations hors - steg du gaz par niveau de pression
+2009,Gas sales or use — Industries extractives — NB DE CLIENTS 2009,13,customers,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Ventes gaz hp-mp et bp2 par secteur economique
+2010,Gas sales or use — Industries extractives — NB DE CLIENTS 2010,10,customers,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Ventes gaz hp-mp et bp2 par secteur economique
+2009,Gas sales or use — Industries extractives — Consommation (en ktep) 2009,16,ktep,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Ventes gaz hp-mp et bp2 par secteur economique
+2010,Gas sales or use — Industries extractives — Consommation (en ktep) 2010,16,ktep,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Ventes gaz hp-mp et bp2 par secteur economique
+2009,Gas sales or use — Industries alimentaires et du tabac — NB DE CLIENTS 2009,130,customers,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Ventes gaz hp-mp et bp2 par secteur economique
+2010,Gas sales or use — Industries alimentaires et du tabac — NB DE CLIENTS 2010,171,customers,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Ventes gaz hp-mp et bp2 par secteur economique
+2009,Gas sales or use — Industries alimentaires et du tabac — Consommation (en ktep) 2009,56,ktep,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Ventes gaz hp-mp et bp2 par secteur economique
+2010,Gas sales or use — Industries alimentaires et du tabac — Consommation (en ktep) 2010,65,ktep,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Ventes gaz hp-mp et bp2 par secteur economique
+2009,Gas sales or use — Industries textiles — NB DE CLIENTS 2009,136,customers,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Ventes gaz hp-mp et bp2 par secteur economique
+2010,Gas sales or use — Industries textiles — NB DE CLIENTS 2010,144,customers,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Ventes gaz hp-mp et bp2 par secteur economique
+2009,Gas sales or use — Industries textiles — Consommation (en ktep) 2009,46,ktep,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Ventes gaz hp-mp et bp2 par secteur economique
+2010,Gas sales or use — Industries textiles — Consommation (en ktep) 2010,51,ktep,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Ventes gaz hp-mp et bp2 par secteur economique
+2009,Gas sales or use — Industries du papier & de l'édition — NB DE CLIENTS 2009,16,customers,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Ventes gaz hp-mp et bp2 par secteur economique
+2010,Gas sales or use — Industries du papier & de l'édition — NB DE CLIENTS 2010,18,customers,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Ventes gaz hp-mp et bp2 par secteur economique
+2009,Gas sales or use — Industries du papier & de l'édition — Consommation (en ktep) 2009,44,ktep,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Ventes gaz hp-mp et bp2 par secteur economique
+2010,Gas sales or use — Industries du papier & de l'édition — Consommation (en ktep) 2010,51,ktep,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Ventes gaz hp-mp et bp2 par secteur economique
+2009,Gas sales or use — Industries chimiques — NB DE CLIENTS 2009,55,customers,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Ventes gaz hp-mp et bp2 par secteur economique
+2010,Gas sales or use — Industries chimiques — NB DE CLIENTS 2010,57,customers,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Ventes gaz hp-mp et bp2 par secteur economique
+2009,Gas sales or use — Industries chimiques — Consommation (en ktep) 2009,126,ktep,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Ventes gaz hp-mp et bp2 par secteur economique
+2010,Gas sales or use — Industries chimiques — Consommation (en ktep) 2010,130,ktep,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Ventes gaz hp-mp et bp2 par secteur economique
+2009,Gas sales or use — Industries des matériaux de construction — NB DE CLIENTS 2009,86,customers,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Ventes gaz hp-mp et bp2 par secteur economique
+2010,Gas sales or use — Industries des matériaux de construction — NB DE CLIENTS 2010,91,customers,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Ventes gaz hp-mp et bp2 par secteur economique
+2009,Gas sales or use — Industries des matériaux de construction — Consommation (en ktep) 2009,514,ktep,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Ventes gaz hp-mp et bp2 par secteur economique
+2010,Gas sales or use — Industries des matériaux de construction — Consommation (en ktep) 2010,552,ktep,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Ventes gaz hp-mp et bp2 par secteur economique
+2009,Gas sales or use — Industries métallurgiques de base — NB DE CLIENTS 2009,25,customers,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Ventes gaz hp-mp et bp2 par secteur economique
+2010,Gas sales or use — Industries métallurgiques de base — NB DE CLIENTS 2010,31,customers,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Ventes gaz hp-mp et bp2 par secteur economique
+2009,Gas sales or use — Industries métallurgiques de base — Consommation (en ktep) 2009,7,ktep,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Ventes gaz hp-mp et bp2 par secteur economique
+2010,Gas sales or use — Industries métallurgiques de base — Consommation (en ktep) 2010,7,ktep,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Ventes gaz hp-mp et bp2 par secteur economique
+2009,Gas sales or use — Industries diverses — NB DE CLIENTS 2009,90,customers,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Ventes gaz hp-mp et bp2 par secteur economique
+2010,Gas sales or use — Industries diverses — NB DE CLIENTS 2010,101,customers,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Ventes gaz hp-mp et bp2 par secteur economique
+2009,Gas sales or use — Industries diverses — Consommation (en ktep) 2009,32,ktep,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Ventes gaz hp-mp et bp2 par secteur economique
+2010,Gas sales or use — Industries diverses — Consommation (en ktep) 2010,42,ktep,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Ventes gaz hp-mp et bp2 par secteur economique
+2009,Gas sales or use — SOUS - TOTAL (1) — NB DE CLIENTS 2009 — Subtotal,551,customers,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Ventes gaz hp-mp et bp2 par secteur economique
+2010,Gas sales or use — SOUS - TOTAL (1) — NB DE CLIENTS 2010 — Subtotal,623,customers,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Ventes gaz hp-mp et bp2 par secteur economique
+2009,Gas sales or use — SOUS - TOTAL (1) — Consommation (en ktep) 2009 — Subtotal,840,ktep,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Ventes gaz hp-mp et bp2 par secteur economique
+2010,Gas sales or use — SOUS - TOTAL (1) — Consommation (en ktep) 2010 — Subtotal,914,ktep,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Ventes gaz hp-mp et bp2 par secteur economique
+2009,Gas sales or use — Pompage (Agriculture+eau et service sanitaire) — NB DE CLIENTS 2009,23,customers,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Ventes gaz hp-mp et bp2 par secteur economique
+2010,Gas sales or use — Pompage (Agriculture+eau et service sanitaire) — NB DE CLIENTS 2010,25,customers,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Ventes gaz hp-mp et bp2 par secteur economique
+2009,Gas sales or use — Pompage (Agriculture+eau et service sanitaire) — Consommation (en ktep) 2009,5.9,ktep,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Ventes gaz hp-mp et bp2 par secteur economique
+2010,Gas sales or use — Pompage (Agriculture+eau et service sanitaire) — Consommation (en ktep) 2010,6,ktep,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Ventes gaz hp-mp et bp2 par secteur economique
+2009,Gas sales or use — Transport — NB DE CLIENTS 2009,15,customers,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Ventes gaz hp-mp et bp2 par secteur economique
+2010,Gas sales or use — Transport — NB DE CLIENTS 2010,18,customers,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Ventes gaz hp-mp et bp2 par secteur economique
+2009,Gas sales or use — Transport — Consommation (en ktep) 2009,0.6,ktep,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Ventes gaz hp-mp et bp2 par secteur economique
+2010,Gas sales or use — Transport — Consommation (en ktep) 2010,1,ktep,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Ventes gaz hp-mp et bp2 par secteur economique
+2009,Gas sales or use — Tourisme — NB DE CLIENTS 2009,321,customers,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Ventes gaz hp-mp et bp2 par secteur economique
+2010,Gas sales or use — Tourisme — NB DE CLIENTS 2010,323,customers,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Ventes gaz hp-mp et bp2 par secteur economique
+2009,Gas sales or use — Tourisme — Consommation (en ktep) 2009,61.3,ktep,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Ventes gaz hp-mp et bp2 par secteur economique
+2010,Gas sales or use — Tourisme — Consommation (en ktep) 2010,60,ktep,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Ventes gaz hp-mp et bp2 par secteur economique
+2009,Gas sales or use — Services — NB DE CLIENTS 2009,314,customers,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Ventes gaz hp-mp et bp2 par secteur economique
+2010,Gas sales or use — Services — NB DE CLIENTS 2010,340,customers,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Ventes gaz hp-mp et bp2 par secteur economique
+2009,Gas sales or use — Services — Consommation (en ktep) 2009,18.8,ktep,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Ventes gaz hp-mp et bp2 par secteur economique
+2010,Gas sales or use — Services — Consommation (en ktep) 2010,19,ktep,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Ventes gaz hp-mp et bp2 par secteur economique
+2009,Gas sales or use — SOUS - TOTAL (2) — NB DE CLIENTS 2009 — Subtotal,673,customers,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Ventes gaz hp-mp et bp2 par secteur economique
+2010,Gas sales or use — SOUS - TOTAL (2) — NB DE CLIENTS 2010 — Subtotal,706,customers,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Ventes gaz hp-mp et bp2 par secteur economique
+2009,Gas sales or use — SOUS - TOTAL (2) — Consommation (en ktep) 2009 — Subtotal,87,ktep,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Ventes gaz hp-mp et bp2 par secteur economique
+2010,Gas sales or use — SOUS - TOTAL (2) — Consommation (en ktep) 2010 — Subtotal,86,ktep,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Ventes gaz hp-mp et bp2 par secteur economique
+2009,Gas sales or use — TOTAL — NB DE CLIENTS 2009,1224,customers,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Ventes gaz hp-mp et bp2 par secteur economique
+2010,Gas sales or use — TOTAL — NB DE CLIENTS 2010,1329,customers,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Ventes gaz hp-mp et bp2 par secteur economique
+2009,Gas sales or use — TOTAL — Consommation (en ktep) 2009,927,ktep,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Ventes gaz hp-mp et bp2 par secteur economique
+2010,Gas sales or use — TOTAL — Consommation (en ktep) 2010,1000,ktep,Rapport_Annuel_steg_2010_fr | p. 35 | Table: Ventes gaz hp-mp et bp2 par secteur economique
+2008,Gas sales or use — Gaz naturel,432,MDT,Rapport_Annuel_steg_2010_fr | p. 55 | Table: Les ventes de gaz et de produits g.p.l
+2009,Gas sales or use — Gaz naturel,495,MDT,Rapport_Annuel_steg_2010_fr | p. 55 | Table: Les ventes de gaz et de produits g.p.l
+2010,Gas sales or use — Gaz naturel,546,MDT,Rapport_Annuel_steg_2010_fr | p. 55 | Table: Les ventes de gaz et de produits g.p.l
+2009-2010,Gas sales or use — Gaz naturel — VARIATION En valeur,51,MDT,Rapport_Annuel_steg_2010_fr | p. 55 | Table: Les ventes de gaz et de produits g.p.l
+2009-2010,Gas sales or use — Gaz naturel — VARIATION En %,10.3,%,Rapport_Annuel_steg_2010_fr | p. 55 | Table: Les ventes de gaz et de produits g.p.l
+2008,Gas sales or use — GPL,90,MDT,Rapport_Annuel_steg_2010_fr | p. 55 | Table: Les ventes de gaz et de produits g.p.l
+2009,Gas sales or use — GPL,81,MDT,Rapport_Annuel_steg_2010_fr | p. 55 | Table: Les ventes de gaz et de produits g.p.l
+2010,Gas sales or use — GPL,134,MDT,Rapport_Annuel_steg_2010_fr | p. 55 | Table: Les ventes de gaz et de produits g.p.l
+2009-2010,Gas sales or use — GPL — VARIATION En valeur,53,MDT,Rapport_Annuel_steg_2010_fr | p. 55 | Table: Les ventes de gaz et de produits g.p.l
+2009-2010,Gas sales or use — GPL — VARIATION En %,65.4,%,Rapport_Annuel_steg_2010_fr | p. 55 | Table: Les ventes de gaz et de produits g.p.l
+2008,Gas sales or use — TOTAL,522,MDT,Rapport_Annuel_steg_2010_fr | p. 55 | Table: Les ventes de gaz et de produits g.p.l
+2009,Gas sales or use — TOTAL,576,MDT,Rapport_Annuel_steg_2010_fr | p. 55 | Table: Les ventes de gaz et de produits g.p.l
+2010,Gas sales or use — TOTAL,680,MDT,Rapport_Annuel_steg_2010_fr | p. 55 | Table: Les ventes de gaz et de produits g.p.l
+2009-2010,Gas sales or use — TOTAL — VARIATION En valeur,104,MDT,Rapport_Annuel_steg_2010_fr | p. 55 | Table: Les ventes de gaz et de produits g.p.l
+2009-2010,Gas sales or use — TOTAL — VARIATION En %,18.1,%,Rapport_Annuel_steg_2010_fr | p. 55 | Table: Les ventes de gaz et de produits g.p.l
+2016,Gas sales or use — Ventes gaz haute pression,290,ktep,Rapport_Annuel_steg_2020_fr | p. 15 | Figure: Evolution des ventes gaz haute pression
+2017,Gas sales or use — Ventes gaz haute pression,349,ktep,Rapport_Annuel_steg_2020_fr | p. 15 | Figure: Evolution des ventes gaz haute pression
+2018,Gas sales or use — Ventes gaz haute pression,442,ktep,Rapport_Annuel_steg_2020_fr | p. 15 | Figure: Evolution des ventes gaz haute pression
+2019,Gas sales or use — Ventes gaz haute pression,367,ktep,Rapport_Annuel_steg_2020_fr | p. 15 | Figure: Evolution des ventes gaz haute pression
+2020,Gas sales or use — Ventes gaz haute pression,257,ktep,Rapport_Annuel_steg_2020_fr | p. 15 | Figure: Evolution des ventes gaz haute pression
+2016,Gas sales or use — Ventes gaz,553,ktep,Rapport_Annuel_steg_2020_fr | p. 15 | Figure: Evolution des ventes gaz moyenne pression
+2017,Gas sales or use — Ventes gaz,563,ktep,Rapport_Annuel_steg_2020_fr | p. 15 | Figure: Evolution des ventes gaz moyenne pression
+2018,Gas sales or use — Ventes gaz,549,ktep,Rapport_Annuel_steg_2020_fr | p. 15 | Figure: Evolution des ventes gaz moyenne pression
+2019,Gas sales or use — Ventes gaz,510,ktep,Rapport_Annuel_steg_2020_fr | p. 15 | Figure: Evolution des ventes gaz moyenne pression
+2020,Gas sales or use — Ventes gaz,477,ktep,Rapport_Annuel_steg_2020_fr | p. 15 | Figure: Evolution des ventes gaz moyenne pression
+2016,Gas sales or use — Sales,515,ktep,Rapport_Annuel_steg_2020_fr | p. 15 | Figure: Evolution des ventes gaz basse pression
+2017,Gas sales or use — Sales,545,ktep,Rapport_Annuel_steg_2020_fr | p. 15 | Figure: Evolution des ventes gaz basse pression
+2018,Gas sales or use — Sales,593,ktep,Rapport_Annuel_steg_2020_fr | p. 15 | Figure: Evolution des ventes gaz basse pression
+2019,Gas sales or use — Sales,614,ktep,Rapport_Annuel_steg_2020_fr | p. 15 | Figure: Evolution des ventes gaz basse pression
+2020,Gas sales or use — Sales,557,ktep,Rapport_Annuel_steg_2020_fr | p. 15 | Figure: Evolution des ventes gaz basse pression
+2021,Gas sales or use — Ventes gaz haute pression,335,ktep,Rapport_Annuel_steg_2025_fr | p. 11 | Figure: Evolution des ventes gaz haute pression
+2022,Gas sales or use — Ventes gaz haute pression,454,ktep,Rapport_Annuel_steg_2025_fr | p. 11 | Figure: Evolution des ventes gaz haute pression
+2023,Gas sales or use — Ventes gaz haute pression,382,ktep,Rapport_Annuel_steg_2025_fr | p. 11 | Figure: Evolution des ventes gaz haute pression
+2024,Gas sales or use — Ventes gaz haute pression,371,ktep,Rapport_Annuel_steg_2025_fr | p. 11 | Figure: Evolution des ventes gaz haute pression
+2025,Gas sales or use — Ventes gaz haute pression,377,ktep,Rapport_Annuel_steg_2025_fr | p. 11 | Figure: Evolution des ventes gaz haute pression
+2021,Gas sales or use — Ventes gaz,523,ktep,Rapport_Annuel_steg_2025_fr | p. 11 | Figure: Evolution des ventes gaz moyenne pression
+2022,Gas sales or use — Ventes gaz,479,ktep,Rapport_Annuel_steg_2025_fr | p. 11 | Figure: Evolution des ventes gaz moyenne pression
+2023,Gas sales or use — Ventes gaz,448,ktep,Rapport_Annuel_steg_2025_fr | p. 11 | Figure: Evolution des ventes gaz moyenne pression
+2024,Gas sales or use — Ventes gaz,460,ktep,Rapport_Annuel_steg_2025_fr | p. 11 | Figure: Evolution des ventes gaz moyenne pression
+2025,Gas sales or use — Ventes gaz,433,ktep,Rapport_Annuel_steg_2025_fr | p. 11 | Figure: Evolution des ventes gaz moyenne pression
+2021,Gas sales or use — Ventes gaz basse pression,596,ktep,Rapport_Annuel_steg_2025_fr | p. 11 | Figure: Evolution des ventes gaz basse pression
+2022,Gas sales or use — Ventes gaz basse pression,652,ktep,Rapport_Annuel_steg_2025_fr | p. 11 | Figure: Evolution des ventes gaz basse pression
+2023,Gas sales or use — Ventes gaz basse pression,591,ktep,Rapport_Annuel_steg_2025_fr | p. 11 | Figure: Evolution des ventes gaz basse pression
+2024,Gas sales or use — Ventes gaz basse pression,594,ktep,Rapport_Annuel_steg_2025_fr | p. 11 | Figure: Evolution des ventes gaz basse pression
+2025,Gas sales or use — Ventes gaz basse pression,635,ktep,Rapport_Annuel_steg_2025_fr | p. 11 | Figure: Evolution des ventes gaz basse pression

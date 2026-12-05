@@ -1,0 +1,95 @@
+episode_id,series,window_start,window_end,language,query,reason
+CONS-2013-03,consommation,2013-01-01,2013-04-01,fr,"Tunisie (électricité OR STEG OR ""coupure de courant"" OR grève OR manifestation OR canicule)",CONSISTENT_WITH_WEATHER
+CONS-2013-03,consommation,2013-01-01,2013-04-01,ar,تونس (كهرباء OR الستاغ OR انقطاع OR إضراب OR احتجاجات),CONSISTENT_WITH_WEATHER
+CONS-2013-11,consommation,2013-09-01,2013-12-01,fr,"Tunisie (électricité OR STEG OR ""coupure de courant"" OR grève OR manifestation OR canicule)",UNEXPLAINED_BY_AVAILABLE_DRIVERS
+CONS-2013-11,consommation,2013-09-01,2013-12-01,ar,تونس (كهرباء OR الستاغ OR انقطاع OR إضراب OR احتجاجات),UNEXPLAINED_BY_AVAILABLE_DRIVERS
+CONS-2014-03,consommation,2014-01-01,2014-04-01,fr,"Tunisie (électricité OR STEG OR ""coupure de courant"" OR grève OR manifestation OR canicule)",UNEXPLAINED_BY_AVAILABLE_DRIVERS
+CONS-2014-03,consommation,2014-01-01,2014-04-01,ar,تونس (كهرباء OR الستاغ OR انقطاع OR إضراب OR احتجاجات),UNEXPLAINED_BY_AVAILABLE_DRIVERS
+PROD-2014-07,production,2014-05-01,2014-08-01,fr,"Tunisie (électricité OR STEG OR ""coupure de courant"" OR grève OR manifestation OR canicule)",CONSISTENT_WITH_RAMADAN_EID
+PROD-2014-07,production,2014-05-01,2014-08-01,ar,تونس (كهرباء OR الستاغ OR انقطاع OR إضراب OR احتجاجات),CONSISTENT_WITH_RAMADAN_EID
+PROD-2014-09,production,2014-07-01,2014-10-01,fr,"Tunisie (électricité OR STEG OR ""coupure de courant"" OR grève OR manifestation OR canicule)",CONSISTENT_WITH_WEATHER
+PROD-2014-09,production,2014-07-01,2014-10-01,ar,تونس (كهرباء OR الستاغ OR انقطاع OR إضراب OR احتجاجات),CONSISTENT_WITH_WEATHER
+CONS-2016-07,consommation,2016-05-01,2016-08-01,fr,"Tunisie (électricité OR STEG OR ""coupure de courant"" OR grève OR manifestation OR canicule)",UNEXPLAINED_BY_AVAILABLE_DRIVERS
+CONS-2016-07,consommation,2016-05-01,2016-08-01,ar,تونس (كهرباء OR الستاغ OR انقطاع OR إضراب OR احتجاجات),UNEXPLAINED_BY_AVAILABLE_DRIVERS
+PROD-2016-07,production,2016-05-01,2016-09-01,fr,"Tunisie (électricité OR STEG OR ""coupure de courant"" OR grève OR manifestation OR canicule)",UNEXPLAINED_BY_AVAILABLE_DRIVERS
+PROD-2016-07,production,2016-05-01,2016-09-01,ar,تونس (كهرباء OR الستاغ OR انقطاع OR إضراب OR احتجاجات),UNEXPLAINED_BY_AVAILABLE_DRIVERS
+CONS-2016-11,consommation,2016-09-01,2017-01-01,fr,"Tunisie (électricité OR STEG OR ""coupure de courant"" OR grève OR manifestation OR canicule)",UNEXPLAINED_BY_AVAILABLE_DRIVERS
+CONS-2016-11,consommation,2016-09-01,2017-01-01,ar,تونس (كهرباء OR الستاغ OR انقطاع OR إضراب OR احتجاجات),UNEXPLAINED_BY_AVAILABLE_DRIVERS
+PROD-2016-12,production,2016-10-01,2017-01-01,fr,"Tunisie (électricité OR STEG OR ""coupure de courant"" OR grève OR manifestation OR canicule)",CONSISTENT_WITH_WEATHER
+PROD-2016-12,production,2016-10-01,2017-01-01,ar,تونس (كهرباء OR الستاغ OR انقطاع OR إضراب OR احتجاجات),CONSISTENT_WITH_WEATHER
+CONS-2017-08,consommation,2017-06-01,2017-09-01,fr,"Tunisie (électricité OR STEG OR ""coupure de courant"" OR grève OR manifestation OR canicule)",UNEXPLAINED_BY_AVAILABLE_DRIVERS
+CONS-2017-08,consommation,2017-06-01,2017-09-01,ar,تونس (كهرباء OR الستاغ OR انقطاع OR إضراب OR احتجاجات),UNEXPLAINED_BY_AVAILABLE_DRIVERS
+CONS-2017-11,consommation,2017-09-01,2018-01-01,fr,"Tunisie (électricité OR STEG OR ""coupure de courant"" OR grève OR manifestation OR canicule)",UNEXPLAINED_BY_AVAILABLE_DRIVERS
+CONS-2017-11,consommation,2017-09-01,2018-01-01,ar,تونس (كهرباء OR الستاغ OR انقطاع OR إضراب OR احتجاجات),UNEXPLAINED_BY_AVAILABLE_DRIVERS
+CONS-2018-05,consommation,2018-03-01,2018-06-01,fr,"Tunisie (électricité OR STEG OR ""coupure de courant"" OR grève OR manifestation OR canicule)",CONSISTENT_WITH_OIL_PRICE+RAMADAN_EID
+CONS-2018-05,consommation,2018-03-01,2018-06-01,ar,تونس (كهرباء OR الستاغ OR انقطاع OR إضراب OR احتجاجات),CONSISTENT_WITH_OIL_PRICE+RAMADAN_EID
+PROD-2018-06,production,2018-04-01,2018-09-01,fr,"Tunisie (électricité OR STEG OR ""coupure de courant"" OR grève OR manifestation OR canicule)",CONSISTENT_WITH_OIL_PRICE
+PROD-2018-06,production,2018-04-01,2018-09-01,ar,تونس (كهرباء OR الستاغ OR انقطاع OR إضراب OR احتجاجات),CONSISTENT_WITH_OIL_PRICE
+CONS-2018-09,consommation,2018-07-01,2019-01-01,fr,"Tunisie (électricité OR STEG OR ""coupure de courant"" OR grève OR manifestation OR canicule)",CONSISTENT_WITH_UNREST
+CONS-2018-09,consommation,2018-07-01,2019-01-01,ar,تونس (كهرباء OR الستاغ OR انقطاع OR إضراب OR احتجاجات),CONSISTENT_WITH_UNREST
+CONS-2019-05,consommation,2019-03-01,2019-07-01,fr,"Tunisie (électricité OR STEG OR ""coupure de courant"" OR grève OR manifestation OR canicule)",CONSISTENT_WITH_RAMADAN_EID
+CONS-2019-05,consommation,2019-03-01,2019-07-01,ar,تونس (كهرباء OR الستاغ OR انقطاع OR إضراب OR احتجاجات),CONSISTENT_WITH_RAMADAN_EID
+PROD-2019-06,production,2019-04-01,2019-09-01,fr,"Tunisie (électricité OR STEG OR ""coupure de courant"" OR grève OR manifestation OR canicule)",UNEXPLAINED_BY_AVAILABLE_DRIVERS
+PROD-2019-06,production,2019-04-01,2019-09-01,ar,تونس (كهرباء OR الستاغ OR انقطاع OR إضراب OR احتجاجات),UNEXPLAINED_BY_AVAILABLE_DRIVERS
+CONS-2019-08,consommation,2019-06-01,2019-09-01,fr,"Tunisie (électricité OR STEG OR ""coupure de courant"" OR grève OR manifestation OR canicule)",UNEXPLAINED_BY_AVAILABLE_DRIVERS
+CONS-2019-08,consommation,2019-06-01,2019-09-01,ar,تونس (كهرباء OR الستاغ OR انقطاع OR إضراب OR احتجاجات),UNEXPLAINED_BY_AVAILABLE_DRIVERS
+CONS-2019-10,consommation,2019-08-01,2019-11-01,fr,"Tunisie (électricité OR STEG OR ""coupure de courant"" OR grève OR manifestation OR canicule)",UNEXPLAINED_BY_AVAILABLE_DRIVERS
+CONS-2019-10,consommation,2019-08-01,2019-11-01,ar,تونس (كهرباء OR الستاغ OR انقطاع OR إضراب OR احتجاجات),UNEXPLAINED_BY_AVAILABLE_DRIVERS
+PROD-2019-10,production,2019-08-01,2019-11-01,fr,"Tunisie (électricité OR STEG OR ""coupure de courant"" OR grève OR manifestation OR canicule)",UNEXPLAINED_BY_AVAILABLE_DRIVERS
+PROD-2019-10,production,2019-08-01,2019-11-01,ar,تونس (كهرباء OR الستاغ OR انقطاع OR إضراب OR احتجاجات),UNEXPLAINED_BY_AVAILABLE_DRIVERS
+PROD-2020-02,production,2019-12-01,2020-03-01,fr,"Tunisie (électricité OR STEG OR ""coupure de courant"" OR grève OR manifestation OR canicule)",UNEXPLAINED_BY_AVAILABLE_DRIVERS
+PROD-2020-02,production,2019-12-01,2020-03-01,ar,تونس (كهرباء OR الستاغ OR انقطاع OR إضراب OR احتجاجات),UNEXPLAINED_BY_AVAILABLE_DRIVERS
+CONS-2020-03,consommation,2020-01-01,2020-04-01,fr,"Tunisie (électricité OR STEG OR ""coupure de courant"" OR grève OR manifestation OR canicule)",CONFOUNDED_COVID;oil_price
+CONS-2020-03,consommation,2020-01-01,2020-04-01,ar,تونس (كهرباء OR الستاغ OR انقطاع OR إضراب OR احتجاجات),CONFOUNDED_COVID;oil_price
+PROD-2020-04,production,2020-02-01,2020-05-01,fr,"Tunisie (électricité OR STEG OR ""coupure de courant"" OR grève OR manifestation OR canicule)",CONFOUNDED_COVID;oil_price
+PROD-2020-04,production,2020-02-01,2020-05-01,ar,تونس (كهرباء OR الستاغ OR انقطاع OR إضراب OR احتجاجات),CONFOUNDED_COVID;oil_price
+CONS-2020-05,consommation,2020-03-01,2020-06-01,fr,"Tunisie (électricité OR STEG OR ""coupure de courant"" OR grève OR manifestation OR canicule)",CONFOUNDED_COVID;weather;oil_price;unrest;ramadan_eid
+CONS-2020-05,consommation,2020-03-01,2020-06-01,ar,تونس (كهرباء OR الستاغ OR انقطاع OR إضراب OR احتجاجات),CONFOUNDED_COVID;weather;oil_price;unrest;ramadan_eid
+CONS-2020-07,consommation,2020-05-01,2020-09-01,fr,"Tunisie (électricité OR STEG OR ""coupure de courant"" OR grève OR manifestation OR canicule)",CONFOUNDED_COVID
+CONS-2020-07,consommation,2020-05-01,2020-09-01,ar,تونس (كهرباء OR الستاغ OR انقطاع OR إضراب OR احتجاجات),CONFOUNDED_COVID
+PROD-2020-08,production,2020-06-01,2020-10-01,fr,"Tunisie (électricité OR STEG OR ""coupure de courant"" OR grève OR manifestation OR canicule)",CONFOUNDED_COVID
+PROD-2020-08,production,2020-06-01,2020-10-01,ar,تونس (كهرباء OR الستاغ OR انقطاع OR إضراب OR احتجاجات),CONFOUNDED_COVID
+CONS-2020-12,consommation,2020-10-01,2021-01-01,fr,"Tunisie (électricité OR STEG OR ""coupure de courant"" OR grève OR manifestation OR canicule)",UNEXPLAINED_BY_AVAILABLE_DRIVERS
+CONS-2020-12,consommation,2020-10-01,2021-01-01,ar,تونس (كهرباء OR الستاغ OR انقطاع OR إضراب OR احتجاجات),UNEXPLAINED_BY_AVAILABLE_DRIVERS
+PROD-2021-03,production,2021-01-01,2021-04-01,fr,"Tunisie (électricité OR STEG OR ""coupure de courant"" OR grève OR manifestation OR canicule)",CONSISTENT_WITH_OIL_PRICE
+PROD-2021-03,production,2021-01-01,2021-04-01,ar,تونس (كهرباء OR الستاغ OR انقطاع OR إضراب OR احتجاجات),CONSISTENT_WITH_OIL_PRICE
+CONS-2021-05,consommation,2021-03-01,2021-09-01,fr,"Tunisie (électricité OR STEG OR ""coupure de courant"" OR grève OR manifestation OR canicule)",CONSISTENT_WITH_OIL_PRICE
+CONS-2021-05,consommation,2021-03-01,2021-09-01,ar,تونس (كهرباء OR الستاغ OR انقطاع OR إضراب OR احتجاجات),CONSISTENT_WITH_OIL_PRICE
+PROD-2021-07,production,2021-05-01,2021-08-01,fr,"Tunisie (électricité OR STEG OR ""coupure de courant"" OR grève OR manifestation OR canicule)",CONSISTENT_WITH_OIL_PRICE
+PROD-2021-07,production,2021-05-01,2021-08-01,ar,تونس (كهرباء OR الستاغ OR انقطاع OR إضراب OR احتجاجات),CONSISTENT_WITH_OIL_PRICE
+CONS-2021-11,consommation,2021-09-01,2021-12-01,fr,"Tunisie (électricité OR STEG OR ""coupure de courant"" OR grève OR manifestation OR canicule)",CONSISTENT_WITH_OIL_PRICE
+CONS-2021-11,consommation,2021-09-01,2021-12-01,ar,تونس (كهرباء OR الستاغ OR انقطاع OR إضراب OR احتجاجات),CONSISTENT_WITH_OIL_PRICE
+PROD-2021-11,production,2021-09-01,2021-12-01,fr,"Tunisie (électricité OR STEG OR ""coupure de courant"" OR grève OR manifestation OR canicule)",CONSISTENT_WITH_OIL_PRICE
+PROD-2021-11,production,2021-09-01,2021-12-01,ar,تونس (كهرباء OR الستاغ OR انقطاع OR إضراب OR احتجاجات),CONSISTENT_WITH_OIL_PRICE
+CONS-2022-01,consommation,2021-11-01,2022-02-01,fr,"Tunisie (électricité OR STEG OR ""coupure de courant"" OR grève OR manifestation OR canicule)",CONSISTENT_WITH_OIL_PRICE
+CONS-2022-01,consommation,2021-11-01,2022-02-01,ar,تونس (كهرباء OR الستاغ OR انقطاع OR إضراب OR احتجاجات),CONSISTENT_WITH_OIL_PRICE
+PROD-2022-01,production,2021-11-01,2022-03-01,fr,"Tunisie (électricité OR STEG OR ""coupure de courant"" OR grève OR manifestation OR canicule)",CONSISTENT_WITH_OIL_PRICE
+PROD-2022-01,production,2021-11-01,2022-03-01,ar,تونس (كهرباء OR الستاغ OR انقطاع OR إضراب OR احتجاجات),CONSISTENT_WITH_OIL_PRICE
+CONS-2022-06,consommation,2022-04-01,2022-07-01,fr,"Tunisie (électricité OR STEG OR ""coupure de courant"" OR grève OR manifestation OR canicule)",CONSISTENT_WITH_WEATHER+OIL_PRICE
+CONS-2022-06,consommation,2022-04-01,2022-07-01,ar,تونس (كهرباء OR الستاغ OR انقطاع OR إضراب OR احتجاجات),CONSISTENT_WITH_WEATHER+OIL_PRICE
+PROD-2022-06,production,2022-04-01,2022-08-01,fr,"Tunisie (électricité OR STEG OR ""coupure de courant"" OR grève OR manifestation OR canicule)",CONSISTENT_WITH_OIL_PRICE
+PROD-2022-06,production,2022-04-01,2022-08-01,ar,تونس (كهرباء OR الستاغ OR انقطاع OR إضراب OR احتجاجات),CONSISTENT_WITH_OIL_PRICE
+CONS-2022-08,consommation,2022-06-01,2022-09-01,fr,"Tunisie (électricité OR STEG OR ""coupure de courant"" OR grève OR manifestation OR canicule)",UNEXPLAINED_BY_AVAILABLE_DRIVERS
+CONS-2022-08,consommation,2022-06-01,2022-09-01,ar,تونس (كهرباء OR الستاغ OR انقطاع OR إضراب OR احتجاجات),UNEXPLAINED_BY_AVAILABLE_DRIVERS
+CONS-2022-10,consommation,2022-08-01,2022-12-01,fr,"Tunisie (électricité OR STEG OR ""coupure de courant"" OR grève OR manifestation OR canicule)",UNEXPLAINED_BY_AVAILABLE_DRIVERS
+CONS-2022-10,consommation,2022-08-01,2022-12-01,ar,تونس (كهرباء OR الستاغ OR انقطاع OR إضراب OR احتجاجات),UNEXPLAINED_BY_AVAILABLE_DRIVERS
+CONS-2023-05,consommation,2023-03-01,2023-08-01,fr,"Tunisie (électricité OR STEG OR ""coupure de courant"" OR grève OR manifestation OR canicule)",CONSISTENT_WITH_WEATHER+OIL_PRICE
+CONS-2023-05,consommation,2023-03-01,2023-08-01,ar,تونس (كهرباء OR الستاغ OR انقطاع OR إضراب OR احتجاجات),CONSISTENT_WITH_WEATHER+OIL_PRICE
+PROD-2023-05,production,2023-03-01,2023-08-01,fr,"Tunisie (électricité OR STEG OR ""coupure de courant"" OR grève OR manifestation OR canicule)",CONSISTENT_WITH_WEATHER+OIL_PRICE
+PROD-2023-05,production,2023-03-01,2023-08-01,ar,تونس (كهرباء OR الستاغ OR انقطاع OR إضراب OR احتجاجات),CONSISTENT_WITH_WEATHER+OIL_PRICE
+PROD-2023-09,production,2023-07-01,2023-11-01,fr,"Tunisie (électricité OR STEG OR ""coupure de courant"" OR grève OR manifestation OR canicule)",CONSISTENT_WITH_WEATHER+UNREST
+PROD-2023-09,production,2023-07-01,2023-11-01,ar,تونس (كهرباء OR الستاغ OR انقطاع OR إضراب OR احتجاجات),CONSISTENT_WITH_WEATHER+UNREST
+CONS-2023-10,consommation,2023-08-01,2023-11-01,fr,"Tunisie (électricité OR STEG OR ""coupure de courant"" OR grève OR manifestation OR canicule)",CONSISTENT_WITH_WEATHER+UNREST
+CONS-2023-10,consommation,2023-08-01,2023-11-01,ar,تونس (كهرباء OR الستاغ OR انقطاع OR إضراب OR احتجاجات),CONSISTENT_WITH_WEATHER+UNREST
+CONS-2024-08,consommation,2024-06-01,2024-09-01,fr,"Tunisie (électricité OR STEG OR ""coupure de courant"" OR grève OR manifestation OR canicule)",UNEXPLAINED_BY_AVAILABLE_DRIVERS
+CONS-2024-08,consommation,2024-06-01,2024-09-01,ar,تونس (كهرباء OR الستاغ OR انقطاع OR إضراب OR احتجاجات),UNEXPLAINED_BY_AVAILABLE_DRIVERS
+PROD-2024-08,production,2024-06-01,2024-09-01,fr,"Tunisie (électricité OR STEG OR ""coupure de courant"" OR grève OR manifestation OR canicule)",UNEXPLAINED_BY_AVAILABLE_DRIVERS
+PROD-2024-08,production,2024-06-01,2024-09-01,ar,تونس (كهرباء OR الستاغ OR انقطاع OR إضراب OR احتجاجات),UNEXPLAINED_BY_AVAILABLE_DRIVERS
+PROD-2024-11,production,2024-09-01,2024-12-01,fr,"Tunisie (électricité OR STEG OR ""coupure de courant"" OR grève OR manifestation OR canicule)",CONSISTENT_WITH_WEATHER
+PROD-2024-11,production,2024-09-01,2024-12-01,ar,تونس (كهرباء OR الستاغ OR انقطاع OR إضراب OR احتجاجات),CONSISTENT_WITH_WEATHER
+CONS-2025-06,consommation,2025-04-01,2025-07-01,fr,"Tunisie (électricité OR STEG OR ""coupure de courant"" OR grève OR manifestation OR canicule)",CONSISTENT_WITH_WEATHER
+CONS-2025-06,consommation,2025-04-01,2025-07-01,ar,تونس (كهرباء OR الستاغ OR انقطاع OR إضراب OR احتجاجات),CONSISTENT_WITH_WEATHER
+PROD-2025-06,production,2025-04-01,2025-07-01,fr,"Tunisie (électricité OR STEG OR ""coupure de courant"" OR grève OR manifestation OR canicule)",CONSISTENT_WITH_WEATHER
+PROD-2025-06,production,2025-04-01,2025-07-01,ar,تونس (كهرباء OR الستاغ OR انقطاع OR إضراب OR احتجاجات),CONSISTENT_WITH_WEATHER
+PROD-2025-11,production,2025-09-01,2026-01-01,fr,"Tunisie (électricité OR STEG OR ""coupure de courant"" OR grève OR manifestation OR canicule)",UNEXPLAINED_BY_AVAILABLE_DRIVERS
+PROD-2025-11,production,2025-09-01,2026-01-01,ar,تونس (كهرباء OR الستاغ OR انقطاع OR إضراب OR احتجاجات),UNEXPLAINED_BY_AVAILABLE_DRIVERS
