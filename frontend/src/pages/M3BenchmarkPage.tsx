@@ -84,6 +84,14 @@ const CLASS_LABELS: Record<string,string> = {global:'Global',national:'National 
   partiel:'Partial',partial:'Partial',tunisia_stable:'Within trend'};
 const classLabel = (v:string) => CLASS_LABELS[v] || v;
 const CLASS_COLORS: Record<string,string> = {global:'#3678bb',national:'#e5a146',partiel:'#8d62d1',partial:'#8d62d1',tunisia_stable:'#62b99f'};
+type Fmt = ((v:string)=>string) & { raw?: boolean };
+type Col = { key:string; title:string; format?:Fmt };
+// Number with a fixed number of decimals (consistent columns); exported raw, not rounded.
+const fx = (digits:number):Fmt => Object.assign((v:string)=>{const n=number(v);return Number.isFinite(n)?n.toLocaleString('en-US',{minimumFractionDigits:digits,maximumFractionDigits:digits}):v},{raw:true});
+const pct0:Fmt = Object.assign((v:string)=>`${pretty(number(v)*100,0)} %`,{raw:true});
+const yesNo = (v:string) => ['True','true'].includes(v)?'Yes':['False','false'].includes(v)?'No':v;
+const qualityLabel = (v:string) => ({observed:'Observed',provisional:'Provisional'} as Record<string,string>)[v] || v;
+const countryCell = (v:string) => countryName(v);
 const sourceLabel = (v:string) => ({fournie:'Published indicator',published_indicator:'Published indicator'} as Record<string,string>)[v] || v;
 const MONTHS = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
 const monthLabel = (v:string) => MONTHS[number(v)-1] || v;
@@ -112,18 +120,23 @@ function Empty({ name }: { name:string }) {
 function FilterButton({ selected, children, onClick }: {selected:boolean;children:ReactNode;onClick:()=>void}) {
   return <button type="button" className={`m3-chip ${selected?'m3-chip-on':''}`} onClick={onClick}>{children}</button>;
 }
-function DownloadButton({ filename, rows }: { filename:string;rows:Row[] }) {
+function DownloadButton({ filename, rows, columns: shown }: { filename:string;rows:Row[];columns?:Col[] }) {
   const exportCsv = () => {
     if (!rows.length) return;
-    const columns = distinct(rows.flatMap(row=>Object.keys(row)));
-    const csv = [columns.join(','), ...rows.map(row=>columns.map(col=>`"${String(row[col]??'').replaceAll('"','""')}"`).join(','))].join('\r\n');
+    // With `shown`, the file has the English column titles of the table and readable labels (numbers stay raw).
+    const columns = shown ? shown.map(c=>c.key) : distinct(rows.flatMap(row=>Object.keys(row)));
+    const header = shown ? shown.map(c=>c.title) : columns;
+    const cell = (row:Row,col:string) => { const raw=row[col]??''; const c=shown?.find(x=>x.key===col);
+      return c?.format && !c.format.raw && raw!=='' ? c.format(String(raw)) : raw; };
+    const quote = (x:unknown) => `"${String(x??'').replaceAll('"','""')}"`;
+    const csv = [header.map(quote).join(','), ...rows.map(row=>columns.map(col=>quote(cell(row,col))).join(','))].join('\r\n');
     const url = URL.createObjectURL(new Blob(['\ufeff'+csv],{type:'text/csv;charset=utf-8'}));
     const a = document.createElement('a');a.href=url;a.download=filename;a.click();URL.revokeObjectURL(url);
   };
   return <button type="button" className="m3-action m3-action-quiet" onClick={exportCsv} disabled={!rows.length}>
     <Download size={15}/> Export CSV ({rows.length})</button>;
 }
-function DataGrid({ rows, columns, label }: {rows:Row[];columns: {key:string; title:string; format?:(v:string)=>string}[];label:string}) {
+function DataGrid({ rows, columns, label }: {rows:Row[];columns:Col[];label:string}) {
   const [sortKey,setSortKey]=useState('');
   const [descending,setDescending]=useState(false);
   const [search,setSearch]=useState('');
@@ -139,7 +152,7 @@ function DataGrid({ rows, columns, label }: {rows:Row[];columns: {key:string; ti
   return <div className="m3-grid-card">
     <div className="m3-grid-toolbar"><label className="m3-search"><Search size={15}/>
       <input aria-label={`Search ${label}`} value={search} onChange={e=>setSearch(e.target.value)} placeholder="Search this table"/></label>
-      <DownloadButton filename={`${label}.csv`} rows={data}/></div>
+      <DownloadButton filename={`${label}.csv`} rows={data} columns={columns}/></div>
     <div className="m3-table-scroll"><table className="m3-table"><thead><tr>{columns.map(c=><th key={c.key}>
       <button onClick={()=>{setDescending(sortKey===c.key?!descending:false);setSortKey(c.key)}}>
         {c.title}{sortKey===c.key?' ↕':''}</button></th>)}</tr></thead><tbody>
@@ -167,6 +180,19 @@ type RefPoint = { indicator: string|null; unit: string|null; start_year: number|
   start_value: number|null; end_value: number|null };
 type RefValues = { available: boolean; items: (RefPoint & { reference_id: string; country: string })[]; tunisia: RefPoint[] };
 
+const INDICATOR_COLS: Col[] = [{key:'country',title:'Country',format:countryCell},
+  {key:'indicator',title:'Indicator',format:v=>v.replaceAll('_',' ')},{key:'mean_window',title:'2010–2024 average',format:fx(2)},
+  {key:'unit',title:'Unit',format:v=>unitLabel(v)},{key:'rank_high_to_low',title:'Rank'},
+  {key:'trend_per_year',title:'Trend / year',format:fx(2)},{key:'diff_vs_tun',title:'Difference vs Tunisia',format:fx(2)},
+  {key:'coverage',title:'Coverage',format:fx(2)}];
+const SIMILARITY_COLS: Col[] = [{key:'country',title:'Country',format:countryCell},{key:'measure',title:'Measure',format:v=>measureLabel(v)},
+  {key:'rank',title:'Rank'},{key:'distance',title:'Distance',format:fx(3)},{key:'correlation',title:'Correlation',format:fx(3)},
+  {key:'top5_share_tests',title:'Top-5 stability (tests)'},{key:'in_top5',title:'In top 5',format:yesNo}];
+const FORECAST_COLS: Col[] = [{key:'methode',title:'Method',format:methodLabel},{key:'granularite',title:'Granularity',format:englishChoice},
+  {key:'horizon',title:'Horizon'},{key:'perimetre',title:'Scope',format:englishChoice},
+  {key:'MASE',title:'MASE',format:fx(2)},{key:'MAPE_pct',title:'MAPE (%)',format:fx(1)},
+  {key:'mase_vs_reference',title:'Relative to naive',format:fx(2)},
+  {key:'best_true_forecast',title:'Best true forecast',format:v=>v==='True'?'Best':'—'},{key:'n_plis',title:'Folds'}];
 const statusLabel = (s: string) => s==='VERIFIED'?'Verified':s==='REJECTED'?'Rejected':s==='CANDIDATE'?'Not yet decided':s||'—';
 const statusClass = (s: string) => s==='VERIFIED'?'m3-ref-ok':s==='REJECTED'?'m3-ref-bad':'m3-ref-wait';
 const measureLabel = (m: string) => m==='trajectory'?'Trajectory similarity':m==='structural'?'Structural similarity':englishChoice(m);
@@ -189,7 +215,10 @@ const REF_LEVERS: { key:string; label:string; question:string; direction:'up'|'d
     question:'Which countries integrate large shares of variable renewables?' },
 ];
 const UNIT_LABELS: Record<string,string> = { percent_of_generation:'% of generation', percent_of_demand:'% of demand',
-  kWh_per_constant_usd:'kWh per constant USD' };
+  kWh_per_constant_usd:'kWh per constant USD', percent_of_primary_energy:'% of primary energy', percent_of_GDP:'% of GDP',
+  percent_of_output:'% of output', percent_of_population:'% of population', percent_per_year:'% per year',
+  percentage_points:'percentage points', kWh_per_person:'kWh per person', constant_USD:'constant USD',
+  gCO2_per_kWh:'gCO₂ per kWh', tCO2e_per_person:'tCO₂e per person', MtCO2e:'MtCO₂e' };
 // `context: true` = the headline indicator does not measure the lever itself (e.g. flexibility), so it is
 // shown in grey as background context with no good/bad judgement.
 const INDICATOR_LABELS: Record<string,string> = { renewables_share_electricity:'renewables share',
@@ -475,6 +504,11 @@ export function M3BenchmarkPage() {
   const metricRows=indicators.filter(r=>rget(r,'indicator')===metric && Number.isFinite(number(r.mean_window)));
   const countryProfile=profiles.filter(r=>countryOf(r)===country);
   const isRunning=refreshing||['RUNNING','QUEUED'].includes(runState||'');
+  // Counts come from the loaded data (fall back to the run summary), never hard-coded.
+  const nCountries=countryCodes.length||overview?.summary.countries||0;
+  const nIndicators=indicatorNames.length||overview?.summary.indicators||0;
+  const tabSubtitle=(t:{key:Section;subtitle:string})=> t.key==='clusters'&&nCountries?`${nCountries}-country clustering`
+    :t.key==='profiles'&&nIndicators?`${nIndicators} indicators`:t.subtitle;
   const countryPicker = <label className="m3-labeled-select">Country <select value={country} onChange={e=>setCountry(e.target.value)}>
     {countryOptions.map(c=><option key={c.code} value={c.code}>{c.label} ({c.code})</option>)}</select></label>;
 
@@ -498,16 +532,17 @@ export function M3BenchmarkPage() {
     .sort((a,b)=>number(a.rank)-number(b.rank));
   const rankingOption:Record<string,unknown>={
     tooltip:{trigger:'item',formatter:(v:{data:{country:string;value:number;summary:string}})=>
-      `<strong>${countryName(v.data.country)}</strong><br/>${measure==='structural'?'Standardized distance':'Correlation'} : ${pretty(v.data.value,3)}<br/>${''}`},
-    grid:{left:100,right:32,top:30,bottom:34},
+      `<strong>${countryName(v.data.country)}</strong><br/>${measure==='structural'?'Standardized distance':'Correlation'} : ${pretty(v.data.value,3)}${v.data.summary?`<br/>Stays in the top 5 in ${v.data.summary} stability tests`:''}`},
+    grid:{left:100,right:150,top:30,bottom:34},
     xAxis:{type:'value',name:measure==='structural'?'Standardized distance':'Correlation',...axisStyle},
     yAxis:{type:'category',inverse:true,data:selectedRanking.map(r=>countryName(countryOf(r))),...axisStyle},
     dataZoom:[{type:'inside',yAxisIndex:0}],
     series:[{name:'Ranking',type:'bar',barWidth:16,
-      data:selectedRanking.map(r=>({country:countryOf(r),summary:'',value:number(
+      data:selectedRanking.map(r=>({country:countryOf(r),summary:rget(r,'top5_share_tests'),value:number(
         rget(r,measure==='structural'?'distance':'correlation')),
         itemStyle:{color:countryOf(r)===country?'#006f5d':rget(r,'in_top5')==='True'?'#57bba3':'#a0b6bf'}})),
-      label:{show:true,position:'right',formatter:(x:{value:number})=>pretty(x.value,3),fontSize:10}}],
+      label:{show:true,position:'right',fontSize:10,
+        formatter:(x:{value:number;data:{summary:string}})=>`${fixed(x.value,3)}${x.data.summary?` · top 5: ${x.data.summary}`:''}`}}],
   };
   const metricUnit=rget(metricRows[0]||{},'unit');
   const indicatorsOption:Record<string,unknown>={
@@ -522,6 +557,7 @@ export function M3BenchmarkPage() {
   };
 
   const seasonality=vals(data,'seasonality').filter(r=>rget(r,'periode','period')===seasonPeriod);
+  const noMonthly=countryCodes.filter(c=>!vals(data,'seasonality').some(r=>countryOf(r)===c));
   const selectedSeasonCountries=distinct(compare).filter(c=>seasonality.some(r=>countryOf(r)===c));
   const seasonOption:Record<string,unknown>={
     color:COLORS,tooltip:{trigger:'axis'},legend:{top:3,textStyle:{fontSize:11}},
@@ -574,18 +610,28 @@ export function M3BenchmarkPage() {
     rget(r,'granularite','granularity')===effectiveGranularity && rget(r,'horizon')===effectiveHorizon &&
     (!effectiveScope||rget(r,'perimetre','scope')===effectiveScope) && rget(r,'is_true_forecast')!=='False' &&
     rget(r,'is_true_forecast')!=='false').sort((a,b)=>number(rget(a,forecastMetric))-number(rget(b,forecastMetric)));
+  // Why the chart is empty: the selected country simply has no results for the selected granularity.
+  const countryGranularities=distinct(forecasts.filter(r=>countryOf(r)===country).map(r=>rget(r,'granularite','granularity')));
+  const withGranularity=distinct(forecasts.filter(r=>rget(r,'granularite','granularity')===effectiveGranularity).map(countryOf));
+  const noForecastReason = forecasts.length && !forecastRows.length && effectiveGranularity && !countryGranularities.includes(effectiveGranularity)
+    ? {title:`No ${englishChoice(effectiveGranularity).toLowerCase()} results for ${countryName(country)}`,
+       detail:`${countryName(country)} has no ${englishChoice(effectiveGranularity).toLowerCase()} series in the M3 results. ${englishChoice(effectiveGranularity)} results exist for ${withGranularity.length} of ${nCountries} countries${countryGranularities.length?`; for ${countryName(country)}, choose ${countryGranularities.map(g=>englishChoice(g).toLowerCase()).join(' or ')}`:''}.`}
+    : null;
   const forecastOption:Record<string,unknown>={
-    tooltip:{trigger:'axis',axisPointer:{type:'shadow'}},
+    tooltip:{trigger:'axis',axisPointer:{type:'shadow'},valueFormatter:(v:unknown)=>pretty(Number(v),2)},
     grid:{left:170,right:36,top:40,bottom:62},
-    xAxis:{type:'value',name:forecastMetric==='MASE'?'MASE (lower is better)':'MAPE (%)',nameLocation:'middle',nameGap:32,...axisStyle},
+    xAxis:{type:'value',name:forecastMetric==='MASE'?'MASE (lower is better)':'MAPE (%)',nameLocation:'middle',nameGap:32,
+      ...(forecastMetric==='MASE'?{min:0,max:(v:{max:number})=>Math.max(Math.ceil(v.max*5)/5,1.2)}:{}),...axisStyle},
     yAxis:{type:'category',inverse:true,data:forecastRows.map(r=>methodLabel(rget(r,'method','methode'))),...axisStyle},
     series:[{type:'bar',barMaxWidth:27,data:forecastRows.map(r=>({value:number(rget(r,forecastMetric)),
       itemStyle:{color:rget(r,'best_true_forecast')==='True'?'#00876c':'#96bac0'}})),
-      label:{show:true,position:'right',formatter:(v:{value:number})=>pretty(v.value,3)}}],
+      label:{show:true,position:'right',formatter:(v:{value:number})=>fixed(v.value,2)},
+      ...(forecastMetric==='MASE'?{markLine:{silent:true,symbol:'none',lineStyle:{type:'dashed',color:'#b4503c',width:1.5},
+        label:{formatter:'MASE = 1 (naive)',position:'start',color:'#b4503c',fontSize:11},data:[{xAxis:1}]}}:{})}],
   };
 
   return <div className="m3-workspace">
-    <PageHeading title="M3 — International Energy Benchmark" description="Compare Tunisia with 13 countries using profiles, PCA, similarity, shocks and historical forecast accuracy. All results come from M3 CSV files."/>
+    <PageHeading title="M3 — International Energy Benchmark" description={`Compare Tunisia with ${nCountries>1?nCountries-1:'the other'} countries using profiles, PCA, similarity, shocks and historical forecast accuracy. All results come from M3 CSV files.`}/>
     <div className="m3-header-bar">
       <div className="m3-header-meta"><span className={`m3-dot ${runState==='FAILED'?'m3-dot-error':isRunning?'m3-dot-running':''}`}/>
         <strong>{loading?'Loading CSVs…':isRunning?'Running M3…':runState==='SUCCEEDED'?'M3 up to date':runState==='FAILED'?'Last run failed':overview?.bootstrap_ready?'Results available':'M3 unavailable'}</strong>
@@ -602,7 +648,7 @@ export function M3BenchmarkPage() {
     <div className="m3-page-tabs" role="tablist" aria-label="M3 sections">
       {tabList.map(t=><button key={t.key} role="tab" aria-selected={section===t.key}
         className={`m3-page-tab ${section===t.key?'m3-page-tab-active':''}`} onClick={()=>setSection(t.key)}>
-        <strong>{t.title}</strong><small>{t.subtitle}</small></button>)}
+        <strong>{t.title}</strong><small>{tabSubtitle(t)}</small></button>)}
     </div>
 
     {section==='clusters'&&<>
@@ -625,7 +671,7 @@ export function M3BenchmarkPage() {
             <div className="m3-minilist"><strong>Cluster with k=3</strong><span>{rget(selectedCluster,'group_k3')}</span></div>
             <button className="m3-action m3-action-quiet" onClick={()=>setSection('profiles')}>Explore country profile <ChevronDown size={13}/></button>
           </div>:<Empty name="Cluster details"/>}
-          <p className="m3-footnote">Clusters are indicative (14 countries), not a similarity percentage. PCA axes represent standardized components.</p>
+          <p className="m3-footnote">Clusters are indicative ({nCountries} countries), not a similarity percentage. PCA axes represent standardized components.</p>
         </Panel>
       </div>
       <div className="m3-two-columns"><Panel title="Nearest countries — structural distance">
@@ -641,21 +687,19 @@ export function M3BenchmarkPage() {
     {section==='profiles'&&<>
       <div className="m3-toolbar">{countryPicker}<label className="m3-labeled-select m3-select-wide">Indicator
         <select value={metric} onChange={e=>setIndicator(e.target.value)}>{indicatorNames.map(x=><option value={x} key={x}>{x.replaceAll('_',' ')}</option>)}</select></label>
-        <DownloadButton rows={metricRows} filename={`m3_indicateur_${metric}.csv`}/></div>
+        <DownloadButton rows={metricRows} columns={INDICATOR_COLS} filename={`m3_indicator_${metric}.csv`}/></div>
       <div className="m3-main-grid"><Panel title={`Compare countries · ${metric.replaceAll('_',' ')}`}>
         {metricRows.length?<Chart option={indicatorsOption} height={510} onClick={e=>{if(e.data?.country)setCountry(e.data.country)}}/>:<Empty name="Indicator benchmark"/>}
         <Provenance data={data.indicators}/>
       </Panel><Panel title={`Country profile — ${countryName(country)}`}>
         {countryProfile.length?<div className="m3-profile-list">{countryProfile.slice(0,30).map((r,i)=><div className="m3-profile-item" key={i}>
-          <span>{displayEnglishLabel(rget(r,'field','label'))}</span><strong>{rget(r,'value') ? (Number.isFinite(number(rget(r,'value'))) ? [rget(r,'value'),rget(r,'unit')].filter(Boolean).join(' ') : displayEnglishText(rget(r,'value'))) : displayEnglishText(rget(r,'text'))}</strong>
+          <span>{displayEnglishLabel(rget(r,'field','label'))}</span><strong>{rget(r,'value') ? (Number.isFinite(number(rget(r,'value'))) ? [pretty(number(rget(r,'value')),2),unitLabel(rget(r,'unit'))].filter(Boolean).join(' ') : displayEnglishText(rget(r,'value'))) : displayEnglishText(rget(r,'text'))}</strong>
           {rget(r,'rank')&&<small>Rank {rget(r,'rank')} / {rget(r,'n_countries')}</small>}
         </div>)}</div>:<Empty name="Country profile"/>}
         <Provenance data={data.profiles}/>
       </Panel></div>
-      <Panel title="Comparison table — value, rank, trend and coverage"><DataGrid label="m3_indicateur_comparaison" rows={metricRows}
-        columns={[{key:'country',title:'ISO3'},{key:'indicator',title:'Indicator'},{key:'mean_window',title:'2010–2024 average'},
-          {key:'unit',title:'Unit'},{key:'rank_high_to_low',title:'Rank'},{key:'trend_per_year',title:'Trend / year'},
-          {key:'diff_vs_tun',title:'Difference vs Tunisia'},{key:'coverage',title:'Coverage'}]}/>
+      <Panel title="Comparison table — value, rank, trend and coverage"><DataGrid label="m3_indicator_comparison" rows={metricRows}
+        columns={INDICATOR_COLS}/>
         <p className="m3-footnote">Average values and coverage are read from country_benchmark.csv. Coverage below 0.8 is insufficient for a robust comparison.</p>
       </Panel>
     </>}
@@ -664,9 +708,13 @@ export function M3BenchmarkPage() {
       <div className="m3-toolbar"><div className="m3-chip-row">
         <FilterButton selected={measure==='structural'} onClick={()=>setMeasure('structural')}>Structure</FilterButton>
         <FilterButton selected={measure==='trajectory'} onClick={()=>setMeasure('trajectory')}>Trajectory</FilterButton></div>
-        {countryPicker}<DownloadButton rows={selectedRanking} filename={`m3_similarite_${measure}.csv`}/></div>
+        {countryPicker}<DownloadButton rows={selectedRanking} columns={SIMILARITY_COLS} filename={`m3_similarity_${measure}.csv`}/></div>
       <div className="m3-main-grid"><Panel title={measure==='structural'?'Distance to Tunisia · structure':'Similarity to Tunisia · trajectory'}>
         {selectedRanking.length?<Chart option={rankingOption} height={505} onClick={e=>{if(e.data?.country)setCountry(e.data.country)}}/>:<Empty name="Similarity ranking"/>}
+        <div className="m3-ref-legend"><span className="m3-legend-item"><i style={{background:'#006f5d'}}/>Selected country</span>
+          <span className="m3-legend-item"><i style={{background:'#57bba3'}}/>In Tunisia's top 5</span>
+          <span className="m3-legend-item"><i style={{background:'#a0b6bf'}}/>Other countries</span></div>
+        <p className="m3-footnote">“top 5: 11/11” means the country stays among Tunisia's five nearest countries in 11 of the 11 stability tests (other variable sets and methods).</p>
         <Provenance data={data.ranking}/>
       </Panel><Panel title={`Details: ${countryName(country)}`}>
         {rankings.filter(r=>countryOf(r)===country).length?rankings.filter(r=>countryOf(r)===country).map((r,i)=><div className="m3-ranked-detail" key={i}>
@@ -676,10 +724,8 @@ export function M3BenchmarkPage() {
         </div>):<p className="m3-note">Select a country on the chart. Tunisia is the comparison target and is not ranked among its own neighbors.</p>}
         <p className="m3-footnote">Structural distances and trajectory correlations use different units. No similarity percentage is calculated.</p>
       </Panel></div>
-      <Panel title="Detailed ranking and supporting metrics"><DataGrid label={`m3_classement_${measure}`} rows={selectedRanking}
-        columns={[{key:'country',title:'Country'},{key:'measure',title:'Measure'},{key:'rank',title:'Rank'},
-          {key:'distance',title:'Distance'},{key:'correlation',title:'Correlation'},
-          {key:'top5_share_tests',title:'Stability top 5'},{key:'in_top5',title:'Top 5'}]}/></Panel>
+      <Panel title="Detailed ranking and supporting metrics"><DataGrid label={`m3_similarity_ranking_${measure}`} rows={selectedRanking}
+        columns={SIMILARITY_COLS}/></Panel>
     </>}
 
     {section==='shocks'&&<>
@@ -695,31 +741,39 @@ export function M3BenchmarkPage() {
           <span key={k} className="m3-legend-item"><i style={{background:CLASS_COLORS[k]||'#96bac0'}}/>{classLabel(k)}</span>)}</div>
         <p className="m3-footnote">The selected configuration uses the eight years before the shock and a ±2% threshold. Classification is relative to Tunisia even when another country is selected. Status and robustness come from model outputs.</p>
         <Provenance data={data.shocks}/>
-      </Panel><Panel title="Shock diagnostics"><DataGrid label="m3_chocs" rows={shockSorted}
-        columns={[{key:'annee_choc',title:'Year'},{key:'ecart_tendance_pct',title:'Deviation (%)'},
+      </Panel><Panel title="Shock diagnostics"><DataGrid label={`m3_shocks_${shockCountry}`} rows={shockSorted}
+        columns={[{key:'annee_choc',title:'Year'},{key:'ecart_tendance_pct',title:'Deviation (%)',format:fx(2)},
           {key:'classification',title:'Classification',format:classLabel},
-          {key:'part_pays_meme_sens',title:'Countries with same direction',format:v=>`${pretty(number(v)*100,0)} %`},
-          {key:'qualite_donnees',title:'Data quality'}]}/></Panel></>}
+          {key:'part_pays_meme_sens',title:'Countries with same direction',format:pct0},
+          {key:'qualite_donnees',title:'Data quality',format:qualityLabel}]}/></Panel></>}
       {dynamicView==='seasonality'&&<><div className="m3-toolbar m3-toolbar-secondary">
         <label className="m3-labeled-select">Period <select value={seasonPeriod} onChange={e=>setSeasonPeriod(e.target.value)}>
           <option value="2021_2025">2021–2025</option><option value="2020_2025">2020–2025</option></select></label>
         <span className="m3-toolbar-hint">Select up to five countries to compare their seasonal curves.</span></div>
+        {noMonthly.length>0&&<p className="m3-note">No monthly data in M3 for {noMonthly.map(c=>countryName(c)).join(', ')}: they cannot be shown here.</p>}
         <div className="m3-chip-row m3-chip-overflow">{countryOptions.filter(c=>seasonality.some(r=>countryOf(r)===c.code)).map(c=><FilterButton key={c.code}
           selected={compare.includes(c.code)} onClick={()=>setCompare(prev=>prev.includes(c.code)?prev.filter(x=>x!==c.code):prev.length<5?[...prev,c.code]:prev)}>{c.code}</FilterButton>)}</div>
         <Panel title="Normalized seasonal profile · relative daily demand">
           {seasonality.length?<Chart option={seasonOption} height={425}/>:<Empty name="Seasonal profiles"/>}
           <Provenance data={data.seasonality}/><p className="m3-footnote">Index = daily demand in the month / average daily demand in the year. The dashboard does not recompute these indices.</p>
-        </Panel><Panel title="Seasonality: country comparison"><DataGrid label="m3_saisonnalite" rows={vals(data,'seasonality_summary').filter(r=>rget(r,'periode')===seasonPeriod)}
-          columns={[{key:'pays',title:'Country'},{key:'mois_pic',title:'Peak month',format:monthLabel},{key:'mois_creux',title:'Lowest month',format:monthLabel},
-            {key:'amplitude_pic_creux',title:'Amplitude'},{key:'correlation_avec_TUN',title:'Correlation with Tunisia'},
+        </Panel><Panel title="Seasonality: country comparison"><DataGrid label={`m3_seasonality_${seasonPeriod}`} rows={vals(data,'seasonality_summary').filter(r=>rget(r,'periode')===seasonPeriod)}
+          columns={[{key:'pays',title:'Country',format:countryCell},{key:'mois_pic',title:'Peak month',format:monthLabel},{key:'mois_creux',title:'Lowest month',format:monthLabel},
+            {key:'amplitude_pic_creux',title:'Amplitude',format:fx(2)},{key:'correlation_avec_TUN',title:'Correlation with Tunisia',format:fx(2)},
             {key:'annees_completes',title:'Complete years'}]}/></Panel></>}
       {dynamicView==='elasticity'&&<><Panel title={`Demand–GDP relationship · ${countryName(shockCountry)}`}>
         {elasticities.length?<Chart option={elasticityOption} height={415}/>:<Empty name="Historical elasticities"/>}
         <p className="m3-footnote">The five-year elasticity is estimated by the M3 model. It is neither a causal effect nor the M1 What-If elasticity.</p>
-        <Provenance data={data.elasticity}/></Panel><Panel title="Data and estimation quality"><DataGrid label="m3_elasticites" rows={elasticities}
-          columns={[{key:'annee',title:'Year'},{key:'elasticite_5y',title:'Five-year elasticity'},
-            {key:'cagr_demande_pct',title:'Demand (%/year)'},{key:'cagr_pib_pct',title:'GDP (%/year)'},
-            {key:'origine',title:'Source',format:sourceLabel},{key:'qualite_donnees',title:'Data quality'}]}/></Panel></>}
+        <p className="m3-note"><strong>How to read it.</strong> Elasticity = demand growth ÷ GDP growth over five years (both in % per year). Around 1, demand grows as fast as the economy; above 1, faster; below 0, demand and GDP moved in opposite directions. When GDP growth is close to zero the ratio explodes, so single years can be extreme: compare the period medians below instead.</p>
+        <Provenance data={data.elasticity}/></Panel>
+        <Panel title="Median elasticity by period"><DataGrid label="m3_elasticity_medians" rows={vals(data,'elasticity_summary')}
+          columns={[{key:'pays',title:'Country',format:countryCell},
+            {key:'mediane_2010_2019',title:'Median 2010–2019',format:fx(2)},{key:'n_2010_2019',title:'Years (2010–2019)'},
+            {key:'mediane_2021_2025',title:'Median 2021–2025',format:fx(2)},{key:'n_2021_2025',title:'Years (2021–2025)'},
+            {key:'rang_2010_2019',title:'Rank (2010–2019)'}]}/>
+          <p className="m3-footnote">Medians are less sensitive to years with near-zero GDP growth. The 2021–2025 median rests on only 1 to 5 years: read it with care. Rank 1 = highest 2010–2019 median.</p></Panel><Panel title="Data and estimation quality"><DataGrid label={`m3_elasticity_${shockCountry}`} rows={elasticities}
+          columns={[{key:'annee',title:'Year'},{key:'elasticite_5y',title:'Five-year elasticity',format:fx(2)},
+            {key:'cagr_demande_pct',title:'Demand (%/year)',format:fx(2)},{key:'cagr_pib_pct',title:'GDP (%/year)',format:fx(2)},
+            {key:'origine',title:'Source',format:sourceLabel},{key:'qualite_donnees',title:'Data quality',format:qualityLabel}]}/></Panel></>}
     </>}
 
     {section==='forecast'&&<>
@@ -733,25 +787,20 @@ export function M3BenchmarkPage() {
       <div className="m3-toolbar m3-toolbar-secondary"><div className="m3-chip-row">
         <FilterButton selected={forecastMetric==='MASE'} onClick={()=>setForecastMetric('MASE')}>MASE</FilterButton>
         <FilterButton selected={forecastMetric==='MAPE_pct'} onClick={()=>setForecastMetric('MAPE_pct')}>MAPE (%)</FilterButton></div>
-        <DownloadButton rows={forecastRows} filename="m3_erreurs_prevision.csv"/></div>
+        <DownloadButton rows={forecastRows} columns={FORECAST_COLS} filename={`m3_forecast_errors_${country}.csv`}/></div>
       <Panel title={`Method comparison · ${countryName(country)} · ${englishChoice(effectiveGranularity)}`}>
-        {forecastRows.length?<Chart option={forecastOption} height={370}/>:<Empty name="Forecast-error benchmark"/>}
+        {forecastRows.length?<Chart option={forecastOption} height={370}/>:noForecastReason?<div className="m3-empty"><Database size={26}/><strong>{noForecastReason.title}</strong><span>{noForecastReason.detail}</span></div>:<Empty name="Forecast-error benchmark"/>}
         <Provenance data={data.forecast_errors}/>
+        {forecastMetric==='MASE'&&<p className="m3-note"><strong>Below 1 = better than the naive method.</strong> MASE compares each method's error with that of the naive forecast (value = 1, dashed line).</p>}
         <p className="m3-footnote">These results measure errors in historical predictions; M3 does not produce future forecasts. Methods using observed GDP/population ex post are excluded from the true-forecast ranking.</p>
       </Panel>
-      <Panel title="Detailed methods and errors"><DataGrid label="m3_previsions" rows={forecastRows} columns={[
-        {key:'methode',title:'Method',format:methodLabel},{key:'granularite',title:'Granularity',format:englishChoice},
-        {key:'horizon',title:'Horizon'},{key:'perimetre',title:'Scope',format:englishChoice},
-        {key:'MASE',title:'MASE'},{key:'MAPE_pct',title:'MAPE (%)'},
-        {key:'mase_vs_reference',title:'Relative to naive',format:v=>pretty(number(v),2)},
-        {key:'best_true_forecast',title:'Best true forecast',format:v=>v==='True'?'Best':'—'},{key:'n_plis',title:'Folds'},
-      ]}/></Panel>
+      <Panel title="Detailed methods and errors"><DataGrid label={`m3_forecast_details_${country}`} rows={forecastRows} columns={FORECAST_COLS}/></Panel>
     </>}
 
     {section==='references'&&<ReferencesTab refs={data.references} evidence={data.reference_evidence} ranking={data.ranking}/>}
 
     <div className="m3-bottom-status"><ShieldCheck size={15}/>
-      <span>Up to 14 countries · Indicative comparisons · No synthetic M3 data · Computations are performed by the models, not the browser</span>
+      <span>{nCountries} countries · Indicative comparisons · No synthetic M3 data · Computations are performed by the models, not the browser</span>
       <span>{overview?.latest_run?.run_id||'Existing results / no application run'}</span></div>
   </div>;
 }
