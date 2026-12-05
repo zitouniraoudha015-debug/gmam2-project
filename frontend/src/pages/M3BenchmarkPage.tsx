@@ -6,6 +6,8 @@ import { ArrowLeftRight, ArrowRight, ChevronDown, CircleCheck, CircleDashed, Dat
 import { api, post } from '../lib/api';
 import { PageHeading, Panel } from '../components/UI';
 import { changeParts, fileName, otherVerifiedLevers, rankLabel } from '../lib/m3References';
+import { clusterSentence, forecastSentence, isRetained, profileSentence, referencesSentence, robustnessSentence, shockAcrossCounts,
+  shockSentence, similarityGroups, similaritySentence, stabilityByYear, translateGroupDescription } from '../lib/m3Insights';
 import '../m3-benchmark.css';
 
 type Row = Record<string, string | null>;
@@ -83,6 +85,10 @@ const methodLabel = (v:string) => METHOD_LABELS[v] || v.replaceAll('_',' ');
 const CLASS_LABELS: Record<string,string> = {global:'Global',national:'National (Tunisia alone)',
   partiel:'Partial',partial:'Partial',tunisia_stable:'Within trend'};
 const classLabel = (v:string) => CLASS_LABELS[v] || v;
+const SHOCK_METHODS: Record<string,string> = {pre_choc_8ans:'8 years before the shock',toutes_annees_hors_chocs:'All earlier years, excluding shock years'};
+// Neutral pair for 'below / above trend' (no red or green: a fall or a rise is not good or bad in itself).
+const DIR_COLORS: Record<string,string> = {baisse:'#5f86b0',hausse:'#d9a441',stable:'#c5d0d5'};
+const DIR_WORDS: Record<string,string> = {baisse:'below trend',hausse:'above trend',stable:'within trend'};
 const CLASS_COLORS: Record<string,string> = {global:'#3678bb',national:'#e5a146',partiel:'#8d62d1',partial:'#8d62d1',tunisia_stable:'#62b99f'};
 type Fmt = ((v:string)=>string) & { raw?: boolean };
 type Col = { key:string; title:string; format?:Fmt; exportFormat?:(v:string)=>string };  // exportFormat: label used in the CSV instead of the cell text
@@ -446,6 +452,7 @@ export function M3BenchmarkPage() {
   const [compare,setCompare] = useState<string[]>(['TUN','MAR','EGY']);
   const [dynamicView,setDynamicView] = useState<DynamicView>('shocks');
   const [shockCountry,setShockCountry] = useState('TUN');
+  const [acrossYear,setAcrossYear] = useState('2020');
   const [seasonPeriod,setSeasonPeriod] = useState('2021_2025');
   const [granularity,setGranularity] = useState('annual');
   const [horizon,setHorizon] = useState('1');
@@ -631,6 +638,44 @@ export function M3BenchmarkPage() {
         label:{formatter:'MASE = 1 (naive)',position:'start',color:'#b4503c',fontSize:11},data:[{xAxis:1}]}}:{})}],
   };
 
+  // ---- shock robustness (#7) and the same shock in every country (#6)
+  const stabilityRows=vals(data,'shocks_stability');
+  const stabilityYears=stabilityByYear(stabilityRows);
+  const thresholds=Array.from(new Set(stabilityYears.flatMap(y=>y.methods.flatMap(m=>m.cells.map(c=>c.threshold))))).sort((a,b)=>a-b);
+  const shockYears=distinct(vals(data,'shocks').map(r=>rget(r,'annee_choc'))).sort();
+  const acrossYearEff=shockYears.includes(acrossYear)?acrossYear:(shockYears[0]||'');
+  const acrossRows=vals(data,'shocks').filter(r=>isRetained(r)&&rget(r,'annee_choc')===acrossYearEff)
+    .sort((a,b)=>number(rget(a,'ecart_tendance_pct'))-number(rget(b,'ecart_tendance_pct')));
+  const acrossCounts=shockAcrossCounts(acrossRows);
+  const acrossThreshold=rget(acrossRows[0]||{},'seuil_pct');
+  const acrossOption:Record<string,unknown>={
+    tooltip:{trigger:'item',formatter:(v:{data:{name:string;value:number;dir:string}})=>
+      `<strong>${v.data.name}</strong><br/>${fixed(v.data.value,2)} % vs trend · ${DIR_WORDS[v.data.dir]||v.data.dir}`},
+    grid:{left:110,right:76,top:16,bottom:54},
+    xAxis:{type:'value',name:'Deviation from trend (%)',nameLocation:'middle',nameGap:32,...axisStyle},
+    yAxis:{type:'category',inverse:true,data:acrossRows.map(r=>countryName(countryOf(r))),...axisStyle,
+      axisLabel:{color:'#6c828d',fontSize:11,formatter:(v:string)=>v==='Tunisia'?`{tun|${v}}`:v,rich:{tun:{fontWeight:'bold',color:'#1a3240',fontSize:12}}}},
+    series:[{type:'bar',barWidth:16,data:acrossRows.map(r=>{
+      const iso=countryOf(r),value=number(rget(r,'ecart_tendance_pct')),dir=rget(r,'sens_ecart'),isTun=iso==='TUN';
+      return {name:countryName(iso),value,dir,
+        itemStyle:{color:DIR_COLORS[dir]||'#96bac0',borderColor:isTun?'#1a3240':'transparent',borderWidth:isTun?3:0},
+        label:{position:value<0?'left':'right',fontWeight:isTun?'bold':'normal'}};}),
+      label:{show:true,fontSize:11,formatter:(x:{value:number})=>`${x.value>0?'+':''}${fixed(x.value,2)} %`}}],
+  };
+
+  // ---- one sentence per tab (#8), computed from the loaded files only
+  const similarity=similarityGroups(rankings);
+  const forecastContext=`${countryName(country)} (${englishChoice(effectiveGranularity).toLowerCase()}, ${effectiveHorizon}-${['mensuel','monthly'].includes(effectiveGranularity)?'month':'year'} horizon, ${englishChoice(effectiveScope).toLowerCase()})`;
+  const insight = section==='clusters' ? clusterSentence(clusters,country,countryName)
+    : section==='profiles' ? profileSentence(metric.replaceAll('_',' ').replace(/^./,c=>c.toUpperCase()),indicators.filter(r=>rget(r,'indicator')===metric),countryName,unitLabel)
+    : section==='similarity' ? similaritySentence(rankings,countryName)
+    : section==='shocks' ? shockSentence(stabilityRows.filter(isRetained))
+    : section==='forecast' ? forecastSentence(forecastContext,forecastRows,methodLabel)
+    : referencesSentence(vals(data,'references'));
+  const groupDescription=translateGroupDescription(rget(selectedCluster||{},'group_description_fr'));
+  const groupK3Description=translateGroupDescription(rget(selectedCluster||{},'group_k3_description_fr'));
+  const groupRows=selectedCluster?vals(data,'group_profiles').filter(r=>rget(r,'k')===rget(selectedCluster,'k')&&rget(r,'group')===rget(selectedCluster,'group')):[];
+
   return <div className="m3-workspace">
     <PageHeading title="M3 — International Energy Benchmark" description={`Compare Tunisia with ${nCountries>1?nCountries-1:'the other'} countries using profiles, PCA, similarity, shocks and historical forecast accuracy. All results come from M3 CSV files.`}/>
     <div className="m3-header-bar">
@@ -651,6 +696,7 @@ export function M3BenchmarkPage() {
         className={`m3-page-tab ${section===t.key?'m3-page-tab-active':''}`} onClick={()=>setSection(t.key)}>
         <strong>{t.title}</strong><small>{tabSubtitle(t)}</small></button>)}
     </div>
+    {insight&&<div className="m3-insight" role="note"><strong>Key finding</strong><p>{insight}</p></div>}
 
     {section==='clusters'&&<>
       <div className="m3-toolbar">{countryPicker}<label className="m3-labeled-select">Cluster
@@ -668,13 +714,21 @@ export function M3BenchmarkPage() {
             <div className="m3-key-figure"><span>Stability</span><strong>{pretty(number(rget(selectedCluster,'stability')),3)}</strong></div>
             <div className="m3-key-figure"><span>Individual silhouette</span><strong>{pretty(number(rget(selectedCluster,'silhouette_country')),3)}</strong></div>
             <p>Cluster {rget(selectedCluster,'group')}: a model-derived grouping based on standardized structural indicators.</p>
+            {groupDescription&&<div className="m3-minilist"><strong>What sets it apart</strong><span>{groupDescription}</span></div>}
             <div className="m3-minilist"><strong>Hierarchical clustering</strong><span>{rget(selectedCluster,'group_hierarchical')}</span></div>
             <div className="m3-minilist"><strong>Cluster with k=3</strong><span>{rget(selectedCluster,'group_k3')}</span></div>
+            {groupK3Description&&<div className="m3-minilist"><strong>k=3: what sets it apart</strong><span>{groupK3Description}</span></div>}
             <button className="m3-action m3-action-quiet" onClick={()=>setSection('profiles')}>Explore country profile <ChevronDown size={13}/></button>
           </div>:<Empty name="Cluster details"/>}
           <p className="m3-footnote">Clusters are indicative ({nCountries} countries), not a similarity percentage. PCA axes represent standardized components.</p>
         </Panel>
       </div>
+      {groupRows.length>0&&<Panel title={`Cluster ${rget(selectedCluster||{},'group')} — average of each variable`}>
+        <DataGrid label={`m3_cluster_${rget(selectedCluster||{},'group')}_averages`} rows={groupRows}
+          columns={[{key:'variable',title:'Variable',format:v=>v.replaceAll('_',' ').replace(/^./,c=>c.toUpperCase())},
+            {key:'mean',title:'Cluster average',format:fx(2)},{key:'mean_z',title:'Standardized (z-score)',format:fx(2)}]}/>
+        <p className="m3-footnote">Countries in this cluster: {rget(groupRows[0],'countries').split(';').filter(Boolean).map(c=>countryName(c)).join(', ')}. The z-score compares the cluster with the average of all countries: above 0 = above average, below 0 = below average.</p>
+      </Panel>}
       <div className="m3-two-columns"><Panel title="Nearest countries — structural distance">
         <div className="m3-list-lines">{rankings.filter(r=>rget(r,'measure')==='structural').sort((a,b)=>number(a.rank)-number(b.rank)).slice(0,6).map(r=><button key={countryOf(r)}
           className="m3-rank-line" onClick={()=>{setCountry(countryOf(r));setSection('similarity')}}>
@@ -725,6 +779,15 @@ export function M3BenchmarkPage() {
         </div>):<p className="m3-note">Select a country on the chart. Tunisia is the comparison target and is not ranked among its own neighbors.</p>}
         <p className="m3-footnote">Structural distances and trajectory correlations use different units. No similarity percentage is calculated.</p>
       </Panel></div>
+      <Panel title="Closest countries on both measures">
+        <div className="m3-group-list">{([['In both top 5',similarity.both],['Structure only',similarity.structureOnly],['Trajectory only',similarity.trajectoryOnly]] as [string,string[]][]).map(([title,list])=>
+          <div key={title} className="m3-group-block"><strong>{title}</strong>
+            {list.length?<div className="m3-chip-row">{list.map(c=><button key={c} type="button" className="m3-chip" onClick={()=>setCountry(c)}>{countryName(c)}
+              <small className="m3-chip-detail">Structure #{similarity.rank('structural',c)} ({similarity.stability('structural',c)}) · Trajectory #{similarity.rank('trajectory',c)} ({similarity.stability('trajectory',c)})</small></button>)}</div>
+              :<span className="m3-note">None</span>}
+          </div>)}</div>
+        <p className="m3-footnote">Top 5 on each measure; the figure in brackets is the share of stability tests in which the country stays in the top 5. Structure compares standardized indicators; trajectory compares demand-growth paths. No similarity score is computed. Click a country to select it.</p>
+      </Panel>
       <Panel title="Detailed ranking and supporting metrics"><DataGrid label={`m3_similarity_ranking_${measure}`} rows={selectedRanking}
         columns={SIMILARITY_COLS}/></Panel>
     </>}
@@ -746,7 +809,34 @@ export function M3BenchmarkPage() {
         columns={[{key:'annee_choc',title:'Year'},{key:'ecart_tendance_pct',title:'Deviation (%)',format:fx(2)},
           {key:'classification',title:'Classification',format:classLabel},
           {key:'part_pays_meme_sens',title:'Countries with same direction',format:pct0},
-          {key:'qualite_donnees',title:'Data quality',format:qualityLabel}]}/></Panel></>}
+          {key:'qualite_donnees',title:'Data quality',format:qualityLabel}]}/></Panel>
+      <Panel title="The same shock in all countries">
+        <div className="m3-toolbar m3-toolbar-secondary"><div className="m3-chip-row">{shockYears.map(y=>
+          <FilterButton key={y} selected={y===acrossYearEff} onClick={()=>setAcrossYear(y)}>{y}</FilterButton>)}</div>
+          <span className="m3-toolbar-hint">Retained configuration: eight years before the shock{acrossThreshold?`, ±${acrossThreshold} % threshold`:''}.</span></div>
+        {acrossRows.length?<Chart option={acrossOption} height={Math.max(300,acrossRows.length*27+92)}/>:<Empty name="Cross-country shock comparison"/>}
+        <div className="m3-ref-legend">
+          <span className="m3-legend-item"><i style={{background:DIR_COLORS.baisse}}/>Below trend</span>
+          <span className="m3-legend-item"><i style={{background:DIR_COLORS.hausse}}/>Above trend</span>
+          <span className="m3-legend-item"><i style={{background:DIR_COLORS.stable}}/>Within trend</span>
+          <span className="m3-legend-item"><i style={{background:'#fff',border:'3px solid #1a3240'}}/>Tunisia</span></div>
+        {acrossRows.length>0&&<p className="m3-note">{acrossYearEff}: {acrossCounts.fell} of {acrossCounts.total} countries fell below their trend, {acrossCounts.rose} rose above it and {acrossCounts.within} stayed within trend.</p>}
+        <p className="m3-footnote">Each bar is the gap between a country's actual demand and the trend fitted on its own pre-shock years. The colours show direction only: a fall or a rise is not good or bad in itself. The label (global, national…) in the chart above describes Tunisia and is not a property of each bar.</p>
+        <Provenance data={data.shocks}/>
+      </Panel>
+      <Panel title="Is the classification robust?">
+        {stabilityYears.length?<><div className="m3-table-scroll"><table className="m3-table"><thead><tr><th>Shock</th><th>Trend window</th>{thresholds.map(t=><th key={t}>±{t} % threshold</th>)}</tr></thead><tbody>
+          {stabilityYears.flatMap(y=>y.methods.map((m,i)=><tr key={y.year+m.method}>
+            {i===0&&<td rowSpan={y.methods.length}><strong>{y.year}</strong></td>}
+            <td>{SHOCK_METHODS[m.method]||m.method.replaceAll('_',' ')}</td>
+            {thresholds.map(t=>{const cell=m.cells.find(c=>c.threshold===t);
+              return <td key={t}>{cell?<span className={`m3-legend-item ${cell.retained?'m3-cell-selected':''}`} title={cell.retained?'Configuration used in the chart above':undefined}><i style={{background:CLASS_COLORS[cell.cls]||'#96bac0'}}/>{classLabel(cell.cls)}</span>:'—'}</td>;})}</tr>))}
+        </tbody></table></div>
+        <ul className="m3-verdicts">{stabilityYears.map(y=><li key={y.year}><strong>{robustnessSentence(y)}</strong>{' '}
+          <span className={`m3-verdict ${y.counts.length===1?'m3-verdict-ok':'m3-verdict-mixed'}`}>{y.counts.length===1?'Robust':'Depends on window and threshold'}</span></li>)}</ul>
+        <p className="m3-footnote">Each shock is classified in {stabilityYears[0].total} configurations ({stabilityYears[0].methods.length} trend windows × {thresholds.length} thresholds). The outlined cell is the configuration used in the first chart.</p>
+        <Provenance data={data.shocks_stability}/></>:<Empty name="Shock robustness"/>}
+      </Panel></>}
       {dynamicView==='seasonality'&&<><div className="m3-toolbar m3-toolbar-secondary">
         <label className="m3-labeled-select">Period <select value={seasonPeriod} onChange={e=>setSeasonPeriod(e.target.value)}>
           <option value="2021_2025">2021–2025</option><option value="2020_2025">2020–2025</option></select></label>
