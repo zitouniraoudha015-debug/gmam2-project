@@ -1,0 +1,5 @@
+technology,installed_capacity_mw,avg_available_capacity_mw,generation_gwh,data_status
+gas,5645.0,5323.2,18233.0,real
+solar,48.2,48.2,73.0,real
+wind,228.0,228.0,336.9,real
+hydro,62.0,62.0,15.5,real

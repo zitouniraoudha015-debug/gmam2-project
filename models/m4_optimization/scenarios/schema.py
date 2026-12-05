@@ -15,6 +15,10 @@ from typing import Literal
 from pydantic import BaseModel, ConfigDict, Field, field_validator, model_validator
 
 REFERENCE_YEAR = 2024
+# First planning year offered by default. 2025 and 2026 are already observed (M1 observed months), so their
+# fleet is a fact rather than a decision: planning them forces capacity that cannot exist (the reserve margin
+# is then infeasible by construction). Users can still pick 2025 explicitly for back-testing.
+DEFAULT_START_YEAR = 2027
 MAX_END_YEAR = 2060
 
 ObjectiveName = Literal["min_cost", "min_emissions", "min_dependence", "max_renewables", "min_investment"]
@@ -142,7 +146,7 @@ class ObjectiveConfig(_Base):
 class ScenarioConfig(_Base):
     name: str = Field(..., min_length=2, max_length=120)
     description: str = Field("", max_length=2000)
-    start_year: int = Field(2025, ge=REFERENCE_YEAR + 1, le=MAX_END_YEAR)
+    start_year: int = Field(DEFAULT_START_YEAR, ge=REFERENCE_YEAR + 1, le=MAX_END_YEAR)
     end_year: int = Field(2040, ge=REFERENCE_YEAR + 1, le=MAX_END_YEAR)
     demand: DemandAssumptions = Field(default_factory=DemandAssumptions)
     constraints: ConstraintSet = Field(default_factory=ConstraintSet)

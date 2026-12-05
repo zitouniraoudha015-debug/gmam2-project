@@ -1,0 +1,45 @@
+{
+  "run_id": "M2-20261205T175134",
+  "mode": "detectors",
+  "status": "SUCCEEDED",
+  "started_utc": "2026-12-05T17:51:34+00:00",
+  "finished_utc": "2026-12-05T17:52:05+00:00",
+  "dataset_version": "7880a7d55f2f",
+  "steps": [
+    {
+      "name": "m1_inputs",
+      "label": "Link M1 data and run",
+      "status": "SUCCEEDED",
+      "seconds": 0.1,
+      "message": "M1 master data + M1 run m1whatif-20261204T170625Z-d1b36d52ae6f (42 out-of-sample months 2023-01..2026-06)"
+    },
+    {
+      "name": "stl",
+      "label": "Robust STL (consumption + production)",
+      "status": "SUCCEEDED",
+      "seconds": 24.2,
+      "message": "[SUCCEEDED] consumption: 225 months 2007-10 -> 2026-06 | alerts {'strong': 14, 'medium': 21, 'none': 185, 'not_evaluated': 5} | [SUCCEEDED] production: 225 months 2007-10 -> 2026-06 | alerts {'strong': 11, 'medium': 17, 'none': 197, 'not_evaluated': 0}"
+    },
+    {
+      "name": "if",
+      "label": "Isolation Forest (walk-forward)",
+      "status": "SKIPPED",
+      "seconds": null,
+      "message": ""
+    },
+    {
+      "name": "z_robust",
+      "label": "Robust z-score",
+      "status": "SUCCEEDED",
+      "seconds": 0.4,
+      "message": "robust z (|z|>3.5): consumption 207 months / 15 anomalies, production 225 months / 6 anomalies"
+    },
+    {
+      "name": "fusion",
+      "label": "Fusion and validation tables",
+      "status": "SUCCEEDED",
+      "seconds": 6.3,
+      "message": "fusion: 79 months to diagnose"
+    }
+  ]
+}

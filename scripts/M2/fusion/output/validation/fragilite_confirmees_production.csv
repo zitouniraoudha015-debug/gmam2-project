@@ -1,0 +1,14 @@
+type_serie,month,variantes_ou_plus_confirmee
+production,2014-09,
+production,2018-07,
+production,2018-08,
+production,2019-07,"IF budget 2 %→anomalie_candidate | STRICT (IF 2 %, STL strong, Z>4)→anomalie_candidate"
+production,2019-08,"STL strong seul (|z|>3)→anomalie_candidate | STRICT (IF 2 %, STL strong, Z>4)→anomalie_candidate"
+production,2020-04,
+production,2020-09,"STL strong seul (|z|>3)→anomalie_candidate | IF budget 2 %→anomalie_candidate | STRICT (IF 2 %, STL strong, Z>4)→aucune_anomalie_detectee"
+production,2021-07,"IF budget 2 %→anomalie_candidate | STRICT (IF 2 %, STL strong, Z>4)→anomalie_candidate"
+production,2022-06,"IF budget 2 %→anomalie_candidate | STRICT (IF 2 %, STL strong, Z>4)→anomalie_candidate"
+production,2023-05,"STL strong seul (|z|>3)→anomalie_candidate | IF budget 2 %→anomalie_candidate | STRICT (IF 2 %, STL strong, Z>4)→aucune_anomalie_detectee"
+production,2023-07,
+production,2023-09,"STL strong seul (|z|>3)→anomalie_candidate | IF budget 2 %→anomalie_candidate | STRICT (IF 2 %, STL strong, Z>4)→aucune_anomalie_detectee"
+production,2023-10,

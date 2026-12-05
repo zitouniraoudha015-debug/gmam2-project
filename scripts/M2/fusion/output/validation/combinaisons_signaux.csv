@@ -1,0 +1,13 @@
+type_serie,combinaison_signalants,n_mois,sur_n_mois_3_detecteurs
+consommation,aucun,56,71
+consommation,STL,8,71
+consommation,IF,2,71
+consommation,STL+Z,2,71
+consommation,Z,2,71
+consommation,IF+STL,1,71
+production,aucun,117,150
+production,STL,12,150
+production,IF+STL,8,150
+production,IF,7,150
+production,IF+STL+Z,5,150
+production,STL+Z,1,150

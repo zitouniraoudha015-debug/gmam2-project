@@ -1,0 +1,2 @@
+type_serie,month,variantes_ou_plus_confirmee
+consommation,2019-10,"IF budget 2 %→anomalie_candidate | STRICT (IF 2 %, STL strong, Z>4)→anomalie_candidate"

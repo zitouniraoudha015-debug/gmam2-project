@@ -1,6 +1,6 @@
 {
   "fusion_version": "1.0.0",
-  "generated_utc": "2026-12-03T21:22:46+00:00",
+  "generated_utc": "2026-12-05T18:11:01+00:00",
   "weights_final_score": {
     "IF": 0.3333,
     "STL": 0.3333,
@@ -22,8 +22,8 @@
       },
       "sources_sha256": {
         "if_csv": "1d9def4fd1cf62a57e27cc411d0c2d5506bdfa0380a9d1af46d3da30cfcdcaaa",
-        "stl_csv": "accd6e1909dfb82f20e238be0a5f3f781ed20edc5d6613153a056d6c7261bfae",
-        "z_xlsx": "1d09369bd2432bf1867369706c3d60e6332f0ce90884d7289e9f8f4238f9c3fc"
+        "stl_csv": "b5301b253eeb5ebe6814be7c0bc64f51a91ccb330f3b0939cd64749bd0312ca0",
+        "z_xlsx": "c276e11014e0b41096fe2731c14f200464a5e1f8d0ba8f92f82a012148ee5a72"
       }
     },
     "production": {
@@ -40,8 +40,8 @@
       },
       "sources_sha256": {
         "if_csv": "acadc0732f3a111831b6603fdc1391a8ab20a2f59a7ac0244c58cb6b13a0db5c",
-        "stl_csv": "5b469bab388023694746ba12a33fb7ed2edb10e0fc9e5008e8e058308e39cf30",
-        "z_xlsx": "347670088245b1f606d88e8ead6c3ccf421023db1d886d7220e6a8eaa5b5feed"
+        "stl_csv": "1740f9296141bbb82df3f5f14d36ae8a3078a0ff0d4fca6062aaae067071aaa6",
+        "z_xlsx": "da6e2135fa616259be443e8a60040a340b0e651124542a285beaf5247e130723"
       }
     }
   },

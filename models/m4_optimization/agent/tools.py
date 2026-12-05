@@ -6,6 +6,8 @@ human approval; the LLM is never allowed to call them directly.
 """
 from __future__ import annotations
 
+from ..scenarios.schema import DEFAULT_START_YEAR
+
 from collections.abc import Callable
 from dataclasses import dataclass
 
@@ -35,7 +37,7 @@ class Tool:
 
 
 def _horizon(args: dict) -> tuple[int, int]:
-    return int(args.get("start_year") or 2025), int(args.get("end_year") or 2040)
+    return int(args.get("start_year") or DEFAULT_START_YEAR), int(args.get("end_year") or 2040)
 
 
 def get_reference_energy_system(bundle: InputBundle, **_) -> dict:
@@ -48,7 +50,7 @@ def get_reference_energy_system(bundle: InputBundle, **_) -> dict:
 
 
 def get_demand_forecast(bundle: InputBundle, start_year: int | None = None, end_year: int | None = None, **_) -> dict:
-    y0, y1 = int(start_year or 2025), int(end_year or 2040)
+    y0, y1 = int(start_year or DEFAULT_START_YEAR), int(end_year or 2040)
     m = bundle.demand.monthly
     f = m[m["is_forecast"]]
     annual = f.groupby("year").agg(forecast_gwh=("forecast_gwh", "sum"), lower_80=("lower_80", "sum"),
@@ -90,12 +92,12 @@ def get_technology_assumptions(bundle: InputBundle, **_) -> dict:
 
 
 def check_data_quality(bundle: InputBundle, start_year: int | None = None, end_year: int | None = None, **_) -> dict:
-    return data_quality_report(bundle, int(start_year or 2025), int(end_year or 2040))
+    return data_quality_report(bundle, int(start_year or DEFAULT_START_YEAR), int(end_year or 2040))
 
 
 def simulate_existing_fleet(bundle: InputBundle, start_year: int | None = None, end_year: int | None = None,
                             demand_basis: str = "forecast", **_) -> dict:
-    sc = ScenarioConfig(name="Existing fleet (no new investment)", start_year=int(start_year or 2025),
+    sc = ScenarioConfig(name="Existing fleet (no new investment)", start_year=int(start_year or DEFAULT_START_YEAR),
                         end_year=int(end_year or 2040), demand={"basis": demand_basis})
     res = simulate(build_system_inputs(bundle, sc))
     first_gap = next((a["year"] for a in res["annual"] if a["unserved_gwh"] > 1e-3), None)
@@ -108,7 +110,7 @@ def simulate_existing_fleet(bundle: InputBundle, start_year: int | None = None, 
 def estimate_unconstrained_investment(bundle: InputBundle, start_year: int | None = None,
                                       end_year: int | None = None, reserve_margin_pct: float | None = None, **_) -> dict:
     """Least-cost plan with no budget limit: a factual reference point for budget questions."""
-    sc = ScenarioConfig(name="Least-cost reference (no budget limit)", start_year=int(start_year or 2025),
+    sc = ScenarioConfig(name="Least-cost reference (no budget limit)", start_year=int(start_year or DEFAULT_START_YEAR),
                         end_year=int(end_year or 2040),
                         constraints=ConstraintSet(reserve_margin_pct=reserve_margin_pct),
                         objective=ObjectiveConfig(method="single", primary="min_cost"))

@@ -131,7 +131,9 @@ def build_system_inputs(bundle: InputBundle, scenario: ScenarioConfig) -> System
     a = bundle.assumptions
     sc = scenario
     years = list(range(sc.start_year, sc.end_year + 1))
-    demand_df, demand_meta = build_demand_pathway(bundle.demand, sc)
+    growth_param = a.system.get("default_demand_growth_pct", {}).get("value")
+    demand_df, demand_meta = build_demand_pathway(
+        bundle.demand, sc, fallback_growth_pct=float(growth_param) if growth_param is not None else None)
 
     ref = bundle.reference.technologies.set_index("technology")
     limits = {l.technology: l for l in sc.constraints.technology_limits}

@@ -1,7 +1,8 @@
 """M4 integration tests: API contract, storage, agent workflow, and real-M1 input handling.
 
-Most tests use the default (M4-bundled) manifest so the optimization is feasible and fast; the last
-tests check that the real-M1 manifest reads the real M1 output and reports problems honestly.
+Most tests use the all-MOCK manifest (sources.mock.yml) so the optimization is feasible, fast and independent of
+the real data; the last tests check that the real-M1 manifest reads the real M1 output and reports problems
+honestly. The default manifest (sources.yml) is the real-data one and is tested in test_m4_calibration.py.
 """
 import pytest
 from fastapi.testclient import TestClient
@@ -15,6 +16,7 @@ BASE = '/api/v1/m4'
 
 @pytest.fixture()
 def synthetic(tmp_path, monkeypatch):
+    monkeypatch.setenv('DATA_SOURCES_FILE', 'data/models_input/m4/sources.mock.yml')
     monkeypatch.setenv('STORE_DIR', str(tmp_path / 'm4_store'))
     monkeypatch.setenv('LLM_API_KEY', '')
     get_settings.cache_clear()

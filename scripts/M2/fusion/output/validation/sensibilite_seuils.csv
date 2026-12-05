@@ -1,0 +1,17 @@
+type_serie,variante,confirmees,candidates,aucune,non_evaluables,mois_a_diagnostiquer,jaccard_vs_base_(confirmees+candidates),confirmees_base_toujours_confirmees,confirmees_base_toujours_signalees
+consommation,"base (IF c=5%, STL medium, Z>3,5)",1,43,214,0,44,1.0,1/1,1/1
+consommation,STL strong seul (|z|>3),1,24,233,0,25,0.568,1/1,1/1
+consommation,IF budget 2 %,0,42,216,0,42,0.955,0/1,1/1
+consommation,IF budget 10 %,4,40,214,0,44,1.0,1/1,1/1
+consommation,"Z |z|>3,0",1,45,212,0,46,0.957,1/1,1/1
+consommation,"Z |z|>4,0",1,39,218,0,40,0.909,1/1,1/1
+consommation,"STRICT (IF 2 %, STL strong, Z>4)",0,18,240,0,18,0.409,0/1,1/1
+consommation,"PERMISSIF (IF 10 %, STL medium, Z>3)",4,42,212,0,46,0.957,1/1,1/1
+production,"base (IF c=5%, STL medium, Z>3,5)",13,22,190,0,35,1.0,13/13,13/13
+production,STL strong seul (|z|>3),9,13,203,0,22,0.629,9/13,13/13
+production,IF budget 2 %,7,22,196,0,29,0.829,7/13,13/13
+production,IF budget 10 %,15,33,177,0,48,0.729,13/13,13/13
+production,"Z |z|>3,0",13,23,189,0,36,0.972,13/13,13/13
+production,"Z |z|>4,0",13,22,190,0,35,1.0,13/13,13/13
+production,"STRICT (IF 2 %, STL strong, Z>4)",6,7,212,0,13,0.371,6/13,10/13
+production,"PERMISSIF (IF 10 %, STL medium, Z>3)",15,34,176,0,49,0.714,13/13,13/13

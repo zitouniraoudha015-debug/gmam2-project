@@ -19,7 +19,12 @@ def test_m1_historical_from_csv():
  assert payload['points'][0]['demand_gwh'] is not None
 
 def test_m1_factor_registry():
+ # The What-If engine is weather-only by design: GDP per capita and population were removed from the scenario
+ # controls because M1's history is too short to estimate their effect independently (see README).
  r=client.get('/api/v1/whatif/factors')
  assert r.status_code==200
- assert {f['factor'] for f in r.json()['factors']} == {
-     'temp_mean','cdd_18','hdd_18','heatwave_days','precipitation_mm','population','gdp_pc_constant_usd'}
+ factors=r.json()['factors']
+ assert {f['factor'] for f in factors} == {
+     'temp_mean','cdd_18','hdd_18','heatwave_days','precipitation_mm'}
+ assert all(f['editable'] for f in factors)
+ assert not {'population','gdp_pc_constant_usd'} & {f['factor'] for f in factors}

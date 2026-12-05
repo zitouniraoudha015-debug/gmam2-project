@@ -152,7 +152,7 @@ export function ScenarioBuilder({ onRun }: { onRun: (runId: string) => void }) {
         <Panel title="General">
           <div className="m4-form">
             <label className="m4-field m4-span2"><span>Name</span><input value={cfg.name} onChange={(e) => set((c) => { c.name = e.target.value; })} /></label>
-            <Num label="Start year" value={cfg.start_year} step="1" onChange={(v) => set((c) => { c.start_year = v ?? 2025; })} />
+            <Num label="Start year" value={cfg.start_year} step="1" onChange={(v) => set((c) => { c.start_year = v ?? 2027; })} />
             <Num label="End year" value={cfg.end_year} step="1" onChange={(v) => set((c) => { c.end_year = v ?? 2040; })} />
             <label className="m4-field m4-span4"><span>Description</span><textarea rows={2} value={cfg.description} onChange={(e) => set((c) => { c.description = e.target.value; })} /></label>
           </div>

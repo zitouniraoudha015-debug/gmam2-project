@@ -1,11 +1,17 @@
 {
-  "run_id": "stl_20261129T185101267689Z",
-  "dataset_version": "combined-2026-11",
+  "run_id": "stl_20261205T181052885864Z",
+  "dataset_version": "4a8810f20b05",
   "model_version": "stl_robust_p12_s13_o1_combined_v3",
   "profile": "production",
-  "input_file": "C:\\Users\\salim\\gmam2-project\\scripts\\M2\\STL_decomposition\\cleaned\\production_combined.csv",
-  "input_value_column": "production_gwh",
   "status": "SUCCEEDED",
+  "message": "",
+  "inputs": {
+    "consumption": "C:\\Users\\huawei\\gmam2-project\\gmam2-project\\data\\models_input\\m2\\stl\\consumption_monthly_cleaned.csv",
+    "production": "C:\\Users\\huawei\\gmam2-project\\gmam2-project\\data\\models_input\\m2\\stl\\production_monthly_cleaned.csv",
+    "master": "C:\\Users\\huawei\\gmam2-project\\gmam2-project\\data\\models_input\\m2\\master_monthly_tunisia.csv",
+    "oos": "C:\\Users\\huawei\\gmam2-project\\gmam2-project\\data\\models_input\\m2\\oos_residuals_tunisia.csv"
+  },
+  "input_value_column": "production_gwh",
   "n_months": 225,
   "first_month": "2007-10",
   "last_month": "2026-06",
@@ -18,14 +24,15 @@
     "cleaned_production": 225
   },
   "n_quality_flagged_months": 0,
+  "m1_run_ids": [],
   "alerts": {
     "strong": 11,
     "medium": 17,
     "none": 197,
     "not_evaluated": 0
   },
-  "trend_strength": 0.8993025039349439,
-  "seasonal_strength": 0.9508173600655788,
+  "trend_strength": 0.8993,
+  "seasonal_strength": 0.9508,
   "covid_window_covered": true,
   "covid_months_flagged": [
     "2020-04"

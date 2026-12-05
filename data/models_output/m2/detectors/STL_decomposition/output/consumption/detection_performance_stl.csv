@@ -1,7 +1,7 @@
-magnitude_pct,alert_rule,threshold,n_draws,n_injected_per_draw,tp,fp,fn,tn,precision,recall,f1,false_alert_rate,run_id,dataset_version,model_version,status
-5,medium_or_strong,2.0,100,17,312,2589,1388,17411,0.1075,0.1835,0.1356,0.1294,stl_20261129T185059040523Z,combined-2026-11,stl_robust_p12_s13_o1_combined_v3,SUCCEEDED
-5,strong,3.0,100,17,157,1167,1543,18833,0.1186,0.0924,0.1038,0.0584,stl_20261129T185059040523Z,combined-2026-11,stl_robust_p12_s13_o1_combined_v3,SUCCEEDED
-10,medium_or_strong,2.0,100,17,573,2294,1127,17706,0.1999,0.3371,0.2509,0.1147,stl_20261129T185059040523Z,combined-2026-11,stl_robust_p12_s13_o1_combined_v3,SUCCEEDED
-10,strong,3.0,100,17,300,1071,1400,18929,0.2188,0.1765,0.1954,0.0536,stl_20261129T185059040523Z,combined-2026-11,stl_robust_p12_s13_o1_combined_v3,SUCCEEDED
-20,medium_or_strong,2.0,100,17,1226,2038,474,17962,0.3756,0.7212,0.494,0.1019,stl_20261129T185059040523Z,combined-2026-11,stl_robust_p12_s13_o1_combined_v3,SUCCEEDED
-20,strong,3.0,100,17,796,1048,904,18952,0.4317,0.4682,0.4492,0.0524,stl_20261129T185059040523Z,combined-2026-11,stl_robust_p12_s13_o1_combined_v3,SUCCEEDED
+detector,magnitude_pct,alert_rule,threshold,n_draws,n_injected_per_draw,precision,recall,f1,false_alert_rate,run_id,dataset_version,model_version,status
+stl_robust_consumption,5,medium_or_strong,2.0,100,17,0.1075,0.1835,0.1356,0.1294,stl_20261205T181043340006Z,4a8810f20b05,stl_robust_p12_s13_o1_combined_v3,SUCCEEDED
+stl_robust_consumption,5,strong,3.0,100,17,0.1186,0.0924,0.1038,0.0584,stl_20261205T181043340006Z,4a8810f20b05,stl_robust_p12_s13_o1_combined_v3,SUCCEEDED
+stl_robust_consumption,10,medium_or_strong,2.0,100,17,0.1999,0.3371,0.2509,0.1147,stl_20261205T181043340006Z,4a8810f20b05,stl_robust_p12_s13_o1_combined_v3,SUCCEEDED
+stl_robust_consumption,10,strong,3.0,100,17,0.2188,0.1765,0.1954,0.0536,stl_20261205T181043340006Z,4a8810f20b05,stl_robust_p12_s13_o1_combined_v3,SUCCEEDED
+stl_robust_consumption,20,medium_or_strong,2.0,100,17,0.3756,0.7212,0.494,0.1019,stl_20261205T181043340006Z,4a8810f20b05,stl_robust_p12_s13_o1_combined_v3,SUCCEEDED
+stl_robust_consumption,20,strong,3.0,100,17,0.4317,0.4682,0.4492,0.0524,stl_20261205T181043340006Z,4a8810f20b05,stl_robust_p12_s13_o1_combined_v3,SUCCEEDED

@@ -1,0 +1,7 @@
+type_serie,variable,mediane_mois_signales,mediane_autres,n_signales,n_autres,p_mann_whitney_brut
+consommation,ramadan_share,0.0,0.0,21,57,0.3311
+consommation,heatwave_days,0.0,0.0,21,57,0.0059
+consommation,covid_stringency,41.6,0.0,21,57,0.0038
+production,ramadan_share,0.0,0.0,21,57,0.0767
+production,heatwave_days,0.0,0.0,21,57,0.0993
+production,covid_stringency,0.0,0.0,21,57,0.8374

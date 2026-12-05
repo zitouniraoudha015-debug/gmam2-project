@@ -1,9 +1,9 @@
-import { Fragment, useMemo, useState } from 'react';
+import { Fragment, useEffect, useMemo, useRef, useState } from 'react';
 import type { ReactNode } from 'react';
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import ReactECharts from 'echarts-for-react';
 import type { EChartsOption } from 'echarts';
-import { Activity, CheckCircle2, Download, Layers, RefreshCw, ShieldAlert, TriangleAlert } from 'lucide-react';
+import { Activity, CheckCircle2, Download, Layers, Play, RefreshCw, ShieldAlert, TriangleAlert } from 'lucide-react';
 
 import { api, post } from '../lib/api';
 import { ErrorState, Loading, PageHeading, Panel, Stat } from '../components/UI';
@@ -11,7 +11,7 @@ import '../m2-anomalies.css';
 
 /* ------------------------------------------------------------------ types */
 type SeriesName = 'consumption' | 'production';
-type Tab = 'timeline' | 'diagnostics' | 'detectors';
+type Tab = 'timeline' | 'diagnostics';
 
 type Status = {
   available: boolean;
@@ -46,13 +46,14 @@ type DiagRow = {
   evidence_coverage: string | null; stl_alert_level: string | null; stl_z: number | null;
   z_robust_value: number | null; if_margin: number | null; warnings: string | null;
 };
-type Perf = {
-  isolation_forest: { series: string; c: number; injected_sign: string; magnitude_pct: number; precision: number; recall: number; f1: number; false_alarm_rate: number }[];
-  stl: { series: string; magnitude_pct: number; alert_rule: string; threshold: number; precision: number; recall: number; f1: number; false_alert_rate: number }[];
-  note: string;
+type RunStep = {
+  name: string; label: string; seconds: number | null; message: string;
+  status: 'PENDING' | 'RUNNING' | 'SUCCEEDED' | 'FAILED' | 'SKIPPED' | 'NOT_RUN';
 };
-type Table = { columns: string[]; items: Record<string, string | number | null>[] };
-
+type Run = {
+  run_id: string; mode: 'detectors' | 'full'; status: 'RUNNING' | 'SUCCEEDED' | 'FAILED' | 'INTERRUPTED';
+  started_utc: string; finished_utc: string | null; steps: RunStep[];
+};
 /* ---------------------------------------------------------------- labels */
 const STATUS_LABEL: Record<string, string> = {
   anomalie_confirmee: 'Confirmed', anomalie_candidate: 'Candidate',
@@ -79,13 +80,6 @@ const candidateLabel = (t?: string | null) => {
   if (t.startsWith('signal_unique_')) return `Single signal (${DET[t.replace('signal_unique_', '')] ?? t})`;
   return t;
 };
-/** Translate the few French words that appear in validation table labels. */
-const en = (x: string | number | null | undefined) =>
-  typeof x === 'number' ? fmt(x, 3)
-    : (x ?? '—').replaceAll('consommation', 'Consumption').replaceAll('production', 'Production')
-      .replaceAll(' seul', ' only').replaceAll('PERMISSIF', 'PERMISSIVE').replaceAll('dispo', 'available')
-      .replaceAll('tous mois communs', 'all common months').replace(/(\d),(\d)/g, '$1.$2');
-
 function pill(status: string, priority: number | null): { cls: string; text: string } {
   if (status === 'anomalie_confirmee') return { cls: 'confirmed', text: 'Confirmed' };
   if (status === 'anomalie_candidate') return priority === 2 ? { cls: 'p2', text: 'Candidate · pair' } : { cls: 'p3', text: 'Candidate · single' };
@@ -126,6 +120,22 @@ export function M2AnomaliesPage() {
     mutationFn: () => post<{ accepted: boolean }>('/m2/refresh', {}),
     onSuccess: () => qc.invalidateQueries({ queryKey: ['m2'] }),
   });
+  const run = useQuery({
+    queryKey: ['m2', 'run'], queryFn: () => api<{ run: Run | null }>('/m2/run'),
+    refetchInterval: (q) => (q.state.data?.run?.status === 'RUNNING' ? 2500 : false),
+  });
+  const start = useMutation({
+    mutationFn: (mode: 'detectors' | 'full') => post<{ accepted: boolean }>(`/m2/refresh?mode=${mode}`, {}),
+    onSuccess: () => qc.invalidateQueries({ queryKey: ['m2', 'run'] }),
+  });
+  const lastRun = run.data?.run ?? null;
+  const running = lastRun?.status === 'RUNNING';
+  const wasRunning = useRef(false);
+  useEffect(() => {
+    // When a detector run finishes, reload the fusion results it produced.
+    if (wasRunning.current && !running) void qc.invalidateQueries({ queryKey: ['m2'] });
+    wasRunning.current = running;
+  }, [running, qc]);
 
   if (overview.isPending || status.isPending) return <Loading />;
   if (overview.error) return <ErrorState error={overview.error} />;
@@ -141,7 +151,7 @@ export function M2AnomaliesPage() {
   return (
     <div className="m2-workspace">
       <PageHeading title="M2 — Anomaly Detection"
-        description="Three independent detectors flag unusual months in Tunisian electricity consumption and production. Flagged months are candidates to investigate, not proven faults and not identified causes." />
+        description="Three detectors flag unusual months in Tunisian electricity consumption and production. Flagged months are candidates to investigate, not proven faults and not identified causes." />
 
       <div className="m2-statusbar">
         <span><i className={`m2-dot ${dotClass}`} />{st.available ? 'Outputs available' : 'Outputs incomplete'}</span>
@@ -149,14 +159,23 @@ export function M2AnomaliesPage() {
         <span>Isolation Forest: {st.detectors.isolation_forest.run_id ?? '—'} ({st.detectors.isolation_forest.status ?? '—'})</span>
         <span>STL: {st.detectors.stl[series]?.run_id ?? '—'}</span>
         <span className="m2-spacer" />
-        <button className="m2-btn m2-btn-primary" onClick={() => refresh.mutate()} disabled={refresh.isPending}
+        <button className="m2-btn" onClick={() => refresh.mutate()} disabled={refresh.isPending || running}
           title="Recompute the fusion and its validation tables from the saved detector outputs. Does not re-run the detectors.">
           <RefreshCw size={14} className={refresh.isPending ? 'm2-spin' : ''} /> Refresh fusion
+        </button>
+        <button className="m2-btn m2-btn-primary" onClick={() => start.mutate('detectors')} disabled={running || start.isPending}
+          title="Run STL (on the M1 master data) and the robust z-score on their inputs, then the fusion. Reuses the last Isolation Forest results.">
+          <Play size={14} /> Re-run detectors
+        </button>
+        <button className="m2-btn" onClick={() => start.mutate('full')} disabled={running || start.isPending}
+          title="Also re-run the Isolation Forest walk-forward (10-25 minutes), then the fusion.">
+          <Play size={14} /> Full re-run
         </button>
       </div>
 
       <div className="m2-stack">
         {refresh.error && <Notice tone="error">{refresh.error instanceof Error ? refresh.error.message : String(refresh.error)}</Notice>}
+        {start.error && <Notice tone="error">{start.error instanceof Error ? start.error.message : String(start.error)}</Notice>}
         {!st.available && <Notice tone="error">Missing M2 files: {st.missing.join(', ') || 'fusion run info'}. Nothing is shown in place of them.</Notice>}
         {changed && <Notice>Detector output files changed after this fusion was computed. Use “Refresh fusion” to recompute it.</Notice>}
 
@@ -170,7 +189,7 @@ export function M2AnomaliesPage() {
         </div>
 
         <div className="stats-grid">
-          <Stat label="Confirmed" value={counts.anomalie_confirmee ?? 0} subtitle="Isolation Forest + a residual detector" icon={ShieldAlert} tone="red" />
+          <Stat label="Confirmed" value={counts.anomalie_confirmee ?? 0} subtitle="Isolation Forest + another detector" icon={ShieldAlert} tone="red" />
           <Stat label="Candidates" value={counts.anomalie_candidate ?? 0} subtitle={`${so.single_detector_candidates} flagged by a single detector`} icon={Activity} />
           <Stat label="Three-detector months" value={so.months_with_three_detectors} subtitle={`of ${so.n_months} months in the series`} icon={Layers} tone="blue" />
           <Stat label="Months to diagnose" value={(counts.anomalie_confirmee ?? 0) + (counts.anomalie_candidate ?? 0)} subtitle="Confirmed + candidates, this series" icon={CheckCircle2} tone="purple" />
@@ -178,17 +197,15 @@ export function M2AnomaliesPage() {
 
         <div className="m2-tabs" role="tablist">
           {([['timeline', 'Timeline', 'Observed demand and flagged months'],
-             ['diagnostics', 'Diagnostic list', 'Prioritised months to review'],
-             ['detectors', 'Detectors & validation', 'Rule, self-tests, stability']] as const).map(([key, title, sub]) => (
+             ['diagnostics', 'Diagnostic list', 'Prioritised months to review']] as const).map(([key, title, sub]) => (
             <button key={key} role="tab" aria-selected={tab === key} className={`m2-tab ${tab === key ? 'on' : ''}`} onClick={() => setTab(key)}>
               <strong>{title}</strong><small>{sub}</small>
             </button>
           ))}
         </div>
 
-        {tab === 'timeline' && <TimelineTab series={series} overview={so} />}
+        {tab === 'timeline' && <TimelineTab series={series} />}
         {tab === 'diagnostics' && <DiagnosticsTab series={series} />}
-        {tab === 'detectors' && <DetectorsTab series={series} overview={ov} />}
 
         <Panel title="How to read these results">
           <ul className="m2-muted" style={{ margin: 0, paddingLeft: 18 }}>{ov.caveats.map((c) => <li key={c}>{c}</li>)}</ul>
@@ -199,7 +216,7 @@ export function M2AnomaliesPage() {
 }
 
 /* -------------------------------------------------------------- timeline */
-function TimelineTab({ series, overview }: { series: SeriesName; overview: SeriesOverview }) {
+function TimelineTab({ series }: { series: SeriesName }) {
   const q = useQuery({ queryKey: ['m2', 'series', series], queryFn: () => api<{ items: SeriesRow[] }>(`/m2/series/${series}`) });
   const rows = q.data?.items;
 
@@ -265,9 +282,7 @@ function TimelineTab({ series, overview }: { series: SeriesName; overview: Serie
 
   return (
     <>
-      {overview.proxy_series_months > 0 && (
-        <Notice>{overview.proxy_series_months} consumption months (shaded grey) use a proxy series as STL input, so STL-based flags there are less reliable. Shaded blue marks the COVID window (Mar–Jun 2020).</Notice>
-      )}
+      <Notice>Shaded blue marks the COVID window (Mar–Jun 2020).</Notice>
       <Panel title="Observed demand and flagged months">
         {timeline && <ReactECharts option={timeline} style={{ height: 380 }} notMerge />}
         <p className="m2-muted">Gaps in the line are months with no observation. A marker shows the final fused status; the absence of a marker is the absence of a signal, not proof of normality.</p>
@@ -332,7 +347,7 @@ function DiagnosticsTab({ series }: { series: SeriesName }) {
                 {open === key && (
                   <tr className="m2-detail"><td colSpan={8}><dl>
                     <dt>Reason</dt><dd>{r.final_status === 'anomalie_confirmee'
-                      ? 'Isolation Forest and at least one residual detector flag this month. Statistical agreement, not proof of a real anomaly.'
+                      ? 'Isolation Forest and at least one other detector flag this month. Statistical agreement, not proof of a real anomaly.'
                       : candidateLabel(r.candidate_type)}</dd>
                     <dt>Judged by</dt><dd>{detNames(r.available_detectors)}</dd>
                     <dt>Unavailable</dt><dd>{detNames(r.unavailable_detectors)}</dd>
@@ -347,79 +362,5 @@ function DiagnosticsTab({ series }: { series: SeriesName }) {
         </table></div>
       )}
     </Panel>
-  );
-}
-
-/* ------------------------------------------------------------- detectors */
-function DetectorsTab({ series, overview }: { series: SeriesName; overview: Overview }) {
-  const perf = useQuery({ queryKey: ['m2', 'performance'], queryFn: () => api<Perf>('/m2/performance') });
-  const sens = useQuery({ queryKey: ['m2', 'val', 'sensibilite_seuils'], queryFn: () => api<Table>('/m2/validation/sensibilite_seuils') });
-  const agree = useQuery({ queryKey: ['m2', 'val', 'accords_detecteurs'], queryFn: () => api<Table>('/m2/validation/accords_detecteurs') });
-  const label = seriesLabel(series);
-  const mine = (v: string | number | null | undefined) => en(v) === label;
-
-  const ifRows = (perf.data?.isolation_forest ?? []).filter((r) => r.series === series && r.c === 0.05);
-  const stlRows = (perf.data?.stl ?? []).filter((r) => r.series === series && r.alert_rule === 'medium_or_strong');
-  const pct = (x: number) => `${(x * 100).toFixed(0)}%`;
-
-  return (
-    <>
-      <div className="m2-grid-3">
-        <Panel className="m2-card"><h4>Isolation Forest</h4>
-          <p>Multivariate model on the relative forecast residual, trained walk-forward (each month uses earlier months only). Flags about the top 5% of scores.</p>
-          <dl><dt>Family</dt><dd>Independent of the other two</dd><dt>Consumption</dt><dd>2011-04 → 2022-03 (71 months)</dd><dt>Production</dt><dd>150 evaluated months</dd></dl></Panel>
-        <Panel className="m2-card"><h4>Robust STL</h4>
-          <p>Seasonal-trend decomposition of the series; the residual is scored with a robust z (median / MAD). Flags |z| above 2.</p>
-          <dl><dt>Family</dt><dd>Residual + MAD</dd><dt>Alert levels</dt><dd>medium |z|&gt;2, strong |z|&gt;3</dd></dl></Panel>
-        <Panel className="m2-card"><h4>Robust Z</h4>
-          <p>Robust z-score of the residual from a moving expectation. Flags |z| above 3.5. Delivered as Excel outputs, without source code or run metadata.</p>
-          <dl><dt>Family</dt><dd>Residual + MAD (same as STL)</dd><dt>Coverage</dt><dd>Longest history of the three</dd></dl></Panel>
-      </div>
-
-      <Panel title="Fusion rule">
-        <div className="m2-rule">
-          <span className="m2-pill confirmed">Confirmed</span><span>Isolation Forest flags and at least one other detector flags.</span>
-          <span className="m2-pill p2">Candidate · pair</span><span>STL and Z both flag, Isolation Forest is silent or unavailable.</span>
-          <span className="m2-pill p3">Candidate · single</span><span>Only one detector flags the month.</span>
-          <span className="m2-pill none">No anomaly detected</span><span>No available detector flags. Unavailable detectors are never counted as “no”.</span>
-        </div>
-        <p className="m2-muted" style={{ marginTop: 10 }}>{overview.caveats[1]} {overview.caveats[2]}</p>
-      </Panel>
-
-      <Panel title={`Detector self-tests on injected anomalies · ${label}`}>
-        {perf.isPending ? <Loading /> : perf.error ? <ErrorState error={perf.error} /> : (
-          <>
-            <div className="m2-grid-2">
-              <div><strong className="m2-muted">Isolation Forest (budget 5%)</strong>
-                <div className="m2-table-wrap"><table className="m2-table"><thead><tr><th>Injected</th><th>Recall</th><th>Precision</th><th>F1</th><th>False alarms</th></tr></thead>
-                  <tbody>{ifRows.map((r) => <tr key={`${r.injected_sign}${r.magnitude_pct}`}><td>{r.injected_sign}{r.magnitude_pct}%</td><td className="num">{pct(r.recall)}</td><td className="num">{pct(r.precision)}</td><td className="num">{fmt(r.f1)}</td><td className="num">{pct(r.false_alarm_rate)}</td></tr>)}</tbody></table></div></div>
-              <div><strong className="m2-muted">Robust STL (|z| &gt; 2)</strong>
-                <div className="m2-table-wrap"><table className="m2-table"><thead><tr><th>Injected</th><th>Recall</th><th>Precision</th><th>F1</th><th>False alerts</th></tr></thead>
-                  <tbody>{stlRows.map((r) => <tr key={r.magnitude_pct}><td>+{r.magnitude_pct}%</td><td className="num">{pct(r.recall)}</td><td className="num">{pct(r.precision)}</td><td className="num">{fmt(r.f1)}</td><td className="num">{pct(r.false_alert_rate)}</td></tr>)}</tbody></table></div></div>
-            </div>
-            <Notice tone="info">{perf.data?.note}</Notice>
-          </>
-        )}
-      </Panel>
-
-      <div className="m2-grid-2">
-        <Panel title="Stability to threshold choices">
-          {sens.isPending ? <Loading /> : sens.error ? <ErrorState error={sens.error} /> : (
-            <div className="m2-table-wrap"><table className="m2-table"><thead><tr><th>Variant</th><th>Confirmed</th><th>Candidates</th><th>Overlap with base</th></tr></thead>
-              <tbody>{sens.data?.items.filter((r) => mine(r.type_serie)).map((r) => (
-                <tr key={String(r.variante)}><td>{en(r.variante as string)}</td><td className="num">{r.confirmees}</td><td className="num">{r.candidates}</td><td className="num">{en(r['jaccard_vs_base_(confirmees+candidates)'])}</td></tr>))}</tbody></table></div>
-          )}
-          <p className="m2-muted">The number of candidates depends mostly on the STL threshold. Overlap is the Jaccard index with the base variant.</p>
-        </Panel>
-        <Panel title="Agreement between detectors">
-          {agree.isPending ? <Loading /> : agree.error ? <ErrorState error={agree.error} /> : (
-            <div className="m2-table-wrap"><table className="m2-table"><thead><tr><th>Pair</th><th>Months</th><th>Both flag</th><th>Jaccard</th><th>κ</th></tr></thead>
-              <tbody>{agree.data?.items.filter((r) => mine(r.type_serie)).map((r) => (
-                <tr key={String(r.paire)}><td>{en(r.paire as string)}</td><td className="num">{r.n_mois}</td><td className="num">{r.les_deux}</td><td className="num">{en(r.jaccard)}</td><td className="num">{en(r.kappa)}</td></tr>))}</tbody></table></div>
-          )}
-          <p className="m2-muted">Low to moderate agreement: the detectors capture different things, or noise. Without labelled anomalies this cannot be resolved.</p>
-        </Panel>
-      </div>
-    </>
   );
 }

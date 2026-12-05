@@ -45,7 +45,7 @@ def scenario_meta() -> dict:
     return {"objectives": OBJECTIVE_LABELS, "technologies": list(b.assumptions.technologies["technology"]),
             "demand_bases": ["forecast", "lower_80", "upper_80", "lower_95", "upper_95"],
             "methods": ["single", "weighted_sum", "epsilon_constraint", "lexicographic"],
-            "reference_year": 2024, "default_horizon": [2025, 2040],
+            "reference_year": 2024, "default_horizon": [2027, 2040],
             "m1_forecast_years": b.demand.forecast_years(), "has_intervals": b.demand.has_intervals,
             "defaults": ScenarioConfig(name="Custom scenario").model_dump(mode="json")}
 

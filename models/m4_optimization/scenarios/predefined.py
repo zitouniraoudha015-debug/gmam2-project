@@ -46,12 +46,12 @@ def predefined_scenarios() -> dict[str, ScenarioConfig]:
         ),
         "balanced_transition": ScenarioConfig(
             name="Balanced Transition",
-            description=("Compromise between affordability, renewables and emissions: 30 % renewables from 2030, "
+            description=("Compromise between affordability, renewables and emissions: 30 % renewables from 2032, "
                          "emissions 15 % below 2024 from 2035, total budget 9,000 MUSD, weighted cost / emissions / "
                          "dependence objective."),
             constraints=ConstraintSet(
                 budget_total_musd=9000, annual_budget_musd=1200,
-                renewable_share_targets=[YearValue(year=2030, value=30)],
+                renewable_share_targets=[YearValue(year=2032, value=30)],
                 emission_reduction_targets=[YearValue(year=2035, value=15)],
             ),
             objective=ObjectiveConfig(method="weighted_sum",

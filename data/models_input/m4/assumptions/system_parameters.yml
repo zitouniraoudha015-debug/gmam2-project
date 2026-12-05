@@ -1,6 +1,9 @@
-# MOCK system-level assumptions used by the M4 simulation and optimization engines.
-# None of these values are official Tunisian statistics. Replace them with documented
-# values (and set data_status: real) once sources are available.
+# System-level assumptions used by the M4 simulation and optimization engines.
+# Parameters marked `data_status: derived` are MEASURED from real TEIP data by
+#   python -m models.m4_optimization.data_integration.calibrate
+# (backend/tests/test_m4_calibration.py fails if they drift from the data). The facts come from the STEG annual
+# report (data/models_input/m4/steg/steg_observed.csv). All other values are still MOCK: none of them are
+# official Tunisian statistics. Replace them with documented values once sourced.
 data_status: mock
 dataset_version: mock-assumptions-1.0
 currency: "USD (constant 2024)"
@@ -9,18 +12,25 @@ parameters:
     value: 0.08
     unit: "fraction per year"
     note: "Used for capital annualization (CRF) and NPV discounting to 2024"
+  default_demand_growth_pct:
+    value: 1.5
+    unit: "percent per year"
+    note: "Growth applied to M1 demand beyond the last complete M1 forecast year, used when a scenario sets none and M1 has too few complete years to estimate a trend. DERIVED: STEG grid-injection CAGR 2019-2025 (1.54%). Reference points: STEG peak 2021-2025 1.98%, panel demand 2019-2025 2.19%, M1 master 2020-2025 0.08%. PLANNING CHOICE to confirm; run low/central/high sensitivities"
+    data_status: derived
   peak_to_average_ratio:
-    value: 1.20
+    value: 1.31
     unit: "ratio"
-    note: "Peak demand (MW) = highest monthly average demand (MW) x ratio. Proxy because only monthly energy is available"
+    note: "Peak demand (MW) = highest monthly average of the supply requirement x ratio. DERIVED: mean 2024-2025 of STEG peak / (M1 monthly average x (1 + network_loss_factor)); the mock value 1.20 understated the 2025 peak by about 18%"
+    data_status: derived
   default_reserve_margin:
     value: 0.15
     unit: "fraction of peak demand"
     note: "Firm capacity (capacity_credit x installed) must exceed (1 + margin) x peak demand"
   network_loss_factor:
-    value: 0.0
-    unit: "fraction of demand"
-    note: "Supply requirement = demand x (1 + factor). 0 assumes M1 demand already measures required supply; confirm the M1 demand definition with the M1 owner"
+    value: 0.16
+    unit: "fraction of M1 demand"
+    note: "Supply requirement = M1 demand x (1 + factor). DERIVED: mean 2024-2025 of (STEG grid injection / M1) - 1. M1 is domestic generation (within 1.2% of STEG national production, imports excluded); the grid must be fed with generation plus imports, and network losses (19% of injected energy in 2025) are inside that figure. Despite its name this is NOT a loss rate"
+    data_status: derived
   import_cost_usd_per_mwh:
     value: 90.0
     unit: "USD/MWh"
@@ -30,9 +40,10 @@ parameters:
     unit: "tCO2/MWh"
     note: "Accounting scope = domestic production emissions. Imported electricity emissions are not attributed to Tunisia"
   default_max_import_share:
-    value: 0.10
+    value: 0.13
     unit: "fraction of annual supply"
-    note: "Interconnection usage limit"
+    note: "Interconnection usage limit. DERIVED: mean 2024-2025 of imports (Algeria + Libya) / grid injection (14.2% and 11.2%)"
+    data_status: derived
   gas_import_fraction:
     value: 1.0
     unit: "fraction"

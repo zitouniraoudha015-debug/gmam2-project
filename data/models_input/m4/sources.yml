@@ -1,31 +1,35 @@
-# Default M4 input manifest: M4's own bundled inputs, unchanged (all MOCK, results are feasible).
-# To drive M4 with the real TEIP M1 forecast instead, set in .env:
-#   DATA_SOURCES_FILE=data/models_input/m4/sources.real_m1.yml
-# (the real M1 horizon is short and the MOCK 2024 fleet is too small for real demand, so scenarios
-#  are then reported infeasible until a real 2024 reference system is supplied).
+# DEFAULT M4 manifest: real TEIP pipeline outputs (M1 forecast, M3 benchmark, 2024 reference built from the
+# Tunisia energy panel + M3 capacities). Technology costs/assumptions are still MOCK (no real source exists).
+# For M4's bundled all-MOCK inputs use: DATA_SOURCES_FILE=data/models_input/m4/sources.mock.yml
 # M4 input source manifest.
 # Each entry declares where an input lives (path relative to data/models_input/m4/)
 # and whether it is MOCK (synthetic / fictional) or REAL (produced by the team pipeline
 # or official sources). To switch to real data, change `path`, `data_status` and
 # `dataset_version` here; no code change is required if the schema matches.
 m1_demand_forecast:
-  path: m1/m1_forecast_synthetic.csv
-  data_status: MOCK
-  dataset_version: synthetic-m1-v1.0
-  producer: "scripts/generate_synthetic_data.py (trend x seasonality projection, NOT XGBoost)"
-  description: "Synthetic monthly electricity demand forecasts simulating the M1 output schema"
+  # Real TEIP M1 output (observed demand + SARIMAX forecast with 80/95% intervals).
+  # Observed months after 2024 are used as planning demand; years beyond the last complete
+  # year are extrapolated by M4 and labelled M4_extrapolation. The previous synthetic file
+  # (m1/m1_forecast_synthetic.csv) is kept for tests and offline development.
+  path: ../../models_output/m1/forecast_chart.csv
+  data_status: REAL
+  dataset_version: teip-m1-local_csv
+  producer: "models/m1_forecast/pipeline.py (SARIMAX baseline)"
+  description: "TEIP M1 monthly electricity demand: observed history and SARIMAX forecast"
 m3_benchmark:
-  path: m3/m3_benchmark_synthetic.csv
-  data_status: MOCK
-  dataset_version: SYNTHETIC-M3-2026.11
-  producer: "scripts/generate_synthetic_data.py (fictional comparator countries)"
-  description: "Synthetic international benchmarking indicators simulating the M3 output schema"
+  # Real TEIP M3 country benchmark (14 countries, 38 indicators, 2010-2024 windows).
+  path: ../../models_output/m3/country_profiler/country_benchmark.csv
+  data_status: REAL
+  dataset_version: teip-m3-country_profiler
+  producer: "models/m3_benchmark (country_profiler)"
+  description: "TEIP M3 international benchmarking indicators (Tunisia = TUN)"
 reference_2024:
-  path: reference_2024/reference_capacity_2024.csv
-  data_status: MOCK
-  dataset_version: mock-reference-2024-v1
-  producer: "M4 prototype mock file"
-  description: "Fictional 2024 reference electricity system (installed/available capacity, generation)"
+  # Built by models/m4_optimization/data_integration/steg_reference.py from data/models_input/m4/steg/steg_observed.csv
+  path: reference_2024/reference_capacity_2024_steg.csv
+  data_status: REAL
+  dataset_version: steg-annual-report-2025-observed
+  producer: "STEG annual report 2025 (2024 installed capacity and generation by technology; STEG, IPP and non-STEG renewables)"
+  description: "Observed 2024 grid fleet. Behind-the-meter PV is outside STEG statistics, M1 and this fleet"
 technology_assumptions:
   path: assumptions/technology_assumptions.csv
   profiles_path: assumptions/capacity_factor_profiles.csv

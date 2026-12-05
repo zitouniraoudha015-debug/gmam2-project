@@ -9,7 +9,7 @@ from .provenance import DataStatus
 from .repository import InputBundle
 
 
-def data_quality_report(bundle: InputBundle, start_year: int = 2025, end_year: int = 2040) -> dict:
+def data_quality_report(bundle: InputBundle, start_year: int = 2027, end_year: int = 2040) -> dict:
     issues: list[dict] = []
 
     def add(level: str, source: str, message: str) -> None:

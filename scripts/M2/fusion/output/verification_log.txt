@@ -1,0 +1,72 @@
+PASS Sources M2 inchangées (SHA-256, 59 fichiers)
+PASS Projet main inchangé (SHA-256, 236 fichiers)
+
+=== consumption ===
+PASS IF : flags identiques à la source  [71 mois source, 71 disponibles]
+PASS STL : flags identiques à la source  [220 évaluables sur 225]
+PASS STL not_evaluated -> indisponible (vide, pas 0)  [5 mois : ['2016-01', '2016-02', '2016-08', '2016-09', '2020-04']]
+PASS Z : flags identiques à la source (mois = Annee+Mois)  [207 mois]
+PASS Colonne Z « Seuil » (valeur attendue) non utilisée comme seuil  [non lue par le module]
+PASS if_anomaly vide ssi indisponible
+PASS stl_anomaly vide ssi indisponible
+PASS z_robust_anomaly vide ssi indisponible
+PASS Une ligne par mois, sans doublon, grille mensuelle continue  [258 lignes 2005-01→2026-06]
+PASS detectors_available cohérent
+PASS detectors_anomalous cohérent et <= disponibles
+PASS non_evaluable <=> 0 détecteur  [0 mois non évaluables]
+PASS Jamais « confirmée » sans signal IF
+PASS Pas de statut « normal » / aucune sur mois sans détecteur
+PASS Statuts dans l'ensemble autorisé
+PASS contributing_methods = détecteurs disponibles
+PASS final_score = k/n (poids égaux) sur détecteurs disponibles
+PASS IF indisponible -> absent de flagging_detectors
+PASS Comptes = simulation indépendante de la phase 2  [{'aucune_anomalie_detectee': 214, 'anomalie_candidate': 43, 'anomalie_confirmee': 1}]
+PASS Disponibilité identique à 01_disponibilite_par_mois.csv
+
+=== production ===
+PASS IF : flags identiques à la source  [150 mois source, 150 disponibles]
+PASS STL : flags identiques à la source  [225 évaluables sur 225]
+PASS STL not_evaluated -> indisponible (vide, pas 0)  [0 mois : []]
+PASS Z : flags identiques à la source (mois = Annee+Mois)  [225 mois]
+PASS Colonne Z « Seuil » (valeur attendue) non utilisée comme seuil  [non lue par le module]
+PASS if_anomaly vide ssi indisponible
+PASS stl_anomaly vide ssi indisponible
+PASS z_robust_anomaly vide ssi indisponible
+PASS Une ligne par mois, sans doublon, grille mensuelle continue  [225 lignes 2007-10→2026-06]
+PASS detectors_available cohérent
+PASS detectors_anomalous cohérent et <= disponibles
+PASS non_evaluable <=> 0 détecteur  [0 mois non évaluables]
+PASS Jamais « confirmée » sans signal IF
+PASS Pas de statut « normal » / aucune sur mois sans détecteur
+PASS Statuts dans l'ensemble autorisé
+PASS contributing_methods = détecteurs disponibles
+PASS final_score = k/n (poids égaux) sur détecteurs disponibles
+PASS IF indisponible -> absent de flagging_detectors
+PASS Comptes = simulation indépendante de la phase 2  [{'aucune_anomalie_detectee': 190, 'anomalie_candidate': 22, 'anomalie_confirmee': 13}]
+PASS Disponibilité identique à 01_disponibilite_par_mois.csv
+
+=== Exemples d'explications (relecture manuelle) ===
+- consumption 2012-02 | anomalie_candidate | paire_STL_Z_IF_indispo | prio=2.0 | dispo=STL;Z | signalent=STL;Z
+  STL et Z robuste signalent une anomalie ; IF indisponible (mois non évalué, règle anti-fuite ou références exclues) et non compté comme négatif. STL et Z étant de même famille (résidu robuste), la détection reste à confirmer : candidate.
+- consumption 2017-11 | anomalie_candidate | paire_STL_Z_IF_silencieux | prio=2.0 | dispo=IF;STL;Z | signalent=STL;Z
+  STL et Z robuste signalent une anomalie mais IF, disponible, ne signale pas (désaccord inter-familles) : candidate à examiner.
+- consumption 2019-10 | anomalie_confirmee |  | prio=1.0 | dispo=IF;STL;Z | signalent=IF;STL
+  IF + STL signalent une anomalie : accord de deux familles (IF + résidu) parmi 3 détecteurs disponibles. Z robuste ne signale pas. Confirmation statistique, pas une preuve d'anomalie réelle.
+- consumption 2011-08 | anomalie_candidate | signal_unique_IF | prio=3.0 | dispo=IF;STL;Z | signalent=IF
+  Seul IF signale une anomalie ; STL + Z robuste ne signalent pas. Signal non corroboré : candidate à examiner.
+- consumption 2022-06 | anomalie_candidate | signal_unique_STL | prio=3.0 | dispo=STL | signalent=STL
+  Seul STL signale une anomalie ; indisponible : IF (aucun résultat fourni après la fin de sa période); Z robuste (aucun résultat fourni après la fin de sa période). Signal non corroboré : candidate à examiner.
+- consumption 2022-04 | aucune_anomalie_detectee |  | prio=nan | dispo=STL | signalent=
+  Le seul détecteur disponible (STL) ne signale pas d'anomalie ; indisponible : IF (aucun résultat fourni après la fin de sa période); Z robuste (aucun résultat fourni après la fin de sa période). Absence de signal, pas preuve de normalité (couverture minimale). Un seul détecteur a jugé ce mois : confiance faible.
+- consumption 2016-01 | aucune_anomalie_detectee |  | prio=nan | dispo=Z | signalent=
+  Le seul détecteur disponible (Z robuste) ne signale pas d'anomalie ; indisponible : IF (mois non évalué, règle anti-fuite ou références exclues); STL (non évalué, valeur corrected_unverified). Absence de signal, pas preuve de normalité (couverture minimale). Un seul détecteur a jugé ce mois : confiance faible.
+- production 2014-09 | anomalie_confirmee |  | prio=1.0 | dispo=IF;STL;Z | signalent=IF;STL;Z
+  IF + STL + Z robuste signalent une anomalie : accord de deux familles (IF + résidu) parmi 3 détecteurs disponibles. Confirmation statistique, pas une preuve d'anomalie réelle.
+- production 2018-07 | anomalie_confirmee |  | prio=1.0 | dispo=IF;STL;Z | signalent=IF;STL
+  IF + STL signalent une anomalie : accord de deux familles (IF + résidu) parmi 3 détecteurs disponibles. Z robuste ne signale pas. Confirmation statistique, pas une preuve d'anomalie réelle.
+- production 2023-06 | anomalie_candidate | paire_STL_Z_IF_silencieux | prio=2.0 | dispo=IF;STL;Z | signalent=STL;Z
+  STL et Z robuste signalent une anomalie mais IF, disponible, ne signale pas (désaccord inter-familles) : candidate à examiner.
+- production 2009-05 | aucune_anomalie_detectee |  | prio=nan | dispo=STL;Z | signalent=
+  Aucun des 2 détecteurs disponibles (STL + Z robuste) ne signale d'anomalie ; indisponible : IF (historique insuffisant, début de la période évaluée par IF). Absence de signal, pas preuve de normalité (couverture partielle).
+
+RÉSULTAT : 42/42 contrôles réussis, 0 échec(s)

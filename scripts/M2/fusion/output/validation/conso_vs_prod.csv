@@ -1,0 +1,3 @@
+type_serie,mois,mois_3_detecteurs,confirmees,candidates,taux_signal_(conf+cand)/mois_evaluables_%,taux_confirmees_sur_mois_3_detecteurs_%,taux_signal_IF_%,taux_signal_STL_%,taux_signal_Z_%
+consommation,258,71,1,43,17.1,1.4,4.2,15.9,7.2
+production,225,150,13,22,15.6,8.7,13.3,12.4,2.7

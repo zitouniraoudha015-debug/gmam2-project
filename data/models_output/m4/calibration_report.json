@@ -1,0 +1,107 @@
+{
+  "derived": {
+    "window_years": [
+      2024,
+      2025
+    ],
+    "m1_scope_check": {
+      "meaning": "M1 annual demand vs STEG national production (domestic generation, no imports)",
+      "gap_pct_by_year": {
+        "2024": -1.2,
+        "2025": -1.2
+      }
+    },
+    "network_loss_factor": {
+      "value": 0.16,
+      "meaning": "mean(grid injection / M1) - 1. M1 is domestic generation; the grid must be fed with generation + imports, and network losses (19 % of injection in 2025) are inside that figure.",
+      "ratio_by_year": {
+        "2024": 1.18,
+        "2025": 1.14
+      }
+    },
+    "gas_emission_factor_t_per_mwh": {
+      "value": 0.467,
+      "by_year": {
+        "2024": 0.453,
+        "2025": 0.481
+      },
+      "gas_efficiency_by_year": {
+        "2024": 0.445,
+        "2025": 0.42
+      },
+      "meaning": "gas fuel (ktep x 11.63 MWh/ktep) x IPCC 56.1 t/TJ / gas generation (CC + GT + steam)"
+    },
+    "peak_to_average_ratio": {
+      "value": 1.31,
+      "by_year": {
+        "2024": 1.365,
+        "2025": 1.256
+      },
+      "meaning": "STEG peak (MW) / max monthly average of the supply requirement (M1 x (1 + loss factor))"
+    },
+    "default_max_import_share": {
+      "value": 0.13,
+      "by_year": {
+        "2024": 0.142,
+        "2025": 0.112
+      },
+      "meaning": "mean(imports from Algeria + Libya / grid injection)"
+    },
+    "demand_growth_reference_pct": {
+      "steg_grid_injection_2019_2025": 1.54,
+      "steg_peak_2021_2025": 1.98,
+      "m1_master_2020_2025": 0.08,
+      "panel_demand_2019_2025": 2.19,
+      "note": "Planning growth is a choice: default_demand_growth_pct uses the STEG grid-injection trend; run low/central/high sensitivities."
+    }
+  },
+  "backcast_2025": {
+    "year": 2025,
+    "fleet": "existing capacity only (no investment), observed M1 demand",
+    "m1_planning_vs_observed_pct": 0.0,
+    "supply_requirement_gwh": {
+      "model": 22700.0,
+      "observed_grid_injection": 22301.0,
+      "gap_pct": 1.8
+    },
+    "gas_plus_imports_gwh": {
+      "model": 21820.9,
+      "observed": 21689.6,
+      "gap_pct": 0.6
+    },
+    "split_gas_vs_imports": {
+      "model_gas_gwh": 21820.9,
+      "observed_gas_gwh": 19200.6,
+      "model_imports_gwh": 0.0,
+      "observed_imports_gwh": 2489.0,
+      "note": "The model imports only when it is cheaper than gas; STEG imports every year. The import price is still MOCK, so this split is not reproduced until a real purchase price is supplied."
+    },
+    "renewables_gwh": {
+      "solar": {
+        "model": 87.2,
+        "observed": 117.9,
+        "gap_pct": -26.0
+      },
+      "wind": {
+        "model": 637.2,
+        "observed": 259.0,
+        "gap_pct": 146.0
+      },
+      "hydro": {
+        "model": 154.8,
+        "observed": 13.1,
+        "gap_pct": 1081.7
+      }
+    },
+    "gas_emissions_mt": {
+      "model": 10.19,
+      "observed_fuel_based": 9.26,
+      "gap_pct": 10.0
+    },
+    "peak_mw": {
+      "model": 5047.0,
+      "observed": 4837.0
+    },
+    "unserved_gwh": 0.0
+  }
+}

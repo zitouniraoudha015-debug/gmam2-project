@@ -1,6 +1,6 @@
 """M2 anomaly detection: read-only analytics over saved outputs + one fusion refresh."""
-from fastapi import APIRouter, HTTPException, Query, status
-from models.m2_anomalies import pipeline
+from fastapi import APIRouter, HTTPException, Query, Response, status
+from models.m2_anomalies import pipeline, runs
 
 router = APIRouter(prefix='/api/v1/m2', tags=['M2 Anomaly Detection'])
 
@@ -66,15 +66,28 @@ def validation_table(name: str):
         raise HTTPException(status_code=404, detail=str(exc)) from exc
 
 
+@router.get('/run')
+def last_run():
+    """Progress of the latest detector run (poll while status is RUNNING)."""
+    return {'run': runs.latest_run()}
+
+
 @router.post('/refresh', status_code=status.HTTP_200_OK)
-def refresh():
-    """Recompute the fusion from saved detector outputs. Does not re-run the detectors."""
+def refresh(response: Response,
+            mode: str = Query('fusion', description='fusion | detectors | full')):
+    """fusion: recompute the fusion from the saved detector outputs.
+    detectors: run STL (on M1 data) and robust-z on their inputs, then the fusion.
+    full: also re-run the Isolation Forest (10-25 minutes). Both start in the background (202)."""
+    if mode not in ('fusion', *runs.MODES):
+        raise HTTPException(status_code=422, detail=f"mode must be one of: fusion, {', '.join(sorted(runs.MODES))}.")
     try:
-        result = pipeline.refresh()
+        result = pipeline.refresh(mode)
     except FileNotFoundError as exc:
         raise HTTPException(status_code=400, detail=str(exc)) from exc
     except RuntimeError as exc:
         raise HTTPException(status_code=500, detail=str(exc)) from exc
     if not result['accepted']:
         raise HTTPException(status_code=409, detail='M2 refresh is already running.')
+    if mode != 'fusion':
+        response.status_code = status.HTTP_202_ACCEPTED
     return result

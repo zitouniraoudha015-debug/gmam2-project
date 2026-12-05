@@ -24,6 +24,8 @@ only start from the "approved" stage, which only the approval endpoint can set.
 """
 from __future__ import annotations
 
+from ..scenarios.schema import DEFAULT_START_YEAR
+
 import json
 import time
 from datetime import datetime, timezone
@@ -299,7 +301,7 @@ DEFAULT_BENCHMARKS = {"max_renewables": ["renewable_share_electricity"],
 
 
 def _default_plan(intent: PlanningIntent) -> list[tuple[str, dict]]:
-    h = {"start_year": intent.start_year or 2025, "end_year": intent.end_year or 2040}
+    h = {"start_year": intent.start_year or DEFAULT_START_YEAR, "end_year": intent.end_year or 2040}
     plan = [(n, h if n in ("get_demand_forecast", "check_data_quality") else {}) for n in MANDATORY_INVESTIGATION]
     inds = sorted({i for o in intent.objectives for i in DEFAULT_BENCHMARKS.get(o, [])}) or ["renewable_share_electricity"]
     plan.append(("get_international_benchmark", {"indicators": inds}))
@@ -378,7 +380,7 @@ def investigate_data(state: PlanningState, config=None) -> PlanningState:
             if n not in names:
                 plan.append((n, a))
     else:
-        h = {"start_year": intent.start_year or 2025, "end_year": intent.end_year or 2040}
+        h = {"start_year": intent.start_year or DEFAULT_START_YEAR, "end_year": intent.end_year or 2040}
         for mand in MANDATORY_INVESTIGATION:  # mandatory checks always run, whatever the planner chose
             if mand not in names:
                 plan.append((mand, h if mand in ("get_demand_forecast", "check_data_quality") else {}))
@@ -571,7 +573,7 @@ def build_scenario(state: PlanningState) -> PlanningState:
     if i.problem_type == "operational":
         return _build_operational(state, i, t0)
     end = i.end_year or 2040
-    start = i.start_year or 2025
+    start = i.start_year or DEFAULT_START_YEAR
     cfg = {
         "name": "Planning request: " + ", ".join(i.objectives),
         "description": state.get("user_message", "")[:500],

@@ -5,8 +5,10 @@ own scripts and saved under ``data/models_output/m2/detectors/``. The fusion ste
 (``fusion_m2.py``) combines their saved outputs into one status per month and writes
 ``data/models_output/m2/fusion/``. This module serves those files to the API.
 
-Refresh re-runs ONLY the fusion and its validation tables from the saved detector
-outputs (a few seconds). It does not re-run the detectors themselves.
+Refresh has three modes. ``fusion`` (default) re-runs ONLY the fusion and its validation
+tables from the saved detector outputs (a few seconds). ``detectors`` and ``full`` also run
+the detectors on their input data first (see ``runs.py``): STL and robust-z for
+``detectors``, plus Isolation Forest for ``full``.
 
 No synthetic fallback: a missing file is reported as unavailable, never invented.
 """
@@ -105,6 +107,7 @@ def status() -> dict:
     for series_name, cfg in SERIES.items():
         if not (FUSION / cfg["final"]).is_file():
             missing.append(f"fusion.{series_name}")
+    from . import runs
     contract = _json(DETECTORS / "M2_imen/results/contract/run_metadata.json") or {}
     stl = {s: _json(DETECTORS / f"STL_decomposition/output/{s}/run_info_stl.json") or {} for s in SERIES}
     return {
@@ -123,6 +126,7 @@ def status() -> dict:
                     for s, v in stl.items()},
             "z_robust": {"note": "Excel outputs only; no run metadata or source code supplied."},
         },
+        "last_run": runs.latest_run(),
         "demo": False,
     }
 
@@ -262,38 +266,50 @@ def validation_dataset(name: str, limit: int = 2000) -> dict:
 
 
 # ----------------------------------------------------------------- refresh
-def refresh() -> dict:
+def _rebuild_fusion() -> dict:
     """Recompute fusion + validation tables from the saved detector outputs.
 
     Builds everything in a temporary folder first, then copies the files in, so a
-    failed run cannot leave the dashboard with half-written results.
+    failed run cannot leave the dashboard with half-written results. The caller holds ``_lock``.
     """
+    missing = [str(p.relative_to(DETECTORS)) for p in _source_files().values() if not p.is_file()]
+    if missing:
+        raise FileNotFoundError("Detector output files missing: " + ", ".join(missing))
+    OUT.mkdir(parents=True, exist_ok=True)
+    with tempfile.TemporaryDirectory(dir=OUT) as tmp:
+        tmp_dir = Path(tmp)
+        fusion_m2.run(DETECTORS, tmp_dir)
+        proc = subprocess.run(
+            [sys.executable, str(Path(__file__).with_name("validate_fusion.py")),
+             "--m2-root", str(DETECTORS), "--out-dir", str(tmp_dir)],
+            capture_output=True, text=True, timeout=300, cwd=str(ROOT))
+        if proc.returncode != 0:
+            raise RuntimeError("Validation step failed: " + (proc.stderr or proc.stdout)[-400:])
+        FUSION.mkdir(parents=True, exist_ok=True)
+        for item in tmp_dir.iterdir():
+            dest = FUSION / item.name
+            if item.is_dir():
+                shutil.rmtree(dest, ignore_errors=True)
+                shutil.copytree(item, dest)
+            else:
+                shutil.copy2(item, dest)
+    info = _json(FUSION / "run_info_fusion.json") or {}
+    return {"generated_utc": info.get("generated_utc"), "series": info.get("series"),
+            "to_diagnose": info.get("to_diagnose")}
+
+
+def refresh(mode: str = "fusion") -> dict:
+    """``fusion``: recompute the fusion from the saved detector outputs (synchronous).
+
+    ``detectors`` / ``full``: run the detectors on their input data, then the fusion, in a
+    background thread (see runs.py); the result carries the run manifest to poll.
+    """
+    if mode != "fusion":
+        from . import runs
+        return runs.request_run(mode)
     if not _lock.acquire(blocking=False):
         return {"accepted": False, "reason": "locked"}
     try:
-        missing = [str(p.relative_to(DETECTORS)) for p in _source_files().values() if not p.is_file()]
-        if missing:
-            raise FileNotFoundError("Detector output files missing: " + ", ".join(missing))
-        OUT.mkdir(parents=True, exist_ok=True)
-        with tempfile.TemporaryDirectory(dir=OUT) as tmp:
-            tmp_dir = Path(tmp)
-            fusion_m2.run(DETECTORS, tmp_dir)
-            proc = subprocess.run(
-                [sys.executable, str(Path(__file__).with_name("validate_fusion.py")),
-                 "--m2-root", str(DETECTORS), "--out-dir", str(tmp_dir)],
-                capture_output=True, text=True, timeout=300, cwd=str(ROOT))
-            if proc.returncode != 0:
-                raise RuntimeError("Validation step failed: " + (proc.stderr or proc.stdout)[-400:])
-            FUSION.mkdir(parents=True, exist_ok=True)
-            for item in tmp_dir.iterdir():
-                dest = FUSION / item.name
-                if item.is_dir():
-                    shutil.rmtree(dest, ignore_errors=True)
-                    shutil.copytree(item, dest)
-                else:
-                    shutil.copy2(item, dest)
-        info = _json(FUSION / "run_info_fusion.json") or {}
-        return {"accepted": True, "generated_utc": info.get("generated_utc"),
-                "series": info.get("series"), "to_diagnose": info.get("to_diagnose")}
+        return {"accepted": True, **_rebuild_fusion()}
     finally:
         _lock.release()

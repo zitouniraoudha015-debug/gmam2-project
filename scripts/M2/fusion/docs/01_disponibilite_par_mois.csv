@@ -1,0 +1,484 @@
+series,month,if_available,if_anomaly,if_score,if_threshold,if_reason,stl_available,stl_anomaly,stl_z,stl_alert_level,stl_value_status,stl_reason,z_available,z_anomaly,z_value,z_reason,detectors_available,pattern
+consumption,2005-01,False,,,,before_first_IF_month(min_train=36 history),False,,,,,month_not_in_STL_input(before 2007-10),True,False,-0.5848051948051936,,1,Z
+consumption,2005-02,False,,,,before_first_IF_month(min_train=36 history),False,,,,,month_not_in_STL_input(before 2007-10),True,False,-0.9974314574314532,,1,Z
+consumption,2005-03,False,,,,before_first_IF_month(min_train=36 history),False,,,,,month_not_in_STL_input(before 2007-10),True,False,0.5338095238095201,,1,Z
+consumption,2005-04,False,,,,before_first_IF_month(min_train=36 history),False,,,,,month_not_in_STL_input(before 2007-10),True,False,-0.9535642135642097,,1,Z
+consumption,2005-05,False,,,,before_first_IF_month(min_train=36 history),False,,,,,month_not_in_STL_input(before 2007-10),True,False,-1.183181818181815,,1,Z
+consumption,2005-06,False,,,,before_first_IF_month(min_train=36 history),False,,,,,month_not_in_STL_input(before 2007-10),True,False,0.08348484848484702,,1,Z
+consumption,2005-07,False,,,,before_first_IF_month(min_train=36 history),False,,,,,month_not_in_STL_input(before 2007-10),True,False,-0.3990548340548318,,1,Z
+consumption,2005-08,False,,,,before_first_IF_month(min_train=36 history),False,,,,,month_not_in_STL_input(before 2007-10),True,False,-1.513556998556997,,1,Z
+consumption,2005-09,False,,,,before_first_IF_month(min_train=36 history),False,,,,,month_not_in_STL_input(before 2007-10),True,False,-0.540252525252525,,1,Z
+consumption,2005-10,False,,,,before_first_IF_month(min_train=36 history),False,,,,,month_not_in_STL_input(before 2007-10),True,False,-0.949451659451657,,1,Z
+consumption,2005-11,False,,,,before_first_IF_month(min_train=36 history),False,,,,,month_not_in_STL_input(before 2007-10),True,False,-2.067380952380946,,1,Z
+consumption,2005-12,False,,,,before_first_IF_month(min_train=36 history),False,,,,,month_not_in_STL_input(before 2007-10),True,False,-0.2407215007215006,,1,Z
+consumption,2006-01,False,,,,before_first_IF_month(min_train=36 history),False,,,,,month_not_in_STL_input(before 2007-10),True,False,-1.220194805194803,,1,Z
+consumption,2006-02,False,,,,before_first_IF_month(min_train=36 history),False,,,,,month_not_in_STL_input(before 2007-10),True,False,-0.1000892857142866,,1,Z
+consumption,2006-03,False,,,,before_first_IF_month(min_train=36 history),False,,,,,month_not_in_STL_input(before 2007-10),True,False,0.1591044372294356,,1,Z
+consumption,2006-04,False,,,,before_first_IF_month(min_train=36 history),False,,,,,month_not_in_STL_input(before 2007-10),True,False,-0.5313419913419921,,1,Z
+consumption,2006-05,False,,,,before_first_IF_month(min_train=36 history),False,,,,,month_not_in_STL_input(before 2007-10),True,False,0.02950757575757451,,1,Z
+consumption,2006-06,False,,,,before_first_IF_month(min_train=36 history),False,,,,,month_not_in_STL_input(before 2007-10),True,False,-0.7189772727272704,,1,Z
+consumption,2006-07,False,,,,before_first_IF_month(min_train=36 history),False,,,,,month_not_in_STL_input(before 2007-10),True,False,-1.18832251082251,,1,Z
+consumption,2006-08,False,,,,before_first_IF_month(min_train=36 history),False,,,,,month_not_in_STL_input(before 2007-10),True,False,0.6283982683982647,,1,Z
+consumption,2006-09,False,,,,before_first_IF_month(min_train=36 history),False,,,,,month_not_in_STL_input(before 2007-10),True,False,0.001233766233765107,,1,Z
+consumption,2006-10,False,,,,before_first_IF_month(min_train=36 history),False,,,,,month_not_in_STL_input(before 2007-10),True,False,-1.448955627705625,,1,Z
+consumption,2006-11,False,,,,before_first_IF_month(min_train=36 history),False,,,,,month_not_in_STL_input(before 2007-10),True,False,0.493712121212119,,1,Z
+consumption,2006-12,False,,,,before_first_IF_month(min_train=36 history),False,,,,,month_not_in_STL_input(before 2007-10),True,False,-1.386239177489173,,1,Z
+consumption,2007-01,False,,,,before_first_IF_month(min_train=36 history),False,,,,,month_not_in_STL_input(before 2007-10),True,False,0.4005627705627693,,1,Z
+consumption,2007-02,False,,,,before_first_IF_month(min_train=36 history),False,,,,,month_not_in_STL_input(before 2007-10),True,False,-0.2824090909090905,,1,Z
+consumption,2007-03,False,,,,before_first_IF_month(min_train=36 history),False,,,,,month_not_in_STL_input(before 2007-10),True,False,-1.145469696969692,,1,Z
+consumption,2007-04,False,,,,before_first_IF_month(min_train=36 history),False,,,,,month_not_in_STL_input(before 2007-10),True,False,0.4342857142857126,,1,Z
+consumption,2007-05,False,,,,before_first_IF_month(min_train=36 history),False,,,,,month_not_in_STL_input(before 2007-10),True,False,-0.07937229437229666,,1,Z
+consumption,2007-06,False,,,,before_first_IF_month(min_train=36 history),False,,,,,month_not_in_STL_input(before 2007-10),True,False,-0.5564285714285704,,1,Z
+consumption,2007-07,False,,,,before_first_IF_month(min_train=36 history),False,,,,,month_not_in_STL_input(before 2007-10),True,False,-0.469242424242421,,1,Z
+consumption,2007-08,False,,,,before_first_IF_month(min_train=36 history),False,,,,,month_not_in_STL_input(before 2007-10),True,False,-0.09993506493506714,,1,Z
+consumption,2007-09,False,,,,before_first_IF_month(min_train=36 history),False,,,,,month_not_in_STL_input(before 2007-10),True,False,-0.2627922077922061,,1,Z
+consumption,2007-10,False,,,,before_first_IF_month(min_train=36 history),True,False,-0.7575,none,observed,,True,False,-0.1246103896103926,,2,SZ
+consumption,2007-11,False,,,,before_first_IF_month(min_train=36 history),True,False,1.4691,none,observed,,True,False,1.326298701298694,,2,SZ
+consumption,2007-12,False,,,,before_first_IF_month(min_train=36 history),True,False,-1.6515,none,observed,,True,False,-0.9314935064935064,,2,SZ
+consumption,2008-01,False,,,,before_first_IF_month(min_train=36 history),True,False,0.1152,none,observed,,True,False,0.1579220779220786,,2,SZ
+consumption,2008-02,False,,,,before_first_IF_month(min_train=36 history),True,False,1.5663,none,observed,,True,False,1.059311688311681,,2,SZ
+consumption,2008-03,False,,,,before_first_IF_month(min_train=36 history),True,False,-0.7713,none,observed,,True,False,-0.7019307359307371,,2,SZ
+consumption,2008-04,False,,,,before_first_IF_month(min_train=36 history),True,False,0.1056,none,observed,,True,False,0.1044588744588749,,2,SZ
+consumption,2008-05,False,,,,before_first_IF_month(min_train=36 history),True,False,0.6034,none,observed,,True,False,0.5823376623376563,,2,SZ
+consumption,2008-06,False,,,,before_first_IF_month(min_train=36 history),True,False,-0.7795,none,observed,,True,False,-0.3248917748917726,,2,SZ
+consumption,2008-07,False,,,,before_first_IF_month(min_train=36 history),True,False,-0.5037,none,observed,,True,False,0.2224891774891799,,2,SZ
+consumption,2008-08,False,,,,before_first_IF_month(min_train=36 history),True,False,0.4968,none,observed,,True,False,-0.2718398268398263,,2,SZ
+consumption,2008-09,False,,,,before_first_IF_month(min_train=36 history),True,False,0.0709,none,observed,,True,False,0.2245454545454551,,2,SZ
+consumption,2008-10,False,,,,before_first_IF_month(min_train=36 history),True,False,0.6998,none,observed,,True,False,0.8961255411255405,,2,SZ
+consumption,2008-11,False,,,,before_first_IF_month(min_train=36 history),True,False,-0.6521,none,observed,,True,False,-1.266666666666662,,2,SZ
+consumption,2008-12,False,,,,before_first_IF_month(min_train=36 history),True,False,-0.2909,none,observed,,True,False,-0.2878787878787843,,2,SZ
+consumption,2009-01,False,,,,before_first_IF_month(min_train=36 history),True,False,0.5162,none,observed,,True,False,0.3985064935064918,,2,SZ
+consumption,2009-02,False,,,,before_first_IF_month(min_train=36 history),True,False,-0.0285,none,observed,,True,False,-0.2819978354978355,,2,SZ
+consumption,2009-03,False,,,,before_first_IF_month(min_train=36 history),True,False,-0.6526,none,observed,,True,False,-0.7169415584415552,,2,SZ
+consumption,2009-04,False,,,,before_first_IF_month(min_train=36 history),True,False,-1.0165,none,observed,,True,False,-1.325476190476188,,2,SZ
+consumption,2009-05,False,,,,before_first_IF_month(min_train=36 history),True,False,-0.5088,none,observed,,True,False,-0.6847402597402583,,2,SZ
+consumption,2009-06,False,,,,before_first_IF_month(min_train=36 history),True,False,0.4296,none,observed,,True,False,0.6242857142857143,,2,SZ
+consumption,2009-07,False,,,,before_first_IF_month(min_train=36 history),True,False,0.8685,none,observed,,True,False,1.114913419913411,,2,SZ
+consumption,2009-08,False,,,,before_first_IF_month(min_train=36 history),True,False,0.3522,none,observed,,True,False,0.2817099567099519,,2,SZ
+consumption,2009-09,False,,,,before_first_IF_month(min_train=36 history),True,False,-1.0367,none,observed,,True,False,-1.0947619047619,,2,SZ
+consumption,2009-10,False,,,,before_first_IF_month(min_train=36 history),True,False,-0.0012,none,observed,,True,False,0.0967683982683959,,2,SZ
+consumption,2009-11,False,,,,before_first_IF_month(min_train=36 history),True,False,-0.7442,none,observed,,True,False,-0.5994458874458882,,2,SZ
+consumption,2009-12,False,,,,before_first_IF_month(min_train=36 history),True,False,0.9992,none,observed,,True,False,1.344928571428565,,2,SZ
+consumption,2010-01,False,,,,before_first_IF_month(min_train=36 history),True,False,-0.2227,none,observed,,True,False,-0.1538095238095236,,2,SZ
+consumption,2010-02,False,,,,before_first_IF_month(min_train=36 history),True,False,-0.6037,none,observed,,True,False,1.58633549783549,,2,SZ
+consumption,2010-03,False,,,,before_first_IF_month(min_train=36 history),True,False,0.978,none,observed,,True,False,-2.582807359307353,,2,SZ
+consumption,2010-04,False,,,,before_first_IF_month(min_train=36 history),True,False,0.4711,none,observed,,True,False,0.8529437229437199,,2,SZ
+consumption,2010-05,False,,,,before_first_IF_month(min_train=36 history),True,False,-0.5958,none,observed,,True,False,-0.2627922077922061,,2,SZ
+consumption,2010-06,False,,,,before_first_IF_month(min_train=36 history),True,False,0.018,none,observed,,True,False,0.2224891774891753,,2,SZ
+consumption,2010-07,False,,,,before_first_IF_month(min_train=36 history),True,False,0.3724,none,observed,,True,False,0.5009090909090915,,2,SZ
+consumption,2010-08,False,,,,before_first_IF_month(min_train=36 history),True,False,0.5432,none,observed,,True,False,0.8862554112554104,,2,SZ
+consumption,2010-09,False,,,,before_first_IF_month(min_train=36 history),True,False,-1.0706,none,observed,,True,False,-1.234177489177484,,2,SZ
+consumption,2010-10,False,,,,before_first_IF_month(min_train=36 history),True,False,0.2451,none,observed,,True,False,0.2744307359307302,,2,SZ
+consumption,2010-11,False,,,,before_first_IF_month(min_train=36 history),True,False,-0.0184,none,observed,,True,False,0.137112554112556,,2,SZ
+consumption,2010-12,False,,,,before_first_IF_month(min_train=36 history),True,False,1.9251,none,observed,,True,False,1.519712121212109,,2,SZ
+consumption,2011-01,False,,,,before_first_IF_month(min_train=36 history),True,False,-1.0905,none,observed,,True,False,-1.260456709956705,,2,SZ
+consumption,2011-02,False,,,,before_first_IF_month(min_train=36 history),True,False,-1.4059,none,observed,,True,False,0.3980952380952344,,2,SZ
+consumption,2011-03,False,,,,before_first_IF_month(min_train=36 history),True,False,0.5508,none,observed,,True,True,-3.569326839826823,,2,SZ
+consumption,2011-04,True,False,0.4385,0.6117,,True,False,0.2463,none,observed,,True,False,-0.07402597402597186,,3,ISZ
+consumption,2011-05,True,False,0.4068,0.6098,,True,False,0.2008,none,observed,,True,False,0.0,,3,ISZ
+consumption,2011-06,True,False,0.4289,0.6084,,True,False,-0.0355,none,observed,,True,False,-0.6673441558441521,,3,ISZ
+consumption,2011-07,True,False,0.4872,0.6064,,True,False,-0.3988,none,observed,,True,False,-0.9325627705627686,,3,ISZ
+consumption,2011-08,True,True,0.6413,0.5987,,True,False,-1.7693,none,observed,,True,False,-1.851307359307355,,3,ISZ
+consumption,2011-09,True,False,0.5608,0.5967,,True,True,2.0408,medium,observed,,True,False,1.816062770562763,,3,ISZ
+consumption,2011-10,True,False,0.4286,0.5936,,True,False,-0.3911,none,observed,,True,False,-0.9361818181818147,,3,ISZ
+consumption,2011-11,True,False,0.529,0.5948,,True,False,-0.55,none,observed,,True,False,-0.2626277056277079,,3,ISZ
+consumption,2011-12,True,False,0.5567,0.596,,True,False,-1.2491,none,observed,,True,False,-2.230073593073584,,3,ISZ
+consumption,2012-01,True,False,0.5038,0.5951,,True,False,1.1764,none,observed,,True,False,1.583168831168824,,3,ISZ
+consumption,2012-02,False,,,,gap_inside_IF_span(anti-leak/D2 or ineligible reference),True,True,-8.776,strong,observed,,True,True,-7.469549783549754,,2,SZ
+consumption,2012-03,False,,,,gap_inside_IF_span(anti-leak/D2 or ineligible reference),True,True,17.65,strong,observed,,True,True,15.60093290043283,,2,SZ
+consumption,2012-04,False,,,,gap_inside_IF_span(anti-leak/D2 or ineligible reference),True,False,-0.1814,none,observed,,True,False,-0.2215844155844161,,2,SZ
+consumption,2012-05,False,,,,gap_inside_IF_span(anti-leak/D2 or ineligible reference),True,False,-0.2912,none,observed,,True,False,-0.04885714285714685,,2,SZ
+consumption,2012-06,False,,,,gap_inside_IF_span(anti-leak/D2 or ineligible reference),True,False,0.536,none,observed,,True,False,0.8660216450216411,,2,SZ
+consumption,2012-07,True,False,0.4275,0.5967,,True,False,-0.0469,none,observed,,True,False,0.5437619047619017,,3,ISZ
+consumption,2012-08,True,False,0.4374,0.5982,,True,False,-0.5347,none,observed,,True,False,0.4834307359307337,,3,ISZ
+consumption,2012-09,True,False,0.5263,0.5986,,True,False,0.6329,none,observed,,True,False,0.4539848484848461,,3,ISZ
+consumption,2012-10,True,False,0.4315,0.5998,,True,False,-0.6347,none,observed,,True,False,-0.3539264069264053,,3,ISZ
+consumption,2012-11,True,False,0.4946,0.6014,,True,False,0.7572,none,observed,,True,False,1.569268398268388,,3,ISZ
+consumption,2012-12,True,False,0.4585,0.6018,,True,False,0.6603,none,observed,,True,False,0.6746233766233737,,3,ISZ
+consumption,2013-01,True,False,0.5488,0.6001,,True,False,-1.1227,none,observed,,True,False,-0.4656645021644994,,3,ISZ
+consumption,2013-02,False,,,,gap_inside_IF_span(anti-leak/D2 or ineligible reference),True,False,0.7388,none,observed,,True,False,3.099673160173144,,2,SZ
+consumption,2013-03,False,,,,gap_inside_IF_span(anti-leak/D2 or ineligible reference),True,False,-0.9949,none,observed,,True,True,-4.082779220779202,,2,SZ
+consumption,2013-04,True,False,0.4225,0.6031,,True,False,0.352,none,observed,,True,False,0.516865800865798,,3,ISZ
+consumption,2013-05,True,False,0.4138,0.6043,,True,False,0.3376,none,observed,,True,False,0.420878787878783,,3,ISZ
+consumption,2013-06,True,False,0.4549,0.6056,,True,False,0.0308,none,observed,,True,False,0.1697251082251056,,3,ISZ
+consumption,2013-07,True,False,0.495,0.6065,,True,False,-0.5402,none,observed,,True,False,-0.001891774891772228,,3,ISZ
+consumption,2013-08,True,False,0.4521,0.6073,,True,False,-0.7924,none,observed,,True,False,-0.2422294372294403,,3,ISZ
+consumption,2013-09,True,False,0.4446,0.6084,,True,False,-0.1904,none,observed,,True,False,-0.9696580086580037,,3,ISZ
+consumption,2013-10,True,False,0.5057,0.6093,,True,False,1.8743,none,observed,,True,False,2.066846320346314,,3,ISZ
+consumption,2013-11,True,False,0.4844,0.6102,,True,True,-2.2401,medium,observed,,True,False,-2.093043290043282,,3,ISZ
+consumption,2013-12,True,False,0.507,0.6109,,True,False,1.1782,none,observed,,True,False,1.294714285714284,,3,ISZ
+consumption,2014-01,True,False,0.4782,0.6114,,True,False,-0.5494,none,observed,,True,False,-0.578348484848482,,3,ISZ
+consumption,2014-02,False,,,,gap_inside_IF_span(anti-leak/D2 or ineligible reference),True,False,0.3292,none,observed,,True,False,1.944867965367955,,2,SZ
+consumption,2014-03,False,,,,gap_inside_IF_span(anti-leak/D2 or ineligible reference),True,False,-0.9796,none,observed,,True,True,-4.455212121212102,,2,SZ
+consumption,2014-04,True,False,0.4989,0.6122,,True,False,0.0208,none,observed,,True,False,-0.04499134199133922,,3,ISZ
+consumption,2014-05,True,False,0.5007,0.6125,,True,False,0.1892,none,observed,,True,False,0.3517878787878763,,3,ISZ
+consumption,2014-06,True,False,0.4461,0.6129,,True,False,-0.3391,none,observed,,True,False,-0.4066082251082258,,3,ISZ
+consumption,2014-07,True,False,0.423,0.6145,,True,False,-0.471,none,observed,,True,False,0.6218593073592993,,3,ISZ
+consumption,2014-08,True,False,0.4988,0.6152,,True,False,-0.4168,none,observed,,True,False,-0.1256385281385302,,3,ISZ
+consumption,2014-09,True,False,0.4721,0.6158,,True,False,1.7361,none,observed,,True,False,1.994054112554103,,3,ISZ
+consumption,2014-10,True,False,0.4319,0.6163,,True,False,-0.4478,none,observed,,True,False,-0.2589675324675325,,3,ISZ
+consumption,2014-11,True,False,0.5474,0.6169,,True,False,0.2819,none,observed,,True,False,0.6151558441558357,,3,ISZ
+consumption,2014-12,True,False,0.4231,0.6181,,True,False,0.4063,none,observed,,True,False,0.6622857142857086,,3,ISZ
+consumption,2015-01,True,False,0.4869,0.6187,,True,False,-0.2278,none,observed,,True,False,0.4236753246753191,,3,ISZ
+consumption,2015-02,False,,,,gap_inside_IF_span(anti-leak/D2 or ineligible reference),True,False,-0.0025,none,observed,,True,False,0.1968268398268367,,2,SZ
+consumption,2015-03,False,,,,gap_inside_IF_span(anti-leak/D2 or ineligible reference),True,False,-0.7496,none,observed,,True,False,-0.1851471861471834,,2,SZ
+consumption,2015-04,True,False,0.4526,0.6203,,True,False,0.3873,none,observed,,True,False,0.5908095238095208,,3,ISZ
+consumption,2015-05,True,False,0.4225,0.6208,,True,False,0.2943,none,observed,,True,False,0.5985411255411219,,3,ISZ
+consumption,2015-06,True,False,0.4112,0.6213,,True,False,0.1956,none,observed,,True,False,0.5176883116883128,,3,ISZ
+consumption,2015-07,True,False,0.4473,0.6208,,True,False,-1.1485,none,observed,,True,False,-0.02134415584415598,,3,ISZ
+consumption,2015-08,True,False,0.5002,0.6203,,True,False,0.8118,none,observed,,True,False,0.4191926406926429,,3,ISZ
+consumption,2015-09,True,False,0.4438,0.6198,,True,False,-0.4681,none,observed,,True,False,-0.2107683982683974,,3,ISZ
+consumption,2015-10,True,False,0.4483,0.6192,,True,False,-0.3704,none,observed,,True,False,-0.8315584415584393,,3,ISZ
+consumption,2015-11,True,False,0.416,0.6187,,True,False,-0.1184,none,observed,,True,False,-0.4495844155844144,,3,ISZ
+consumption,2015-12,True,False,0.4527,0.6182,,True,False,-0.3459,none,observed,,True,False,0.2272597402597374,,3,ISZ
+consumption,2016-01,False,,,,gap_inside_IF_span(anti-leak/D2 or ineligible reference),False,,,not_evaluated,corrected_unverified,not_evaluated: corrected_unverified,True,False,0.1649545454545434,,1,Z
+consumption,2016-02,False,,,,gap_inside_IF_span(anti-leak/D2 or ineligible reference),False,,,not_evaluated,corrected_unverified,not_evaluated: corrected_unverified,True,False,0.2128246753246726,,1,Z
+consumption,2016-03,False,,,,gap_inside_IF_span(anti-leak/D2 or ineligible reference),True,False,1.0962,none,observed,,True,False,1.174545454545452,,2,SZ
+consumption,2016-04,False,,,,gap_inside_IF_span(anti-leak/D2 or ineligible reference),True,False,0.5648,none,observed,,True,False,0.5233636363636341,,2,SZ
+consumption,2016-05,False,,,,gap_inside_IF_span(anti-leak/D2 or ineligible reference),True,False,-0.5271,none,observed,,True,False,-0.6499069264069236,,2,SZ
+consumption,2016-06,False,,,,gap_inside_IF_span(anti-leak/D2 or ineligible reference),True,False,0.7029,none,observed,,True,False,0.773242424242422,,2,SZ
+consumption,2016-07,False,,,,gap_inside_IF_span(anti-leak/D2 or ineligible reference),True,True,-3.5208,strong,observed,,True,False,-3.077341991341978,,2,SZ
+consumption,2016-08,False,,,,gap_inside_IF_span(anti-leak/D2 or ineligible reference),False,,,not_evaluated,corrected_unverified,not_evaluated: corrected_unverified,True,False,-0.5640779220779248,,1,Z
+consumption,2016-09,False,,,,gap_inside_IF_span(anti-leak/D2 or ineligible reference),False,,,not_evaluated,corrected_unverified,not_evaluated: corrected_unverified,True,False,-0.4669805194805183,,1,Z
+consumption,2016-10,False,,,,gap_inside_IF_span(anti-leak/D2 or ineligible reference),True,False,0.1464,none,observed,,True,False,0.234703463203462,,2,SZ
+consumption,2016-11,False,,,,gap_inside_IF_span(anti-leak/D2 or ineligible reference),True,True,2.1298,medium,observed,,True,False,2.889974025974011,,2,SZ
+consumption,2016-12,False,,,,gap_inside_IF_span(anti-leak/D2 or ineligible reference),True,False,-1.2693,none,observed,,True,True,-3.776681818181801,,2,SZ
+consumption,2017-01,False,,,,gap_inside_IF_span(anti-leak/D2 or ineligible reference),True,False,0.5265,none,observed,,True,False,-0.3271125541125554,,2,SZ
+consumption,2017-02,False,,,,gap_inside_IF_span(anti-leak/D2 or ineligible reference),True,False,-0.2153,none,observed,,True,False,-0.6745,,2,SZ
+consumption,2017-03,False,,,,gap_inside_IF_span(anti-leak/D2 or ineligible reference),True,False,0.2813,none,observed,,True,False,-0.2085476190476239,,2,SZ
+consumption,2017-04,False,,,,gap_inside_IF_span(anti-leak/D2 or ineligible reference),True,False,-0.4352,none,observed,,True,False,-0.8346839826839813,,2,SZ
+consumption,2017-05,False,,,,gap_inside_IF_span(anti-leak/D2 or ineligible reference),True,False,-0.1737,none,observed,,True,False,-0.3019025974025965,,2,SZ
+consumption,2017-06,False,,,,gap_inside_IF_span(anti-leak/D2 or ineligible reference),True,False,-1.3021,none,observed,,True,False,-0.9054199134199081,,2,SZ
+consumption,2017-07,False,,,,gap_inside_IF_span(anti-leak/D2 or ineligible reference),True,False,-0.5086,none,observed,,True,False,0.281627705627698,,2,SZ
+consumption,2017-08,False,,,,gap_inside_IF_span(anti-leak/D2 or ineligible reference),True,True,2.7913,medium,observed,,True,False,2.718110389610377,,2,SZ
+consumption,2017-09,False,,,,gap_inside_IF_span(anti-leak/D2 or ineligible reference),True,False,-1.5087,none,observed,,True,False,-0.845911255411255,,2,SZ
+consumption,2017-10,True,False,0.5351,0.6025,,True,False,1.7966,none,observed,,True,False,1.624623376623371,,3,ISZ
+consumption,2017-11,True,False,0.5414,0.6029,,True,True,2.6128,medium,observed,,True,True,3.976551948051931,,3,ISZ
+consumption,2017-12,True,False,0.5584,0.6033,,True,True,-2.5189,medium,observed,,True,True,-4.594504329004312,,3,ISZ
+consumption,2018-01,False,,,,gap_inside_IF_span(anti-leak/D2 or ineligible reference),True,False,0.6869,none,observed,,True,False,0.3699242424242411,,2,SZ
+consumption,2018-02,False,,,,gap_inside_IF_span(anti-leak/D2 or ineligible reference),True,False,-0.1878,none,observed,,True,False,-0.4242099567099572,,2,SZ
+consumption,2018-03,True,False,0.406,0.6052,,True,False,0.486,none,observed,,True,False,0.7040281385281368,,3,ISZ
+consumption,2018-04,True,False,0.4456,0.6059,,True,False,0.0393,none,observed,,True,False,0.6953774632034587,,3,ISZ
+consumption,2018-05,True,False,0.4112,0.6062,,True,False,0.8687,none,observed,,True,True,-3.588450216450205,,3,ISZ
+consumption,2018-06,True,False,0.4534,0.6078,,True,False,0.009,none,observed,,True,False,0.2427640692640691,,3,ISZ
+consumption,2018-07,True,False,0.5172,0.6075,,True,False,-0.1257,none,observed,,True,False,1.143125541125534,,3,ISZ
+consumption,2018-08,False,,,,gap_inside_IF_span(anti-leak/D2 or ineligible reference),True,False,-1.6494,none,observed,,True,False,-1.130170995670991,,2,SZ
+consumption,2018-09,False,,,,gap_inside_IF_span(anti-leak/D2 or ineligible reference),True,True,-2.6698,medium,observed,,True,False,-2.619162337662328,,2,SZ
+consumption,2018-10,True,False,0.6038,0.6075,,True,True,-2.4128,medium,observed,,True,False,-3.448664502164491,,3,ISZ
+consumption,2018-11,False,,,,gap_inside_IF_span(anti-leak/D2 or ineligible reference),True,True,-8.417,strong,observed,,True,True,-8.98041991341988,,2,SZ
+consumption,2018-12,False,,,,gap_inside_IF_span(anti-leak/D2 or ineligible reference),True,True,13.0616,strong,observed,,True,True,11.55397402597398,,2,SZ
+consumption,2019-01,False,,,,gap_inside_IF_span(anti-leak/D2 or ineligible reference),True,False,1.6348,none,observed,,True,False,1.103768780735923,,2,SZ
+consumption,2019-02,False,,,,gap_inside_IF_span(anti-leak/D2 or ineligible reference),True,False,1.5592,none,observed,,True,False,0.8976556538960988,,2,SZ
+consumption,2019-03,False,,,,gap_inside_IF_span(anti-leak/D2 or ineligible reference),True,False,0.38,none,observed,,True,False,0.1824025168831167,,2,SZ
+consumption,2019-04,True,False,0.4924,0.6044,,True,False,0.3416,none,observed,,True,False,1.092930078571425,,3,ISZ
+consumption,2019-05,True,False,0.4443,0.6049,,True,False,-0.4293,none,observed,,True,True,-3.865649770562757,,3,ISZ
+consumption,2019-06,True,False,0.4442,0.6053,,True,True,-2.841,medium,observed,,True,False,-1.891269853679646,,3,ISZ
+consumption,2019-07,True,False,0.5228,0.6057,,True,False,-1.255,none,observed,,True,False,2.339537622727263,,3,ISZ
+consumption,2019-08,False,,,,gap_inside_IF_span(anti-leak/D2 or ineligible reference),True,True,-2.8686,medium,observed,,True,False,0.6590707580086556,,2,SZ
+consumption,2019-09,False,,,,gap_inside_IF_span(anti-leak/D2 or ineligible reference),True,False,1.6181,none,observed,,True,False,2.39406528268397,,2,SZ
+consumption,2019-10,True,True,0.6259,0.6062,,True,True,3.3765,strong,observed,,True,False,3.31846444415583,,3,ISZ
+consumption,2019-11,False,,,,gap_inside_IF_span(anti-leak/D2 or ineligible reference),True,False,0.8889,none,observed,,True,False,1.486149719264066,,2,SZ
+consumption,2019-12,False,,,,gap_inside_IF_span(anti-leak/D2 or ineligible reference),True,False,0.7855,none,observed,,True,False,-1.882522911688307,,2,SZ
+consumption,2020-01,True,False,0.4439,0.6074,,True,False,0.0649,none,observed,,True,False,0.2448618543290008,,3,ISZ
+consumption,2020-02,True,False,0.4899,0.6083,,True,False,1.3773,none,observed,,True,False,0.8653721041125505,,3,ISZ
+consumption,2020-03,True,False,0.6055,0.6082,,True,True,-2.1705,medium,observed,,True,False,-2.855129950649339,,3,ISZ
+consumption,2020-04,False,,,,gap_inside_IF_span(anti-leak/D2 or ineligible reference),False,,,not_evaluated,corrected_unverified,not_evaluated: corrected_unverified,True,False,-3.373998527326825,,1,Z
+consumption,2020-05,False,,,,gap_inside_IF_span(anti-leak/D2 or ineligible reference),True,True,19.2456,strong,observed,,True,True,16.62241289502157,,2,SZ
+consumption,2020-06,False,,,,gap_inside_IF_span(anti-leak/D2 or ineligible reference),True,False,-1.0632,none,observed,,True,False,0.267279024891776,,2,SZ
+consumption,2020-07,False,,,,gap_inside_IF_span(anti-leak/D2 or ineligible reference),True,True,-5.1268,strong,observed,,True,False,-0.1816358720238068,,2,SZ
+consumption,2020-08,False,,,,gap_inside_IF_span(anti-leak/D2 or ineligible reference),True,True,-6.9152,strong,observed,,True,False,-1.191210253787877,,2,SZ
+consumption,2020-09,False,,,,gap_inside_IF_span(anti-leak/D2 or ineligible reference),True,False,0.0012,none,observed,,True,False,0.02054156006493126,,2,SZ
+consumption,2020-10,False,,,,gap_inside_IF_span(anti-leak/D2 or ineligible reference),True,False,-0.4474,none,observed,,True,False,-1.402119661255409,,2,SZ
+consumption,2020-11,False,,,,gap_inside_IF_span(anti-leak/D2 or ineligible reference),True,False,1.5975,none,observed,,True,False,1.763252625270553,,2,SZ
+consumption,2020-12,False,,,,gap_inside_IF_span(anti-leak/D2 or ineligible reference),True,False,0.4813,none,observed,,True,True,-4.091067600649335,,2,SZ
+consumption,2021-01,False,,,,gap_inside_IF_span(anti-leak/D2 or ineligible reference),True,False,-1.5121,none,observed,,True,False,-1.504322321699128,,2,SZ
+consumption,2021-02,False,,,,gap_inside_IF_span(anti-leak/D2 or ineligible reference),True,False,0.3232,none,observed,,True,False,-0.9252022086038947,,2,SZ
+consumption,2021-03,False,,,,gap_inside_IF_span(anti-leak/D2 or ineligible reference),True,False,1.6699,none,observed,,True,False,1.232132336580081,,2,SZ
+consumption,2021-04,False,,,,gap_inside_IF_span(anti-leak/D2 or ineligible reference),True,False,0.7638,none,observed,,True,False,2.071976087301576,,2,SZ
+consumption,2021-05,False,,,,gap_inside_IF_span(anti-leak/D2 or ineligible reference),True,True,-3.1952,strong,observed,,True,True,-8.710756176046143,,2,SZ
+consumption,2021-06,True,True,0.62,0.5795,,True,False,-0.9314,none,observed,,True,False,2.506768920634911,,3,ISZ
+consumption,2021-07,True,False,0.4912,0.5842,,True,True,-9.9541,strong,observed,,True,False,-1.788989045454533,,3,ISZ
+consumption,2021-08,True,False,0.4225,0.5783,,True,True,-8.7789,strong,observed,,True,False,0.08810108080808031,,3,ISZ
+consumption,2021-09,True,False,0.4903,0.58,,True,False,0.5766,none,observed,,True,False,1.642130875901865,,3,ISZ
+consumption,2021-10,True,False,0.4789,0.5811,,True,False,0.4507,none,observed,,True,False,0.2492094285714259,,3,ISZ
+consumption,2021-11,False,,,,gap_inside_IF_span(anti-leak/D2 or ineligible reference),True,True,2.5129,medium,observed,,True,False,1.571968468253962,,2,SZ
+consumption,2021-12,False,,,,gap_inside_IF_span(anti-leak/D2 or ineligible reference),True,False,0.3509,none,observed,,True,False,1.348305088023085,,2,SZ
+consumption,2022-01,True,False,0.4594,0.5829,,True,True,-2.5646,medium,observed,,True,False,0.5275727875180378,,3,ISZ
+consumption,2022-02,True,False,0.501,0.5815,,True,False,-1.0297,none,observed,,True,False,0.2306598560606005,,3,ISZ
+consumption,2022-03,True,False,0.4999,0.5804,,True,False,0.1666,none,observed,,True,False,2.093513574314571,,3,ISZ
+consumption,2022-04,False,,,,after_IF_input_end,True,False,1.0938,none,proxy_generation_equivalent,,False,,,month_not_in_Z_output(after 2022-03: no consumption input),1,S
+consumption,2022-05,False,,,,after_IF_input_end,True,False,1.346,none,proxy_generation_equivalent,,False,,,month_not_in_Z_output(after 2022-03: no consumption input),1,S
+consumption,2022-06,False,,,,after_IF_input_end,True,True,5.011,strong,proxy_generation_equivalent,,False,,,month_not_in_Z_output(after 2022-03: no consumption input),1,S
+consumption,2022-07,False,,,,after_IF_input_end,True,False,1.1583,none,proxy_generation_equivalent,,False,,,month_not_in_Z_output(after 2022-03: no consumption input),1,S
+consumption,2022-08,False,,,,after_IF_input_end,True,True,2.8217,medium,proxy_generation_equivalent,,False,,,month_not_in_Z_output(after 2022-03: no consumption input),1,S
+consumption,2022-09,False,,,,after_IF_input_end,True,False,1.0083,none,proxy_generation_equivalent,,False,,,month_not_in_Z_output(after 2022-03: no consumption input),1,S
+consumption,2022-10,False,,,,after_IF_input_end,True,True,-2.1349,medium,proxy_generation_equivalent,,False,,,month_not_in_Z_output(after 2022-03: no consumption input),1,S
+consumption,2022-11,False,,,,after_IF_input_end,True,True,-2.0003,medium,proxy_generation_equivalent,,False,,,month_not_in_Z_output(after 2022-03: no consumption input),1,S
+consumption,2022-12,False,,,,after_IF_input_end,True,False,-1.3415,none,proxy_generation_equivalent,,False,,,month_not_in_Z_output(after 2022-03: no consumption input),1,S
+consumption,2023-01,False,,,,after_IF_input_end,True,False,1.391,none,proxy_generation_equivalent,,False,,,month_not_in_Z_output(after 2022-03: no consumption input),1,S
+consumption,2023-02,False,,,,after_IF_input_end,True,False,0.3974,none,proxy_generation_equivalent,,False,,,month_not_in_Z_output(after 2022-03: no consumption input),1,S
+consumption,2023-03,False,,,,after_IF_input_end,True,False,0.0671,none,proxy_generation_equivalent,,False,,,month_not_in_Z_output(after 2022-03: no consumption input),1,S
+consumption,2023-04,False,,,,after_IF_input_end,True,False,-0.9185,none,proxy_generation_equivalent,,False,,,month_not_in_Z_output(after 2022-03: no consumption input),1,S
+consumption,2023-05,False,,,,after_IF_input_end,True,True,-2.4581,medium,proxy_generation_equivalent,,False,,,month_not_in_Z_output(after 2022-03: no consumption input),1,S
+consumption,2023-06,False,,,,after_IF_input_end,True,True,-2.0587,medium,proxy_generation_equivalent,,False,,,month_not_in_Z_output(after 2022-03: no consumption input),1,S
+consumption,2023-07,False,,,,after_IF_input_end,True,True,5.6691,strong,proxy_generation_equivalent,,False,,,month_not_in_Z_output(after 2022-03: no consumption input),1,S
+consumption,2023-08,False,,,,after_IF_input_end,True,False,1.4248,none,proxy_generation_equivalent,,False,,,month_not_in_Z_output(after 2022-03: no consumption input),1,S
+consumption,2023-09,False,,,,after_IF_input_end,True,False,1.0876,none,proxy_generation_equivalent,,False,,,month_not_in_Z_output(after 2022-03: no consumption input),1,S
+consumption,2023-10,False,,,,after_IF_input_end,True,True,2.0564,medium,proxy_generation_equivalent,,False,,,month_not_in_Z_output(after 2022-03: no consumption input),1,S
+consumption,2023-11,False,,,,after_IF_input_end,True,False,-0.5861,none,proxy_generation_equivalent,,False,,,month_not_in_Z_output(after 2022-03: no consumption input),1,S
+consumption,2023-12,False,,,,after_IF_input_end,True,False,-1.3158,none,proxy_generation_equivalent,,False,,,month_not_in_Z_output(after 2022-03: no consumption input),1,S
+consumption,2024-01,False,,,,after_IF_input_end,True,False,-0.8045,none,proxy_generation_equivalent,,False,,,month_not_in_Z_output(after 2022-03: no consumption input),1,S
+consumption,2024-02,False,,,,after_IF_input_end,True,False,-0.9257,none,proxy_generation_equivalent,,False,,,month_not_in_Z_output(after 2022-03: no consumption input),1,S
+consumption,2024-03,False,,,,after_IF_input_end,True,False,0.3571,none,proxy_generation_equivalent,,False,,,month_not_in_Z_output(after 2022-03: no consumption input),1,S
+consumption,2024-04,False,,,,after_IF_input_end,True,False,0.0613,none,proxy_generation_equivalent,,False,,,month_not_in_Z_output(after 2022-03: no consumption input),1,S
+consumption,2024-05,False,,,,after_IF_input_end,True,False,0.8184,none,proxy_generation_equivalent,,False,,,month_not_in_Z_output(after 2022-03: no consumption input),1,S
+consumption,2024-06,False,,,,after_IF_input_end,True,False,0.6317,none,proxy_generation_equivalent,,False,,,month_not_in_Z_output(after 2022-03: no consumption input),1,S
+consumption,2024-07,False,,,,after_IF_input_end,True,False,-0.6417,none,proxy_generation_equivalent,,False,,,month_not_in_Z_output(after 2022-03: no consumption input),1,S
+consumption,2024-08,False,,,,after_IF_input_end,True,True,2.2284,medium,proxy_generation_equivalent,,False,,,month_not_in_Z_output(after 2022-03: no consumption input),1,S
+consumption,2024-09,False,,,,after_IF_input_end,True,False,-1.7602,none,proxy_generation_equivalent,,False,,,month_not_in_Z_output(after 2022-03: no consumption input),1,S
+consumption,2024-10,False,,,,after_IF_input_end,True,False,-0.4852,none,proxy_generation_equivalent,,False,,,month_not_in_Z_output(after 2022-03: no consumption input),1,S
+consumption,2024-11,False,,,,after_IF_input_end,True,False,-1.5945,none,proxy_generation_equivalent,,False,,,month_not_in_Z_output(after 2022-03: no consumption input),1,S
+consumption,2024-12,False,,,,after_IF_input_end,True,False,-0.0484,none,proxy_generation_equivalent,,False,,,month_not_in_Z_output(after 2022-03: no consumption input),1,S
+consumption,2025-01,False,,,,after_IF_input_end,True,False,0.3521,none,proxy_generation_equivalent,,False,,,month_not_in_Z_output(after 2022-03: no consumption input),1,S
+consumption,2025-02,False,,,,after_IF_input_end,True,False,-0.4597,none,proxy_generation_equivalent,,False,,,month_not_in_Z_output(after 2022-03: no consumption input),1,S
+consumption,2025-03,False,,,,after_IF_input_end,True,False,-0.261,none,proxy_generation_equivalent,,False,,,month_not_in_Z_output(after 2022-03: no consumption input),1,S
+consumption,2025-04,False,,,,after_IF_input_end,True,False,-0.2394,none,proxy_generation_equivalent,,False,,,month_not_in_Z_output(after 2022-03: no consumption input),1,S
+consumption,2025-05,False,,,,after_IF_input_end,True,False,-0.0987,none,proxy_generation_equivalent,,False,,,month_not_in_Z_output(after 2022-03: no consumption input),1,S
+consumption,2025-06,False,,,,after_IF_input_end,True,True,2.2014,medium,proxy_generation_equivalent,,False,,,month_not_in_Z_output(after 2022-03: no consumption input),1,S
+consumption,2025-07,False,,,,after_IF_input_end,True,False,0.2943,none,proxy_generation_equivalent,,False,,,month_not_in_Z_output(after 2022-03: no consumption input),1,S
+consumption,2025-08,False,,,,after_IF_input_end,True,False,-1.5017,none,proxy_generation_equivalent,,False,,,month_not_in_Z_output(after 2022-03: no consumption input),1,S
+consumption,2025-09,False,,,,after_IF_input_end,True,False,-0.6053,none,proxy_generation_equivalent,,False,,,month_not_in_Z_output(after 2022-03: no consumption input),1,S
+consumption,2025-10,False,,,,after_IF_input_end,True,False,-0.3668,none,proxy_generation_equivalent,,False,,,month_not_in_Z_output(after 2022-03: no consumption input),1,S
+consumption,2025-11,False,,,,after_IF_input_end,True,False,1.8191,none,proxy_generation_equivalent,,False,,,month_not_in_Z_output(after 2022-03: no consumption input),1,S
+consumption,2025-12,False,,,,after_IF_input_end,True,False,1.0155,none,proxy_generation_equivalent,,False,,,month_not_in_Z_output(after 2022-03: no consumption input),1,S
+consumption,2026-01,False,,,,after_IF_input_end,True,False,0.5868,none,proxy_generation_equivalent,,False,,,month_not_in_Z_output(after 2022-03: no consumption input),1,S
+consumption,2026-02,False,,,,after_IF_input_end,True,False,0.6741,none,proxy_generation_equivalent,,False,,,month_not_in_Z_output(after 2022-03: no consumption input),1,S
+consumption,2026-03,False,,,,after_IF_input_end,True,False,-0.3371,none,proxy_generation_equivalent,,False,,,month_not_in_Z_output(after 2022-03: no consumption input),1,S
+consumption,2026-04,False,,,,after_IF_input_end,True,False,0.0357,none,proxy_generation_equivalent,,False,,,month_not_in_Z_output(after 2022-03: no consumption input),1,S
+consumption,2026-05,False,,,,after_IF_input_end,True,False,-0.6749,none,proxy_generation_equivalent,,False,,,month_not_in_Z_output(after 2022-03: no consumption input),1,S
+consumption,2026-06,False,,,,after_IF_input_end,True,False,-1.2333,none,proxy_generation_equivalent,,False,,,month_not_in_Z_output(after 2022-03: no consumption input),1,S
+production,2007-10,False,,,,before_first_IF_month(min_train=36 history),True,False,-0.208,none,observed,,True,False,-0.4973585858585827,,2,SZ
+production,2007-11,False,,,,before_first_IF_month(min_train=36 history),True,False,0.4306,none,observed,,True,False,-0.02043939393939467,,2,SZ
+production,2007-12,False,,,,before_first_IF_month(min_train=36 history),True,False,-0.1675,none,observed,,True,False,-0.581103324915823,,2,SZ
+production,2008-01,False,,,,before_first_IF_month(min_train=36 history),True,False,0.1924,none,observed,,True,False,-0.5108429082491573,,2,SZ
+production,2008-02,False,,,,before_first_IF_month(min_train=36 history),True,False,-0.027,none,observed,,True,False,-0.523617529461279,,2,SZ
+production,2008-03,False,,,,before_first_IF_month(min_train=36 history),True,False,0.0293,none,observed,,True,False,-0.6307824074074038,,2,SZ
+production,2008-04,False,,,,before_first_IF_month(min_train=36 history),True,False,0.2337,none,observed,,True,False,-0.3327079124579141,,2,SZ
+production,2008-05,False,,,,before_first_IF_month(min_train=36 history),True,False,0.4344,none,observed,,True,False,-0.4341951809764273,,2,SZ
+production,2008-06,False,,,,before_first_IF_month(min_train=36 history),True,False,-0.2646,none,observed,,True,False,-1.162348590067341,,2,SZ
+production,2008-07,False,,,,before_first_IF_month(min_train=36 history),True,False,-0.562,none,observed,,True,False,-1.676881944444441,,2,SZ
+production,2008-08,False,,,,before_first_IF_month(min_train=36 history),True,False,-0.2744,none,observed,,True,False,-1.726561026936022,,2,SZ
+production,2008-09,False,,,,before_first_IF_month(min_train=36 history),True,False,0.9657,none,observed,,True,False,0.06827325336700407,,2,SZ
+production,2008-10,False,,,,before_first_IF_month(min_train=36 history),True,False,-0.3829,none,observed,,True,False,-0.9588417771464596,,2,SZ
+production,2008-11,False,,,,before_first_IF_month(min_train=36 history),True,False,0.0822,none,observed,,True,False,-0.4622283775252524,,2,SZ
+production,2008-12,False,,,,before_first_IF_month(min_train=36 history),True,False,-0.1763,none,observed,,True,False,-0.8481283933080799,,2,SZ
+production,2009-01,False,,,,before_first_IF_month(min_train=36 history),True,False,0.2044,none,observed,,True,False,-0.2397370580808122,,2,SZ
+production,2009-02,False,,,,before_first_IF_month(min_train=36 history),True,False,0.4992,none,observed,,True,False,0.1211459911616147,,2,SZ
+production,2009-03,False,,,,before_first_IF_month(min_train=36 history),True,False,-0.3405,none,observed,,True,False,-0.9295666035353534,,2,SZ
+production,2009-04,False,,,,before_first_IF_month(min_train=36 history),True,False,-0.7782,none,observed,,True,False,-1.21646330492424,,2,SZ
+production,2009-05,False,,,,before_first_IF_month(min_train=36 history),True,False,-0.4632,none,observed,,True,False,-0.9753423295454562,,2,SZ
+production,2009-06,False,,,,before_first_IF_month(min_train=36 history),True,False,0.4533,none,observed,,True,False,-0.139136916035355,,2,SZ
+production,2009-07,False,,,,before_first_IF_month(min_train=36 history),True,False,0.7035,none,observed,,True,False,-0.134878708964647,,2,SZ
+production,2009-08,False,,,,before_first_IF_month(min_train=36 history),True,False,1.1818,none,observed,,True,False,0.3553473800505055,,2,SZ
+production,2009-09,False,,,,before_first_IF_month(min_train=36 history),True,False,-1.0496,none,observed,,True,False,-1.664107323232322,,2,SZ
+production,2009-10,False,,,,before_first_IF_month(min_train=36 history),True,False,-0.1784,none,observed,,True,False,-0.3112749368686887,,2,SZ
+production,2009-11,False,,,,before_first_IF_month(min_train=36 history),True,False,-0.2184,none,observed,,True,False,-0.2359046717171697,,2,SZ
+production,2009-12,False,,,,before_first_IF_month(min_train=36 history),True,False,0.1277,none,observed,,True,False,0.008942234848486379,,2,SZ
+production,2010-01,False,,,,before_first_IF_month(min_train=36 history),True,False,-0.0483,none,observed,,True,False,-0.1856578282828285,,2,SZ
+production,2010-02,False,,,,before_first_IF_month(min_train=36 history),True,False,-0.5801,none,observed,,True,False,-0.7511477272727252,,2,SZ
+production,2010-03,False,,,,before_first_IF_month(min_train=36 history),True,False,0.525,none,observed,,True,False,0.338101641414143,,2,SZ
+production,2010-04,False,,,,before_first_IF_month(min_train=36 history),True,False,0.4876,none,observed,,True,False,0.2831707702020235,,2,SZ
+production,2010-05,False,,,,before_first_IF_month(min_train=36 history),True,False,0.4052,none,observed,,True,False,0.2371821338383807,,2,SZ
+production,2010-06,False,,,,before_first_IF_month(min_train=36 history),True,False,0.0874,none,observed,,True,False,-0.3219204545454516,,2,SZ
+production,2010-07,False,,,,before_first_IF_month(min_train=36 history),True,False,0.2454,none,observed,,True,False,-0.1971549873737368,,2,SZ
+production,2010-08,False,,,,before_first_IF_month(min_train=36 history),True,False,-0.1143,none,observed,,True,False,-0.5978522727272699,,2,SZ
+production,2010-09,False,,,,before_first_IF_month(min_train=36 history),True,False,-0.9126,none,observed,,True,False,-0.9640580808080782,,2,SZ
+production,2010-10,False,,,,before_first_IF_month(min_train=36 history),True,False,1.0772,none,observed,,True,False,0.6106268939393941,,2,SZ
+production,2010-11,False,,,,before_first_IF_month(min_train=36 history),True,False,-0.006,none,observed,,True,False,-0.1511663510101036,,2,SZ
+production,2010-12,False,,,,before_first_IF_month(min_train=36 history),True,False,0.97,none,observed,,True,False,0.4547765151515072,,2,SZ
+production,2011-01,False,,,,before_first_IF_month(min_train=36 history),True,False,-1.0741,none,observed,,True,False,-1.287681818181816,,2,SZ
+production,2011-02,False,,,,before_first_IF_month(min_train=36 history),True,False,-0.9086,none,observed,,True,False,-1.355387310606059,,2,SZ
+production,2011-03,False,,,,before_first_IF_month(min_train=36 history),True,False,0.4619,none,observed,,True,False,-0.04769191919191929,,2,SZ
+production,2011-04,False,,,,before_first_IF_month(min_train=36 history),True,False,0.6086,none,observed,,True,False,0.09453219696969309,,2,SZ
+production,2011-05,False,,,,before_first_IF_month(min_train=36 history),True,False,-0.0523,none,observed,,True,False,-0.376851325757576,,2,SZ
+production,2011-06,False,,,,before_first_IF_month(min_train=36 history),True,False,-0.7235,none,observed,,True,False,-1.06327430555555,,2,SZ
+production,2011-07,False,,,,before_first_IF_month(min_train=36 history),True,False,-0.3988,none,observed,,True,False,-0.8695258838383804,,2,SZ
+production,2011-08,False,,,,before_first_IF_month(min_train=36 history),True,False,-1.6081,none,observed,,True,False,-1.660274936868684,,2,SZ
+production,2011-09,False,,,,before_first_IF_month(min_train=36 history),True,False,1.8806,none,observed,,True,False,1.560207070707062,,2,SZ
+production,2011-10,False,,,,before_first_IF_month(min_train=36 history),True,False,-0.1144,none,observed,,True,False,-0.5263143939393934,,2,SZ
+production,2011-11,False,,,,before_first_IF_month(min_train=36 history),True,False,-0.6931,none,observed,,True,False,-0.4747900883838413,,2,SZ
+production,2011-12,False,,,,before_first_IF_month(min_train=36 history),True,False,-0.7838,none,observed,,True,False,-0.6246789772727243,,2,SZ
+production,2012-01,False,,,,before_first_IF_month(min_train=36 history),True,False,0.9316,none,observed,,True,False,1.184207386363632,,2,SZ
+production,2012-02,False,,,,before_first_IF_month(min_train=36 history),True,False,1.9175,none,observed,,True,False,2.123993686868682,,2,SZ
+production,2012-03,False,,,,before_first_IF_month(min_train=36 history),True,False,-0.9464,none,observed,,True,False,-0.1630893308080822,,2,SZ
+production,2012-04,False,,,,before_first_IF_month(min_train=36 history),True,False,-0.6556,none,observed,,True,False,0.07409280303030327,,2,SZ
+production,2012-05,False,,,,before_first_IF_month(min_train=36 history),True,False,-0.5363,none,observed,,True,False,0.3662058080808083,,2,SZ
+production,2012-06,False,,,,before_first_IF_month(min_train=36 history),True,True,2.0168,medium,observed,,True,False,2.444636679292923,,2,SZ
+production,2012-07,False,,,,before_first_IF_month(min_train=36 history),True,False,1.4491,none,observed,,True,False,2.267495265151505,,2,SZ
+production,2012-08,False,,,,before_first_IF_month(min_train=36 history),True,True,2.721,medium,observed,,True,False,3.14936994949494,,2,SZ
+production,2012-09,False,,,,before_first_IF_month(min_train=36 history),True,False,-0.8947,none,observed,,True,False,-0.7481669823232281,,2,SZ
+production,2012-10,False,,,,before_first_IF_month(min_train=36 history),True,False,-0.1671,none,observed,,True,False,0.1686250000000012,,2,SZ
+production,2012-11,False,,,,before_first_IF_month(min_train=36 history),True,False,-0.0964,none,observed,,True,False,0.6046654040404047,,2,SZ
+production,2012-12,False,,,,before_first_IF_month(min_train=36 history),True,False,-0.1316,none,observed,,True,False,0.3734447601010086,,2,SZ
+production,2013-01,False,,,,before_first_IF_month(min_train=36 history),True,False,0.063,none,observed,,True,False,0.5791161616161566,,2,SZ
+production,2013-02,False,,,,before_first_IF_month(min_train=36 history),True,False,0.2894,none,observed,,True,False,0.4300789141414142,,2,SZ
+production,2013-03,False,,,,before_first_IF_month(min_train=36 history),True,False,0.3754,none,observed,,True,False,0.6097752525252534,,2,SZ
+production,2013-04,False,,,,before_first_IF_month(min_train=36 history),True,False,0.2622,none,observed,,True,False,0.3943099747474736,,2,SZ
+production,2013-05,False,,,,before_first_IF_month(min_train=36 history),True,False,0.1835,none,observed,,True,False,0.365779987373738,,2,SZ
+production,2013-06,False,,,,before_first_IF_month(min_train=36 history),True,False,-1.2854,none,observed,,True,False,-0.8955009469696941,,2,SZ
+production,2013-07,False,,,,before_first_IF_month(min_train=36 history),True,False,-0.7097,none,observed,,True,False,-0.2295173611111101,,2,SZ
+production,2013-08,False,,,,before_first_IF_month(min_train=36 history),True,False,-1.639,none,observed,,True,False,-1.392007891414141,,2,SZ
+production,2013-09,False,,,,before_first_IF_month(min_train=36 history),True,False,0.0185,none,observed,,True,False,-1.09861742424243,,2,SZ
+production,2013-10,False,,,,before_first_IF_month(min_train=36 history),True,False,1.7887,none,observed,,True,False,1.290662563131308,,2,SZ
+production,2013-11,False,,,,before_first_IF_month(min_train=36 history),True,False,0.8285,none,observed,,True,False,0.7362440025252543,,2,SZ
+production,2013-12,False,,,,before_first_IF_month(min_train=36 history),True,False,1.0285,none,observed,,True,False,0.720062815656558,,2,SZ
+production,2014-01,True,False,0.4427,0.6104,,True,False,-0.1457,none,observed,,True,False,-0.1609602272727306,,3,ISZ
+production,2014-02,True,False,0.499,0.6113,,True,False,-0.7847,none,observed,,True,False,-0.9585224116161593,,3,ISZ
+production,2014-03,True,False,0.4532,0.6154,,True,False,-0.1492,none,observed,,True,False,-0.1452048611111095,,3,ISZ
+production,2014-04,True,False,0.4672,0.6158,,True,False,0.0691,none,observed,,True,False,0.05620833333333051,,3,ISZ
+production,2014-05,True,False,0.4399,0.6127,,True,False,-0.1218,none,observed,,True,False,-0.07196369949495167,,3,ISZ
+production,2014-06,True,False,0.4782,0.6153,,True,False,0.1474,none,observed,,True,False,-0.01447790404040537,,3,ISZ
+production,2014-07,True,False,0.501,0.6147,,True,True,-2.0747,medium,observed,,True,False,-1.080732954545452,,3,ISZ
+production,2014-08,True,False,0.5623,0.624,,True,False,0.2474,none,observed,,True,False,0.2980744949494943,,3,ISZ
+production,2014-09,True,True,0.7393,0.6214,,True,True,4.8734,strong,observed,,True,True,3.701233585858577,,3,ISZ
+production,2014-10,True,False,0.4363,0.6565,,True,False,0.6745,none,observed,,True,False,0.4011231060606084,,3,ISZ
+production,2014-11,True,False,0.4648,0.6566,,True,False,0.1186,none,observed,,True,False,0.3065909090909007,,3,ISZ
+production,2014-12,True,False,0.462,0.6542,,True,False,-0.0013,none,observed,,True,False,0.3921808712121171,,3,ISZ
+production,2015-01,True,False,0.4542,0.6534,,True,False,-0.0649,none,observed,,True,False,0.3398049242424243,,3,ISZ
+production,2015-02,True,False,0.456,0.6518,,True,False,0.4391,none,observed,,True,False,0.9849232954545433,,3,ISZ
+production,2015-03,True,False,0.4447,0.6509,,True,False,0.0953,none,observed,,True,False,0.3483213383838356,,3,ISZ
+production,2015-04,True,False,0.4405,0.6513,,True,False,-0.0983,none,observed,,True,False,0.2491051136363593,,3,ISZ
+production,2015-05,True,False,0.4487,0.6499,,True,False,0.3112,none,observed,,True,False,0.3764255050505056,,3,ISZ
+production,2015-06,True,False,0.4294,0.6492,,True,False,-0.2986,none,observed,,True,False,0.2593248106060566,,3,ISZ
+production,2015-07,True,False,0.467,0.6499,,True,False,-0.0661,none,observed,,True,False,1.084565340909085,,3,ISZ
+production,2015-08,True,False,0.4431,0.6491,,True,False,0.5949,none,observed,,True,False,1.156954861111112,,3,ISZ
+production,2015-09,True,False,0.4253,0.648,,True,False,0.7947,none,observed,,True,False,0.5961489898989887,,3,ISZ
+production,2015-10,True,False,0.6339,0.6469,,True,False,-0.3523,none,observed,,True,False,-0.2180202020202066,,3,ISZ
+production,2015-11,True,False,0.5043,0.6288,,True,False,-0.866,none,observed,,True,False,-0.575709595959594,,3,ISZ
+production,2015-12,True,False,0.4378,0.6249,,True,False,0.6676,none,observed,,True,False,0.5280176767676747,,3,ISZ
+production,2016-01,True,False,0.4437,0.6252,,True,False,-0.9538,none,observed,,True,False,-0.4926745580808044,,3,ISZ
+production,2016-02,True,False,0.428,0.6259,,True,False,-0.0925,none,observed,,True,False,0.222278409090905,,3,ISZ
+production,2016-03,True,False,0.5,0.6276,,True,False,1.2452,none,observed,,True,False,0.837163510101007,,3,ISZ
+production,2016-04,True,False,0.4642,0.625,,True,False,1.0963,none,observed,,True,False,0.5999813762626216,,3,ISZ
+production,2016-05,True,False,0.4323,0.6261,,True,False,0.8782,none,observed,,True,False,0.2899839015151535,,3,ISZ
+production,2016-06,True,False,0.4538,0.6346,,True,False,0.7172,none,observed,,True,False,0.6170142045454536,,3,ISZ
+production,2016-07,True,False,0.446,0.6328,,True,True,-2.5924,medium,observed,,True,False,-2.276011679292921,,3,ISZ
+production,2016-08,True,False,0.5227,0.6353,,True,True,-2.5168,medium,observed,,True,False,-1.028782828282825,,3,ISZ
+production,2016-09,True,False,0.6307,0.6351,,True,False,-1.686,none,observed,,True,False,-2.410145202020203,,3,ISZ
+production,2016-10,True,False,0.4344,0.6391,,True,False,1.0163,none,observed,,True,False,0.7111205808080765,,3,ISZ
+production,2016-11,True,False,0.4259,0.6401,,True,False,0.7837,none,observed,,True,False,0.2606022727272724,,3,ISZ
+production,2016-12,True,True,0.6471,0.6393,,True,False,-1.4659,none,observed,,True,False,-1.638558080808078,,3,ISZ
+production,2017-01,True,False,0.6279,0.6351,,True,False,1.3274,none,observed,,True,False,0.6446925505050486,,3,ISZ
+production,2017-02,True,False,0.4555,0.6162,,True,False,-0.8095,none,observed,,True,False,-0.8925202020202018,,3,ISZ
+production,2017-03,True,False,0.4494,0.6186,,True,False,-0.0299,none,observed,,True,False,-0.3214946338383861,,3,ISZ
+production,2017-04,True,False,0.4397,0.6153,,True,False,-0.2583,none,observed,,True,False,-0.226536616161613,,3,ISZ
+production,2017-05,True,False,0.4441,0.6171,,True,False,1.2411,none,observed,,True,False,1.020266414141414,,3,ISZ
+production,2017-06,True,False,0.426,0.6154,,True,False,0.2094,none,observed,,True,False,0.2371821338383807,,3,ISZ
+production,2017-07,True,False,0.6076,0.6178,,True,False,0.4688,none,observed,,True,False,-0.4156010101010089,,3,ISZ
+production,2017-08,True,False,0.5923,0.6095,,True,False,1.0569,none,observed,,True,False,1.954091224747465,,3,ISZ
+production,2017-09,True,False,0.4847,0.6079,,True,False,-1.3425,none,observed,,True,False,-0.9525609217171748,,3,ISZ
+production,2017-10,True,False,0.5656,0.6072,,True,False,-1.1876,none,observed,,True,False,-0.7060107323232326,,3,ISZ
+production,2017-11,True,False,0.4725,0.6047,,True,False,0.5379,none,observed,,True,False,0.7481669823232281,,3,ISZ
+production,2017-12,True,False,0.5492,0.6048,,True,False,1.948,none,observed,,True,False,1.793556818181815,,3,ISZ
+production,2018-01,True,False,0.4876,0.6046,,True,False,-0.311,none,observed,,True,False,-0.2742285353535323,,3,ISZ
+production,2018-02,True,False,0.4291,0.6047,,True,False,0.3132,none,observed,,True,False,0.1222105429292929,,3,ISZ
+production,2018-03,True,False,0.436,0.6055,,True,False,0.1325,none,observed,,True,False,0.3896259469696904,,3,ISZ
+production,2018-04,True,False,0.4401,0.6053,,True,False,0.3228,none,observed,,True,False,1.541045138888883,,3,ISZ
+production,2018-05,True,False,0.5087,0.6055,,True,False,-0.3434,none,observed,,True,False,-0.008090593434345742,,3,ISZ
+production,2018-06,True,False,0.4764,0.6061,,True,True,-2.0137,medium,observed,,True,False,-1.559355429292926,,3,ISZ
+production,2018-07,True,True,0.7246,0.6067,,True,True,3.6277,strong,observed,,True,False,2.385447601010096,,3,ISZ
+production,2018-08,True,True,0.7511,0.6276,,True,True,-6.6603,strong,observed,,True,True,-4.904177083333327,,3,ISZ
+production,2018-09,True,False,0.6099,0.6596,,True,False,1.6873,none,observed,,True,False,2.028609848484844,,3,ISZ
+production,2018-10,True,False,0.4654,0.6548,,True,False,-1.0646,none,observed,,True,False,-0.7119722222222171,,3,ISZ
+production,2018-11,True,False,0.4349,0.6542,,True,False,-0.2403,none,observed,,True,False,-0.04471117424242222,,3,ISZ
+production,2018-12,True,False,0.4604,0.654,,True,False,-0.2463,none,observed,,True,False,-0.01107133838383797,,3,ISZ
+production,2019-01,True,False,0.6487,0.652,,True,False,1.3335,none,observed,,True,False,0.9832200126262619,,3,ISZ
+production,2019-02,True,False,0.5814,0.6245,,True,False,0.5298,none,observed,,True,False,0.482454861111107,,3,ISZ
+production,2019-03,True,False,0.4639,0.6175,,True,False,-0.4496,none,observed,,True,False,0.1524438131313146,,3,ISZ
+production,2019-04,True,False,0.4215,0.6156,,True,False,-1.6637,none,observed,,True,False,0.2857256944444406,,3,ISZ
+production,2019-05,True,False,0.4625,0.6148,,True,False,-1.9331,none,observed,,True,False,-0.7119722222222219,,3,ISZ
+production,2019-06,True,True,0.6179,0.6103,,True,False,1.283,none,observed,,True,False,2.00987373737373,,3,ISZ
+production,2019-07,True,True,0.6857,0.6102,,True,True,4.0064,strong,observed,,True,False,3.456386679292915,,3,ISZ
+production,2019-08,True,True,0.7851,0.6109,,True,True,2.6111,medium,observed,,True,False,2.93347885101009,,3,ISZ
+production,2019-09,True,False,0.5903,0.5931,,True,False,0.4246,none,observed,,True,False,1.48739172979798,,3,ISZ
+production,2019-10,True,True,0.5996,0.5915,,True,False,1.2787,none,observed,,True,False,2.049900883838379,,3,ISZ
+production,2019-11,True,False,0.4206,0.5881,,True,False,-0.7696,none,observed,,True,False,-0.1179523358585848,,3,ISZ
+production,2019-12,True,False,0.4168,0.5885,,True,False,-0.5031,none,observed,,True,False,-0.1609602272727258,,3,ISZ
+production,2020-01,True,False,0.4297,0.5895,,True,False,0.0969,none,observed,,True,False,0.6446925505050486,,3,ISZ
+production,2020-02,True,False,0.5459,0.5898,,True,True,2.3135,medium,observed,,True,False,2.121438762626255,,3,ISZ
+production,2020-03,True,False,0.4895,0.5895,,True,False,-1.574,none,observed,,True,False,-0.9644839015151486,,3,ISZ
+production,2020-04,True,True,0.7192,0.5898,,True,True,-6.0628,strong,observed,,True,True,-4.084472222222217,,3,ISZ
+production,2020-05,True,False,0.3976,0.5781,,True,False,-0.2426,none,observed,,True,False,0.09623547979797921,,3,ISZ
+production,2020-06,True,False,0.4239,0.5788,,True,False,0.1919,none,observed,,True,False,0.0268267045454543,,3,ISZ
+production,2020-07,True,False,0.5219,0.5783,,True,False,-0.813,none,observed,,True,False,-0.4862872474747399,,3,ISZ
+production,2020-08,True,False,0.5244,0.5852,,True,True,3.0552,strong,observed,,True,False,3.097845643939388,,3,ISZ
+production,2020-09,True,True,0.6201,0.5816,,True,True,-2.505,medium,observed,,True,False,-1.765026830808084,,3,ISZ
+production,2020-10,True,False,0.406,0.5885,,True,False,-0.6013,none,observed,,True,False,0.2295173611111101,,3,ISZ
+production,2020-11,True,False,0.4199,0.5881,,True,False,-0.0618,none,observed,,True,False,0.4913970959595934,,3,ISZ
+production,2020-12,True,False,0.4133,0.5884,,True,False,0.6865,none,observed,,True,False,1.407763257575752,,3,ISZ
+production,2021-01,True,False,0.4129,0.5894,,True,False,0.7201,none,observed,,True,False,1.050499684343435,,3,ISZ
+production,2021-02,True,False,0.4315,0.5901,,True,False,0.5692,none,observed,,True,False,0.8154466540404014,,3,ISZ
+production,2021-03,True,False,0.523,0.5902,,True,True,2.1976,medium,observed,,True,False,2.521710227272719,,3,ISZ
+production,2021-04,True,False,0.5074,0.5891,,True,False,1.7838,none,observed,,True,False,3.101252209595955,,3,ISZ
+production,2021-05,True,False,0.4164,0.5871,,True,False,0.2721,none,observed,,True,False,1.529122159090905,,3,ISZ
+production,2021-06,True,False,0.4062,0.587,,True,False,-1.3062,none,observed,,True,False,-0.1456306818181798,,3,ISZ
+production,2021-07,True,True,0.6732,0.5868,,True,True,-4.2329,strong,observed,,True,False,-3.130208017676761,,3,ISZ
+production,2021-08,True,False,0.4425,0.5914,,True,False,0.1929,none,observed,,True,False,0.0,,3,ISZ
+production,2021-09,True,False,0.4269,0.5909,,True,False,-0.4689,none,observed,,True,False,-0.07749936868687066,,3,ISZ
+production,2021-10,True,False,0.3952,0.5953,,True,False,-0.5161,none,observed,,True,False,-0.6970684974747462,,3,ISZ
+production,2021-11,True,False,0.4232,0.5947,,True,True,2.0697,medium,observed,,True,False,1.887237373737372,,3,ISZ
+production,2021-12,True,False,0.4201,0.5955,,True,False,0.5259,none,observed,,True,False,1.101172348484847,,3,ISZ
+production,2022-01,True,True,0.6203,0.596,,True,False,-1.3044,none,observed,,True,False,-0.6195691287878853,,3,ISZ
+production,2022-02,True,True,0.6937,0.5899,,True,False,-1.8693,none,observed,,True,False,-1.489946654040406,,3,ISZ
+production,2022-03,True,False,0.4561,0.5818,,True,False,-0.2457,none,observed,,True,False,-0.2878547979797922,,3,ISZ
+production,2022-04,True,False,0.4837,0.5816,,True,False,1.5982,none,observed,,True,False,2.012002840909082,,3,ISZ
+production,2022-05,True,False,0.4753,0.5821,,True,False,1.8096,none,observed,,True,False,1.591291982323224,,3,ISZ
+production,2022-06,True,True,0.5925,0.5827,,True,True,3.6157,strong,observed,,True,True,3.531331123737369,,3,ISZ
+production,2022-07,True,False,0.4293,0.5739,,True,True,-2.6043,medium,observed,,True,False,-1.476320391414142,,3,ISZ
+production,2022-08,True,False,0.4288,0.5743,,True,False,-0.5782,none,observed,,True,False,-1.061571022727264,,3,ISZ
+production,2022-09,True,False,0.5231,0.5746,,True,False,1.5811,none,observed,,True,False,1.532528724747477,,3,ISZ
+production,2022-10,True,False,0.4043,0.5746,,True,False,-0.7261,none,observed,,True,False,-1.143754419191918,,3,ISZ
+production,2022-11,True,False,0.5564,0.5749,,True,False,-0.7895,none,observed,,True,False,-0.6745,,3,ISZ
+production,2022-12,True,False,0.5665,0.5733,,True,False,-1.6884,none,observed,,True,False,-1.380084911616162,,3,ISZ
+production,2023-01,True,False,0.4312,0.57,,True,False,1.026,none,observed,,True,False,0.6515056818181834,,3,ISZ
+production,2023-02,True,False,0.4198,0.5698,,True,False,1.1769,none,observed,,True,False,0.7992654671717148,,3,ISZ
+production,2023-03,True,False,0.408,0.5692,,True,False,0.8055,none,observed,,True,False,-0.3244753787878784,,3,ISZ
+production,2023-04,True,False,0.557,0.5705,,True,False,-0.6752,none,observed,,True,False,-1.455455176767672,,3,ISZ
+production,2023-05,True,True,0.6721,0.5695,,True,True,-2.8771,medium,observed,,True,False,-2.969673611111106,,3,ISZ
+production,2023-06,True,False,0.4567,0.5708,,True,True,-4.6955,strong,observed,,True,True,-4.439606691919183,,3,ISZ
+production,2023-07,True,True,0.809,0.5677,,True,True,5.6735,strong,observed,,True,True,4.26970422979797,,3,ISZ
+production,2023-08,True,False,0.4972,0.5594,,True,False,-0.5849,none,observed,,True,False,-1.051351325757566,,3,ISZ
+production,2023-09,True,True,0.6336,0.5614,,True,True,2.0629,medium,observed,,True,False,0.8558996212121205,,3,ISZ
+production,2023-10,True,True,0.7219,0.5702,,True,True,4.619,strong,observed,,True,False,2.543852904040394,,3,ISZ
+production,2023-11,True,False,0.4233,0.6046,,True,False,0.397,none,observed,,True,False,-0.436892045454549,,3,ISZ
+production,2023-12,True,False,0.4682,0.6035,,True,False,-1.3124,none,observed,,True,False,-1.562336174242423,,3,ISZ
+production,2024-01,True,False,0.5257,0.6001,,True,False,-1.4642,none,observed,,True,False,-1.614286300505046,,3,ISZ
+production,2024-02,True,False,0.4276,0.5951,,True,False,-0.6699,none,observed,,True,False,-0.9602256944444406,,3,ISZ
+production,2024-03,True,False,0.4798,0.5934,,True,False,1.0245,none,observed,,True,False,0.06685385101009816,,3,ISZ
+production,2024-04,True,False,0.4121,0.5915,,True,False,0.4746,none,observed,,True,False,-0.5318500631313124,,3,ISZ
+production,2024-05,True,False,0.4727,0.5899,,True,False,1.4715,none,observed,,True,False,0.4100653409090899,,3,ISZ
+production,2024-06,True,False,0.5003,0.5885,,True,False,-0.2291,none,observed,,True,False,-1.207201704545453,,3,ISZ
+production,2024-07,True,False,0.5171,0.5871,,True,False,-1.394,none,observed,,True,False,-2.05852375315657,,3,ISZ
+production,2024-08,True,False,0.5357,0.5855,,True,True,2.0707,medium,observed,,True,False,1.343251420454546,,3,ISZ
+production,2024-09,True,False,0.4169,0.5837,,True,False,-1.8067,none,observed,,True,False,-2.307628866792924,,3,ISZ
+production,2024-10,True,False,0.4996,0.5822,,True,False,0.4007,none,observed,,True,False,-1.18186537247475,,3,ISZ
+production,2024-11,True,False,0.4758,0.5807,,True,True,-2.2393,medium,observed,,True,False,-2.230981139520194,,3,ISZ
+production,2024-12,True,False,0.4999,0.5791,,True,False,0.1358,none,observed,,True,False,-0.1992840909090932,,3,ISZ
+production,2025-01,True,False,0.4947,0.5776,,True,False,0.0,none,observed,,True,False,-0.5207787247474744,,3,ISZ
+production,2025-02,True,False,0.4048,0.5761,,True,False,-0.6672,none,observed,,True,False,-1.081797506313128,,3,ISZ
+production,2025-03,True,False,0.4199,0.5746,,True,False,-0.44,none,observed,,True,False,-0.7108012152777762,,3,ISZ
+production,2025-04,True,False,0.4186,0.5731,,True,False,-0.3978,none,observed,,True,False,-0.2243010574494914,,3,ISZ
+production,2025-05,True,False,0.4195,0.5715,,True,False,0.0311,none,observed,,True,False,0.532595249368688,,3,ISZ
+production,2025-06,True,False,0.5282,0.57,,True,True,2.813,medium,observed,,True,False,3.444144333964632,,3,ISZ
+production,2025-07,True,False,0.5456,0.5685,,True,False,1.64,none,observed,,True,False,1.506127840909083,,3,ISZ
+production,2025-08,True,False,0.48,0.5669,,True,False,-1.2318,none,observed,,True,False,0.3805417718855235,,3,ISZ
+production,2025-09,True,False,0.4865,0.5654,,True,False,-0.0399,none,observed,,True,False,1.392575652356901,,3,ISZ
+production,2025-10,True,False,0.4825,0.5639,,True,False,0.0237,none,observed,,True,False,-0.2482534722222235,,3,ISZ
+production,2025-11,True,True,0.6358,0.5624,,True,False,1.4278,none,observed,,True,False,2.291057344276092,,3,ISZ
+production,2025-12,True,True,0.6677,0.5931,,True,False,1.6188,none,observed,,True,False,2.192408880471372,,3,ISZ
+production,2026-01,True,False,0.433,0.5838,,True,False,0.6316,none,observed,,True,False,1.672197916666663,,3,ISZ
+production,2026-02,True,False,0.4136,0.5837,,True,False,0.7034,none,observed,,True,False,1.532386784511782,,3,ISZ
+production,2026-03,True,False,0.4263,0.5858,,True,False,-0.7106,none,observed,,True,False,0.3535731271043792,,3,ISZ
+production,2026-04,True,False,0.4206,0.5857,,True,False,-0.0994,none,observed,,True,False,0.8170079966329974,,3,ISZ
+production,2026-05,True,False,0.4445,0.5867,,True,False,-0.6439,none,observed,,True,False,0.002980744949497073,,3,ISZ
+production,2026-06,True,False,0.4169,0.591,,True,False,-0.692,none,observed,,True,False,0.1754381313131263,,3,ISZ

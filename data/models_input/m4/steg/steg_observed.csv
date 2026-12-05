@@ -1,0 +1,56 @@
+key,year,value,unit,criteria,source
+cap_combined_cycle_mw,2024,2528.0,MW,Installed capacity — STEG — Cycles Combinés — STEG > Cycles Combinés,Rapport_Annuel_steg_2025_fr | p. 15 | Table: Puissance installée
+cap_combined_cycle_mw,2025,2528.0,MW,Installed capacity — STEG — Cycles Combinés — STEG > Cycles Combinés,Rapport_Annuel_steg_2025_fr | p. 15 | Table: Puissance installée
+cap_gas_turbine_mw,2024,2457.0,MW,Installed capacity — STEG — Turbines à Combustion — STEG > Turbines à Combustion,Rapport_Annuel_steg_2025_fr | p. 15 | Table: Puissance installée
+cap_gas_turbine_mw,2025,2457.0,MW,Installed capacity — STEG — Turbines à Combustion — STEG > Turbines à Combustion,Rapport_Annuel_steg_2025_fr | p. 15 | Table: Puissance installée
+cap_steam_mw,2024,660.0,MW,Installed capacity — STEG — Turbines à Vapeur — STEG > Turbines à Vapeur,Rapport_Annuel_steg_2025_fr | p. 15 | Table: Puissance installée
+cap_steam_mw,2025,660.0,MW,Installed capacity — STEG — Turbines à Vapeur — STEG > Turbines à Vapeur,Rapport_Annuel_steg_2025_fr | p. 15 | Table: Puissance installée
+cap_wind_mw,2024,228.0,MW,Installed capacity — STEG — Eolienne — STEG > Eolienne,Rapport_Annuel_steg_2025_fr | p. 15 | Table: Puissance installée
+cap_wind_mw,2025,228.0,MW,Installed capacity — STEG — Eolienne — STEG > Eolienne,Rapport_Annuel_steg_2025_fr | p. 15 | Table: Puissance installée
+cap_hydro_mw,2024,62.0,MW,Installed capacity — STEG — Hydraulique — STEG > Hydraulique,Rapport_Annuel_steg_2025_fr | p. 15 | Table: Puissance installée
+cap_hydro_mw,2025,62.0,MW,Installed capacity — STEG — Hydraulique — STEG > Hydraulique,Rapport_Annuel_steg_2025_fr | p. 15 | Table: Puissance installée
+cap_solar_steg_mw,2024,20.2,MW,Installed capacity — STEG — Solaire photovoltaïque — STEG > Solaire photovoltaïque,Rapport_Annuel_steg_2025_fr | p. 15 | Table: Puissance installée
+cap_solar_steg_mw,2025,20.2,MW,Installed capacity — STEG — Solaire photovoltaïque — STEG > Solaire photovoltaïque,Rapport_Annuel_steg_2025_fr | p. 15 | Table: Puissance installée
+cap_solar_authorisation_mw,2024,28.0,MW,Installed capacity — HORS - STEG — Centrales d'énergies renouvelables sous le régime des autorisations — HORS - STEG > Centrales d'énergies renouvelables sous le régime des autorisations,Rapport_Annuel_steg_2025_fr | p. 15 | Table: Puissance installée
+cap_solar_authorisation_mw,2025,50.0,MW,Installed capacity — HORS - STEG — Centrales d'énergies renouvelables sous le régime des autorisations — HORS - STEG > Centrales d'énergies renouvelables sous le régime des autorisations,Rapport_Annuel_steg_2025_fr | p. 15 | Table: Puissance installée
+cap_solar_concession_mw,2024,0.0,MW,Installed capacity — HORS - STEG — Centrales d'énergies renouvelables sous le régime des concessions — HORS - STEG > Centrales d'énergies renouvelables sous le régime des concessions,Rapport_Annuel_steg_2025_fr | p. 15 | Table: Puissance installée
+cap_solar_concession_mw,2025,150.0,MW,Installed capacity — HORS - STEG — Centrales d'énergies renouvelables sous le régime des concessions — HORS - STEG > Centrales d'énergies renouvelables sous le régime des concessions,Rapport_Annuel_steg_2025_fr | p. 15 | Table: Puissance installée
+cap_total_mw,2024,5983.0,MW,Installed capacity — PUISSANCE GLOBALE — Total,Rapport_Annuel_steg_2025_fr | p. 15 | Table: Puissance installée
+cap_total_mw,2025,6155.0,MW,Installed capacity — PUISSANCE GLOBALE — Total,Rapport_Annuel_steg_2025_fr | p. 15 | Table: Puissance installée
+gen_combined_cycle_gwh,2024,15289.3,GWh,Electricity generation — Cycles Combinés,Rapport_Annuel_steg_2025_fr | p. 17 | Table: Production par type d'equipement
+gen_combined_cycle_gwh,2025,14676.7,GWh,Electricity generation — Cycles Combinés,Rapport_Annuel_steg_2025_fr | p. 17 | Table: Production par type d'equipement
+gen_gas_turbine_gwh,2024,2553.7,GWh,Electricity generation — Turbines à combustion,Rapport_Annuel_steg_2025_fr | p. 17 | Table: Production par type d'equipement
+gen_gas_turbine_gwh,2025,4106.8,GWh,Electricity generation — Turbines à combustion,Rapport_Annuel_steg_2025_fr | p. 17 | Table: Production par type d'equipement
+gen_steam_gwh,2024,390.0,GWh,Electricity generation — Turbines à Vapeur,Rapport_Annuel_steg_2025_fr | p. 17 | Table: Production par type d'equipement
+gen_steam_gwh,2025,417.1,GWh,Electricity generation — Turbines à Vapeur,Rapport_Annuel_steg_2025_fr | p. 17 | Table: Production par type d'equipement
+gen_wind_gwh,2024,336.9,GWh,Electricity generation — Eolien,Rapport_Annuel_steg_2025_fr | p. 17 | Table: Production par type d'equipement
+gen_wind_gwh,2025,259.0,GWh,Electricity generation — Eolien,Rapport_Annuel_steg_2025_fr | p. 17 | Table: Production par type d'equipement
+gen_hydro_gwh,2024,15.5,GWh,Electricity generation — Hydraulique,Rapport_Annuel_steg_2025_fr | p. 17 | Table: Production par type d'equipement
+gen_hydro_gwh,2025,13.1,GWh,Electricity generation — Hydraulique,Rapport_Annuel_steg_2025_fr | p. 17 | Table: Production par type d'equipement
+gen_solar_steg_gwh,2024,36.8,GWh,Electricity generation — Solaire photovoltaïque,Rapport_Annuel_steg_2025_fr | p. 17 | Table: Production par type d'equipement
+gen_solar_steg_gwh,2025,36.9,GWh,Electricity generation — Solaire photovoltaïque,Rapport_Annuel_steg_2025_fr | p. 17 | Table: Production par type d'equipement
+gen_solar_ipp_gwh,2024,36.2,GWh,Electricity generation — IPP solaire,Rapport_Annuel_steg_2025_fr | p. 17 | Table: Production par type d'equipement
+gen_solar_ipp_gwh,2025,81.0,GWh,Electricity generation — IPP solaire,Rapport_Annuel_steg_2025_fr | p. 17 | Table: Production par type d'equipement
+gen_national_gwh,2024,18658.4,GWh,Electricity generation — Total National,Rapport_Annuel_steg_2025_fr | p. 17 | Table: Production par type d'equipement
+gen_national_gwh,2025,19590.6,GWh,Electricity generation — Total National,Rapport_Annuel_steg_2025_fr | p. 17 | Table: Production par type d'equipement
+fuel_gas_ktep,2024,3519.4,ktep,Electricity generation — Gaz Naturel,Rapport_Annuel_steg_2025_fr | p. 17 | Table: Consommation de combustibles pour la production d'electricite
+fuel_gas_ktep,2025,3934.5,ktep,Electricity generation — Gaz Naturel,Rapport_Annuel_steg_2025_fr | p. 17 | Table: Consommation de combustibles pour la production d'electricite
+fuel_gasoil_ktep,2024,31.7,ktep,Electricity generation — Gas-oil,Rapport_Annuel_steg_2025_fr | p. 17 | Table: Consommation de combustibles pour la production d'electricite
+fuel_gasoil_ktep,2025,8.1,ktep,Electricity generation — Gas-oil,Rapport_Annuel_steg_2025_fr | p. 17 | Table: Consommation de combustibles pour la production d'electricite
+grid_injection_gwh,2019,20352.0,GWh,Electricity balance — L’énergie nationale injectée dans le réseau HT — Total,Rapport_Annuel_steg_2020_fr | p. 20 | Table: Bilan de l’energie emise
+grid_injection_gwh,2020,19791.0,GWh,Electricity balance — L’énergie nationale injectée dans le réseau HT — Total,Rapport_Annuel_steg_2020_fr | p. 20 | Table: Bilan de l’energie emise
+grid_injection_gwh,2024,22010.0,GWh,Electricity balance — L'énergie nationale injectée dans le réseau HT — Total,Rapport_Annuel_steg_2025_fr | p. 16 | Table: Bilan de l'energie injectee
+grid_injection_gwh,2025,22301.0,GWh,Electricity balance — L'énergie nationale injectée dans le réseau HT — Total,Rapport_Annuel_steg_2025_fr | p. 16 | Table: Bilan de l'energie injectee
+national_production_gwh,2024,18885.0,GWh,Electricity balance — Production nationale — Subtotal,Rapport_Annuel_steg_2025_fr | p. 16 | Table: Bilan de l'energie injectee
+national_production_gwh,2025,19812.0,GWh,Electricity balance — Production nationale — Subtotal,Rapport_Annuel_steg_2025_fr | p. 16 | Table: Bilan de l'energie injectee
+import_algeria_gwh,2024,2663.0,GWh,Electricity balance — Echanges + Achats SONELGAZ,Rapport_Annuel_steg_2025_fr | p. 16 | Table: Bilan de l'energie injectee
+import_algeria_gwh,2025,2319.0,GWh,Electricity balance — Echanges + Achats SONELGAZ,Rapport_Annuel_steg_2025_fr | p. 16 | Table: Bilan de l'energie injectee
+import_libya_gwh,2024,462.0,GWh,Electricity balance — Echanges + Achats GECOL,Rapport_Annuel_steg_2025_fr | p. 16 | Table: Bilan de l'energie injectee
+import_libya_gwh,2025,170.0,GWh,Electricity balance — Echanges + Achats GECOL,Rapport_Annuel_steg_2025_fr | p. 16 | Table: Bilan de l'energie injectee
+td_losses_gwh,2025,4243.0,GWh,Electricity balance — ELECTRICITE DISTRIBUEE — 2- PERTES TOTALES ( transport et distribution),Rapport_Annuel_steg_2025_fr | p. 7 | Table: Bilan electricite 2025
+billed_consumption_gwh,2025,18003.0,GWh,Electricity balance — ELECTRICITE DISTRIBUEE — 1.1 Consommation nationale — 1-CONSOMMATION FACTUREE > 1.1 Consommation nationale — 1-CONSOMMATION FACTUREE,Rapport_Annuel_steg_2025_fr | p. 7 | Table: Bilan electricite 2025
+peak_mw,2021,4472.0,MW,Electricity peak demand — Pointe électricité,Rapport_Annuel_steg_2025_fr | p. 9 | Figure: Evolution de la pointe electricite
+peak_mw,2022,4677.0,MW,Electricity peak demand — Pointe électricité,Rapport_Annuel_steg_2025_fr | p. 9 | Figure: Evolution de la pointe electricite
+peak_mw,2023,4825.0,MW,Electricity peak demand — Pointe électricité,Rapport_Annuel_steg_2025_fr | p. 9 | Figure: Evolution de la pointe electricite
+peak_mw,2024,4888.0,MW,Electricity peak demand — Pointe électricité,Rapport_Annuel_steg_2025_fr | p. 9 | Figure: Evolution de la pointe electricite
+peak_mw,2025,4837.0,MW,Electricity peak demand — Pointe électricité,Rapport_Annuel_steg_2025_fr | p. 9 | Figure: Evolution de la pointe electricite

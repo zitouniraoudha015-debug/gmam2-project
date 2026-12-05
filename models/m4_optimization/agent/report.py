@@ -8,6 +8,8 @@ to the human.
 """
 from __future__ import annotations
 
+from ..scenarios.schema import DEFAULT_START_YEAR
+
 import json
 
 from ..operations.schema import OP_OBJECTIVE_LABELS
@@ -54,7 +56,7 @@ def build_understanding(intent: dict, questions: list[dict]) -> dict:
         data = ["M1 monthly demand forecast", "2024 reference fleet", "technology and unit parameters"]
     else:
         objectives = [OBJECTIVE_LABELS[o] for o in intent.get("objectives", [])]
-        horizon = f"{intent.get('start_year') or 2025}-{intent.get('end_year') or 2040}"
+        horizon = f"{intent.get('start_year') or DEFAULT_START_YEAR}-{intent.get('end_year') or 2040}"
         variables = ["new capacity commissioned per technology and year (MW)", "monthly generation by technology (GWh)",
                      "monthly imports (GWh)"]
         resources = ["existing fleet (2024 reference minus retirements)"]

@@ -1,0 +1,226 @@
+date,production_gwh_clean,data_flag,provenance_flag,data_note,source,raw_row
+2007-10-01,1051.4,ok,ok,,"INS, Bulletin Mensuel de Statistiques (novembre 2008)",2
+2007-11-01,1021.3,ok,ok,,"INS, Bulletin Mensuel de Statistiques (novembre 2008)",3
+2007-12-01,1079.6,ok,ok,,"INS, Bulletin Mensuel de Statistiques (novembre 2008)",4
+2008-01-01,1090.2,ok,ok,,"INS, Bulletin Mensuel de Statistiques (février 2009) ; INS, Bulletin Mensuel de Statistiques (novembre 2008)",5
+2008-02-01,982.8,ok,ok,,"INS, Bulletin Mensuel de Statistiques (février 2009) ; INS, Bulletin Mensuel de Statistiques (novembre 2008)",6
+2008-03-01,1034.8,ok,ok,,"INS, Bulletin Mensuel de Statistiques (février 2009) ; INS, Bulletin Mensuel de Statistiques (novembre 2008)",7
+2008-04-01,1017.3,ok,ok,,"INS, Bulletin Mensuel de Statistiques (février 2009) ; INS, Bulletin Mensuel de Statistiques (novembre 2008)",8
+2008-05-01,1096.7,ok,ok,,"INS, Bulletin Mensuel de Statistiques (février 2009) ; INS, Bulletin Mensuel de Statistiques (novembre 2008)",9
+2008-06-01,1181.9,ok,ok,,"INS, Bulletin Mensuel de Statistiques (février 2009) ; INS, Bulletin Mensuel de Statistiques (novembre 2008)",10
+2008-07-01,1429.5,ok,ok,,"INS, Bulletin Mensuel de Statistiques (février 2009) ; INS, Bulletin Mensuel de Statistiques (novembre 2008)",11
+2008-08-01,1407.2,ok,ok,,"INS, Bulletin Mensuel de Statistiques (février 2009) ; INS, Bulletin Mensuel de Statistiques (novembre 2008)",12
+2008-09-01,1227.9,ok,ok,,"INS, Bulletin Mensuel de Statistiques (février 2009) ; INS, Bulletin Mensuel de Statistiques (novembre 2008) ; INS, Bulletin Mensuel de Statistiques (octobre 2009)",13
+2008-10-01,1064.9,ok,ok,,"INS, Bulletin Mensuel de Statistiques (février 2009) ; INS, Bulletin Mensuel de Statistiques (novembre 2008) ; INS, Bulletin Mensuel de Statistiques (octobre 2009)",14
+2008-11-01,1015.5,ok,ok,,"INS, Bulletin Mensuel de Statistiques (février 2009) ; INS, Bulletin Mensuel de Statistiques (octobre 2009)",15
+2008-12-01,1096.6,ok,ok,,"INS, Bulletin Mensuel de Statistiques (février 2009) ; INS, Bulletin Mensuel de Statistiques (octobre 2009)",16
+2009-01-01,1111.6,ok,ok,,"INS, Bulletin Mensuel de Statistiques (février 2009) ; INS, Bulletin Mensuel de Statistiques (octobre 2009)",17
+2009-02-01,1022.9,ok,ok,,"INS, Bulletin Mensuel de Statistiques (octobre 2009)",18
+2009-03-01,1043.8,ok,ok,,"INS, Bulletin Mensuel de Statistiques (octobre 2009)",19
+2009-04-01,999.2,ok,ok,,"INS, Bulletin Mensuel de Statistiques (octobre 2009)",20
+2009-05-01,1090.1,ok,ok,,"INS, Bulletin Mensuel de Statistiques (octobre 2009)",21
+2009-06-01,1246.8,ok,ok,,"INS, Bulletin Mensuel de Statistiques (octobre 2009)",22
+2009-07-01,1527.7,ok,ok,,"INS, Bulletin Mensuel de Statistiques (octobre 2009)",23
+2009-08-01,1522.4,ok,ok,,"INS, Bulletin Mensuel de Statistiques (octobre 2009) ; INS, Bulletin Mensuel de Statistiques (septembre 2010)",24
+2009-09-01,1197.4,ok,ok,,"INS, Bulletin Mensuel de Statistiques (octobre 2009) ; INS, Bulletin Mensuel de Statistiques (septembre 2010)",25
+2009-10-01,1120.1,ok,ok,,"INS, Bulletin Mensuel de Statistiques (septembre 2010)",26
+2009-11-01,1042.1,ok,ok,,"INS, Bulletin Mensuel de Statistiques (septembre 2010)",27
+2009-12-01,1156.6,ok,ok,,"INS, Bulletin Mensuel de Statistiques (septembre 2010)",28
+2010-01-01,1152.9,ok,ok,,"INS, Bulletin Mensuel de Statistiques (septembre 2010)",29
+2010-02-01,1028.6,ok,ok,,"INS, Bulletin Mensuel de Statistiques (septembre 2010)",30
+2010-03-01,1126.8,ok,ok,,"INS, Bulletin Mensuel de Statistiques (septembre 2010)",31
+2010-04-01,1094.4,ok,ok,,"INS, Bulletin Mensuel de Statistiques (septembre 2010)",32
+2010-05-01,1176.6,ok,ok,,"INS, Bulletin Mensuel de Statistiques (septembre 2010)",33
+2010-06-01,1292.9,ok,ok,,"INS, Bulletin Mensuel de Statistiques (août 2011) ; INS, Bulletin Mensuel de Statistiques (septembre 2010)",34
+2010-07-01,1579.7,ok,ok,,"INS, Bulletin Mensuel de Statistiques (août 2011) ; INS, Bulletin Mensuel de Statistiques (septembre 2010)",35
+2010-08-01,1547.4,ok,ok,,"INS, Bulletin Mensuel de Statistiques (août 2011) ; INS, Bulletin Mensuel de Statistiques (septembre 2010)",36
+2010-09-01,1260.9,ok,ok,,"INS, Bulletin Mensuel de Statistiques (août 2011)",37
+2010-10-01,1219.5,ok,ok,,"INS, Bulletin Mensuel de Statistiques (août 2011)",38
+2010-11-01,1086.1,ok,ok,,"INS, Bulletin Mensuel de Statistiques (août 2011)",39
+2010-12-01,1229.1,ok,ok,,"INS, Bulletin Mensuel de Statistiques (août 2011)",40
+2011-01-01,1152.9,ok,ok,,"INS, Bulletin Mensuel de Statistiques (août 2011)",41
+2011-02-01,1050.7,ok,ok,,"INS, Bulletin Mensuel de Statistiques (août 2011)",42
+2011-03-01,1160.6,ok,ok,,"INS, Bulletin Mensuel de Statistiques (août 2011)",43
+2011-04-01,1130.6,ok,ok,,"INS, Bulletin Mensuel de Statistiques (août 2011)",44
+2011-05-01,1196.4,ok,ok,,"INS, Bulletin Mensuel de Statistiques (août 2011)",45
+2011-06-01,1307.9,ok,ok,,"INS, Bulletin Mensuel de Statistiques (août 2011) ; INS, Bulletin Mensuel de Statistiques (juillet 2012)",46
+2011-07-01,1615.4,ok,ok,,"INS, Bulletin Mensuel de Statistiques (juillet 2012)",47
+2011-08-01,1562.0,ok,ok,,"INS, Bulletin Mensuel de Statistiques (juillet 2012)",48
+2011-09-01,1432.2,ok,ok,,"INS, Bulletin Mensuel de Statistiques (juillet 2012)",49
+2011-10-01,1237.9,ok,ok,,"INS, Bulletin Mensuel de Statistiques (juillet 2012)",50
+2011-11-01,1121.1,ok,ok,,"INS, Bulletin Mensuel de Statistiques (juillet 2012)",51
+2011-12-01,1239.2,ok,ok,,"INS, Bulletin Mensuel de Statistiques (juillet 2012)",52
+2012-01-01,1320.7,ok,ok,,"INS, Bulletin Mensuel de Statistiques (juillet 2012)",53
+2012-02-01,1254.6,ok,ok,,"INS, Bulletin Mensuel de Statistiques (juillet 2012)",54
+2012-03-01,1208.8,ok,ok,,"INS, Bulletin Mensuel de Statistiques (juillet 2012)",55
+2012-04-01,1184.2,ok,ok,,"INS, Bulletin Mensuel de Statistiques (juillet 2012)",56
+2012-05-01,1287.7,ok,ok,,"INS, Bulletin Mensuel de Statistiques (juillet 2012) ; INS, Bulletin Mensuel de Statistiques (juin 2013)",57
+2012-06-01,1530.8,ok,ok,,"INS, Bulletin Mensuel de Statistiques (juillet 2012) ; INS, Bulletin Mensuel de Statistiques (juin 2013)",58
+2012-07-01,1812.7,ok,ok,,"INS, Bulletin Mensuel de Statistiques (juin 2013)",59
+2012-08-01,1858.6,ok,ok,,"INS, Bulletin Mensuel de Statistiques (juin 2013)",60
+2012-09-01,1432.7,ok,ok,,"INS, Bulletin Mensuel de Statistiques (juin 2013)",61
+2012-10-01,1331.9,ok,ok,,"INS, Bulletin Mensuel de Statistiques (juin 2013)",62
+2012-11-01,1221.4,ok,ok,,"INS, Bulletin Mensuel de Statistiques (juin 2013)",63
+2012-12-01,1337.4,ok,ok,,"INS, Bulletin Mensuel de Statistiques (juin 2013)",64
+2013-01-01,1349.0,ok,ok,,"INS, Bulletin Mensuel de Statistiques (juin 2013)",65
+2013-02-01,1235.2,ok,ok,,"INS, Bulletin Mensuel de Statistiques (juin 2013)",66
+2013-03-01,1294.4,ok,ok,,"INS, Bulletin Mensuel de Statistiques (juin 2013) ; INS, Bulletin Mensuel de Statistiques (mai 2014)",67
+2013-04-01,1242.6,ok,ok,,"INS, Bulletin Mensuel de Statistiques (juin 2013) ; INS, Bulletin Mensuel de Statistiques (mai 2014)",68
+2013-05-01,1339.9,ok,ok,,"INS, Bulletin Mensuel de Statistiques (juin 2013) ; INS, Bulletin Mensuel de Statistiques (mai 2014)",69
+2013-06-01,1431.0,ok,ok,,"INS, Bulletin Mensuel de Statistiques (mai 2014)",70
+2013-07-01,1765.9,ok,ok,,"INS, Bulletin Mensuel de Statistiques (mai 2014)",71
+2013-08-01,1729.7,ok,ok,,"INS, Bulletin Mensuel de Statistiques (avril 2015) ; INS, Bulletin Mensuel de Statistiques (mai 2014)",72
+2013-09-01,1491.6,ok,ok,,"INS, Bulletin Mensuel de Statistiques (avril 2015) ; INS, Bulletin Mensuel de Statistiques (mai 2014)",73
+2013-10-01,1423.9,ok,ok,,"INS, Bulletin Mensuel de Statistiques (avril 2015) ; INS, Bulletin Mensuel de Statistiques (mai 2014)",74
+2013-11-01,1266.5,ok,ok,,"INS, Bulletin Mensuel de Statistiques (avril 2015) ; INS, Bulletin Mensuel de Statistiques (mai 2014)",75
+2013-12-01,1400.6,ok,ok,,"INS, Bulletin Mensuel de Statistiques (avril 2015) ; INS, Bulletin Mensuel de Statistiques (mai 2014)",76
+2014-01-01,1370.1,ok,ok,,"INS, Bulletin Mensuel de Statistiques (avril 2015) ; INS, Bulletin Mensuel de Statistiques (mai 2014)",77
+2014-02-01,1225.3,ok,ok,,"INS, Bulletin Mensuel de Statistiques (avril 2015) ; INS, Bulletin Mensuel de Statistiques (mai 2014)",78
+2014-03-01,1311.9,ok,ok,,"INS, Bulletin Mensuel de Statistiques (avril 2015) ; INS, Bulletin Mensuel de Statistiques (mai 2014)",79
+2014-04-01,1272.0,ok,ok,,"INS, Bulletin Mensuel de Statistiques (avril 2015)",80
+2014-05-01,1372.1,ok,ok,,"INS, Bulletin Mensuel de Statistiques (avril 2015)",81
+2014-06-01,1537.5,ok,ok,,"INS, Bulletin Mensuel de Statistiques (avril 2015)",82
+2014-07-01,1777.5,ok,ok,,"INS, Bulletin Mensuel de Statistiques (avril 2015)",83
+2014-08-01,1875.9,ok,ok,,"INS, Bulletin Mensuel de Statistiques (avril 2015)",84
+2014-09-01,1742.0,ok,ok,,"INS, Bulletin Mensuel de Statistiques (février 2017) ; INS, Bulletin Mensuel de Statistiques (mars 2016)",85
+2014-10-01,1426.9,ok,ok,,"INS, Bulletin Mensuel de Statistiques (février 2017) ; INS, Bulletin Mensuel de Statistiques (mars 2016)",86
+2014-11-01,1290.1,ok,ok,,"INS, Bulletin Mensuel de Statistiques (février 2017) ; INS, Bulletin Mensuel de Statistiques (mars 2016)",87
+2014-12-01,1413.2,ok,ok,,"INS, Bulletin Mensuel de Statistiques (février 2017) ; INS, Bulletin Mensuel de Statistiques (mars 2016)",88
+2015-01-01,1436.5,ok,ok,,"INS, Bulletin Mensuel de Statistiques (février 2017) ; INS, Bulletin Mensuel de Statistiques (mars 2016)",89
+2015-02-01,1329.4,ok,ok,,"INS, Bulletin Mensuel de Statistiques (février 2017) ; INS, Bulletin Mensuel de Statistiques (mars 2016)",90
+2015-03-01,1373.3,ok,ok,,"INS, Bulletin Mensuel de Statistiques (février 2017) ; INS, Bulletin Mensuel de Statistiques (mars 2016)",91
+2015-04-01,1311.2,ok,ok,,"INS, Bulletin Mensuel de Statistiques (février 2017) ; INS, Bulletin Mensuel de Statistiques (mars 2016)",92
+2015-05-01,1437.7,ok,ok,,"INS, Bulletin Mensuel de Statistiques (février 2017) ; INS, Bulletin Mensuel de Statistiques (mars 2016)",93
+2015-06-01,1578.3,ok,ok,,"INS, Bulletin Mensuel de Statistiques (février 2017) ; INS, Bulletin Mensuel de Statistiques (mars 2016)",94
+2015-07-01,1932.1,ok,ok,,"INS, Bulletin Mensuel de Statistiques (février 2017) ; INS, Bulletin Mensuel de Statistiques (mars 2016)",95
+2015-08-01,1969.4,ok,ok,,"INS, Bulletin Mensuel de Statistiques (février 2017) ; INS, Bulletin Mensuel de Statistiques (mars 2016)",96
+2015-09-01,1637.7,ok,ok,,"INS, Bulletin Mensuel de Statistiques (février 2017) ; INS, Bulletin Mensuel de Statistiques (mars 2016)",97
+2015-10-01,1416.0,ok,source_missing,,—,98
+2015-11-01,1280.7,ok,source_missing,,—,99
+2015-12-01,1463.7,ok,source_missing,,—,100
+2016-01-01,1432.2,ok,source_missing,,—,101
+2016-02-01,1327.3,ok,source_missing,,—,102
+2016-03-01,1425.4,ok,source_missing,,—,103
+2016-04-01,1357.0,ok,source_missing,,—,104
+2016-05-01,1460.2,ok,source_missing,,—,105
+2016-06-01,1633.5,ok,source_missing,,—,106
+2016-07-01,1873.3,ok,ok,,"INS, Bulletin Mensuel de Statistiques (octobre 2017)",107
+2016-08-01,1896.1,ok,ok,,"INS, Bulletin Mensuel de Statistiques (octobre 2017)",108
+2016-09-01,1557.0,ok,ok,,"INS, Bulletin Mensuel de Statistiques (octobre 2017)",109
+2016-10-01,1461.8,ok,ok,,"INS, Bulletin Mensuel de Statistiques (octobre 2017)",110
+2016-11-01,1340.0,ok,ok,,"INS, Bulletin Mensuel de Statistiques (octobre 2017)",111
+2016-12-01,1379.2,ok,ok,,"INS, Bulletin Mensuel de Statistiques (janvier 2018) ; INS, Bulletin Mensuel de Statistiques (octobre 2017)",112
+2017-01-01,1535.1,ok,ok,,"INS, Bulletin Mensuel de Statistiques (janvier 2018) ; INS, Bulletin Mensuel de Statistiques (octobre 2017)",113
+2017-02-01,1318.7,ok,ok,,"INS, Bulletin Mensuel de Statistiques (janvier 2018) ; INS, Bulletin Mensuel de Statistiques (octobre 2017)",114
+2017-03-01,1399.9,ok,ok,,"INS, Bulletin Mensuel de Statistiques (janvier 2018) ; INS, Bulletin Mensuel de Statistiques (octobre 2017)",115
+2017-04-01,1334.9,ok,ok,,"INS, Bulletin Mensuel de Statistiques (janvier 2018) ; INS, Bulletin Mensuel de Statistiques (octobre 2017)",116
+2017-05-01,1510.4,ok,ok,,"INS, Bulletin Mensuel de Statistiques (janvier 2018) ; INS, Bulletin Mensuel de Statistiques (octobre 2017)",117
+2017-06-01,1670.5,ok,ok,,"INS, Bulletin Mensuel de Statistiques (janvier 2018) ; INS, Bulletin Mensuel de Statistiques (octobre 2017)",118
+2017-07-01,2077.2,ok,ok,,"INS, Bulletin Mensuel de Statistiques (janvier 2018) ; INS, Bulletin Mensuel de Statistiques (octobre 2017)",119
+2017-08-01,2124.4,ok,ok,,"INS, Bulletin Mensuel de Statistiques (janvier 2018)",120
+2017-09-01,1640.4,ok,ok,,"INS, Bulletin Mensuel de Statistiques (janvier 2018)",121
+2017-10-01,1422.8,ok,ok,,"INS, Bulletin Mensuel de Statistiques (janvier 2018)",122
+2017-11-01,1381.6,ok,ok,,"INS, Bulletin Mensuel de Statistiques (décembre 2018) ; INS, Bulletin Mensuel de Statistiques (janvier 2018)",123
+2017-12-01,1558.0,ok,ok,,"INS, Bulletin Mensuel de Statistiques (décembre 2018) ; INS, Bulletin Mensuel de Statistiques (janvier 2018)",124
+2018-01-01,1523.0,ok,ok,,"INS, Bulletin Mensuel de Statistiques (décembre 2018)",125
+2018-02-01,1403.8,ok,ok,,"INS, Bulletin Mensuel de Statistiques (décembre 2018)",126
+2018-03-01,1440.1,ok,ok,,"INS, Bulletin Mensuel de Statistiques (décembre 2018)",127
+2018-04-01,1389.2,ok,ok,,"INS, Bulletin Mensuel de Statistiques (décembre 2018)",128
+2018-05-01,1472.7,ok,ok,,"INS, Bulletin Mensuel de Statistiques (décembre 2018)",129
+2018-06-01,1623.0,ok,ok,,"INS, Bulletin Mensuel de Statistiques (décembre 2018)",130
+2018-07-01,2261.1,ok,ok,,"INS, Bulletin Mensuel de Statistiques (décembre 2018)",131
+2018-08-01,1876.5,ok,ok,,"INS, Bulletin Mensuel de Statistiques (décembre 2018)",132
+2018-09-01,1794.1,ok,ok,,"INS, Bulletin Mensuel de Statistiques (décembre 2018)",133
+2018-10-01,1434.7,ok,ok,,"INS, Bulletin Mensuel de Statistiques (décembre 2018) ; INS, Bulletin Mensuel de Statistiques (novembre 2019)",134
+2018-11-01,1366.6,ok,ok,,"INS, Bulletin Mensuel de Statistiques (décembre 2018) ; INS, Bulletin Mensuel de Statistiques (novembre 2019)",135
+2018-12-01,1486.9,ok,ok,,"INS, Bulletin Mensuel de Statistiques (novembre 2019)",136
+2019-01-01,1617.5,ok,ok,,"INS, Bulletin Mensuel de Statistiques (novembre 2019)",137
+2019-02-01,1444.1,ok,ok,,"INS, Bulletin Mensuel de Statistiques (novembre 2019)",138
+2019-03-01,1456.5,ok,ok,,"INS, Bulletin Mensuel de Statistiques (novembre 2019)",139
+2019-04-01,1355.6,ok,ok,,"INS, Bulletin Mensuel de Statistiques (novembre 2019)",140
+2019-05-01,1451.6,ok,ok,,"INS, Bulletin Mensuel de Statistiques (novembre 2019)",141
+2019-06-01,1811.7,ok,ok,,"INS, Bulletin Mensuel de Statistiques (novembre 2019)",142
+2019-07-01,2360.1,ok,ok,,"INS, Bulletin Mensuel de Statistiques (novembre 2019)",143
+2019-08-01,2316.9,ok,ok,,"INS, Bulletin Mensuel de Statistiques (novembre 2019)",144
+2019-09-01,1816.7,ok,ok,,"INS, Bulletin Mensuel de Statistiques (novembre 2019) ; INS, Bulletin Mensuel de Statistiques (octobre 2020)",145
+2019-10-01,1564.7,ok,ok,,"INS, Bulletin Mensuel de Statistiques (novembre 2019) ; INS, Bulletin Mensuel de Statistiques (octobre 2020)",146
+2019-11-01,1383.6,ok,ok,,"INS, Bulletin Mensuel de Statistiques (octobre 2020)",147
+2019-12-01,1501.2,ok,ok,,"INS, Bulletin Mensuel de Statistiques (octobre 2020)",148
+2020-01-01,1591.8,ok,ok,,"INS, Bulletin Mensuel de Statistiques (octobre 2020)",149
+2020-02-01,1516.6,ok,ok,,"INS, Bulletin Mensuel de Statistiques (octobre 2020)",150
+2020-03-01,1407.3,ok,ok,,"INS, Bulletin Mensuel de Statistiques (octobre 2020)",151
+2020-04-01,1167.6,ok,ok,,"INS, Bulletin Mensuel de Statistiques (octobre 2020)",152
+2020-05-01,1490.7,ok,ok,,"INS, Bulletin Mensuel de Statistiques (octobre 2020)",153
+2020-06-01,1762.7,ok,ok,,"INS, Bulletin Mensuel de Statistiques (octobre 2020)",154
+2020-07-01,2193.8,ok,ok,,"INS, Bulletin Mensuel de Statistiques (octobre 2020)",155
+2020-08-01,2340.5,ok,ok,,"INS, Bulletin Mensuel de Statistiques (octobre 2020) ; INS, Bulletin Mensuel de Statistiques (septembre 2021)",156
+2020-09-01,1706.1,ok,ok,,"INS, Bulletin Mensuel de Statistiques (octobre 2020) ; INS, Bulletin Mensuel de Statistiques (septembre 2021)",157
+2020-10-01,1476.9,ok,ok,,"INS, Bulletin Mensuel de Statistiques (septembre 2021)",158
+2020-11-01,1391.9,ok,ok,,"INS, Bulletin Mensuel de Statistiques (septembre 2021)",159
+2020-12-01,1532.0,ok,ok,,"INS, Bulletin Mensuel de Statistiques (septembre 2021)",160
+2021-01-01,1609.4,ok,ok,,"INS, Bulletin Mensuel de Statistiques (septembre 2021)",161
+2021-02-01,1444.2,ok,ok,,"INS, Bulletin Mensuel de Statistiques (septembre 2021)",162
+2021-03-01,1563.1,ok,ok,,"INS, Bulletin Mensuel de Statistiques (septembre 2021)",163
+2021-04-01,1483.8,ok,ok,,"INS, Bulletin Mensuel de Statistiques (septembre 2021)",164
+2021-05-01,1520.0,ok,ok,,"INS, Bulletin Mensuel de Statistiques (septembre 2021)",165
+2021-06-01,1738.8,ok,ok,,"INS, Bulletin Mensuel de Statistiques (septembre 2021)",166
+2021-07-01,2116.8,ok,ok,,"INS, Bulletin Mensuel de Statistiques (août 2022) ; INS, Bulletin Mensuel de Statistiques (septembre 2021)",167
+2021-08-01,2257.5,ok,ok,,"INS, Bulletin Mensuel de Statistiques (août 2022) ; INS, Bulletin Mensuel de Statistiques (septembre 2021)",168
+2021-09-01,1797.1,ok,ok,,"INS, Bulletin Mensuel de Statistiques (août 2022)",169
+2021-10-01,1463.2,ok,ok,,"INS, Bulletin Mensuel de Statistiques (août 2022)",170
+2021-11-01,1442.2,ok,ok,,"INS, Bulletin Mensuel de Statistiques (août 2022)",171
+2021-12-01,1485.9,ok,ok,,"INS, Bulletin Mensuel de Statistiques (août 2022)",172
+2022-01-01,1486.1,ok,ok,,"INS, Bulletin Mensuel de Statistiques (août 2022)",173
+2022-02-01,1296.3,ok,ok,,"INS, Bulletin Mensuel de Statistiques (août 2022)",174
+2022-03-01,1416.2,ok,ok,,"INS, Bulletin Mensuel de Statistiques (août 2022)",175
+2022-04-01,1421.2,ok,ok,,"INS, Bulletin Mensuel de Statistiques (août 2022)",176
+2022-05-01,1516.1,ok,ok,,"INS, Bulletin Mensuel de Statistiques (août 2022)",177
+2022-06-01,1891.2,ok,ok,,"INS, Bulletin Mensuel de Statistiques (août 2022)",178
+2022-07-01,2171.6,ok,ok,,"INS, Bulletin Mensuel de Statistiques (août 2022)",179
+2022-08-01,2203.8,ok,ok,,"INS, Bulletin Mensuel de Statistiques (septembre 2023)",180
+2022-09-01,1851.2,ok,ok,,"INS, Bulletin Mensuel de Statistiques (septembre 2023)",181
+2022-10-01,1411.3,ok,ok,,"INS, Bulletin Mensuel de Statistiques (septembre 2023)",182
+2022-11-01,1280.0,ok,ok,,"INS, Bulletin Mensuel de Statistiques (septembre 2023)",183
+2022-12-01,1343.6,ok,ok,,"INS, Bulletin Mensuel de Statistiques (septembre 2023)",184
+2023-01-01,1515.7,ok,ok,,"INS, Bulletin Mensuel de Statistiques (septembre 2023)",185
+2023-02-01,1348.5,ok,ok,,"INS, Bulletin Mensuel de Statistiques (septembre 2023)",186
+2023-03-01,1400.4,ok,ok,,"INS, Bulletin Mensuel de Statistiques (septembre 2023)",187
+2023-04-01,1282.7,ok,ok,,"INS, Bulletin Mensuel de Statistiques (septembre 2023)",188
+2023-05-01,1282.7,ok,ok,,"INS, Bulletin Mensuel de Statistiques (septembre 2023)",189
+2023-06-01,1544.0,ok,ok,,"INS, Bulletin Mensuel de Statistiques (septembre 2023)",190
+2023-07-01,2497.0,ok,ok,,"INS, Bulletin Mensuel de Statistiques (août 2024) ; INS, Bulletin Mensuel de Statistiques (septembre 2023)",191
+2023-08-01,2189.0,ok,ok,,"INS, Bulletin Mensuel de Statistiques (août 2024) ; INS, Bulletin Mensuel de Statistiques (septembre 2023)",192
+2023-09-01,1852.8,ok,ok,,"INS, Bulletin Mensuel de Statistiques (août 2024)",193
+2023-10-01,1583.8,ok,ok,,"INS, Bulletin Mensuel de Statistiques (août 2024)",194
+2023-11-01,1290.3,ok,ok,,"INS, Bulletin Mensuel de Statistiques (août 2024)",195
+2023-12-01,1328.4,ok,ok,,"INS, Bulletin Mensuel de Statistiques (août 2024)",196
+2024-01-01,1393.2,ok,ok,,"INS, Bulletin Mensuel de Statistiques (août 2024)",197
+2024-02-01,1246.0,ok,ok,,"INS, Bulletin Mensuel de Statistiques (août 2024)",198
+2024-03-01,1381.8,ok,ok,,"INS, Bulletin Mensuel de Statistiques (août 2024)",199
+2024-04-01,1298.4,ok,ok,,"INS, Bulletin Mensuel de Statistiques (août 2024)",200
+2024-05-01,1417.5,ok,ok,,"INS, Bulletin Mensuel de Statistiques (août 2024)",201
+2024-06-01,1710.2,ok,ok,,"INS, Bulletin Mensuel de Statistiques (août 2024) ; INS, Bulletin Mensuel de Statistiques (juillet 2025)",202
+2024-07-01,2245.7,ok,ok,,"INS, Bulletin Mensuel de Statistiques (août 2024) ; INS, Bulletin Mensuel de Statistiques (juillet 2025)",203
+2024-08-01,2297.7,ok,ok,,"INS, Bulletin Mensuel de Statistiques (juillet 2025)",204
+2024-09-01,1709.1,ok,ok,,"INS, Bulletin Mensuel de Statistiques (juillet 2025)",205
+2024-10-01,1410.1,ok,ok,,"INS, Bulletin Mensuel de Statistiques (juillet 2025)",206
+2024-11-01,1174.2,ok,ok,,"INS, Bulletin Mensuel de Statistiques (juillet 2025)",207
+2024-12-01,1372.4,ok,ok,,"INS, Bulletin Mensuel de Statistiques (juillet 2025)",208
+2025-01-01,1441.3,ok,ok,,"INS, Bulletin Mensuel de Statistiques (juillet 2025)",209
+2025-02-01,1240.0,ok,ok,,"INS, Bulletin Mensuel de Statistiques (juillet 2025)",210
+2025-03-01,1336.9,ok,ok,,"INS, Bulletin Mensuel de Statistiques (avril 2026) ; INS, Bulletin Mensuel de Statistiques (juillet 2025)",211
+2025-04-01,1289.4,ok,ok,,"INS, Bulletin Mensuel de Statistiques (avril 2026) ; INS, Bulletin Mensuel de Statistiques (juillet 2025)",212
+2025-05-01,1394.8,ok,ok,,"INS, Bulletin Mensuel de Statistiques (avril 2026) ; INS, Bulletin Mensuel de Statistiques (juillet 2025)",213
+2025-06-01,1898.6,ok,ok,,"INS, Bulletin Mensuel de Statistiques (avril 2026) ; INS, Bulletin Mensuel de Statistiques (juillet 2025) ; INS, Bulletin Mensuel de Statistiques (juillet 2026)",214
+2025-07-01,2471.4,ok,ok,,"INS, Bulletin Mensuel de Statistiques (avril 2026) ; INS, Bulletin Mensuel de Statistiques (juillet 2026)",215
+2025-08-01,2264.1,ok,ok,,"INS, Bulletin Mensuel de Statistiques (avril 2026) ; INS, Bulletin Mensuel de Statistiques (juillet 2026)",216
+2025-09-01,1873.0,ok,ok,,"INS, Bulletin Mensuel de Statistiques (avril 2026) ; INS, Bulletin Mensuel de Statistiques (juillet 2026)",217
+2025-10-01,1473.4,ok,ok,,"INS, Bulletin Mensuel de Statistiques (avril 2026) ; INS, Bulletin Mensuel de Statistiques (juillet 2026)",218
+2025-11-01,1387.6,ok,ok,,"INS, Bulletin Mensuel de Statistiques (avril 2026) ; INS, Bulletin Mensuel de Statistiques (juillet 2026)",219
+2025-12-01,1498.8,ok,ok,,"INS, Bulletin Mensuel de Statistiques (avril 2026) ; INS, Bulletin Mensuel de Statistiques (juillet 2026)",220
+2026-01-01,1529.0,ok,ok,,"INS, Bulletin Mensuel de Statistiques (avril 2026) ; INS, Bulletin Mensuel de Statistiques (juillet 2026)",221
+2026-02-01,1344.9,ok,ok,,"INS, Bulletin Mensuel de Statistiques (avril 2026) ; INS, Bulletin Mensuel de Statistiques (juillet 2026)",222
+2026-03-01,1378.2,ok,ok,,"INS, Bulletin Mensuel de Statistiques (avril 2026) ; INS, Bulletin Mensuel de Statistiques (juillet 2026)",223
+2026-04-01,1345.4,ok,ok,,"INS, Bulletin Mensuel de Statistiques (juillet 2026)",224
+2026-05-01,1400.3,ok,ok,,"INS, Bulletin Mensuel de Statistiques (juillet 2026)",225
+2026-06-01,1810.7,ok,ok,,"INS, Bulletin Mensuel de Statistiques (juillet 2026)",226
