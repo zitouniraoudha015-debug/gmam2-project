@@ -7,8 +7,8 @@ from datetime import date
 from pathlib import Path
 import pandas as pd
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from dotenv import load_dotenv
-load_dotenv()
+from src.config.paths import SCRAPED_DIR, load_diagnostic_env
+load_diagnostic_env()
 import mediacloud.api as mca
 
 COLLECTION = [34412348]                      # Tunisia - National (found by the earlier probe)
@@ -29,6 +29,6 @@ for y in range(2008, date.today().year + 1):
         rows.append({"year": y, "all_stories": None, "topical_stories": None, "error": f"{type(e).__name__}: {str(e)[:80]}"})
     print(rows[-1]); time.sleep(1)
 df = pd.DataFrame(rows)
-Path("data/processed").mkdir(parents=True, exist_ok=True)
-df.to_csv("data/processed/mediacloud_coverage_by_year.csv", index=False)
+SCRAPED_DIR.mkdir(parents=True, exist_ok=True)
+df.to_csv(SCRAPED_DIR / "mediacloud_coverage_by_year.csv", index=False)
 print("\nwrote data/processed/mediacloud_coverage_by_year.csv")

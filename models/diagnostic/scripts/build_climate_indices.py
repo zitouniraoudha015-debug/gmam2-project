@@ -8,23 +8,28 @@ from pathlib import Path
 from datetime import date
 import pandas as pd
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from src.config.paths import RAW_DIR, SCRAPED_DIR, acquisition_session, load_diagnostic_env
 from src.acquisition.climate.open_meteo import fetch_open_meteo_historical
 from src.acquisition.climate.nasa_power import fetch_nasa_power_daily
 from src.feature_engineering.climate_indices import LOCATIONS, monthly_by_location, national_index, cross_check
 from src.fetch.retry import retry_acquisition
 
+load_diagnostic_env()
 start = sys.argv[1] if len(sys.argv) > 1 else "1991-01-01"
 end = date.today().isoformat()
-out = Path("data/processed"); out.mkdir(parents=True, exist_ok=True)
-raw = Path("data/raw/climate"); raw.mkdir(parents=True, exist_ok=True)
+out = SCRAPED_DIR; out.mkdir(parents=True, exist_ok=True)
+raw = RAW_DIR / "climate"; raw.mkdir(parents=True, exist_ok=True)
 res, complete = {}, True
+session = None
 for name, fn in (("open_meteo", fetch_open_meteo_historical), ("nasa_power", fetch_nasa_power_daily)):
     frames, missing = [], []
     for loc, (lat, lon, _) in LOCATIONS.items():
         cache = raw / f"{name}_{loc}_{start}.csv"
         if cache.exists():
             df = pd.read_csv(cache); print(f"{name:11s} {loc:7s} CACHED    {len(df):6d} days"); frames.append(df); continue
-        r = retry_acquisition(fn, lat, lon, start, end, location=loc, attempts=2, wait=60)
+        if session is None:
+            session = acquisition_session()
+        r = retry_acquisition(fn, lat, lon, start, end, location=loc, session=session, attempts=2, wait=60)
         print(f"{name:11s} {loc:7s} {r.status.value:9s} {len(r.records):6d} days", r.error_message or "", *r.warnings[:1])
         if r.records:
             df = pd.DataFrame(r.records); df.to_csv(cache, index=False); frames.append(df)

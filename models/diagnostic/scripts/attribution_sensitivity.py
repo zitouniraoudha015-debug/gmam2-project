@@ -6,17 +6,18 @@ import sys
 from pathlib import Path
 import pandas as pd
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from src.config.paths import SCRAPED_DIR, stl_files
 from src.event_analysis.anomaly_windows import load_anomaly_list
 from src.event_analysis.attribution import build_driver_table, class_level_tests
 
 if len(sys.argv) != 3: sys.exit(__doc__)
-P = Path("data/processed")
+P = SCRAPED_DIR
 anoms = load_anomaly_list(sys.argv[1])
 drivers = build_driver_table(pd.read_csv(P / "climate_monthly_index.csv"), pd.read_csv(P / "economic_monthly_index.csv"),
                              pd.read_csv(P / "acled_monthly_index.csv"))
 pools = {}
-for s, folder in {"consommation": "consumption", "production": "production"}.items():
-    d = pd.read_csv(Path(sys.argv[2]) / folder / "detector_stl.csv", usecols=["month"])
+for s, detector in stl_files(Path(sys.argv[2])).items():
+    d = pd.read_csv(detector, usecols=["month"])
     pools[s] = pd.DatetimeIndex(pd.PeriodIndex(d["month"], freq="M").to_timestamp())
 SCEN = {"all_years": lambda y: y > 0, "excl_2020_2023": lambda y: ~y.between(2020, 2023),
         "pre_2020_only": lambda y: y < 2020, "post_2023_plus": lambda y: y >= 2023}

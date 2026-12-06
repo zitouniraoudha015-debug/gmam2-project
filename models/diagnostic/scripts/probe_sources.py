@@ -7,6 +7,8 @@ import csv, re, sys, unicodedata
 from pathlib import Path
 from urllib.parse import urljoin
 import requests
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from src.config.paths import SCRAPED_DIR
 
 SOURCES = {
     "ONEM / Energy ministry": ("http://www.energiemines.gov.tn/", ["conjoncture", "observatoire", "onem", "rapport", "donnees ouvertes", "open data", "bilan", "statistique", "texte", "loi", "decret"]),
@@ -55,8 +57,8 @@ def probe(session=requests) -> list[dict]:
 
 if __name__ == "__main__":
     rows = probe()
-    Path("data/processed").mkdir(parents=True, exist_ok=True)
-    with open("data/processed/source_probe.csv", "w", newline="", encoding="utf-8") as f:
+    SCRAPED_DIR.mkdir(parents=True, exist_ok=True)
+    with open(SCRAPED_DIR / "source_probe.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f); w.writerow(["source", "url", "status", "content_type", "bytes", "link_text", "link_url"])
         for r in rows:
             for t, u in (r["links"] or [("", "")]):

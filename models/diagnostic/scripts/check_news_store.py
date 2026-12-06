@@ -5,11 +5,13 @@ Exit code 0 = pass, 1 = fail."""
 import json, sys
 from pathlib import Path
 import pandas as pd
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from src.config.paths import NEWS_DIR, SCRAPED_DIR
 
-store = Path("data/raw/news/articles.jsonl")
+store = NEWS_DIR / "articles.jsonl"
 if not store.exists(): sys.exit("FAIL: no articles.jsonl yet (run scripts\\scrape_news.py)")
 a = pd.DataFrame([json.loads(l) for l in store.read_text(encoding="utf-8").splitlines() if l.strip()])
-q = pd.read_csv("data/processed/news_check_queue.csv", parse_dates=["window_start", "window_end"])
+q = pd.read_csv(SCRAPED_DIR / "news_check_queue.csv", parse_dates=["window_start", "window_end"])
 win = q.groupby("episode_id").agg(ws=("window_start", "min"), we=("window_end", "max"))
 problems = []
 for c in ["article_id", "episode_id", "title", "url", "published", "source", "verification_status"]:

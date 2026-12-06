@@ -1,0 +1,22 @@
+{
+  "status": "SUCCESS",
+  "finished_at": "2026-12-06T18:51:12.536897+00:00",
+  "flagged_months": 79,
+  "episode_count": 52,
+  "input_sha256": {
+    "data/models_output/m2/fusion/liste_anomalies_a_diagnostiquer.csv": "e4ae00f2ba1c03a860f85e1a0b893d939cb36070c0b869f7eb4d93768747a6be",
+    "data/models_output/m2/detectors/STL_decomposition/output/consumption/detector_stl.csv": "b5301b253eeb5ebe6814be7c0bc64f51a91ccb330f3b0939cd64749bd0312ca0",
+    "data/models_output/m2/detectors/STL_decomposition/output/production/detector_stl.csv": "1740f9296141bbb82df3f5f14d36ae8a3078a0ff0d4fca6062aaae067071aaa6",
+    "data/models_input/m2/diagnostic/policy_events.csv": "2103cf9e914e4c6fa20121f792d9a4113e2d96e8f1f2d6c891466d953ff0304f"
+  },
+  "coverage": {
+    "raw_news_present": true,
+    "evidence_index_present": true,
+    "raw_acled_present": false
+  },
+  "artifacts": {
+    "episodes.csv": "runs/a6f6f8269a9d420db2ca7420fd614afc/episodes.csv",
+    "episode_influence_report.md": "runs/a6f6f8269a9d420db2ca7420fd614afc/episode_influence_report.md",
+    "anomaly_attribution_report.md": "runs/a6f6f8269a9d420db2ca7420fd614afc/anomaly_attribution_report.md"
+  }
+}

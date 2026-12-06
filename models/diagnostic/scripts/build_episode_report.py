@@ -28,6 +28,7 @@ import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
+from src.config.paths import INTERIM_DIR, OPERATIONAL_CSV, POLICY_CSV, RAW_DIR, SCRAPED_DIR, load_diagnostic_env, report_dir
 sys.path.insert(0, str(ROOT.parent))
 
 from src.event_analysis.attribution import LABEL
@@ -76,11 +77,11 @@ parser.add_argument("--narrative", action="store_true")
 parser.add_argument("--max-llm-calls", type=int, default=45)
 
 args = parser.parse_args()
-args = parser.parse_args()
+load_diagnostic_env()
 
-P = ROOT / "data" / "processed"
-RAW = ROOT / "data" / "raw"
-OUT = ROOT / "outputs"
+P = SCRAPED_DIR
+RAW = RAW_DIR
+OUT = report_dir()
 
 OUT.mkdir(parents=True, exist_ok=True)
 
@@ -165,7 +166,7 @@ if args.narrative:
 
 # Unified evidence store: derived file written by build_attribution.py (data/interim/). Falls back to the raw
 # scraped news only if it has not been built yet, and says so.
-article_path = ROOT / "data" / "interim" / "evidence_store.jsonl"
+article_path = INTERIM_DIR / "evidence_store.jsonl"
 if not article_path.exists():
     print("WARNING: data/interim/evidence_store.jsonl not found (run build_attribution.py); using raw news only")
     article_path = RAW / "news" / "articles.jsonl"
@@ -514,13 +515,13 @@ def coverage_section():
 # ---------------------------------------------------------
 
 try:
-    policy_events = load_policy_events()
+    policy_events = load_policy_events(POLICY_CSV)
 except Exception as exc:
     print("WARNING: policy events unavailable:", exc)
     policy_events = []
 
 try:
-    operational_events = load_operational_events()
+    operational_events = load_operational_events(OPERATIONAL_CSV)
 except Exception as exc:
     print("WARNING: operational events unavailable:", exc)
     operational_events = pd.DataFrame()
@@ -530,6 +531,7 @@ except Exception as exc:
 # Generate episode dossiers
 # ---------------------------------------------------------
 
+final_labels = {}
 report = [
     "# Influences on electricity consumption and production anomalies — Tunisia",
     "",
@@ -687,6 +689,8 @@ for series in ("consommation", "production"):
                         level + "+OPERATIONAL_EVENT"
                     )
 
+            final_labels[episode_id] = current_evidence["evidence_level"]
+
             # Economic context
             if (
                 len(economic_context)
@@ -808,3 +812,6 @@ print("Evidence records:", article_count)
 print("Output:", output)
 (OUT / "episode_influence_report.md").write_bytes(output.read_bytes())   # latest run
 print("Also copied to:", OUT / "episode_influence_report.md")
+episode_rows = evidence.copy()
+episode_rows["evidence_level"] = episode_rows["episode_id"].map(final_labels)
+episode_rows.to_csv(OUT / "episodes.csv", index=False)

@@ -9,8 +9,8 @@ from datetime import date
 from pathlib import Path
 import pandas as pd
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from dotenv import load_dotenv
-load_dotenv()
+from src.config.paths import NEWS_DIR, SCRAPED_DIR, acquisition_session, load_diagnostic_env
+load_diagnostic_env()
 from src.fetch.rate_limiter import DomainRateLimiter
 from src.fetch.retry import retry_acquisition
 from src.news_intelligence.collection.windows import month_chunks
@@ -18,11 +18,17 @@ from src.news_intelligence.discovery.google_news_rss import discover_google_news
 
 ap = argparse.ArgumentParser(); ap.add_argument("--sources", default="gnews,mediacloud")
 ap.add_argument("--max-episodes", type=int, default=0); a = ap.parse_args()
-OUT = Path("data/raw/news"); OUT.mkdir(parents=True, exist_ok=True)
+OUT = NEWS_DIR; OUT.mkdir(parents=True, exist_ok=True)
 STORE, DONE = OUT / "articles.jsonl", OUT / "done.jsonl"
 done = {tuple(json.loads(l)["key"]) for l in DONE.read_text(encoding="utf-8").splitlines()} if DONE.exists() else set()
-q = pd.read_csv("data/processed/news_check_queue.csv", parse_dates=["window_start", "window_end"])
+q = pd.read_csv(SCRAPED_DIR / "news_check_queue.csv", parse_dates=["window_start", "window_end"])
 if a.max_episodes: q = q[q.episode_id.isin(q.episode_id.unique()[:a.max_episodes])]
+if q.empty:
+    print("No news queries queued.")
+    sys.exit(0)
+
+session = acquisition_session()
+failures = 0
 lim = DomainRateLimiter()
 MC = None
 if "mediacloud" in a.sources:
@@ -33,7 +39,7 @@ if "mediacloud" in a.sources:
 seen = set()
 if STORE.exists():
     for l in STORE.read_text(encoding="utf-8").splitlines():
-        j = json.loads(l); seen.add((j["episode_id"], j["url"]))
+        j = json.loads(l); seen.add((j.get("episode_id"), j.get("url")))
 
 def save(rows, key):
     rows = [r for r in rows if (r["episode_id"], r["url"]) not in seen]
@@ -44,9 +50,10 @@ def save(rows, key):
 
 for r in q.itertuples():
   for c0, c1 in month_chunks(r.window_start.date(), r.window_end.date()):
-    tag = f"{c0:%Y-%m}"
+    query_hash = hashlib.sha256(f"{r.query}|{c0}|{c1}".encode()).hexdigest()[:12]
+    tag = f"{c0:%Y-%m}:{query_hash}"
     if "gnews" in a.sources and (r.episode_id, f"{r.language}@{tag}", "gnews2") not in done:
-        res = retry_acquisition(discover_google_news_rss, r.query, c0, c1, language=r.language, limiter=lim)
+        res = retry_acquisition(discover_google_news_rss, r.query, c0, c1, language=r.language, limiter=lim, session=session)
         cap = " CAP-HIT" if len(res.records) >= 100 else ""
         print(r.episode_id, tag, r.language, "gnews", res.status.value, len(res.records) , (res.error_message or "") + cap)
         if res.status.value == "SUCCESS":
@@ -54,6 +61,8 @@ for r in q.itertuples():
                    "title": x["title"], "url": x["url"], "publisher": x.get("publisher"), "language": r.language,
                    "published": (x["seendate"] or "")[:10], "source": "google_news_rss", "query_version": "v2", "verification_status": "UNVERIFIED"}
                   for x in res.records], (r.episode_id, f"{r.language}@{tag}", "gnews2"))
+        else:
+            failures += 1
     if MC is not None and (r.episode_id, f"{r.language}@{tag}", "mediacloud") not in done:
         # the collection is already Tunisia-only, so drop the country word and keep the OR-group parenthesised
         mcq = r.query.replace("Tunisie ", "", 1).replace("تونس ", "", 1)
@@ -71,4 +80,8 @@ for r in q.itertuples():
                    "published": str(s.get("publish_date") or "")[:10], "source": "media_cloud",
                    "verification_status": "UNVERIFIED"} for s in stories], (r.episode_id, f"{r.language}@{tag}", "mediacloud"))
         except Exception as e:
-            print(r.episode_id, tag, "mediacloud FAILED", type(e).__name__, str(e)[:100])
+            failures += 1
+            print(r.episode_id, tag, "mediacloud FAILED", type(e).__name__)
+
+if failures:
+    sys.exit(f"{failures} news queries failed. Successful queries were saved for retry.")

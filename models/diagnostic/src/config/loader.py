@@ -125,7 +125,7 @@ def load_config(config_path: str | Path) -> TeiConfig:
         date_range_end=date_range.get("end", "TO_VERIFY"),
         enabled_sources=raw.get("enabled_sources", []),
         max_articles=int(raw.get("max_articles", 0)),
-        llm_provider=os.environ.get("TEI_LLM_PROVIDER") or raw.get("llm", {}).get("provider"),
-        llm_model=os.environ.get("TEI_LLM_MODEL") or raw.get("llm", {}).get("model"),
+        llm_provider=os.environ.get("TEIP_LLM_PROVIDER") or raw.get("llm", {}).get("provider"),
+        llm_model=os.environ.get("TEIP_LLM_MODEL") or raw.get("llm", {}).get("model"),
         raw=raw,
     )

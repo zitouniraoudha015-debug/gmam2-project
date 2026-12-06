@@ -10,9 +10,10 @@ from pathlib import Path
 import requests
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from probe_sources import HREF, find_links, norm
+from src.config.paths import RAW_DIR
 
 UA = {"User-Agent": "Mozilla/5.0 (TEI research probe)"}
-OUT = Path("data/raw/probe"); OUT.mkdir(parents=True, exist_ok=True)
+OUT = RAW_DIR / "probe"; OUT.mkdir(parents=True, exist_ok=True)
 META = re.compile(r'<meta[^>]+http-equiv=["\']refresh["\'][^>]+content=["\'][^"\']*url=([^"\']+)', re.I)
 JSLOC = re.compile(r'(?:window\.|document\.)?location(?:\.href)?\s*=\s*["\']([^"\']+)["\']', re.I)
 

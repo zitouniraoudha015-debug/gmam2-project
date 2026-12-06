@@ -5,7 +5,8 @@ import json, sys
 from pathlib import Path
 import pandas as pd
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-P = Path("data/processed"); lines = []
+from src.config.paths import NEWS_DIR, OPERATIONAL_CSV, POLICY_CSV, SCRAPED_DIR
+P = SCRAPED_DIR; lines = []
 def say(level, msg): lines.append(level); print(f"[{level:7s}] {msg}")
 
 def monthly(name, f, min_months):
@@ -25,7 +26,7 @@ if ec is not None:
 ac = monthly("ACLED conflict index", "acled_monthly_index.csv", 120)
 an = P / "economic_annual.csv"
 say("OK" if an.exists() else "MISSING", f"Economic annual (GDP, inflation, unemployment): {'present' if an.exists() else 'not found'}")
-na = Path("data/raw/news/articles.jsonl")
+na = NEWS_DIR / "articles.jsonl"
 if na.exists():
     src, yrs = {}, {}
     for l in na.open(encoding="utf-8"):
@@ -33,8 +34,8 @@ if na.exists():
         y = (a.get("published") or "")[:4]; yrs[y] = yrs.get(y, 0) + 1
     say("OK" if sum(src.values()) > 10000 else "WARN", f"News store: {sum(src.values())} headlines {src}; years {min(k for k in yrs if k)}-{max(yrs)}")
 else: say("MISSING", "News store data/raw/news/articles.jsonl")
-for name, f in (("Policy events", "policy_events.csv"), ("Operational events", "operational_events.csv")):
-    p = Path("data/reference") / f
+for name, f in (("Policy events", POLICY_CSV), ("Operational events", OPERATIONAL_CSV)):
+    p = f
     if not p.exists(): say("MISSING", f"{name}: {p} (none reviewed yet)" if "Operational" in name else f"{name}: {p}"); continue
     d = pd.read_csv(p); v = int(d["verified"].astype(str).str.lower().eq("true").sum()) if "verified" in d else 0
     say("OK" if v else "WARN", f"{name}: {len(d)} rows, {v} verified against an official source")
@@ -49,7 +50,7 @@ if a.exists():
         say("OK" if k >= 0.8 * n else "WARN" if k else "MISSING", f"{label}: data for {k}/{n} episodes")
     k = int(e.news_check_feasible.sum()); say("OK" if k >= 0.8 * n else "WARN", f"news check feasible: {k}/{n} episodes (year has enough coverage)")
     strong = e[e.severity_tier.astype(str).str.lower().isin(["confirmed", "strong"])]
-    ov = Path("data/reference/operational_events.csv")
+    ov = OPERATIONAL_CSV
     cov = 0
     if ov.exists():
         from src.event_analysis.operational_events import load_operational_events, operational_in_window

@@ -49,6 +49,8 @@ def load_raw_acled(path) -> pd.DataFrame:
 def geopolitics_detail(raw: pd.DataFrame, acled_idx: pd.DataFrame, months: pd.DatetimeIndex) -> dict:
     if len(months) == 0 or months.min() < pd.Timestamp("2013-01-01"):
         return {"available": False, "reason": "ACLED starts 2013-01"}
+    if raw.empty:
+        return {"available": False, "reason": "Raw ACLED export unavailable"}
     w = raw[raw["month"].isin(months)]
     idx = acled_idx.assign(month=pd.to_datetime(acled_idx["month"])).set_index("month")["events"]
     base = idx[(idx.index < months.min()) & (idx.index >= months.min() - pd.DateOffset(months=24))]

@@ -47,7 +47,9 @@ def discover_google_news_rss(
     if limiter is not None:
         limiter.acquire("news.google.com")
     try:
-        resp = (session or requests).get(url, timeout=30, headers={"User-Agent": "TEI-research/0.1"})
+        resp = (session or requests).get(
+            url, timeout=30, headers=None if session is not None else {"User-Agent": "TEI-research/0.1"}
+        )
     except requests.RequestException as exc:
         return AcquisitionResult.failed(SOURCE_ID, f"Request error: {exc}")
     if resp.status_code != 200:

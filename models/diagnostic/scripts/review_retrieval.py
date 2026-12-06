@@ -7,27 +7,28 @@ from datetime import date
 from pathlib import Path
 import pandas as pd
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from src.config.paths import NEWS_DIR, SCRAPED_DIR
 from src.event_analysis.episode_report import SERIES_QUERY, tag_text
 from src.news_intelligence.collection.store import load_articles
 from src.rag import Document, HashingEmbedder, HybridRetriever
 
 ap = argparse.ArgumentParser(); ap.add_argument("--embedder", default="hash", choices=["hash", "qwen"])
 ap.add_argument("--episodes", default=""); ap.add_argument("--top-k", type=int, default=5); a = ap.parse_args()
-store = Path("data/raw/news/articles.jsonl")
+store = NEWS_DIR / "articles.jsonl"
 rows = load_articles(store)
 embed = HashingEmbedder()
 if a.embedder == "qwen":
     from src.nlp.embeddings import encode_texts
     from src.rag.cache import CachedEmbedder
-    embed = CachedEmbedder(lambda t: encode_texts(list(t)).vectors, "data/processed/embed_cache_qwen.npz")
+    embed = CachedEmbedder(lambda t: encode_texts(list(t)).vectors, SCRAPED_DIR / "embed_cache_qwen.npz")
 docs = []
 for j in rows:
     try: pub = date.fromisoformat(j["published"])
     except Exception: pub = None
     docs.append(Document(j["article_id"] + "|" + j["episode_id"], j["title"] or "", pub, j.get("source", ""), j.get("language", ""), j))
 R = HybridRetriever(embed); R.add(docs)
-eps = pd.read_csv("data/processed/anomaly_episodes.csv", parse_dates=["window_start", "window_end"]).set_index("episode_id")
-sev = pd.read_csv("data/processed/attribution_episodes.csv").set_index("episode_id")
+eps = pd.read_csv(SCRAPED_DIR / "anomaly_episodes.csv", parse_dates=["window_start", "window_end"]).set_index("episode_id")
+sev = pd.read_csv(SCRAPED_DIR / "attribution_episodes.csv").set_index("episode_id")
 have = pd.Series([j["episode_id"] for j in rows]).value_counts()
 ids = [x for x in a.episodes.split(",") if x] or list(
     sev.loc[sev.index.intersection(have.index)].assign(_t=lambda d: d.severity_tier.map({"confirmed": 0, "strong": 1, "moderate": 2, "weak": 3}))

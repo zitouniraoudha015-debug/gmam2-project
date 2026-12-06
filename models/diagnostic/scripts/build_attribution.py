@@ -21,6 +21,7 @@ data/processed/attribution_episodes.csv
 
 from __future__ import annotations
 
+import argparse
 import hashlib
 import json
 import os
@@ -37,11 +38,11 @@ import requests
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
+from src.config.paths import INTERIM_DIR, NEWS_DIR, RAW_DIR, SCRAPED_DIR, load_diagnostic_env, stl_files
 sys.path.insert(0, str(ROOT.parent))
 
 try:
-    from dotenv import load_dotenv
-    load_dotenv(ROOT / ".env")
+    load_diagnostic_env()
 except ImportError:
     pass
 
@@ -56,12 +57,11 @@ from src.event_analysis.severity import (
     months_in_tiers, severity_table
 )
 
-DATA = ROOT / "data"
-RAW = DATA / "raw"
-PROCESSED = DATA / "processed"
-INTERIM = DATA / "interim"
+RAW = RAW_DIR
+PROCESSED = SCRAPED_DIR
+INTERIM = INTERIM_DIR
 EVIDENCE_STORE = INTERIM / "evidence_store.jsonl"   # DERIVED: rebuilt every run from immutable raw inputs
-NEWS = RAW / "news"
+NEWS = NEWS_DIR
 DOCS = RAW / "institutional"
 PROBE = RAW / "probe"
 
@@ -75,7 +75,7 @@ MC_COLLECTION = os.getenv("MEDIACLOUD_COLLECTION_ID", "").strip()
 
 S = requests.Session()
 S.headers.update({
-    "User-Agent": "Mozilla/5.0 (compatible; TunisiaEnergyResearch/1.0)",
+    "User-Agent": os.environ.get("TEIP_USER_AGENT", ""),
     "Accept-Language": "fr,en,ar;q=0.8"
 })
 
@@ -147,7 +147,7 @@ def add_record(title, published="", source="unknown", language="",
     }
 
     previous = ARTICLES.get(key)
-    if previous and len(previous["text"]) >= len(record["text"]):
+    if previous and len((previous.get("text") or "")) >= len(record["text"]):
         return
 
     ARTICLES[key] = record
@@ -705,23 +705,8 @@ def write_coverage():
 
 
 
-MIN_RAW_NEWS = int(os.getenv("TEI_MIN_RAW_NEWS", "10000"))
-
-
-def check_raw_news_store():
-    """Stop early if the scraped-news input is far smaller than expected (damaged or not restored)."""
-    raw = NEWS / "articles.jsonl"
-    n = sum(1 for line in raw.open(encoding="utf-8") if line.strip()) if raw.exists() else 0
-    if n < MIN_RAW_NEWS:
-        raise SystemExit(
-            f"FAILED: {raw} has {n} records (expected at least {MIN_RAW_NEWS}; the scraped store had about 50,945). "
-            "Restore it from git or the backup zip first. If this smaller size is intentional, set TEI_MIN_RAW_NEWS=0.")
-    print(f"Raw news store OK: {n} records")
-
-
 def collect_all_sources():
     print("\n========== SOURCE COLLECTION ==========")
-    check_raw_news_store()
 
     # Institutional sources only.
     scrape_bct()
@@ -799,11 +784,7 @@ def build_attribution(anomaly_csv, stl_folder):
 
     pools = {}
 
-    for series, folder in {
-        "consommation": "consumption",
-        "production": "production"
-    }.items():
-        detector = Path(stl_folder) / folder / "detector_stl.csv"
+    for series, detector in stl_files(Path(stl_folder)).items():
 
         if not detector.exists():
             raise FileNotFoundError(detector)
@@ -1034,18 +1015,17 @@ def import_existing_news():
     )
 
 def main():
-    if len(sys.argv) != 3:
-        print(__doc__)
-        sys.exit(1)
+    parser = argparse.ArgumentParser(description="Build M2 statistical attribution.")
+    parser.add_argument("anomaly_csv", type=Path)
+    parser.add_argument("stl_folder", type=Path)
+    parser.add_argument("--refresh-institutional", action="store_true")
+    args = parser.parse_args()
 
-    anomaly_csv = Path(sys.argv[1])
-    stl_folder = Path(sys.argv[2])
-
-    if not anomaly_csv.exists():
-        raise FileNotFoundError(anomaly_csv)
-
-    collect_all_sources()
-    build_attribution(anomaly_csv, stl_folder)
+    build_attribution(args.anomaly_csv, args.stl_folder)
+    if args.refresh_institutional:
+        if not os.environ.get("TEIP_USER_AGENT", "").strip():
+            parser.error("Set TEIP_USER_AGENT before refreshing institutional sources.")
+        collect_all_sources()
 
 
 if __name__ == "__main__":

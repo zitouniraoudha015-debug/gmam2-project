@@ -15,7 +15,6 @@ app.include_router(m3_router)
 app.include_router(main_dashboard_router)
 app.include_router(m4_router)
 
-
 @app.on_event("startup")
 def initialize_m3_once():
     """Run M3 once in the background when initial core outputs are missing."""
