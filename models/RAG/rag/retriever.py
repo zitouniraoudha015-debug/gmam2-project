@@ -10,13 +10,24 @@ from rag.query_analysis import QueryAnalysis, analyze_query
 
 
 class Retriever:
-    def __init__(self, db: sqlite3.Connection, weights: Optional[HybridWeights] = None):
+    def __init__(self, db: sqlite3.Connection, weights: Optional[HybridWeights] = None,
+                 embedder=None, vector_store=None, vector_candidates: int = 300):
         self.db = db
         self.weights = weights or HybridWeights()
+        self.embedder = embedder
+        self.vector_store = vector_store
+        self.vector_candidates = vector_candidates
+        self.last_retrieval_info: dict = {"embeddings_used": False, "warning": None}
+        self._embedding_warning: Optional[str] = None
         self.df: Counter[str] = Counter()
         self.doc_lengths: dict[str, int] = {}
         self.total_docs = 0
         self._load_stats()
+
+    def disable_embeddings(self, warning: str) -> None:
+        self.embedder = None
+        self.vector_store = None
+        self._embedding_warning = warning
 
     def _load_stats(self) -> None:
         rows = self.db.execute(
@@ -132,6 +143,44 @@ class Retriever:
             scores[chunk.chunk_id] = min(1.0, score)
         return scores
 
+    def _embedding_scores(
+        self,
+        query: str,
+        candidates: list[Chunk],
+        categories: list[str],
+        years: tuple[int, ...],
+    ) -> Optional[dict[str, float]]:
+        """Vector-similarity scores in [0, 1], or None when unavailable."""
+        if (self.embedder is None or self.vector_store is None
+                or not candidates or self.weights.embedding <= 0):
+            return None
+        try:
+            query_vector = self.embedder.embed([query.strip() or " "])[0]
+            hits = self.vector_store.search(
+                query_vector,
+                limit=self.vector_candidates,
+                categories=categories or None,
+                years=list(years) or None,
+            )
+        except Exception as exc:  # network / database problem: degrade gracefully
+            self.last_retrieval_info["warning"] = (
+                f"Embeddings unavailable, lexical search used: {exc}"
+            )
+            return None
+        wanted = {chunk.chunk_id for chunk in candidates}
+        similarities = {
+            chunk_id: max(0.0, similarity)
+            for chunk_id, similarity in hits if chunk_id in wanted
+        }
+        maximum = max(similarities.values(), default=0.0)
+        if maximum <= 0:
+            self.last_retrieval_info["warning"] = (
+                "No stored embeddings matched the candidates; run the embedding "
+                "sync. Lexical search used."
+            )
+            return None
+        return {chunk_id: score / maximum for chunk_id, score in similarities.items()}
+
     def available_years(self) -> tuple[int, ...]:
         rows = self.db.execute(
             "SELECT DISTINCT reporting_year FROM chunk_reporting_year "
@@ -149,6 +198,10 @@ class Retriever:
                  categories: Optional[list[str]] = None,
                  token_limit: Optional[int] = None) -> list[Chunk]:
         self._load_stats()
+        self.last_retrieval_info = {
+            "embeddings_used": False,
+            "warning": self._embedding_warning,
+        }
         analysis = analyze_query(query)
         categories = categories or list(analysis.categories)
         placeholders = ",".join("?" for _ in categories)
@@ -214,13 +267,22 @@ class Retriever:
         semantic_scores = self._semantic_scores(query, candidates)
         metadata_scores = self._metadata_scores(analysis, candidates)
 
+        embedding_scores = self._embedding_scores(
+            query, candidates, categories, tuple(analysis.years)
+        )
+        embedding_share = self.weights.embedding if embedding_scores is not None else 0.0
+        self.last_retrieval_info["embeddings_used"] = embedding_scores is not None
+
         scored = []
         for chunk in candidates:
-            final_score = (
+            lexical_score = (
                 self.weights.semantic * semantic_scores.get(chunk.chunk_id, 0.0)
                 + self.weights.keyword * keyword_scores.get(chunk.chunk_id, 0.0)
                 + self.weights.metadata * metadata_scores.get(chunk.chunk_id, 0.0)
             )
+            final_score = (1.0 - embedding_share) * lexical_score
+            if embedding_scores is not None:
+                final_score += embedding_share * embedding_scores.get(chunk.chunk_id, 0.0)
             scored.append((final_score, chunk))
 
         scored.sort(key=lambda item: item[0], reverse=True)

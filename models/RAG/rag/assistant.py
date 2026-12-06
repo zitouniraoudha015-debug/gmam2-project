@@ -10,6 +10,7 @@ from rag.indexer import RAGIndex
 from rag.retriever import Retriever
 from rag.query_analysis import analyze_query
 from rag.generation import ResponseGenerator
+from rag.embedding_sync import sync_embeddings
 
 
 class RAGAssistant:
@@ -18,11 +19,27 @@ class RAGAssistant:
         root: Path,
         state_dir: Optional[Path] = None,
         weights: Optional[HybridWeights] = None,
+        embedder=None,
+        vector_store=None,
     ):
         self.index = RAGIndex(root)
-        self.retriever = Retriever(self.index.db, weights=weights)
+        self.embedder = embedder
+        self.vector_store = vector_store
+        self.retriever = Retriever(
+            self.index.db, weights=weights,
+            embedder=embedder, vector_store=vector_store,
+        )
         self.state_dir = state_dir or root / ".rag_state"
         self.generator = ResponseGenerator()
+
+    def sync_embeddings(self, batch_size: int = 64, progress=None) -> dict:
+        """Embed new chunks into the vector store and drop removed ones."""
+        if self.embedder is None or self.vector_store is None:
+            raise RuntimeError("No embedder / vector store configured")
+        return sync_embeddings(
+            self.index.db, self.embedder, self.vector_store,
+            batch_size=batch_size, progress=progress,
+        )
 
     def ask(
         self,
@@ -102,6 +119,7 @@ class RAGAssistant:
                 "query_analysis": asdict(analysis),
                 "missing_years": missing_years,
                 "closest_available_years": closest_by_request,
+                "retrieval": dict(self.retriever.last_retrieval_info),
             }
 
         except RuntimeError as exc:
@@ -124,7 +142,10 @@ class RAGAssistant:
                 "query_analysis": asdict(analysis),
                 "missing_years": missing_years,
                 "closest_available_years": closest_by_request,
+                "retrieval": dict(self.retriever.last_retrieval_info),
             }
 
     def close(self) -> None:
         self.index.close()
+        if self.vector_store is not None:
+            self.vector_store.close()
