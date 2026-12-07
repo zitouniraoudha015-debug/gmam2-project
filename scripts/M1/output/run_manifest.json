@@ -1,0 +1,54 @@
+{
+  "run_id": "m1_20261207T195104Z",
+  "status": "SUCCEEDED",
+  "input_path": "C:\\Users\\GAMING-A15\\Downloads\\nouv1\\gmam2-project\\scripts\\M1\\master_monthly.csv",
+  "output_path": "C:\\Users\\GAMING-A15\\Downloads\\nouv1\\gmam2-project\\scripts\\M1\\output",
+  "source_period": [
+    "2020-01",
+    "2026-06"
+  ],
+  "observations": 78,
+  "holdout_months": 6,
+  "forecast_horizon_months": 12,
+  "model": "ensemble_v2",
+  "components": [
+    "ridge_cal_meteo",
+    "seasonal_index_level",
+    "seasonal_avg2y"
+  ],
+  "order": [],
+  "seasonal_order": [],
+  "comparison_sarimax": {
+    "evaluated": true,
+    "order": [
+      1,
+      1,
+      0
+    ],
+    "seasonal_order": [
+      1,
+      0,
+      0,
+      12
+    ]
+  },
+  "suspect_months": {
+    "2026-04": "ligne identique a 2026-02 (demande + 3 colonnes ctx_*): copie probable",
+    "2026-02": "ligne identique a 2026-04 (demande + 3 colonnes ctx_*): copie probable"
+  },
+  "watch_months": {
+    "2023-05": "demande identique a 2023-04 (1283 GWh)",
+    "2024-11": "residu ~-11% vs calendrier+meteo",
+    "2024-02": "residu ~-10% vs calendrier+meteo"
+  },
+  "dropped_cols": [
+    "ctx_generation_gwh"
+  ],
+  "econ_features": [
+    "log_pop",
+    "log_gdp_pc"
+  ],
+  "warning": "Prediction intervals are empirical (quantiles of dense rolling-backtest errors, horizons >12 months reuse the h7-12 distribution) and are not independently calibrated. Weather is same-month climatology, religious calendar is estimated, population/GDP are trend projections.",
+  "note": "The final holdout is excluded from backtest tuning. Suspect months are excluded from training and scoring.",
+  "created_utc": "2026-12-07T19:51:06.222863+00:00"
+}
