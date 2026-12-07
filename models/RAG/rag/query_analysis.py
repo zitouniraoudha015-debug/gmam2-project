@@ -3,6 +3,7 @@ from dataclasses import dataclass
 
 
 YEAR_PATTERN = re.compile(r"(?<!\d)((?:19|20)\d{2})(?!\d)")
+ANOMALY_DATE_PATTERN = re.compile(r"(?<!\d)((?:19|20)\d{2})-(0[1-9]|1[0-2])(?:-\d{2})?(?!\d)")
 KNOWN_ENTITIES = (
     "tunisia", "tunisian", "steg", "ministry of energy",
     "ministry", "electricity", "renewable energy",
@@ -12,6 +13,9 @@ KNOWN_ENTITIES = (
 @dataclass(frozen=True)
 class QueryAnalysis:
     years: tuple[int, ...] = ()
+    anomaly_dates: tuple[str, ...] = ()
+    anomaly_severity: str = ""
+    anomaly_type: str = ""
     year_range: tuple[int, int] | None = None
     entities: tuple[str, ...] = ()
     keywords: tuple[str, ...] = ()
@@ -95,6 +99,26 @@ def extract_entities(query: str) -> tuple[str, ...]:
 
 def analyze_query(query: str) -> QueryAnalysis:
     years = extract_years(query)
+    anomaly_dates = tuple(dict.fromkeys(
+        f"{match.group(1)}-{match.group(2)}"
+        for match in ANOMALY_DATE_PATTERN.finditer(query)
+    ))
+    lowered = query.lower()
+    severity_match = re.search(r"\b(confirmed|strong|moderate|weak)\b", lowered)
+    anomaly_context = bool(re.search(
+        r"\b(anomal(?:y|ies)|anomalie|anomalies|episode|episodes)\b", lowered
+    ))
+    anomaly_severity = (
+        severity_match.group(1).upper()
+        if anomaly_context and severity_match else ""
+    )
+    anomaly_type = ""
+    if anomaly_context and re.search(r"\b(consommation|consumption)\b", lowered):
+        anomaly_type = "consommation"
+    elif anomaly_context and re.search(r"\bproduction\b", lowered):
+        anomaly_type = "production"
+    if not anomaly_context:
+        anomaly_dates = ()
     year_range = None
     range_match = re.search(
         r"(?<!\d)((?:19|20)\d{2})\s*(?:-|–|—|to)\s*((?:19|20)\d{2})(?!\d)",
@@ -106,7 +130,6 @@ def analyze_query(query: str) -> QueryAnalysis:
         year_range = (start, end)
         years = tuple(range(start, end + 1))
 
-    lowered = query.lower()
     if any(word in lowered for word in ("compare", "comparison", "versus", " vs ", "between")):
         intent = "comparison"
     elif any(word in lowered for word in ("why", "because", "reason")):
@@ -140,9 +163,14 @@ def analyze_query(query: str) -> QueryAnalysis:
         categories.append("documentation")
     if not categories:
         categories = ["code", "data", "documentation", "tests"]
+    if anomaly_context and "documentation" not in categories:
+        categories.append("documentation")
 
     return QueryAnalysis(
         years=years,
+        anomaly_dates=anomaly_dates,
+        anomaly_severity=anomaly_severity,
+        anomaly_type=anomaly_type,
         year_range=year_range,
         entities=entities,
         keywords=keywords,

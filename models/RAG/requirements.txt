@@ -1,0 +1,3 @@
+openpyxl>=3.1          # index .xlsx files
+scikit-learn>=1.3      # TF-IDF score (falls back to BM25 only if missing)
+chromadb>=1.5.9        # Persistent local vector database
