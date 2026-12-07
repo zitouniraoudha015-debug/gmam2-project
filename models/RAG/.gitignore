@@ -4,3 +4,4 @@ __pycache__/
 *.pyc
 .rag_index.sqlite
 .rag_state/
+.chroma/

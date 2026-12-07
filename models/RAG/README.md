@@ -1,6 +1,6 @@
-# RAG: line-level hybrid retrieval with pgvector
+# RAG: line-level hybrid retrieval with ChromaDB
 
-A local Retrieval-Augmented Generation system. Files (CSV, XLSX, text, code) are split into one chunk per line and indexed in SQLite before queries are run. When PostgreSQL + pgvector is configured, the chunks are also embedded and retrieval uses a hybrid score. Without pgvector, retrieval uses the lexical score only. Answers are written by an OpenRouter model (`openai/gpt-4o-mini` by default) and cite file and line.
+A local Retrieval-Augmented Generation system. Files (CSV, XLSX, text, code) are split into one chunk per line and indexed in SQLite before queries are run. Chunks are also embedded in a persistent local ChromaDB collection and retrieval uses a hybrid score. Answers are written by an OpenRouter model (`openai/gpt-4o-mini` by default) and cite file and line.
 
 One OpenRouter API key is used for both the chat model and the embeddings.
 
@@ -9,7 +9,7 @@ One OpenRouter API key is used for both the chat model and the embeddings.
 ```
 INDEXING (before queries; repeat after source changes)
 CSV / XLSX / text / code -> one-line chunks + metadata -> SQLite index
-                                                     \-> optional embeddings -> PostgreSQL + pgvector
+                                                     \-> optional embeddings -> ChromaDB
 
 QUERY (for each user question)
 user question -> analyze years/entities/intent + route category
@@ -24,34 +24,30 @@ user question -> analyze years/entities/intent + route category
 
 * The lexical score is `0.55 × TF-IDF + 0.25 × BM25 + 0.20 × metadata`. These three weights are normalized within the lexical score.
 * When embeddings are available, the final score is `0.65 × lexical score + 0.35 × embedding similarity` (`--embedding-weight` defaults to `0.35`).
-* Without pgvector, synced vectors, or a working embedding service, the system uses the lexical score alone. Embeddings are optional; they do not replace the SQLite index or the lexical search.
+* Without synced vectors or a working embedding service, the system uses the lexical score alone. Embeddings are optional; they do not replace the SQLite index or the lexical search.
 
 * **SQLite** (`.rag_index.sqlite` inside `--root`) holds the indexed chunks, FTS5 index and metadata.
-* **PostgreSQL + pgvector**, when configured, holds one embedding per chunk (cosine distance, HNSW index). With a year or category filter the search is exact; without a filter it uses the HNSW index.
+* **ChromaDB** (`.chroma` in this project folder) holds one persistent embedding per chunk and searches with cosine distance.
 * **Embeddings** come from OpenRouter (`openai/text-embedding-3-small`, 1536 dimensions).
 * If embedding setup or sync fails, the CLI reports the error and continues with lexical retrieval; the answer's `retrieval.warning` contains the reason. Query-time embedding failures also fall back to lexical retrieval and report a warning.
 * The strict year filter is applied before final ranking: embeddings cannot return a line outside a requested year.
 
 ## Setup
 
-Requires Python 3.10+. PostgreSQL with pgvector is optional and is needed only for embedding retrieval; the SQLite lexical retriever works without it.
+Requires Python 3.10+. ChromaDB stores vectors locally; no PostgreSQL server is required.
 
 ```bash
 python -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 
 cp .env.example .env                                    # then edit it
-docker compose up -d                                    # PostgreSQL 16 + pgvector
 ```
 
 `.env`:
 
 ```env
 OPENROUTER_API_KEY=sk-or-...
-DATABASE_URL=postgresql://rag:rag@localhost:5432/ragdb
 ```
-
-Without Docker, install PostgreSQL and the pgvector extension yourself. The extension is created automatically (`CREATE EXTENSION vector`), which needs a superuser once.
 
 ## Usage
 
@@ -67,24 +63,45 @@ python -m rag --root dataset_clean --query "What was electricity production in 2
 
 On later runs only new or changed lines are indexed and embedded; unchanged lines keep their vectors, so no embedding cost is repeated.
 
+To index one episode report without the other files in its directory:
+
+```bash
+python -m rag --root <report-directory> --only-file episode_influence_report.md \
+  --collection-name episode_influence_report --rebuild
+```
+
+To add an external report to the existing dataset index, use `--add-file` with
+the dataset root. Its chunks are stored in that root's SQLite index and its
+embeddings are synchronized to the same Chroma collection; the source is
+remembered for later incremental runs and rebuilds. Do not combine this with
+`--only-file`.
+
+```bash
+python -m rag --root dataset_clean \
+  --add-file "<path-to-report>/episode_influence_report.md" \
+  --collection-name rag_chunk_embeddings
+```
+
 ### Options
 
 | Option | Default | Description |
 |---|---|---|
 | `--root` | `.` | Directory to index |
+| `--only-file` | none | Restrict indexing to one file inside `--root` |
+| `--add-file` | none | Persistently add an external file alongside `--root`; repeat to add multiple files |
 | `--rebuild` | off | Rebuild the SQLite index (existing vectors are reused) |
 | `--query` | none | Ask one question and exit |
 | `--top-k` | 8 | Number of lines sent to the model |
 | `--models` | `openai/gpt-4o-mini` | Comma-separated chat models, tried in order |
 | `--semantic-weight` / `--keyword-weight` / `--metadata-weight` | 0.55 / 0.25 / 0.20 | Weights inside the lexical score |
 | `--embedding-weight` | 0.35 | Share (0 to 1) of the final score from vector similarity. `0` disables embedding setup and syncing |
-| `--vector-store` | `auto` | `auto` (pgvector if `DATABASE_URL` is set), `pgvector`, `memory`, `none` |
-| `--database-url` | `$DATABASE_URL` | PostgreSQL connection URL |
+| `--vector-store` | `auto` | `auto` (persistent local ChromaDB), `chroma`, `memory`, `none` |
+| `--collection-name` | `rag_chunk_embeddings` | ChromaDB collection for this index |
 | `--embedder` | `openrouter` | `openrouter`, or `hashing` (offline, not semantic, for tests) |
 | `--embedding-model` | `openai/text-embedding-3-small` | OpenRouter embedding model |
 | `--embedding-dimensions` | 1536 | Vector size; must match the model |
 | `--skip-embedding-sync` | off | Do not embed new lines on this run |
-| `--reset-vectors` | off | Drop and recreate the vector table |
+| `--reset-vectors` | off | Recreate the ChromaDB collection |
 
 **Changing the embedding model or dimensions** requires `--reset-vectors`; otherwise the program stops with a clear message instead of mixing incompatible vectors.
 
@@ -96,9 +113,9 @@ The bundled `dataset_clean` produces about 46,600 chunks, roughly 3.4 million to
 
 ```python
 from pathlib import Path
-from rag import RAGAssistant, OpenRouterEmbedder, PgVectorStore
+from rag import RAGAssistant, OpenRouterEmbedder, ChromaVectorStore
 
-store = PgVectorStore("postgresql://rag:rag@localhost:5432/ragdb")
+store = ChromaVectorStore()
 embedder = OpenRouterEmbedder()
 store.ensure_ready(embedder.name, embedder.dimensions)
 
@@ -119,8 +136,9 @@ RAG/
 │   ├── assistant.py        Orchestration: index, embeddings sync, retrieve, generate
 │   ├── indexer.py          SQLite + FTS5 index, CSV/XLSX/text readers
 │   ├── embeddings.py       OpenRouterEmbedder, HashingEmbedder, embedding text builder
-│   ├── vector_store.py     PgVectorStore (pgvector), InMemoryVectorStore
+│   ├── vector_store.py     ChromaVectorStore, InMemoryVectorStore
 │   ├── embedding_sync.py   Embeds new chunks, removes stale vectors
+│   ├── episode_report.py   Episode-level chunking and anomaly metadata
 │   ├── retriever.py        Hybrid scoring (TF-IDF, BM25, metadata, vectors)
 │   ├── query_analysis.py   Years, ranges, entities, intent
 │   ├── generation.py       Prompt, citations, references
@@ -140,13 +158,12 @@ RAG/
 python -m unittest discover -s tests
 ```
 
-This runs 26 tests (no API key or network needed). The 3 pgvector integration tests are skipped unless you point them at a database:
+This runs the tests, including ChromaDB persistence and retrieval checks, without an API key or network access.
 
-```bash
-PGVECTOR_TEST_URL=postgresql://rag:rag@localhost:5432/ragdb python -m unittest discover -s tests
-```
-
-(Windows PowerShell: `$env:PGVECTOR_TEST_URL="..."` first.) They create and drop their own temporary tables.
+The `episode_influence_report.md` format is chunked by episode and indexed in ChromaDB
+with anomaly month(s), severity, type, and window metadata. Use `--only-file` and a
+separate `--collection-name` to keep this corpus isolated, or `--add-file` to include
+it in an existing root's SQLite and Chroma indexes.
 
 ## How embedded text is built
 

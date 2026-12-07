@@ -14,14 +14,23 @@ from rag.embeddings import (
 )
 from rag.environment import load_dotenv
 from rag.providers import OpenRouterRouter
-from rag.vector_store import InMemoryVectorStore, PgVectorStore, database_url_from_env
+from rag.vector_store import ChromaVectorStore, InMemoryVectorStore
 
 PROJECT_DIR = Path(__file__).resolve().parents[1]
 
 
 def parse_args() -> argparse.Namespace:
-    parser = argparse.ArgumentParser(description="Local line-level RAG with pgvector")
+    parser = argparse.ArgumentParser(description="Local line-level RAG with ChromaDB")
     parser.add_argument("--root", default=".", help="Document directory")
+    parser.add_argument("--only-file", type=Path,
+                        help="Index only this file within --root")
+    parser.add_argument(
+        "--add-file",
+        type=Path,
+        action="append",
+        default=[],
+        help="Add an external file to this root's persistent SQLite and Chroma indexes",
+    )
     parser.add_argument("--rebuild", action="store_true")
     parser.add_argument("--query", help="Ask one question and exit")
     parser.add_argument("--top-k", type=int, default=8)
@@ -40,12 +49,13 @@ def parse_args() -> argparse.Namespace:
         default="openai/gpt-4o-mini",
         help="Comma-separated OpenRouter chat models, tried in order",
     )
-    vectors = parser.add_argument_group("embeddings / pgvector")
+    vectors = parser.add_argument_group("embeddings / ChromaDB")
     vectors.add_argument(
-        "--vector-store", choices=["auto", "pgvector", "memory", "none"], default="auto",
-        help="auto = pgvector when DATABASE_URL is set, otherwise lexical search only",
+        "--vector-store", choices=["auto", "chroma", "memory", "none"], default="auto",
+        help="auto = persistent local ChromaDB, memory = non-persistent",
     )
-    vectors.add_argument("--database-url", help="PostgreSQL URL (default: $DATABASE_URL)")
+    vectors.add_argument("--collection-name", default="rag_chunk_embeddings",
+                         help="ChromaDB collection to use")
     vectors.add_argument("--embedder", choices=["openrouter", "hashing"], default="openrouter",
                          help="hashing = offline, deterministic, NOT semantic (tests/demos)")
     vectors.add_argument("--embedding-model", default=DEFAULT_EMBEDDING_MODEL)
@@ -54,7 +64,7 @@ def parse_args() -> argparse.Namespace:
     vectors.add_argument("--skip-embedding-sync", action="store_true",
                          help="Do not embed new chunks on this run")
     vectors.add_argument("--reset-vectors", action="store_true",
-                         help="Drop and recreate the vector table (needed after changing model/dimensions)")
+                         help="Recreate the ChromaDB collection after changing model/dimensions")
     return parser.parse_args()
 
 
@@ -63,9 +73,8 @@ def build_vector_backend(args):
     if args.embedding_weight == 0:
         return None, None
     choice = args.vector_store
-    url = args.database_url or database_url_from_env()
     if choice == "auto":
-        choice = "pgvector" if url else "none"
+        choice = "chroma"
     if choice == "none":
         return None, None
     if args.embedder == "hashing":
@@ -77,12 +86,18 @@ def build_vector_backend(args):
             batch_size=args.embedding_batch_size,
             project_dir=PROJECT_DIR,
         )
-    store = PgVectorStore(url) if choice == "pgvector" else InMemoryVectorStore()
+    store = (
+        ChromaVectorStore(collection_name=args.collection_name)
+        if choice == "chroma" else InMemoryVectorStore()
+    )
     return embedder, store
 
 
 def main() -> int:
     args = parse_args()
+    if args.only_file is not None and args.add_file:
+        print("--only-file cannot be combined with --add-file", file=sys.stderr)
+        return 2
     load_dotenv(PROJECT_DIR)
     weights = HybridWeights(
         semantic=args.semantic_weight,
@@ -95,8 +110,18 @@ def main() -> int:
     except (RuntimeError, ValueError) as exc:
         print(f"Embedding setup error: {exc}", file=sys.stderr)
         return 2
+    root = Path(args.root).resolve()
+    source_file = args.only_file
+    if source_file is not None and not source_file.is_absolute():
+        source_file = root / source_file
+    additional_files = [path.resolve() for path in args.add_file]
     assistant = RAGAssistant(
-        Path(args.root).resolve(), weights=weights, embedder=embedder, vector_store=store
+        root,
+        weights=weights,
+        embedder=embedder,
+        vector_store=store,
+        source_file=source_file,
+        additional_files=additional_files,
     )
     try:
         if args.rebuild:
@@ -126,7 +151,7 @@ def main() -> int:
                 assistant.retriever.disable_embeddings(warning)
         else:
             print("Embeddings disabled: lexical retrieval only "
-                  "(set DATABASE_URL to enable pgvector).")
+                  "(use --vector-store chroma to enable ChromaDB).")
 
         if not args.query:
             print("Index ready. Use --query \"...\" to ask a question.")

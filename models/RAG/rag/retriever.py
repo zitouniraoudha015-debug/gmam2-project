@@ -6,6 +6,7 @@ from typing import Optional
 
 from rag.chunk import Chunk, estimate_tokens, tokenize
 from rag.config import HybridWeights
+from rag.episode_report import extract_episode_metadata
 from rag.query_analysis import QueryAnalysis, analyze_query
 
 
@@ -148,7 +149,7 @@ class Retriever:
         query: str,
         candidates: list[Chunk],
         categories: list[str],
-        years: tuple[int, ...],
+        analysis: QueryAnalysis,
     ) -> Optional[dict[str, float]]:
         """Vector-similarity scores in [0, 1], or None when unavailable."""
         if (self.embedder is None or self.vector_store is None
@@ -160,7 +161,10 @@ class Retriever:
                 query_vector,
                 limit=self.vector_candidates,
                 categories=categories or None,
-                years=list(years) or None,
+                years=list(analysis.years) or None,
+                anomaly_dates=list(analysis.anomaly_dates) or None,
+                anomaly_severity=analysis.anomaly_severity or None,
+                anomaly_type=analysis.anomaly_type or None,
             )
         except Exception as exc:  # network / database problem: degrade gracefully
             self.last_retrieval_info["warning"] = (
@@ -255,6 +259,25 @@ class Retriever:
                 source=source or file_path,
             ))
 
+        if analysis.anomaly_dates or analysis.anomaly_severity or analysis.anomaly_type:
+            requested_dates = set(analysis.anomaly_dates)
+            filtered_candidates = []
+            for chunk in candidates:
+                metadata = extract_episode_metadata(chunk.text)
+                if metadata is None:
+                    continue
+                if requested_dates and not requested_dates.intersection(
+                    metadata.anomaly_dates
+                ):
+                    continue
+                if (analysis.anomaly_severity
+                        and metadata.anomaly_severity != analysis.anomaly_severity):
+                    continue
+                if analysis.anomaly_type and metadata.anomaly_type != analysis.anomaly_type:
+                    continue
+                filtered_candidates.append(chunk)
+            candidates = filtered_candidates
+
         if analysis.years:
             requested = set(analysis.years)
             year_matches = [
@@ -268,7 +291,7 @@ class Retriever:
         metadata_scores = self._metadata_scores(analysis, candidates)
 
         embedding_scores = self._embedding_scores(
-            query, candidates, categories, tuple(analysis.years)
+            query, candidates, categories, analysis
         )
         embedding_share = self.weights.embedding if embedding_scores is not None else 0.0
         self.last_retrieval_info["embeddings_used"] = embedding_scores is not None

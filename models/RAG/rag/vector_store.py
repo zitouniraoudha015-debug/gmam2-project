@@ -1,12 +1,11 @@
-"""Vector stores: PostgreSQL + pgvector (production) and in-memory (tests)."""
+"""Vector stores: persistent ChromaDB (production) and in-memory (tests)."""
 import math
-import os
-import re
 from dataclasses import dataclass
-from typing import Iterable, Optional, Protocol, Sequence
+from pathlib import Path
+from typing import Any, Iterable, Optional, Protocol, Sequence
 
-_IDENTIFIER = re.compile(r"^[A-Za-z_][A-Za-z0-9_]{0,62}$")
-HNSW_MAX_DIMENSIONS = 2000
+DEFAULT_CHROMA_DIRECTORY = Path(__file__).resolve().parents[1] / ".chroma"
+CHROMA_ID_PAGE_SIZE = 500
 
 
 @dataclass(frozen=True)
@@ -16,6 +15,12 @@ class VectorRow:
     category: str
     reporting_years: tuple[int, ...]
     embedding: Sequence[float]
+    anomaly_date: Optional[str] = None
+    anomaly_dates: tuple[str, ...] = ()
+    anomaly_severity: str = ""
+    anomaly_type: str = ""
+    window_start: Optional[str] = None
+    window_end: Optional[str] = None
 
 
 class VectorStore(Protocol):
@@ -25,17 +30,12 @@ class VectorStore(Protocol):
     def delete_ids(self, ids: Iterable[str]) -> None: ...
     def search(self, query_vector: Sequence[float], limit: int,
                categories: Optional[Sequence[str]] = None,
-               years: Optional[Sequence[int]] = None) -> list[tuple[str, float]]: ...
+               years: Optional[Sequence[int]] = None,
+               anomaly_dates: Optional[Sequence[str]] = None,
+               anomaly_severity: Optional[str] = None,
+               anomaly_type: Optional[str] = None) -> list[tuple[str, float]]: ...
     def count(self) -> int: ...
     def close(self) -> None: ...
-
-
-def database_url_from_env() -> Optional[str]:
-    return os.getenv("DATABASE_URL") or os.getenv("PGVECTOR_URL") or None
-
-
-def _vector_literal(vector: Sequence[float]) -> str:
-    return "[" + ",".join(f"{float(value):.7g}" for value in vector) + "]"
 
 
 def _cosine(a: Sequence[float], b: Sequence[float]) -> float:
@@ -71,13 +71,20 @@ class InMemoryVectorStore:
         for chunk_id in ids:
             self.rows.pop(chunk_id, None)
 
-    def search(self, query_vector, limit, categories=None, years=None):
+    def search(self, query_vector, limit, categories=None, years=None,
+               anomaly_dates=None, anomaly_severity=None, anomaly_type=None):
         wanted_years = set(years or ())
         scored = []
         for row in self.rows.values():
             if categories and row.category not in categories:
                 continue
             if wanted_years and not wanted_years.intersection(row.reporting_years):
+                continue
+            if anomaly_dates and not set(anomaly_dates).intersection(row.anomaly_dates):
+                continue
+            if anomaly_severity and row.anomaly_severity != anomaly_severity:
+                continue
+            if anomaly_type and row.anomaly_type != anomaly_type:
                 continue
             scored.append((row.chunk_id, _cosine(query_vector, row.embedding)))
         scored.sort(key=lambda item: item[1], reverse=True)
@@ -90,166 +97,178 @@ class InMemoryVectorStore:
         pass
 
 
-class PgVectorStore:
-    """Stores chunk embeddings in PostgreSQL with the pgvector extension.
+class ChromaVectorStore:
+    """Stores chunk embeddings in a local, persistent ChromaDB collection."""
 
-    * cosine distance (``<=>``) with an HNSW index for unfiltered search;
-    * when a year/category filter is present the search is exact (index scan
-      disabled for that query) so the filter never hides true neighbours;
-    * a small metadata table records the embedding model and dimension so a
-      mismatch is detected instead of silently mixing incompatible vectors.
-    """
+    collection_name = "rag_chunk_embeddings"
 
-    def __init__(self, dsn: Optional[str] = None, table: str = "rag_chunk_embeddings",
-                 meta_table: str = "rag_embedding_meta"):
-        self.dsn = dsn or database_url_from_env()
-        if not self.dsn:
+    def __init__(
+        self,
+        persist_directory: str | Path = DEFAULT_CHROMA_DIRECTORY,
+        collection_name: str = "rag_chunk_embeddings",
+    ):
+        try:
+            import chromadb
+        except ImportError as exc:
             raise RuntimeError(
-                "No PostgreSQL connection string. Set DATABASE_URL in .env, e.g. "
-                "postgresql://rag:rag@localhost:5432/ragdb"
-            )
-        for name in (table, meta_table):
-            if not _IDENTIFIER.match(name):
-                raise ValueError(f"Invalid table name: {name!r}")
-        self.table = table
-        self.meta_table = meta_table
-        self._conn = None
-        self.dimensions: Optional[int] = None
+                "chromadb is required for vector search: pip install chromadb"
+            ) from exc
+        self._chromadb = chromadb
+        self.persist_directory = str(persist_directory)
+        self.collection_name = collection_name
+        self._client = chromadb.PersistentClient(path=str(persist_directory))
+        self._collection: Optional[Any] = None
 
     @property
-    def conn(self):
-        if self._conn is None:
-            try:
-                import psycopg
-            except ImportError as exc:
-                raise RuntimeError(
-                    "psycopg is required for pgvector: pip install \"psycopg[binary]\""
-                ) from exc
-            try:
-                self._conn = psycopg.connect(self.dsn, autocommit=True)
-            except Exception as exc:
-                raise RuntimeError(
-                    f"Cannot connect to PostgreSQL ({exc.__class__.__name__}): {exc}"
-                ) from exc
-        return self._conn
+    def client(self) -> Any:
+        if self._client is None:
+            self._client = self._chromadb.PersistentClient(path=self.persist_directory)
+        return self._client
 
-    def _sql(self):
-        from psycopg import sql
-        return sql
+    @property
+    def collection(self) -> Any:
+        if self._collection is None:
+            raise RuntimeError("ChromaDB collection is not ready; call ensure_ready first")
+        return self._collection
 
     def ensure_ready(self, model: str, dimensions: int, reset: bool = False) -> None:
-        sql = self._sql()
-        table = sql.Identifier(self.table)
-        meta = sql.Identifier(self.meta_table)
-        try:
-            self.conn.execute("CREATE EXTENSION IF NOT EXISTS vector")
-        except Exception as exc:
-            raise RuntimeError(
-                "Could not enable the pgvector extension (needs a superuser once, "
-                f"or use the pgvector Docker image): {exc}"
-            ) from exc
-        self.conn.execute(sql.SQL(
-            "CREATE TABLE IF NOT EXISTS {} (id integer PRIMARY KEY, "
-            "model text NOT NULL, dimensions integer NOT NULL)").format(meta))
-        row = self.conn.execute(sql.SQL(
-            "SELECT model, dimensions FROM {} WHERE id = 1").format(meta)).fetchone()
-        if row and (row[0], row[1]) != (model, dimensions):
-            if not reset:
-                raise RuntimeError(
-                    f"Stored embeddings use model '{row[0]}' ({row[1]} dims) but the "
-                    f"current setup is '{model}' ({dimensions} dims). Re-run with "
-                    "--reset-vectors to rebuild the vector table."
-                )
+        if dimensions <= 0:
+            raise ValueError("Embedding dimensions must be positive")
+
+        metadata: dict[str, Any] = {
+            "embedding_model": model,
+            "embedding_dimensions": int(dimensions),
+            "hnsw:space": "cosine",
+        }
+        collection = self.client.get_or_create_collection(
+            name=self.collection_name,
+            metadata=metadata,
+            embedding_function=None,
+        )
+        stored = collection.metadata or {}
+        stored_model = stored.get("embedding_model")
+        stored_dimensions = stored.get("embedding_dimensions")
         if reset:
-            self.conn.execute(sql.SQL("DROP TABLE IF EXISTS {}").format(table))
-            self.conn.execute(sql.SQL("DELETE FROM {}").format(meta))
-        self.conn.execute(sql.SQL(
-            "CREATE TABLE IF NOT EXISTS {} ("
-            "chunk_id text PRIMARY KEY, file_path text NOT NULL, "
-            "category text NOT NULL, "
-            "reporting_years integer[] NOT NULL DEFAULT '{{}}', "
-            "embedding vector({}) NOT NULL)").format(table, sql.SQL(str(int(dimensions)))))
-        self.conn.execute(sql.SQL(
-            "INSERT INTO {} (id, model, dimensions) VALUES (1, %s, %s) "
-            "ON CONFLICT (id) DO UPDATE SET model = EXCLUDED.model, "
-            "dimensions = EXCLUDED.dimensions").format(meta), (model, dimensions))
-        self.conn.execute(sql.SQL(
-            "CREATE INDEX IF NOT EXISTS {} ON {} (category)").format(
-            sql.Identifier(f"{self.table}_category_idx"), table))
-        self.conn.execute(sql.SQL(
-            "CREATE INDEX IF NOT EXISTS {} ON {} USING gin (reporting_years)").format(
-            sql.Identifier(f"{self.table}_years_idx"), table))
-        if dimensions <= HNSW_MAX_DIMENSIONS:
-            self.conn.execute(sql.SQL(
-                "CREATE INDEX IF NOT EXISTS {} ON {} "
-                "USING hnsw (embedding vector_cosine_ops)").format(
-                sql.Identifier(f"{self.table}_hnsw_idx"), table))
-        self.dimensions = dimensions
+            self.client.delete_collection(name=self.collection_name)
+            collection = self.client.create_collection(
+                name=self.collection_name,
+                metadata=metadata,
+                embedding_function=None,
+            )
+        elif (stored_model, stored_dimensions) != (model, dimensions):
+            raise RuntimeError(
+                f"Stored embeddings use model '{stored_model}' ({stored_dimensions} dims) "
+                f"but the current setup is '{model}' ({dimensions} dims). Re-run with "
+                "--reset-vectors to rebuild the ChromaDB collection."
+            )
+        self._collection = collection
 
     def existing_ids(self) -> set[str]:
-        sql = self._sql()
-        rows = self.conn.execute(
-            sql.SQL("SELECT chunk_id FROM {}").format(sql.Identifier(self.table))).fetchall()
-        return {row[0] for row in rows}
+        ids = set()
+        offset = 0
+        while True:
+            page = self.collection.get(
+                limit=CHROMA_ID_PAGE_SIZE,
+                offset=offset,
+                include=[],
+            )["ids"]
+            ids.update(page)
+            if len(page) < CHROMA_ID_PAGE_SIZE:
+                return ids
+            offset += len(page)
 
     def upsert(self, rows: Sequence[VectorRow]) -> None:
         if not rows:
             return
-        sql = self._sql()
-        query = sql.SQL(
-            "INSERT INTO {} (chunk_id, file_path, category, reporting_years, embedding) "
-            "VALUES (%s, %s, %s, %s, %s::vector) "
-            "ON CONFLICT (chunk_id) DO UPDATE SET file_path = EXCLUDED.file_path, "
-            "category = EXCLUDED.category, reporting_years = EXCLUDED.reporting_years, "
-            "embedding = EXCLUDED.embedding").format(sql.Identifier(self.table))
-        data = [
-            (row.chunk_id, row.file_path, row.category, list(row.reporting_years),
-             _vector_literal(row.embedding))
-            for row in rows
-        ]
-        with self.conn.cursor() as cursor:
-            cursor.executemany(query, data)
+        metadatas = []
+        for row in rows:
+            metadata = {
+                "file_path": row.file_path,
+                "category": row.category,
+            }
+            if row.reporting_years:
+                metadata["reporting_years"] = list(row.reporting_years)
+            if row.anomaly_date:
+                metadata["anomaly_date"] = row.anomaly_date
+            if row.anomaly_dates:
+                metadata["anomaly_dates"] = list(row.anomaly_dates)
+            if row.anomaly_severity:
+                metadata["anomaly_severity"] = row.anomaly_severity
+            if row.anomaly_type:
+                metadata["anomaly_type"] = row.anomaly_type
+            if row.window_start:
+                metadata["window_start"] = row.window_start
+            if row.window_end:
+                metadata["window_end"] = row.window_end
+            metadatas.append(metadata)
+        self.collection.upsert(
+            ids=[row.chunk_id for row in rows],
+            embeddings=[[float(value) for value in row.embedding] for row in rows],
+            metadatas=metadatas,
+        )
 
     def delete_ids(self, ids: Iterable[str]) -> None:
-        sql = self._sql()
         pending = list(ids)
-        query = sql.SQL("DELETE FROM {} WHERE chunk_id = ANY(%s)").format(
-            sql.Identifier(self.table))
         for start in range(0, len(pending), 1000):
-            self.conn.execute(query, (pending[start:start + 1000],))
+            self.collection.delete(ids=pending[start:start + 1000])
 
-    def search(self, query_vector, limit, categories=None, years=None):
-        sql = self._sql()
+    def search(
+        self,
+        query_vector: Sequence[float],
+        limit: int,
+        categories: Optional[Sequence[str]] = None,
+        years: Optional[Sequence[int]] = None,
+        anomaly_dates: Optional[Sequence[str]] = None,
+        anomaly_severity: Optional[str] = None,
+        anomaly_type: Optional[str] = None,
+    ) -> list[tuple[str, float]]:
         conditions = []
-        params: list = [_vector_literal(query_vector)]
         if categories:
-            conditions.append(sql.SQL("category = ANY(%s)"))
-            params.append(list(categories))
+            conditions.append({"category": {"$in": list(categories)}})
         if years:
-            conditions.append(sql.SQL("reporting_years && %s::integer[]"))
-            params.append([int(year) for year in years])
-        where = sql.SQL(" WHERE ") + sql.SQL(" AND ").join(conditions) if conditions else sql.SQL("")
-        query = sql.SQL(
-            "SELECT chunk_id, 1 - (embedding <=> %s::vector) AS similarity FROM {}{} "
-            "ORDER BY embedding <=> %s::vector LIMIT %s"
-        ).format(sql.Identifier(self.table), where)
-        params = [params[0]] + params[1:] + [params[0], int(limit)]
-        with self.conn.transaction():
-            if conditions:
-                # Exact search under a filter: the HNSW index only post-filters.
-                self.conn.execute("SET LOCAL enable_indexscan = off")
-            else:
-                self.conn.execute("SET LOCAL hnsw.ef_search = %s" % max(40, min(1000, int(limit))))
-            rows = self.conn.execute(query, params).fetchall()
-        return [(row[0], float(row[1])) for row in rows]
+            year_conditions = [
+                {"reporting_years": {"$contains": int(year)}} for year in years
+            ]
+            conditions.append(
+                year_conditions[0] if len(year_conditions) == 1
+                else {"$or": year_conditions}
+            )
+        if anomaly_dates:
+            date_conditions = [
+                {"anomaly_dates": {"$contains": date}} for date in anomaly_dates
+            ]
+            conditions.append(
+                date_conditions[0] if len(date_conditions) == 1
+                else {"$or": date_conditions}
+            )
+        if anomaly_severity:
+            conditions.append({"anomaly_severity": anomaly_severity})
+        if anomaly_type:
+            conditions.append({"anomaly_type": anomaly_type})
+        where = None
+        if len(conditions) == 1:
+            where = conditions[0]
+        elif conditions:
+            where = {"$and": conditions}
+
+        result = self.collection.query(
+            query_embeddings=[[float(value) for value in query_vector]],
+            n_results=int(limit),
+            where=where,
+            include=["distances"],
+        )
+        ids = result["ids"][0]
+        distances = result["distances"][0]
+        return [
+            (chunk_id, 1.0 - float(distance))
+            for chunk_id, distance in zip(ids, distances)
+        ]
 
     def count(self) -> int:
-        sql = self._sql()
-        return self.conn.execute(
-            sql.SQL("SELECT count(*) FROM {}").format(sql.Identifier(self.table))
-        ).fetchone()[0]
+        return self.collection.count()
 
     def close(self) -> None:
-        if self._conn is not None:
-            self._conn.close()
-            self._conn = None
+        self._collection = None
+        if self._client is not None:
+            self._client.close()
+            self._client = None

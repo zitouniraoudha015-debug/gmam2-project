@@ -1,7 +1,7 @@
 
 from dataclasses import asdict
 from pathlib import Path
-from typing import Optional
+from typing import Iterable, Optional
 
 from rag.checkpoints import save_checkpoint
 from rag.config import TokenBudget
@@ -21,8 +21,14 @@ class RAGAssistant:
         weights: Optional[HybridWeights] = None,
         embedder=None,
         vector_store=None,
+        source_file: Optional[Path] = None,
+        additional_files: Optional[Iterable[Path]] = None,
     ):
-        self.index = RAGIndex(root)
+        self.index = RAGIndex(
+            root,
+            source_file=source_file,
+            additional_files=additional_files,
+        )
         self.embedder = embedder
         self.vector_store = vector_store
         self.retriever = Retriever(

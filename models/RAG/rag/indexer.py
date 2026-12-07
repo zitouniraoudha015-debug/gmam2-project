@@ -14,6 +14,7 @@ from rag.query_analysis import (
     extract_publication_year,
     extract_record_reporting_years,
 )
+from rag.episode_report import extract_episode_metadata, iter_episode_chunks
 
 
 SUPPORTED_TEXT_EXTENSIONS = {
@@ -25,9 +26,24 @@ SUPPORTED_TEXT_EXTENSIONS = {
 
 
 class RAGIndex:
-    def __init__(self, root: Path, db_path: Optional[Path] = None):
+    def __init__(
+        self,
+        root: Path,
+        db_path: Optional[Path] = None,
+        source_file: Optional[Path] = None,
+        additional_files: Optional[Iterable[Path]] = None,
+    ):
         self.root = root.resolve()
         self.db_path = (db_path or self.root / ".rag_index.sqlite").resolve()
+        self.source_file = source_file.resolve() if source_file else None
+        self._additional_sources: dict[str, str] = {}
+        if self.source_file:
+            if not self.source_file.is_file():
+                raise FileNotFoundError(f"Source file does not exist: {self.source_file}")
+            try:
+                self.source_file.relative_to(self.root)
+            except ValueError as exc:
+                raise ValueError("Source file must be inside the index root") from exc
         self.db = sqlite3.connect(self.db_path)
         self.db.execute("""
             CREATE TABLE IF NOT EXISTS chunks (
@@ -73,6 +89,15 @@ class RAGIndex:
                 PRIMARY KEY (chunk_id, entity)
             )
         """)
+        self.db.execute("""
+            CREATE TABLE IF NOT EXISTS index_sources (
+                source_path TEXT PRIMARY KEY,
+                relative_path TEXT NOT NULL UNIQUE
+            )
+        """)
+        for path in additional_files or ():
+            self._register_additional_file(path)
+        self._load_additional_sources()
         self.db.execute(
             "CREATE INDEX IF NOT EXISTS idx_chunk_metadata_category "
             "ON chunk_metadata(category)"
@@ -164,12 +189,82 @@ class RAGIndex:
             yield index, line
 
     def _source_paths(self) -> Iterable[Path]:
+        if self.source_file:
+            if self.source_file.suffix.lower() not in SUPPORTED_TEXT_EXTENSIONS:
+                raise ValueError(f"Unsupported source file type: {self.source_file.suffix}")
+            yield self.source_file
+            return
+        root_paths = []
         for path in sorted(self.root.rglob("*")):
             if not path.is_file() or path.suffix.lower() not in SUPPORTED_TEXT_EXTENSIONS:
                 continue
             if any(part.startswith(".") for part in path.relative_to(self.root).parts):
                 continue
+            root_paths.append(path.resolve())
             yield path
+        for source_path in sorted(self._additional_sources):
+            path = Path(source_path)
+            if path in root_paths:
+                continue
+            if not path.is_file():
+                raise FileNotFoundError(
+                    f"Registered additional source does not exist: {path}"
+                )
+            if path.suffix.lower() not in SUPPORTED_TEXT_EXTENSIONS:
+                raise ValueError(f"Unsupported source file type: {path.suffix}")
+            yield path
+
+    def _register_additional_file(self, path: Path) -> None:
+        source = path.resolve()
+        if not source.is_file():
+            raise FileNotFoundError(f"Additional source file does not exist: {source}")
+        if source.suffix.lower() not in SUPPORTED_TEXT_EXTENSIONS:
+            raise ValueError(f"Unsupported source file type: {source.suffix}")
+        try:
+            source.relative_to(self.root)
+            return
+        except ValueError:
+            relative = source.name
+
+        root_source = self.root / relative
+        if root_source.is_file() and root_source.resolve() != source:
+            raise ValueError(
+                f"Additional source name conflicts with an indexed file: {relative}"
+            )
+        existing = self.db.execute(
+            "SELECT source_path FROM index_sources WHERE relative_path = ?",
+            (relative,),
+        ).fetchone()
+        if existing and Path(existing[0]).resolve() != source:
+            raise ValueError(
+                f"Additional source name is already registered: {relative}"
+            )
+        self.db.execute(
+            "INSERT OR IGNORE INTO index_sources (source_path, relative_path) "
+            "VALUES (?, ?)",
+            (str(source), relative),
+        )
+
+    def _load_additional_sources(self) -> None:
+        rows = self.db.execute(
+            "SELECT source_path, relative_path FROM index_sources"
+        ).fetchall()
+        self._additional_sources = {
+            str(Path(source_path).resolve()): relative
+            for source_path, relative in rows
+        }
+
+    def _relative_path(self, path: Path) -> str:
+        resolved = path.resolve()
+        try:
+            return resolved.relative_to(self.root).as_posix()
+        except ValueError:
+            relative = self._additional_sources.get(str(resolved))
+            if relative is None:
+                raise ValueError(
+                    f"Source file is not registered in this index: {resolved}"
+                )
+            return relative
 
     def rebuild(self) -> int:
         self.db.execute("DELETE FROM chunks")
@@ -186,7 +281,7 @@ class RAGIndex:
     def incremental_rebuild(self) -> int:
         indexed = 0
         for path in self._source_paths():
-            relative = path.relative_to(self.root).as_posix()
+            relative = self._relative_path(path)
             mtime = path.stat().st_mtime
             existing = self.db.execute(
                 "SELECT 1 FROM chunks WHERE file_path = ? AND source_mtime = ? LIMIT 1",
@@ -208,18 +303,27 @@ class RAGIndex:
         return indexed
 
     def _index_path(self, path: Path) -> int:
-        relative = path.relative_to(self.root).as_posix()
+        relative = self._relative_path(path)
         category = self.classify(path)
         mtime = path.stat().st_mtime
         document_id = hashlib.sha256(relative.encode("utf-8")).hexdigest()
         indexed = 0
-        for line_number, line in self.iter_source_lines(path):
+        source_lines = (
+            iter_episode_chunks(path)
+            if path.name == "episode_influence_report.md"
+            else self.iter_source_lines(path)
+        )
+        for line_number, line in source_lines:
             if not line.strip():
                 continue
             raw = f"{relative}:{line_number}\n{line}"
             chunk_id = hashlib.sha256(raw.encode("utf-8")).hexdigest()
             term_counts = Counter(tokenize(raw))
-            reporting_years = extract_record_reporting_years(line)
+            episode_metadata = extract_episode_metadata(line)
+            reporting_years = (
+                episode_metadata.reporting_years if episode_metadata
+                else extract_record_reporting_years(line)
+            )
             entities = extract_entities(raw)
             publication_year = extract_publication_year(
                 f"{path.name} {line}"

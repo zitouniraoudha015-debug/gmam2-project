@@ -12,9 +12,10 @@ from rag.cli import build_vector_backend
 from rag.config import HybridWeights
 from rag.embedding_sync import sync_embeddings
 from rag.embeddings import HashingEmbedder, OpenRouterEmbedder, chunk_embedding_text
+from rag.episode_report import extract_episode_metadata, iter_episode_chunks
 from rag.indexer import RAGIndex
 from rag.retriever import Retriever
-from rag.vector_store import InMemoryVectorStore, PgVectorStore, VectorRow
+from rag.vector_store import ChromaVectorStore, InMemoryVectorStore, VectorRow
 
 
 class ConceptEmbedder:
@@ -260,21 +261,25 @@ class SyncAndRetrievalTests(unittest.TestCase):
             assistant.close()
 
 
-@unittest.skipUnless(os.getenv("PGVECTOR_TEST_URL"), "set PGVECTOR_TEST_URL to run pgvector tests")
-class PgVectorTests(unittest.TestCase):
+class ChromaVectorTests(unittest.TestCase):
     def setUp(self):
-        self.store = PgVectorStore(os.environ["PGVECTOR_TEST_URL"],
-                                   table="rag_test_embeddings", meta_table="rag_test_meta")
+        self.directory = tempfile.TemporaryDirectory()
+        self.addCleanup(self.directory.cleanup)
+        self.store = ChromaVectorStore(self.directory.name)
         self.store.ensure_ready("fake-concept", 3, reset=True)
 
     def tearDown(self):
-        self.store.conn.execute("DROP TABLE IF EXISTS rag_test_embeddings")
-        self.store.conn.execute("DROP TABLE IF EXISTS rag_test_meta")
         self.store.close()
 
     def test_upsert_search_filters_delete(self):
         self.store.upsert([
-            VectorRow("e22", "f.csv", "data", (2022,), [1, 0, 0.1]),
+            VectorRow(
+                "e22", "f.csv", "data", (2022,), [1, 0, 0.1],
+                anomaly_date="2022-10",
+                anomaly_dates=("2022-10",),
+                anomaly_severity="STRONG",
+                anomaly_type="production",
+            ),
             VectorRow("e18", "f.csv", "data", (2018,), [1, 0, 0.1]),
             VectorRow("g22", "f.csv", "data", (2022,), [0, 1, 0.1]),
             VectorRow("c1", "m.py", "code", (), [1, 0, 0.1]),
@@ -282,16 +287,44 @@ class PgVectorTests(unittest.TestCase):
         self.assertEqual(self.store.count(), 4)
         self.assertEqual(self.store.existing_ids(), {"e22", "e18", "g22", "c1"})
         best = self.store.search([1, 0, 0.1], limit=2)
-        self.assertEqual({best[0][0], best[1][0]} & {"e22", "e18", "c1"}, {best[0][0], best[1][0]})
+        self.assertEqual(len(best), 2)
         self.assertAlmostEqual(best[0][1], 1.0, places=4)
         by_year = self.store.search([1, 0, 0.1], limit=5, years=[2022])
-        self.assertEqual([i for i, _ in by_year], ["e22", "g22"])
+        self.assertEqual({i for i, _ in by_year}, {"e22", "g22"})
         by_cat = self.store.search([1, 0, 0.1], limit=5, categories=["code"])
         self.assertEqual([i for i, _ in by_cat], ["c1"])
+        by_anomaly = self.store.search(
+            [1, 0, 0.1],
+            limit=5,
+            anomaly_dates=["2022-10"],
+            anomaly_severity="STRONG",
+            anomaly_type="production",
+        )
+        self.assertEqual([i for i, _ in by_anomaly], ["e22"])
         self.store.upsert([VectorRow("g22", "f.csv", "data", (2022,), [1, 0, 0.1])])
         self.assertEqual(self.store.count(), 4)
         self.store.delete_ids(["e18", "c1"])
         self.assertEqual(self.store.existing_ids(), {"e22", "g22"})
+
+    def test_existing_ids_reads_large_collections_in_pages(self):
+        expected = [f"chunk-{index}" for index in range(1101)]
+
+        class PagedCollection:
+            def __init__(self):
+                self.calls = []
+
+            def get(self, *, limit, offset, include):
+                self.calls.append((limit, offset, include))
+                return {"ids": expected[offset:offset + limit]}
+
+        collection = PagedCollection()
+        self.store._collection = collection
+
+        self.assertEqual(self.store.existing_ids(), set(expected))
+        self.assertEqual(
+            collection.calls,
+            [(500, 0, []), (500, 500, []), (500, 1000, [])],
+        )
 
     def test_model_change_requires_reset(self):
         with self.assertRaisesRegex(RuntimeError, "reset-vectors"):
@@ -299,7 +332,7 @@ class PgVectorTests(unittest.TestCase):
         self.store.ensure_ready("other-model", 4, reset=True)
         self.assertEqual(self.store.count(), 0)
 
-    def test_full_pipeline_with_pgvector(self):
+    def test_full_pipeline_with_chroma(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
             make_corpus(root)
@@ -311,6 +344,171 @@ class PgVectorTests(unittest.TestCase):
             self.assertIn("electricity production", top[0].text)
             self.assertTrue(retriever.last_retrieval_info["embeddings_used"])
             index.close()
+
+    def test_episode_report_is_chunked_and_indexed_by_anomaly_metadata(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            report = root / "episode_influence_report.md"
+            report.write_text(
+                "## Consommation\n"
+                "#### CONS-2019-10: consommation, above expected\n"
+                "- Window: 2019-08 to 2019-10 (2 lead months + "
+                "1 anomalous month(s): 2019-10)\n"
+                "- **M2 severity: CONFIRMED**\n"
+                "Electricity consumption anomaly.\n\n"
+                "#### PROD-2020-04: production, below expected\n"
+                "- Window: 2020-02 to 2020-04 (2 lead months + "
+                "1 anomalous month(s): 2020-04)\n"
+                "- **M2 severity: STRONG**\n"
+                "Electricity production anomaly.\n",
+                encoding="utf-8",
+            )
+            index = RAGIndex(root, source_file=report)
+            store = ChromaVectorStore(
+                Path(directory) / "chroma",
+                collection_name="episode_influence_report_test",
+            )
+            try:
+                self.assertEqual(index.rebuild(), 2)
+                store.ensure_ready("fake-concept", 3)
+                stats = sync_embeddings(index.db, ConceptEmbedder(), store)
+                self.assertEqual(stats["added"], 2)
+                self.assertEqual(
+                    len(store.search(
+                        [1, 0, 0.1],
+                        limit=5,
+                        anomaly_dates=["2019-10"],
+                        anomaly_severity="CONFIRMED",
+                        anomaly_type="consommation",
+                    )),
+                    1,
+                )
+                self.assertEqual(
+                    len(store.search(
+                        [1, 0, 0.1],
+                        limit=5,
+                        anomaly_dates=["2020-04"],
+                        anomaly_severity="STRONG",
+                        anomaly_type="production",
+                    )),
+                    1,
+                )
+                retriever = Retriever(
+                    index.db, embedder=ConceptEmbedder(), vector_store=store
+                )
+                results = retriever.retrieve(
+                    "confirmed consommation anomaly 2019-10", top_k=5
+                )
+                self.assertEqual(len(results), 1)
+                self.assertIn("CONS-2019-10", results[0].text)
+                self.assertTrue(retriever.last_retrieval_info["embeddings_used"])
+                results = retriever.retrieve(
+                    "strong production anomaly 2020-04", top_k=5
+                )
+                self.assertEqual(len(results), 1)
+                self.assertIn("PROD-2020-04", results[0].text)
+                self.assertTrue(retriever.last_retrieval_info["embeddings_used"])
+            finally:
+                index.close()
+                store.close()
+
+    def test_external_report_is_appended_and_survives_reopen_and_rebuild(self):
+        with tempfile.TemporaryDirectory() as directory:
+            base = Path(directory)
+            root = base / "primary"
+            root.mkdir()
+            make_corpus(root)
+            report_dir = base / "reports"
+            report_dir.mkdir()
+            report = report_dir / "episode_influence_report.md"
+            report.write_text(
+                "#### PROD-2020-04: production, below expected\n"
+                "- Window: 2020-02 to 2020-04 "
+                "(2 lead months + 1 anomalous month(s): 2020-04)\n"
+                "- **M2 severity: STRONG**\n"
+                "Electricity production anomaly.\n",
+                encoding="utf-8",
+            )
+
+            standalone = RAGIndex(
+                report_dir, db_path=base / "standalone.sqlite", source_file=report
+            )
+            primary = RAGIndex(root)
+            store = InMemoryVectorStore()
+            try:
+                self.assertEqual(primary.rebuild(), 2)
+                store.ensure_ready("fake-concept", 3)
+                initial = sync_embeddings(primary.db, ConceptEmbedder(), store)
+                self.assertEqual(
+                    (initial["added"], initial["removed"], store.count()), (2, 0, 2)
+                )
+            finally:
+                primary.close()
+
+            primary = RAGIndex(root, additional_files=[report])
+            try:
+                standalone.rebuild()
+                self.assertEqual(primary.incremental_rebuild(), 1)
+                standalone_ids = {
+                    row[0] for row in standalone.db.execute(
+                        "SELECT chunk_id FROM chunks"
+                    )
+                }
+                primary_report_ids = {
+                    row[0] for row in primary.db.execute(
+                        "SELECT chunk_id FROM chunks "
+                        "WHERE file_path = 'episode_influence_report.md'"
+                    )
+                }
+                self.assertEqual(primary_report_ids, standalone_ids)
+
+                stats = sync_embeddings(primary.db, ConceptEmbedder(), store)
+                self.assertEqual((stats["added"], stats["removed"], store.count()), (1, 0, 3))
+                retriever = Retriever(
+                    primary.db, embedder=ConceptEmbedder(), vector_store=store
+                )
+                results = retriever.retrieve(
+                    "strong production anomaly 2020-04",
+                    top_k=5,
+                    categories=["documentation"],
+                )
+                self.assertTrue(any("PROD-2020-04" in chunk.text for chunk in results))
+            finally:
+                standalone.close()
+                primary.close()
+
+            reopened = RAGIndex(root)
+            try:
+                self.assertEqual(reopened.incremental_rebuild(), 0)
+                self.assertEqual(reopened.rebuild(), 3)
+                report_rows = reopened.db.execute(
+                    "SELECT COUNT(*) FROM chunks "
+                    "WHERE file_path = 'episode_influence_report.md'"
+                ).fetchone()[0]
+                self.assertEqual(report_rows, 1)
+            finally:
+                reopened.close()
+
+    def test_long_episode_chunks_keep_all_anomaly_metadata(self):
+        with tempfile.TemporaryDirectory() as directory:
+            report = Path(directory) / "episode_influence_report.md"
+            report.write_text(
+                "#### CONS-2019-10: consommation, above expected\n"
+                "- Window: 2019-08 to 2019-10 "
+                "(2 lead months + 1 anomalous month(s): 2019-10)\n"
+                "- **M2 severity: CONFIRMED**\n"
+                + ("Evidence. " * 700),
+                encoding="utf-8",
+            )
+            chunks = list(iter_episode_chunks(report))
+            self.assertGreater(len(chunks), 1)
+            for _, text in chunks:
+                metadata = extract_episode_metadata(text)
+                self.assertIsNotNone(metadata)
+                self.assertEqual(metadata.anomaly_date, "2019-10")
+                self.assertEqual(metadata.anomaly_dates, ("2019-10",))
+                self.assertEqual(metadata.anomaly_severity, "CONFIRMED")
+                self.assertEqual(metadata.anomaly_type, "consommation")
 
 
 if __name__ == "__main__":

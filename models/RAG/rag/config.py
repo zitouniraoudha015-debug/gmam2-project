@@ -24,7 +24,7 @@ class HybridWeights:
 
     ``semantic`` (TF-IDF), ``keyword`` (BM25) and ``metadata`` are normalized
     among themselves and form the lexical score. ``embedding`` is the share of
-    the final score given to the vector (pgvector) similarity:
+    the final score given to the ChromaDB vector similarity:
 
         final = (1 - embedding) * lexical + embedding * embedding_score
 
