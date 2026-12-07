@@ -27,6 +27,10 @@ What changed vs. the SARIMAX baseline
 * Every output file / column of the previous M1 is still written (same names, same columns),
   with a few extra columns/files appended (ensemble_v2 rows, bias_gwh, ramadan_share, eid_days,
   data_quality_report.csv, backtest_dense_summary.csv).
+* Four CSV files are written in EXACTLY the layout of the reference files (same columns, same date
+  format "YYYY-MM-01", same labels/rounding): forecast_monthly_tunisia.csv, forecast_metrics.csv,
+  oos_residuals_tunisia.csv, feature_importance_model1.csv. The previous layouts are kept in
+  forecast_future_tunisia.csv (12-month future forecast) and forecast_metrics_detailed.csv.
 """
 
 from __future__ import annotations
@@ -86,6 +90,16 @@ FUTURE_RELIGIOUS: dict[str, dict] = {}
 CAL = ["s1", "c1", "s2", "c2", "wd_share", "ramadan_share", "eid_share", "covid_strict_share"]
 WX = ["cdd_18_pd", "cdd_24_pd", "hdd_18_pd", "heatwave_days_pd", "temp_mean", "precipitation_mm_pd"]
 ECON = ["log_pop", "log_gdp_pc"]
+# Features that describe "events" (religious calendar, COVID, heatwaves); used for the no-events counterfactual.
+EVENT_FEATURES = ["ramadan_share", "eid_share", "covid_strict_share", "heatwave_days_pd"]
+# Ridge feature -> master_monthly column (for feature_importance_model1.csv)
+RIDGE_TO_MASTER = {
+    "s1": "month_sin", "c1": "month_cos", "s2": "month_of_year", "c2": "month_of_year",
+    "wd_share": "working_days", "ramadan_share": "ramadan_share", "eid_share": "eid_days",
+    "covid_strict_share": "covid_strict_share", "cdd_18_pd": "cdd_18", "cdd_24_pd": "cdd_24",
+    "hdd_18_pd": "hdd_18", "heatwave_days_pd": "heatwave_days", "temp_mean": "temp_mean",
+    "precipitation_mm_pd": "precipitation_mm", "log_pop": "population", "log_gdp_pc": "gdp_pc_constant_usd",
+}
 EXOG_REQUIRED = ["working_days", "ramadan_share", "eid_days", "covid_strict_share", "cdd_18", "cdd_24",
                  "hdd_18", "heatwave_days", "temp_mean", "precipitation_mm", "population",
                  "gdp_pc_constant_usd"]
@@ -399,24 +413,45 @@ class Forecaster:
             idx[mm] = np.mean(r)
         return np.array([lvl * idx[self.moy[t + h]] * self.dim[t + h] for h in range(H)])
 
-    def _wx_future(self, t, H):
-        cl = self.df.iloc[:t].groupby("month_of_year")[WX].mean()
+    def _wx_future(self, t, H, cols=None):
+        cols = list(WX if cols is None else cols)
+        cl = self.df.iloc[:t].groupby("month_of_year")[cols].mean()
         return cl.loc[self.moy[t:t + H]].values  # weather = same-month climatology (not a weather forecast)
 
-    def ridge(self, t, H):
+    def _ridge_fit(self, t, drop=()):
+        cal = [c for c in CAL if c not in drop]
+        wx = [c for c in WX if c not in drop]
         mtr = self.ok[:t]
-        Xtr = self.df[CAL + WX + ECON].values[:t][mtr]
-        Xte = np.hstack([self.df[CAL].values[t:t + H], self._wx_future(t, H), self.df[ECON].values[t:t + H]])
+        Xtr = self.df[cal + wx + ECON].values[:t][mtr]
         ytr = np.log(self.y[:t][mtr] / self.dim[:t][mtr])
         mu, sd = Xtr.mean(0), Xtr.std(0) + 1e-9
         mdl = RidgeCV(alphas=np.logspace(-2, 2, 15)).fit((Xtr - mu) / sd, ytr)
+        return mdl, mu, sd, cal, wx
+
+    def ridge(self, t, H, drop=()):
+        mdl, mu, sd, cal, wx = self._ridge_fit(t, drop)
+        Xte = np.hstack([self.df[cal].values[t:t + H], self._wx_future(t, H, wx), self.df[ECON].values[t:t + H]])
         return np.exp(mdl.predict((Xte - mu) / sd)) * self.dim[t:t + H]
+
+    def ridge_importance(self) -> pd.Series:
+        """Share of |standardised ridge coefficient| per master_monthly column (sums to 1)."""
+        mdl, _, _, cal, wx = self._ridge_fit(self.n)
+        names = [RIDGE_TO_MASTER[c] for c in cal + wx + ECON]
+        s = pd.Series(np.abs(mdl.coef_), index=names).groupby(level=0).sum()
+        return s / s.sum()
 
     def ensemble(self, t, H):
         parts = [self.sidx(t, H), self.savg(t, H)]
         if self.exog:
             parts.insert(0, self.ridge(t, H))
         return np.mean(parts, axis=0)
+
+    def ensemble_no_events(self, t, H):
+        """Ensemble minus the estimated event effect (ridge with vs without event features)."""
+        ens = self.ensemble(t, H)
+        if not self.exog:
+            return ens
+        return ens - (self.ridge(t, H) - self.ridge(t, H, EVENT_FEATURES))
 
     def sarimax(self, t, H):
         seas = (1, 0, 0, 12) if t >= 36 and not self.no_seasonal else (0, 0, 0, 0)
@@ -505,7 +540,7 @@ def calculate_metrics(actual: np.ndarray, pred: np.ndarray, training: np.ndarray
     mase = float(mae / scale) if np.isfinite(scale) and scale > 0 else np.nan
     ss = np.sum((actual - actual.mean()) ** 2)
     r2 = float(1 - np.sum(err ** 2) / ss) if len(actual) > 1 and ss > 0 else np.nan
-    return {"mae_gwh": mae, "rmse_gwh": rmse, "mape_pct": mape, "mase": mase, "r2": r2,
+    return {"mae_gwh": mae, "mse_gwh2": float(np.mean(err ** 2)), "rmse_gwh": rmse, "mape_pct": mape, "mase": mase, "r2": r2,
             "bias_gwh": float(np.mean(pred - actual))}
 
 
@@ -513,12 +548,12 @@ def evaluate_holdout(series: pd.Series, n_test: int, no_seasonal: bool, with_sar
                      frame: pd.DataFrame | None = None) -> tuple[pd.DataFrame, pd.DataFrame]:
     F = build_forecaster(series, 0, no_seasonal, frame)
     t = F.n - n_test
-    preds = {"seasonal_naive": F.snaive(t, n_test), MODEL_NAME: F.ensemble(t, n_test)}
-    if with_sarimax and HAS_SM:
+    preds = {}
+    for name, f in F.models(with_sarimax).items():
         try:
-            preds[SARIMAX_NAME] = F.sarimax(t, n_test)
+            preds[name] = f(t, n_test)
         except Exception as exc:
-            LOG.warning("SARIMAX comparison failed on holdout: %s", exc)
+            LOG.warning("%s failed on holdout: %s", name, exc)
     msk = F.ok[t:F.n]
     actual = F.y_raw[t:F.n]
     metrics = []
@@ -536,6 +571,9 @@ def evaluate_holdout(series: pd.Series, n_test: int, no_seasonal: bool, with_sar
     predicted["ensemble_v2_residual_gwh"] = actual - preds[MODEL_NAME]
     predicted["scored"] = msk
     predicted["provisional"] = F.df.demand_provisional.values[t:F.n]
+    for name, p in preds.items():  # component models (extra columns)
+        if name not in ("seasonal_naive", SARIMAX_NAME, MODEL_NAME):
+            predicted[f"{name}_gwh"] = p
     return predicted, pd.DataFrame(metrics)
 
 
@@ -605,13 +643,37 @@ def summarize_dense(r: pd.DataFrame) -> pd.DataFrame:
             s = sub[sub.h.isin(hs)]
             if s.empty:
                 continue
+            sse = ((s.actual - s.pred) ** 2).sum()
+            sst = ((s.actual - s.actual.mean()) ** 2).sum()
             rows.append(dict(model=name, horizon=g, n=len(s), mae_gwh=s.ae.mean(),
-                             rmse_gwh=float(np.sqrt(((s.actual - s.pred) ** 2).mean())),
-                             mape_pct=s.ape.mean(), mase=s.ase.mean(), bias_gwh=(s.pred - s.actual).mean()))
+                             mse_gwh2=sse / len(s), rmse_gwh=float(np.sqrt(sse / len(s))),
+                             mape_pct=s.ape.mean(), mase=s.ase.mean(), r2=1 - sse / sst,
+                             bias_gwh=(s.pred - s.actual).mean()))
     return pd.DataFrame(rows)
 
 
 # ============================================================================ 6. FUTURE FORECAST
+def empirical_intervals(mean, dense: pd.DataFrame):
+    """80% / 95% bounds from the relative errors of a dense rolling backtest (per horizon, +/-2 neighbours)."""
+    mean = np.asarray(mean, dtype=float)
+    horizon = len(mean)
+    if dense is None or dense.empty:
+        LOG.warning("Not enough history for an empirical backtest: using +/-10%% / +/-15%% placeholder intervals.")
+        return mean * 0.90, mean * 1.10, mean * 0.85, mean * 1.15
+    dense = dense.assign(rel=(dense.pred - dense.actual) / dense.actual)
+    lo80, hi80, lo95, hi95 = [], [], [], []
+    for h in range(1, horizon + 1):
+        he = min(h, 12)  # beyond 12 months, reuse the h7-12 error distribution (no extra widening)
+        s = dense[dense.h.between(max(1, he - 2), min(12, he + 2))].rel
+        if len(s) < 10:
+            s = dense.rel
+        m = mean[h - 1]
+        q = s.quantile([0.025, 0.10, 0.90, 0.975]).to_numpy()
+        lo80.append(min(m / (1 + q[2]), m)); hi80.append(max(m / (1 + q[1]), m))
+        lo95.append(min(m / (1 + q[3]), m)); hi95.append(max(m / (1 + q[0]), m))
+    return lo80, hi80, lo95, hi95
+
+
 def future_forecast(series: pd.Series, horizon: int, no_seasonal: bool = False, *,
                     frame: pd.DataFrame | None = None, pop_growth: float | None = None,
                     gdp_growth: float | None = None) -> tuple[pd.DataFrame, Any, dict[str, Any]]:
@@ -628,21 +690,7 @@ def future_forecast(series: pd.Series, horizon: int, no_seasonal: bool = False, 
         _DENSE_CACHE[key] = dense_backtest(F, {MODEL_NAME: F.ensemble}, F.n)
     dense = _DENSE_CACHE[key]
 
-    if dense.empty:
-        LOG.warning("Not enough history for an empirical backtest: using +/-10%% / +/-15%% placeholder intervals.")
-        lo80, hi80, lo95, hi95 = mean * 0.90, mean * 1.10, mean * 0.85, mean * 1.15
-    else:
-        dense = dense.assign(rel=(dense.pred - dense.actual) / dense.actual)
-        lo80, hi80, lo95, hi95 = [], [], [], []
-        for h in range(1, horizon + 1):
-            he = min(h, 12)  # beyond 12 months, reuse the h7-12 error distribution (no extra widening)
-            s = dense[dense.h.between(max(1, he - 2), min(12, he + 2))].rel
-            if len(s) < 10:
-                s = dense.rel
-            m = mean[h - 1]
-            q = s.quantile([0.025, 0.10, 0.90, 0.975]).to_numpy()
-            lo80.append(min(m / (1 + q[2]), m)); hi80.append(max(m / (1 + q[1]), m))
-            lo95.append(min(m / (1 + q[3]), m)); hi95.append(max(m / (1 + q[0]), m))
+    lo80, hi80, lo95, hi95 = empirical_intervals(mean, dense)
 
     fut = F.df.iloc[F.n:F.n + horizon]
     out = pd.DataFrame({
@@ -657,6 +705,88 @@ def future_forecast(series: pd.Series, horizon: int, no_seasonal: bool = False, 
     h1 = dense[dense.h == 1].sort_values("origin") if not dense.empty else dense
     resid = (h1.actual - h1.pred).to_numpy() if not dense.empty and len(h1) > 3 else np.array([])
     return out, EnsembleFit(resid, ensemble_spec(F)["components"]), ensemble_spec(F)
+
+
+# ============================================================================ 6b. REFERENCE-FORMAT OUTPUTS
+REF_LABELS = [("seasonal_naive", "Seasonal_Naive"), ("sarimax", "SARIMAX"), ("ridge_cal_meteo", "Ridge_Cal_Meteo"),
+              ("seasonal_index_level", "Seasonal_Index_Level"), ("seasonal_avg2y", "Seasonal_Avg2y"),
+              (MODEL_NAME, MODEL_NAME)]
+REF_METRIC_COLS = ["model", "MAE", "MAPE", "RMSE", "MASE", "R2", "horizon", "run_id"]
+NON_FEATURES = ("month", "demand_gwh", "demand_gwh_per_day", "demand_provisional")
+
+
+def final_test_forecast(holdout: pd.DataFrame, dense: pd.DataFrame, n_test: int, run_id: str) -> pd.DataFrame:
+    """forecast_monthly_tunisia.csv: final-test forecasts with 80/95% intervals (reference layout)."""
+    mean = holdout[f"{MODEL_NAME}_gwh"].to_numpy(dtype=float)
+    sub = dense[dense.model == MODEL_NAME] if not dense.empty else dense
+    lo80, hi80, lo95, hi95 = empirical_intervals(mean, sub)
+    months = holdout["month"].astype(str).tolist()
+    return pd.DataFrame({
+        "month": [f"{m}-01" for m in months], "actual_gwh": holdout["actual_gwh"].to_numpy(dtype=float),
+        "forecast_gwh": np.round(mean, 4), "lower_80": np.round(lo80, 4), "upper_80": np.round(hi80, 4),
+        "lower_95": np.round(lo95, 4), "upper_95": np.round(hi95, 4),
+        "model": MODEL_NAME, "horizon": f"H{n_test}", "fold": f"final_test_{months[0][:4]}",
+        "run_id": run_id, "status": "SUCCEEDED",
+    })
+
+
+def reference_metrics(holdout: pd.DataFrame, n_test: int, run_id: str) -> pd.DataFrame:
+    """forecast_metrics.csv (reference layout). MASE = MAE / MAE of seasonal naive on the same months."""
+    h = holdout[holdout["scored"]]
+    if h.empty:
+        return pd.DataFrame(columns=REF_METRIC_COLS)
+    a = h["actual_gwh"].to_numpy(dtype=float)
+    mae_sn = float(np.mean(np.abs(a - h["seasonal_naive_gwh"].to_numpy(dtype=float))))
+    sst = float(np.sum((a - a.mean()) ** 2))
+    rows = []
+    for key, label in REF_LABELS:
+        col = f"{key}_gwh"
+        if col not in h:
+            continue
+        e = a - h[col].to_numpy(dtype=float)
+        mae = float(np.mean(np.abs(e)))
+        rows.append({"model": label, "MAE": round(mae, 2), "MAPE": round(float(np.mean(np.abs(e) / a) * 100), 2),
+                     "RMSE": round(float(np.sqrt(np.mean(e ** 2))), 2),
+                     "MASE": round(mae / mae_sn, 3) if mae_sn > 0 else np.nan,
+                     "R2": round(1 - float(np.sum(e ** 2)) / sst, 3) if len(a) > 1 and sst > 0 else np.nan,
+                     "horizon": f"H{n_test}", "run_id": run_id})
+    return pd.DataFrame(rows, columns=REF_METRIC_COLS)
+
+
+def oos_residuals(F: Forecaster, n_test: int, run_id: str) -> pd.DataFrame:
+    """oos_residuals_tunisia.csv: out-of-sample expected demand with / without events (reference layout).
+
+    Expanding-window folds of 12 months starting at month 37 (then the final holdout fold), so every
+    month from 2023-01 is predicted using only its past. with_events = ensemble_v2 forecast;
+    no_events = same forecast minus the estimated effect of Ramadan/Eid/COVID/heatwave features.
+    """
+    n_tr = F.n - n_test
+    t = 36 if n_tr - 36 >= 1 else 24
+    folds = []
+    while t < n_tr:
+        folds.append((t, min(12, n_tr - t)))
+        t += 12
+    folds.append((n_tr, n_test))
+    rows = []
+    for t, H in folds:
+        with_ev = F.ensemble(t, H)
+        no_ev = F.ensemble_no_events(t, H)
+        for i in range(H):
+            rows.append({"month": f"{F.df.month.iloc[t + i]}-01", "actual_gwh": float(F.y_raw[t + i]),
+                         "expected_no_events_gwh": round(float(no_ev[i]), 4),
+                         "expected_with_events_gwh": round(float(with_ev[i]), 4), "run_id": run_id})
+    return pd.DataFrame(rows)
+
+
+def feature_importance_frame(F: Forecaster, input_columns: list[str]) -> pd.DataFrame:
+    """feature_importance_model1.csv: all master_monthly features, importance sorted descending."""
+    imp = F.ridge_importance()
+    feats = [c for c in input_columns if c not in NON_FEATURES]
+    feats += [c for c in imp.index if c not in feats]
+    out = pd.DataFrame({"feature": feats, "importance": [float(imp.get(c, 0.0)) for c in feats]})
+    out = out.sort_values("importance", ascending=False, kind="mergesort").reset_index(drop=True)
+    out["importance"] = out["importance"].round(8)
+    return out
 
 
 # ============================================================================ 7. PLOTS
@@ -787,7 +917,7 @@ def main() -> None:
 
     future, fitted, spec = future_forecast(series, args.horizon, args.no_seasonal,
                                            pop_growth=args.pop_growth, gdp_growth=args.gdp_growth)
-    run_id = "m1_" + datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
+    run_id = "run_" + datetime.now(timezone.utc).strftime("%Y%m%d_%H%M%S")
     future["run_id"] = run_id
     future["dataset_version"] = "local_csv"
     future["model_version"] = MODEL_VERSION
@@ -798,10 +928,23 @@ def main() -> None:
         backtest["run_id"] = run_id
 
     pd.DataFrame({"month": series.index.astype(str), "demand_gwh": series.to_numpy()}).to_csv(output / "observed_demand.csv", index=False)
-    future.to_csv(output / "forecast_monthly_tunisia.csv", index=False)
+    future.to_csv(output / "forecast_future_tunisia.csv", index=False)      # 12-month future forecast
     holdout.to_csv(output / "holdout_predictions.csv", index=False)
-    metrics.to_csv(output / "forecast_metrics.csv", index=False)
+    metrics.to_csv(output / "forecast_metrics_detailed.csv", index=False)   # previous (richer) metrics layout
     backtest.to_csv(output / "backtest_metrics.csv", index=False)
+
+    # ---- the four files in the reference layout ----------------------------------------------
+    ref_metrics = reference_metrics(holdout, args.holdout, run_id)
+    ref_metrics.to_csv(output / "forecast_metrics.csv", index=False)
+    final_fc = final_test_forecast(holdout, dense, args.holdout, run_id)
+    final_fc.to_csv(output / "forecast_monthly_tunisia.csv", index=False)
+    oos = oos_residuals(Fb, args.holdout, run_id)
+    oos.to_csv(output / "oos_residuals_tunisia.csv", index=False)
+    if Fb.exog:
+        header = list(pd.read_csv(args.input.expanduser(), sep=None, engine="python", encoding="utf-8-sig", nrows=0).columns)
+        feature_importance_frame(Fb, header).to_csv(output / "feature_importance_model1.csv", index=False)
+    else:
+        LOG.warning("No exogenous columns: feature_importance_model1.csv not written.")
     quality.to_csv(output / "data_quality_report.csv", index=False)
     if not dense_summary.empty:
         dense_summary.to_csv(output / "backtest_dense_summary.csv", index=False)
@@ -843,7 +986,8 @@ def main() -> None:
     if not dense_summary.empty:
         print("\nDense backtest (all horizons):\n",
               dense_summary[dense_summary.horizon == "tous"].drop(columns="horizon").round(2).to_string(index=False))
-    print("\nFinal holdout metrics:\n", metrics.drop(columns=["run_id"]).round(3).to_string(index=False))
+    print("\nFinal holdout metrics (forecast_metrics.csv):\n", ref_metrics.drop(columns=["run_id"]).to_string(index=False))
+    print("\nFinal holdout metrics (detailed, incl. MSE):\n", metrics.drop(columns=["run_id"]).round(3).to_string(index=False))
 
     if args.predict_month:
         row = future[future["month"] == args.predict_month]
