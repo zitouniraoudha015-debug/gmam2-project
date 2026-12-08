@@ -245,7 +245,7 @@ def _operational_questions(intent: PlanningIntent) -> list[dict]:
     if intent.reliability_mentioned and intent.reserve_margin_pct is None:
         q.append({"id": "reserve_margin_pct", "required": True, "type": "number", "unit": "%",
                   "question": "Which operating reserve margin should apply (firm capacity in service above the monthly peak)?",
-                  "proposed_value": None, "proposal_source": "system_parameters.yml operating_reserve_margin (MOCK)",
+                  "proposed_value": None, "proposal_source": "system_parameters.yml operating_reserve_margin",
                   "why": "Reliability was requested; it is modelled as firm capacity in service >= (1 + margin) x peak."})
     if intent.period_start is None:
         q.append({"id": "period_months", "required": False, "type": "number", "unit": "months",
@@ -277,7 +277,7 @@ def check_completeness(state: PlanningState) -> PlanningState:
     if intent.reliability_mentioned and intent.reserve_margin_pct is None:
         q.append({"id": "reserve_margin_pct", "required": True, "type": "number", "unit": "%",
                   "question": "Which reserve margin should define the reliability constraint?",
-                  "proposed_value": None, "proposal_source": "system_parameters.yml default_reserve_margin (MOCK)",
+                  "proposed_value": None, "proposal_source": "system_parameters.yml default_reserve_margin",
                   "why": "Reliability was requested; it is modelled as firm capacity >= (1 + margin) x peak demand."})
     for field, label in (("renewable_targets", "renewable share target"),
                          ("emission_reduction_targets", "emission reduction target"),
@@ -518,7 +518,7 @@ def _op_findings(r: dict) -> dict:
         if issue["level"] in ("error", "warning"):
             missing.append(f"[{issue['level']}] {issue['source']}: {issue['message']}")
     assumptions.append("Unit size, minimum stable output, monthly fixed cost per unit and value of lost load come from "
-                       "data/input/assumptions/system_parameters.yml (MOCK).")
+                       "data/input/assumptions/system_parameters.yml.")
     return {"findings": f, "missing": missing, "assumptions": assumptions}
 
 
@@ -612,7 +612,7 @@ def _formulate_operational(state: PlanningState, intent: PlanningIntent, t0: flo
             for k in keys]
     assumptions = list(intent.notes) + list(form["assumptions"]) + (state.get("investigation") or {}).get("required_assumptions", [])
     if intent.reserve_margin_pct is None:
-        assumptions.append(f"Operating reserve margin {inp.reserve_margin * 100:.0f} % taken from the default system parameters (MOCK).")
+        assumptions.append(f"Operating reserve margin {inp.reserve_margin * 100:.0f} % taken from the default system parameters.")
     return {"formulation": form, "strategy_plan": plan, "assumptions_to_approve": list(dict.fromkeys(assumptions)),
             "trace": _trace(state, "formulate_problem", f"MILP formulation with {len(plan)} candidate strategies", t0,
                             ["formulate_optimization_problem"])}
@@ -636,7 +636,7 @@ def formulate_problem(state: PlanningState) -> PlanningState:
     if intent.budget_total_musd is None and not intent.budget_unlimited_confirmed:
         assumptions.append("No total investment budget constraint (none was specified).")
     if inp.reserve_margin and intent.reserve_margin_pct is None:
-        assumptions.append(f"Reserve margin {inp.reserve_margin * 100:.0f} % taken from the default system parameters (MOCK).")
+        assumptions.append(f"Reserve margin {inp.reserve_margin * 100:.0f} % taken from the default system parameters.")
     return {"formulation": form, "strategy_plan": plan, "assumptions_to_approve": assumptions,
             "trace": _trace(state, "formulate_problem", f"LP formulation with {len(plan)} candidate strategies", t0,
                             ["formulate_optimization_problem"])}

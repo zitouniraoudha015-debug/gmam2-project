@@ -78,9 +78,13 @@ def start_run(model:Literal['M1','M2','M3','M4']):
 def chat(body:ChatRequest):
     run=db.run_by_id(body.run_id) if body.run_id else None
     if body.run_id and run is None:raise HTTPException(404,'Unknown run ID')
-    return {'answer':('This prototype cannot substantiate an answer from verified documents yet. '
-        'Connect STEG report passages and published CSV outputs before enabling source-grounded responses.'),
-        'citations':[],'run_id':body.run_id,'demo':True,'status':'NEEDS_SOURCES'}
+    from backend.app.services import assistant
+    try:
+        return assistant.answer(body.question)
+    except assistant.AssistantUnavailable as exc:
+        raise HTTPException(503,str(exc)) from exc
+    except assistant.AssistantFailed as exc:
+        raise HTTPException(502,str(exc)) from exc
 @router.post('/report')
 def report(body:ReportRequest):
     run=db.run_by_id(body.run_id)

@@ -63,7 +63,7 @@ class WeightsTests(unittest.TestCase):
     def test_zero_embedding_weight_skips_backend_setup(self):
         from argparse import Namespace
 
-        embedder, store = build_vector_backend(Namespace(embedding_weight=0))
+        embedder, store = build_vector_backend(Namespace(embedding_weight=0), Path(tempfile.gettempdir()))
         self.assertIsNone(embedder)
         self.assertIsNone(store)
 

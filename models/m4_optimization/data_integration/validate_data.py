@@ -93,7 +93,7 @@ def validate_m3_benchmark(df: pd.DataFrame, label: str = "M3 benchmark") -> None
 
 
 def validate_technical_parameters(df: pd.DataFrame, label: str = "Technology assumptions") -> None:
-    """Validate technology-level parameters (also used for the legacy mock technical file)."""
+    """Validate technology-level parameters (also used for the demo technical file)."""
     problems = []
     if "capacity_factor" in df.columns:
         cf = pd.to_numeric(df["capacity_factor"], errors="coerce")
@@ -122,7 +122,7 @@ def validate_technical_parameters(df: pd.DataFrame, label: str = "Technology ass
 
 
 # Kept for compatibility with the original prototype test-suite name.
-validate_m3_technical_mock = validate_technical_parameters
+validate_m3_technical_demo = validate_technical_parameters
 
 
 def validate_reference_system(df: pd.DataFrame, label: str = "Reference 2024 system") -> None:

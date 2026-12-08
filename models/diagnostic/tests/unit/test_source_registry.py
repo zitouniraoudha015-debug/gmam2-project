@@ -9,7 +9,7 @@ import pytest
 TEI_ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(TEI_ROOT.parent))
 
-from TEI.src.source_registry import SourceRegistry, RegistryError  # noqa: E402
+from src.source_registry import SourceRegistry, RegistryError  # noqa: E402
 
 
 def test_real_sources_yaml_is_valid():

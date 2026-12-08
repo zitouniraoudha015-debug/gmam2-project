@@ -6,7 +6,7 @@ Endpoint: https://archive-api.open-meteo.com/v1/archive
 Fetches DAILY temperature (mean/max/min) and precipitation for one point,
 in decade-sized chunks with retry/backoff on 429/5xx.
 
-Status: IMPLEMENTED (mocked-HTTP tested; run scripts/build_climate_indices.py
+Status: IMPLEMENTED (tested with simulated HTTP responses; run scripts/build_climate_indices.py
 for the live check).
 """
 from __future__ import annotations

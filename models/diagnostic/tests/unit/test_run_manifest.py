@@ -8,7 +8,7 @@ from pathlib import Path
 TEI_ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(TEI_ROOT.parent))
 
-from TEI.src.reporting import RunManifest  # noqa: E402
+from src.reporting import RunManifest  # noqa: E402
 
 
 def test_run_manifest_start_has_required_fields():

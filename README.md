@@ -2,7 +2,7 @@
 
 **A CSV-powered energy intelligence platform for Tunisia: historical monitoring, electricity-demand forecasting, international benchmarking, and explainable scenario exploration.**
 
-> **Project status — November 2026:** The Main Dashboard, M1 Forecasting & What-If Engine, and M3 International Benchmarking have been implemented and connected to the TEIP React/FastAPI application. **M4 scenario optimization (Pyomo + HiGHS engine and approval-based planning agent) is integrated with its bundled MOCK inputs by default (real-M1 mode: `DATA_SOURCES_FILE=data/models_input/m4/sources.real_m1.yml`) at `/prediction-engine/optimization` and `/api/v1/m4`, but its 2024 reference fleet, technology costs and benchmark inputs are still MOCK placeholders.** **M2 anomaly detection is now connected end-to-end** (saved Isolation Forest, robust STL and robust Z outputs → fusion → FastAPI → React) at `/prediction-engine/anomalies` and `/api/v1/m2`. The transversal RAG assistant is not yet integrated end-to-end. The project remains an evolving prototype, not a production-certified planning tool.
+> **Project status — November 2026:** The Main Dashboard, M1 Forecasting & What-If Engine, and M3 International Benchmarking have been implemented and connected to the TEIP React/FastAPI application. **M4 scenario optimization (Pyomo + HiGHS engine and approval-based planning agent) is integrated at `/prediction-engine/optimization` and `/api/v1/m4` with real inputs: the M1 forecast, the M3 benchmark, the observed 2024 STEG fleet and the TEIP technology assumptions (demo inputs for tests and offline runs: `DATA_SOURCES_FILE=data/models_input/m4/sources.demo.yml`).** **M2 anomaly detection is now connected end-to-end** (saved Isolation Forest, robust STL and robust Z outputs → fusion → FastAPI → React) at `/prediction-engine/anomalies` and `/api/v1/m2`. The transversal RAG assistant is not yet integrated end-to-end. The project remains an evolving prototype, not a production-certified planning tool.
 
 ## Table of contents
 
@@ -55,7 +55,7 @@ TEIP is designed for **energy analysts, researchers, public institutions, utilit
 | **M1 — What-If Engine** | Five weather-based scenario controls and model-estimated adjustments | **Integrated** — separate response model connected to M1 baseline |
 | **M3 — International Energy Benchmark** | Country profiles, similarity/PCA, shocks, seasonality and historical forecast errors | **Integrated** — pipeline + API + interactive React dashboard |
 | **M2 — Anomaly Detection** | Isolation Forest + robust STL + robust Z, fused into one status per month | **Integrated** — saved detector outputs + fusion + API + React page; detectors run offline |
-| **M4 — Energy Transition Scenarios** | Constrained optimization of transition plans | **Integrated (MOCK reference inputs)** — M1 demand is real; reference fleet, costs and M3 benchmark are placeholders; optional LLM via `LLM_API_KEY` |
+| **M4 — Energy Transition Scenarios** | Constrained optimization of transition plans | **Integrated (real inputs)** — M1 demand, M3 benchmark, observed 2024 STEG fleet and technology assumptions; optional LLM via `LLM_API_KEY` |
 | **Transversal RAG Assistant** | Source-grounded Q&A and explanatory reports across modules | **Planned / scaffold only** — reliable document retrieval and report workflow pending |
 
 “Integrated” means the source modules and application integrations were built and tested using available test fixtures or selected real data; it does **not** guarantee that every scientific pipeline has been fully validated against all datasets in every local environment.
@@ -195,7 +195,7 @@ sequenceDiagram
   UI-->>Analyst: Interactive charts and tables
 ```
 
-- **Source of truth:** input CSVs and their documented origin, not frontend mock data.
+- **Source of truth:** input CSVs and their documented origin, not hard-coded frontend data.
 - **Reproducible execution:** model scripts write computed CSVs and execution metadata.
 - **Traceability:** where present, surfaces `run_id`, `dataset_version`, `model_version`, `status` and source filename.
 - **Separation of concerns:** charts filter and visualize outputs; scientific calculations remain in model pipelines.
@@ -414,7 +414,7 @@ For M3, the normal browser workflow uses its initial run and single **Refresh** 
 
 ## Current achievements
 
-The project has moved beyond a static dashboard mockup. The team has:
+The project has moved beyond a static dashboard prototype. The team has:
 
 - Integrated a six-KPI energy dashboard from an independent teammate project into the shared TEIP frontend/backend.
 - Implemented a monthly electricity forecast and user-driven target-month workflow in M1.

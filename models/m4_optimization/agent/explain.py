@@ -115,7 +115,7 @@ def ungrounded_numbers(text: str, facts: dict) -> list[str]:
 
 LLM_SYSTEM = """You explain electricity strategies for decision-makers.
 Use ONLY the facts provided. Do not introduce any number that is not present in the facts.
-Do not claim data is real if data_status is MOCK. Be concise and neutral.
+Do not claim data is real if data_status is DEMO. Be concise and neutral.
 Return JSON: {"summary": str, "what": str, "why": str, "when": str, "tradeoffs": [str]}."""
 
 

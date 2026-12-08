@@ -1,0 +1,18 @@
+{
+  "run_id": "DEMO-20261208T144806-4a3b28f3",
+  "model": "M4_OPTIMIZATION",
+  "status": "NEEDS_INPUT",
+  "dataset_version": "demo-v0.1",
+  "model_version": "demo-scaffold",
+  "created_at": "2026-12-08T14:48:06.343140+00:00",
+  "demo": true,
+  "parameters": {
+    "target_year": 2035,
+    "budget": 30.0,
+    "co2_reduction_pct": 35.0,
+    "min_renewables_pct": 45.0,
+    "import_cap_pct": 20.0
+  },
+  "artifacts": [],
+  "message": "Requires real technology_assumptions.csv, M1 demand_pathways.csv, and M3 VERIFIED country references."
+}

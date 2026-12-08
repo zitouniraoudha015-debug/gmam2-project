@@ -10,7 +10,7 @@ import pytest
 TEI_ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(TEI_ROOT.parent))
 
-from TEI.src.config import load_config, ConfigError  # noqa: E402
+from src.config import load_config, ConfigError  # noqa: E402
 
 
 def test_testing_config_output_dir_stays_inside_tei_root():

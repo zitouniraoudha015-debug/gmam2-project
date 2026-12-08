@@ -1,0 +1,12 @@
+TEI audit run_id=9f44958e-fdd2-4bea-b139-850adcb4e271 mode=offline
+
+- m1_demand: status=MISSING records=0 source=C:\Users\malah\ClaudeProjects\fix\gmam2-project\models\scripts\modele_M1\master_monthly_tunisia.csv
+    note: M1 master_monthly_tunisia.csv not found at configured path
+- m2_consumption: status=MISSING records=0 source=C:\Users\malah\ClaudeProjects\fix\gmam2-project\models\scripts\M2\M2_imen\data\processed\consommation_monthly_clean.csv
+    note: M2 file not found: consommation_monthly_clean.csv
+- m2_production: status=MISSING records=0 source=C:\Users\malah\ClaudeProjects\fix\gmam2-project\models\scripts\M2\M2_imen\data\processed\production_monthly_clean.csv
+    note: M2 file not found: production_monthly_clean.csv
+- m3_benchmark: status=MISSING records=0 source=C:\Users\malah\ClaudeProjects\fix\gmam2-project\models\scripts\M3\country_benchmark.csv
+    note: M3 country_benchmark.csv not found at configured path
+- m3_production: status=MISSING records=0 source=C:\Users\malah\ClaudeProjects\fix\gmam2-project\models\scripts\M3\country_benchmark.csv
+    note: M3 does not produce a Tunisia production/optimization series. M3 is an international country benchmark (see docs/existing_data_inventory.md section 4). This is a confirmed design decision, not a bug - do not map benchmark indicators onto production.

@@ -7,6 +7,8 @@ class ModelConfig:
     api_key_env: str
     context_tokens: int
     priority: int
+    # OpenAI-compatible chat-completions URL; None means OpenRouter.
+    api_url: str | None = None
 
 
 @dataclass(frozen=True)

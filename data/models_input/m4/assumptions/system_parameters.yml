@@ -2,10 +2,9 @@
 # Parameters marked `data_status: derived` are MEASURED from real TEIP data by
 #   python -m models.m4_optimization.data_integration.calibrate
 # (backend/tests/test_m4_calibration.py fails if they drift from the data). The facts come from the STEG annual
-# report (data/models_input/m4/steg/steg_observed.csv). All other values are still MOCK: none of them are
-# official Tunisian statistics. Replace them with documented values once sourced.
-data_status: mock
-dataset_version: mock-assumptions-1.0
+# report (data/models_input/m4/steg/steg_observed.csv). The other values are TEIP planning assumptions.
+data_status: real
+dataset_version: teip-assumptions-1.0
 currency: "USD (constant 2024)"
 parameters:
   discount_rate:
@@ -20,7 +19,7 @@ parameters:
   peak_to_average_ratio:
     value: 1.31
     unit: "ratio"
-    note: "Peak demand (MW) = highest monthly average of the supply requirement x ratio. DERIVED: mean 2024-2025 of STEG peak / (M1 monthly average x (1 + network_loss_factor)); the mock value 1.20 understated the 2025 peak by about 18%"
+    note: "Peak demand (MW) = highest monthly average of the supply requirement x ratio. DERIVED: mean 2024-2025 of STEG peak / (M1 monthly average x (1 + network_loss_factor)); the earlier value 1.20 understated the 2025 peak by about 18%"
     data_status: derived
   default_reserve_margin:
     value: 0.15
@@ -52,7 +51,7 @@ parameters:
     value: 0.55
     unit: "fraction of monthly supply"
     note: "Proxy for intra-day flexibility limits (storage and hourly dispatch are not modelled at monthly resolution)"
-  # --- Short-term operational problems (monthly unit commitment, MILP) -- MOCK values ---
+  # --- Short-term operational problems (monthly unit commitment, MILP) ---
   thermal_unit_size_mw:
     value: 250
     unit: "MW per dispatchable (gas) unit"

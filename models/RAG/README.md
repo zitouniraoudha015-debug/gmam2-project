@@ -171,7 +171,7 @@ A stored line like `year=2022 | criteria=wind | value=5` is embedded as `generat
 
 ## Known limitations
 
-* The embedding call to OpenRouter was verified with mocked responses only; run the first sync on your machine with your key and check that the vector count matches the chunk count.
+* The embedding call to OpenRouter was verified with simulated responses only; run the first sync on your machine with your key and check that the vector count matches the chunk count.
 * Embedding similarity is weak at telling nearby years or numbers apart. That is why the strict year filter and the metadata score remain.
 * Without a year in the question, the lexical TF-IDF step still scores every candidate line, which can take a few seconds on the full dataset.
 * Entity detection and category routing are still keyword-based.

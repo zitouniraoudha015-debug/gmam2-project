@@ -219,7 +219,7 @@ TOOLS: dict[str, Tool] = {t.name: t for t in [
          get_international_benchmark),
     Tool("get_technology_assumptions", "Technology costs, emission factors, capacity factors and build limits.",
          {"type": "object", "properties": {}}, get_technology_assumptions),
-    Tool("check_data_quality", "Data quality report: MOCK/REAL status, missing data, inconsistencies, M1 coverage.",
+    Tool("check_data_quality", "Data quality report: DEMO/REAL status, missing data, inconsistencies, M1 coverage.",
          {"type": "object", "properties": _H}, check_data_quality),
     Tool("simulate_existing_fleet", "Simulate the existing fleet without new investment to quantify supply gaps.",
          {"type": "object", "properties": {**_H, "demand_basis": {"type": "string"}}}, simulate_existing_fleet),

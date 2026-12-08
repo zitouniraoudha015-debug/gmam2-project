@@ -1,4 +1,5 @@
 
+import http.client
 import json
 import os
 import time
@@ -19,11 +20,14 @@ class OpenRouterRouter:
         self,
         models: list[ModelConfig],
         project_dir: Optional[Path] = None,
+        timeout: float = 60,
     ):
         self.models = sorted(
             models,
             key=lambda item: item.priority
         )
+        # Seconds to wait for one model before moving on to the next.
+        self.timeout = timeout
 
         self.cooldowns: dict[str, float] = {}
         self.last_model: Optional[str] = None
@@ -116,7 +120,7 @@ class OpenRouterRouter:
             payload = json.dumps(data).encode("utf-8")
 
             request = urllib.request.Request(
-                self.API_URL,
+                model.api_url or self.API_URL,
                 data=payload,
                 headers={
                     "Authorization": f"Bearer {api_key}",
@@ -133,7 +137,7 @@ class OpenRouterRouter:
 
                 with urllib.request.urlopen(
                     request,
-                    timeout=60
+                    timeout=self.timeout
                 ) as response:
                     if on_delta is None:
                         result = json.loads(response.read().decode("utf-8"))
@@ -194,6 +198,13 @@ class OpenRouterRouter:
                     time.time() + 10
                 )
 
+                continue
+
+            except (TimeoutError, ConnectionError, http.client.HTTPException) as exc:
+                # The model accepted the request but did not finish in time (or dropped the
+                # connection): try the next model instead of failing the whole question.
+                errors.append(f"{model.name}: {type(exc).__name__}")
+                self.cooldowns[model.name] = time.time() + 30
                 continue
 
         raise RuntimeError(

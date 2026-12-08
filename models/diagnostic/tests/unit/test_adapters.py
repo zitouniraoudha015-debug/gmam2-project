@@ -9,13 +9,13 @@ from pathlib import Path
 TEI_ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(TEI_ROOT.parent))
 
-from TEI.src.integration import (  # noqa: E402
+from src.integration import (  # noqa: E402
     load_m1_demand,
     load_m2_consumption,
     load_m3_benchmark,
     load_m3_production,
 )
-from TEI.src.integration.shared_dataset_loader import LoadStatus  # noqa: E402
+from src.integration.shared_dataset_loader import LoadStatus  # noqa: E402
 
 FIXTURES = TEI_ROOT / "tests" / "fixtures"
 

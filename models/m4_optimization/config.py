@@ -32,7 +32,7 @@ class Settings(BaseSettings):
     log_level: str = "INFO"
 
     # --- Data -------------------------------------------------------------
-    # YAML manifest that declares where each input lives and whether it is MOCK or REAL.
+    # YAML manifest that declares where each input lives and whether it is DEMO or REAL.
     data_sources_file: str = "data/models_input/m4/sources.yml"
 
     # --- Storage (JSON files, no database) ----------------------------------

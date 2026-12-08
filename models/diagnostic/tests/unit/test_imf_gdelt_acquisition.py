@@ -9,9 +9,9 @@ from unittest.mock import MagicMock
 TEI_ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(TEI_ROOT.parent))
 
-from TEI.src.acquisition.economic.imf_sdmx import fetch_imf  # noqa: E402
-from TEI.src.news_intelligence.discovery.gdelt import discover_gdelt  # noqa: E402
-from TEI.src.acquisition.result import AcquisitionStatus  # noqa: E402
+from src.acquisition.economic.imf_sdmx import fetch_imf  # noqa: E402
+from src.news_intelligence.discovery.gdelt import discover_gdelt  # noqa: E402
+from src.acquisition.result import AcquisitionStatus  # noqa: E402
 
 
 def _mock_session(status_code=200, json_body=None, text="{}", url="http://example.com"):

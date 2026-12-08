@@ -13,10 +13,10 @@ import pytest
 TEI_ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(TEI_ROOT.parent))
 
-from TEI.src.acquisition.economic.world_bank import fetch_world_bank  # noqa: E402
-from TEI.src.acquisition.economic.fred import fetch_fred  # noqa: E402
-from TEI.src.acquisition.energy_markets.eia import fetch_eia  # noqa: E402
-from TEI.src.acquisition.result import AcquisitionStatus  # noqa: E402
+from src.acquisition.economic.world_bank import fetch_world_bank  # noqa: E402
+from src.acquisition.economic.fred import fetch_fred  # noqa: E402
+from src.acquisition.energy_markets.eia import fetch_eia  # noqa: E402
+from src.acquisition.result import AcquisitionStatus  # noqa: E402
 
 
 def _mock_session(status_code=200, json_body=None, content=b"{}", url="http://example.com"):

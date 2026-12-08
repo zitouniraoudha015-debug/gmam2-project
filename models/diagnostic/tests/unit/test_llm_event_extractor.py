@@ -15,8 +15,8 @@ from pydantic import ValidationError
 TEI_ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(TEI_ROOT.parent))
 
-from TEI.src.news_intelligence.extraction.event_schema import ExtractedEvent  # noqa: E402
-from TEI.src.news_intelligence.extraction.llm_event_extractor import (  # noqa: E402
+from src.news_intelligence.extraction.event_schema import ExtractedEvent  # noqa: E402
+from src.news_intelligence.extraction.llm_event_extractor import (  # noqa: E402
     extract_event_via_llm,
 )
 
@@ -103,7 +103,7 @@ def test_extract_event_via_llm_mocked_success():
         ]
     }
 
-    with patch("TEI.src.news_intelligence.extraction.llm_event_extractor.requests") as mock_requests:
+    with patch("src.news_intelligence.extraction.llm_event_extractor.requests") as mock_requests:
         mock_resp = MagicMock()
         mock_resp.status_code = 200
         mock_resp.json.return_value = mock_response_json
@@ -126,7 +126,7 @@ def test_extract_event_via_llm_invalid_json_raises_value_error():
     mock_response_json = {
         "choices": [{"message": {"content": "not valid json at all"}}]
     }
-    with patch("TEI.src.news_intelligence.extraction.llm_event_extractor.requests") as mock_requests:
+    with patch("src.news_intelligence.extraction.llm_event_extractor.requests") as mock_requests:
         mock_resp = MagicMock()
         mock_resp.status_code = 200
         mock_resp.json.return_value = mock_response_json
@@ -140,7 +140,7 @@ def test_extract_event_via_llm_invalid_json_raises_value_error():
 
 
 def test_extract_event_via_llm_http_error_raises_runtime_error():
-    with patch("TEI.src.news_intelligence.extraction.llm_event_extractor.requests") as mock_requests:
+    with patch("src.news_intelligence.extraction.llm_event_extractor.requests") as mock_requests:
         mock_resp = MagicMock()
         mock_resp.status_code = 401
         mock_resp.text = "Unauthorized"

@@ -5,7 +5,7 @@ used to cross-check Open-Meteo.
 Docs: https://power.larc.nasa.gov/docs/services/api/temporal/daily/
 Response: properties.parameter.<VAR> = {"YYYYMMDD": value}; -999 = missing.
 
-Status: IMPLEMENTED (mocked-HTTP tested; live check pending).
+Status: IMPLEMENTED (tested with simulated HTTP responses; live check pending).
 """
 from __future__ import annotations
 

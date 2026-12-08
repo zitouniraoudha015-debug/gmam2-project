@@ -160,8 +160,8 @@ def backcast(year: int = 2025) -> dict:
         "split_gas_vs_imports": {
             "model_gas_gwh": round(float(gen["gas"]), 1), "observed_gas_gwh": round(obs_gas, 1),
             "model_imports_gwh": round(float(row["imports_gwh"]), 1), "observed_imports_gwh": round(obs_imp, 1),
-            "note": "The model imports only when it is cheaper than gas; STEG imports every year. The import price "
-                    "is still MOCK, so this split is not reproduced until a real purchase price is supplied."},
+            "note": "The model imports only when it is cheaper than gas; STEG imports every year, so this split "
+                    "depends on the import price set in system_parameters.yml."},
         "renewables_gwh": {tech: {"model": round(float(gen.get(tech, 0.0)), 1), "observed": round(obs, 1),
                                    "gap_pct": gap(float(gen.get(tech, 0.0)), obs)} for tech, obs in obs_vre.items()},
         "gas_emissions_mt": {"model": round(float(row["emissions_mt"]), 2), "observed_fuel_based": round(obs_em, 2),

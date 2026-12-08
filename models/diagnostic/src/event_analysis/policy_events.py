@@ -1,6 +1,6 @@
 """Reference list of dated regime / money-law / energy-law events.
 
-Descriptive only: it is a small hand-maintained list (see data/reference/policy_events.csv,
+Descriptive only: it is a small hand-maintained list (see data/models_input/m2/diagnostic/policy_events.csv,
 every row flagged `verified=false` until checked against JORT or another official source),
 so it is shown in the dossiers but NOT used in the statistical tests.
 Categories: regime, law_money, law_energy.
@@ -11,7 +11,9 @@ from pathlib import Path
 
 import pandas as pd
 
-DEFAULT_PATH = Path("data/reference/policy_events.csv")
+from src.config.paths import POLICY_CSV
+
+DEFAULT_PATH = POLICY_CSV
 
 
 def load_policy_events(path=DEFAULT_PATH) -> pd.DataFrame:

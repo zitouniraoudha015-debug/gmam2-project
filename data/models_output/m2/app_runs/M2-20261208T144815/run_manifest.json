@@ -1,0 +1,45 @@
+{
+  "run_id": "M2-20261208T144815",
+  "mode": "detectors",
+  "status": "SUCCEEDED",
+  "started_utc": "2026-12-08T14:48:15+00:00",
+  "finished_utc": "2026-12-08T14:48:16+00:00",
+  "dataset_version": "4a8810f20b05",
+  "steps": [
+    {
+      "name": "m1_inputs",
+      "label": "m1_inputs",
+      "status": "SUCCEEDED",
+      "seconds": 0.1,
+      "message": "ok"
+    },
+    {
+      "name": "stl",
+      "label": "stl",
+      "status": "SUCCEEDED",
+      "seconds": 0.1,
+      "message": "ok"
+    },
+    {
+      "name": "if",
+      "label": "if",
+      "status": "SKIPPED",
+      "seconds": null,
+      "message": ""
+    },
+    {
+      "name": "z_robust",
+      "label": "z_robust",
+      "status": "SUCCEEDED",
+      "seconds": 0.1,
+      "message": "ok"
+    },
+    {
+      "name": "fusion",
+      "label": "fusion",
+      "status": "SUCCEEDED",
+      "seconds": 0.1,
+      "message": "ok"
+    }
+  ]
+}

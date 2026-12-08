@@ -1,8 +1,10 @@
 """M2 anomaly detection: read-only analytics over saved outputs + one fusion refresh."""
 from fastapi import APIRouter, HTTPException, Query, Response, status
+from models.diagnostic.teip_api import router as diagnostic_router
 from models.m2_anomalies import pipeline, runs
 
 router = APIRouter(prefix='/api/v1/m2', tags=['M2 Anomaly Detection'])
+router.include_router(diagnostic_router)
 
 
 def _bad_request(exc: Exception) -> HTTPException:
@@ -43,13 +45,7 @@ def diagnostics(series: str | None = None, final_status: str | None = None,
     if not result['available']:
         raise HTTPException(status_code=404, detail='M2 diagnostic list not available. See M2 status.')
     return result
-from fastapi import APIRouter, HTTPException, Query, Response, status
 
-from models.diagnostic.teip_api import router as diagnostic_router
-from models.m2_anomalies import pipeline, runs
-
-router = APIRouter(prefix="/api/v1/m2", tags=["M2 Anomaly Detection"])
-router.include_router(diagnostic_router)
 
 @router.get('/performance')
 def performance():

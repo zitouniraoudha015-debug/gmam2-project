@@ -1,6 +1,6 @@
 """
 Pytest configuration for TEI tests: ensures the repository root is on
-sys.path so `from TEI.src...` imports resolve regardless of working
+sys.path so `from src...` imports resolve regardless of working
 directory.
 """
 import sys

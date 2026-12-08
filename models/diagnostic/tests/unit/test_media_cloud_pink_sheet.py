@@ -13,11 +13,11 @@ from unittest.mock import MagicMock
 TEI_ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(TEI_ROOT.parent))
 
-from TEI.src.news_intelligence.discovery.media_cloud import discover_media_cloud  # noqa: E402
-from TEI.src.acquisition.energy_markets.world_bank_pink_sheet import (  # noqa: E402
+from src.news_intelligence.discovery.media_cloud import discover_media_cloud  # noqa: E402
+from src.acquisition.energy_markets.world_bank_pink_sheet import (  # noqa: E402
     parse_pink_sheet_workbook,
 )
-from TEI.src.acquisition.result import AcquisitionStatus  # noqa: E402
+from src.acquisition.result import AcquisitionStatus  # noqa: E402
 
 
 def _mock_session(status_code=200, json_body=None, url="http://example.com"):

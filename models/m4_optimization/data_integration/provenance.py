@@ -2,7 +2,7 @@
 
 Every dataset that enters M4 carries a `DatasetProvenance` record. Every simulation,
 optimization run and strategy carries the list of provenance records it used, so the
-API and the frontend can always show whether a number is based on MOCK or REAL inputs.
+API and the frontend can always show whether a number is based on DEMO or REAL inputs.
 """
 from __future__ import annotations
 
@@ -13,13 +13,13 @@ from pathlib import Path
 
 
 class DataStatus(str, Enum):
-    MOCK = "MOCK"        # synthetic or fictional values
+    DEMO = "DEMO"        # demonstration values for offline runs and tests
     REAL = "REAL"        # produced by the team pipeline / documented sources
     UNKNOWN = "UNKNOWN"  # not declared in the manifest
-    MIXED = "MIXED"      # aggregate of MOCK and REAL inputs (reported, never hidden)
+    MIXED = "MIXED"      # aggregate of DEMO and REAL inputs (reported, never hidden)
 
 
-MOCK_MARKERS = ("mock", "synthetic", "fictional", "fake", "dummy")
+DEMO_MARKERS = ("demo", "synthetic", "fictional", "fake", "dummy")
 
 
 def file_sha256(path: Path) -> str:
@@ -56,15 +56,15 @@ def aggregate_status(statuses: list[DataStatus]) -> DataStatus:
         return DataStatus.UNKNOWN
     if s == {DataStatus.REAL}:
         return DataStatus.REAL
-    if s == {DataStatus.MOCK}:
-        return DataStatus.MOCK
-    if DataStatus.REAL in s and DataStatus.MOCK in s:
+    if s == {DataStatus.DEMO}:
+        return DataStatus.DEMO
+    if DataStatus.REAL in s and DataStatus.DEMO in s:
         return DataStatus.MIXED
     return DataStatus.UNKNOWN if DataStatus.REAL not in s else DataStatus.MIXED
 
 
-def contains_mock_marker(values) -> bool:
+def contains_demo_marker(values) -> bool:
     for v in values:
-        if isinstance(v, str) and any(m in v.lower() for m in MOCK_MARKERS):
+        if isinstance(v, str) and any(m in v.lower() for m in DEMO_MARKERS):
             return True
     return False

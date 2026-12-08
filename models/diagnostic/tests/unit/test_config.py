@@ -9,7 +9,7 @@ import pytest
 TEI_ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(TEI_ROOT.parent))
 
-from TEI.src.config import load_config, ConfigError, PathGuard, PathSafetyError  # noqa: E402
+from src.config import load_config, ConfigError, PathGuard, PathSafetyError  # noqa: E402
 
 
 def test_load_testing_config_succeeds():

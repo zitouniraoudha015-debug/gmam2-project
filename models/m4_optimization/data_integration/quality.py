@@ -22,8 +22,8 @@ def data_quality_report(bundle: InputBundle, start_year: int = 2027, end_year: i
             add("info", p.source, f"Dataset status is {p.data_status.value}: results are not based on verified data.")
 
     statuses = {p.data_status for p in bundle.provenance}
-    if DataStatus.REAL in statuses and DataStatus.MOCK in statuses:
-        add("warning", "all", "MOCK and REAL inputs are mixed: every result will be labelled MIXED.")
+    if DataStatus.REAL in statuses and DataStatus.DEMO in statuses:
+        add("warning", "all", "DEMO and REAL inputs are mixed: every result will be labelled MIXED.")
 
     # M1 coverage vs planning horizon
     years = bundle.demand.forecast_years()

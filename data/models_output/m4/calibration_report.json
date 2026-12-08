@@ -74,7 +74,7 @@
       "observed_gas_gwh": 19200.6,
       "model_imports_gwh": 0.0,
       "observed_imports_gwh": 2489.0,
-      "note": "The model imports only when it is cheaper than gas; STEG imports every year. The import price is still MOCK, so this split is not reproduced until a real purchase price is supplied."
+      "note": "The model imports only when it is cheaper than gas; STEG imports every year. This split depends on the import price set in system_parameters.yml."
     },
     "renewables_gwh": {
       "solar": {

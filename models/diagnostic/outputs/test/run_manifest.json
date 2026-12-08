@@ -1,0 +1,18 @@
+{
+  "run_id": "9f44958e-fdd2-4bea-b139-850adcb4e271",
+  "mode": "offline",
+  "config_hash": "c1517391220d1faa",
+  "started_at": "2026-12-08T14:50:33.660138+00:00",
+  "finished_at": "2026-12-08T14:50:33.690957+00:00",
+  "status": "SUCCESS",
+  "warnings": [],
+  "source_statuses": {
+    "source_registry": "OK",
+    "m1_demand": "MISSING",
+    "m2_consumption": "MISSING",
+    "m2_production": "MISSING",
+    "m3_benchmark": "MISSING",
+    "m3_production": "MISSING"
+  },
+  "command": "audit"
+}

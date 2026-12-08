@@ -2,7 +2,7 @@
 
 Python computes (simulation, LP/MILP optimization, LangGraph planning agent); FastAPI exposes
 (`backend/app/api/m4_routes.py`); React visualizes. Inputs are read from `data/models_input/m4/`
-(declared in `sources.yml`, with MOCK/REAL provenance) and every result is saved as JSON under
+(declared in `sources.yml`, with DEMO/REAL provenance) and every result is saved as JSON under
 `data/models_output/m4/app_runs/`.
 
 CLI (from the repository root):

@@ -11,7 +11,7 @@ data_test_dir: data/test  # unused in this mode, kept for schema consistency
 
 network:
   enabled: true
-  mocking: false
+  simulated_responses: false
   request_limit_per_source: 0  # 0 = no artificial cap; rate limiting is per-domain (see src/fetch)
 
 date_range:

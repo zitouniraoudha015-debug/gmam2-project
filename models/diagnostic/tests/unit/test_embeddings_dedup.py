@@ -12,8 +12,8 @@ import numpy as np
 TEI_ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(TEI_ROOT.parent))
 
-from TEI.src.nlp.embeddings import cosine_similarity_matrix, _resolve_device  # noqa: E402
-from TEI.src.news_intelligence.deduplication.embedding_dedup import (  # noqa: E402
+from src.nlp.embeddings import cosine_similarity_matrix, _resolve_device  # noqa: E402
+from src.news_intelligence.deduplication.embedding_dedup import (  # noqa: E402
     find_near_duplicates,
 )
 

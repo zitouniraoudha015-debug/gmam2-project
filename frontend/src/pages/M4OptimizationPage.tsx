@@ -17,7 +17,7 @@ const TABS: { key: Tab; title: string; subtitle: string; icon: typeof Database }
   { key: 'runs', title: 'Runs & Comparison', subtitle: 'Saved results', icon: GitCompare },
   { key: 'agent', title: 'Planning Agent', subtitle: 'Guided, approval-based', icon: Bot },
   { key: 'strategies', title: 'Strategies', subtitle: 'Roadmaps and review', icon: ListChecks },
-  { key: 'data', title: 'Data & Assumptions', subtitle: 'Provenance, MOCK / REAL', icon: Database },
+  { key: 'data', title: 'Data & Assumptions', subtitle: 'Provenance, REAL / DEMO', icon: Database },
 ];
 
 export function M4OptimizationPage() {

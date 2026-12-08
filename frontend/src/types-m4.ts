@@ -1,6 +1,6 @@
 // Types mirroring the M4 JSON payloads served by backend/app/api/m4_routes.py (/api/v1/m4).
 
-export type DataStatus = "MOCK" | "REAL" | "MIXED" | "UNKNOWN";
+export type DataStatus = "DEMO" | "REAL" | "MIXED" | "UNKNOWN";
 
 export interface Provenance {
   source: string;

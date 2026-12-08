@@ -196,7 +196,7 @@ def build_decision_report(state: dict) -> dict:
                      "metrics": {k: h.get(k) for k in keys}, "advantages": s["report"]["advantages"],
                      "disadvantages": s["report"]["disadvantages"], "risks": s["report"]["risks"][:3]})
     limitations = [
-        f"Input data status: {first_run.get('data_status', 'UNKNOWN')}. MOCK inputs illustrate the method; they are not "
+        f"Input data status: {first_run.get('data_status', 'UNKNOWN')}. DEMO inputs illustrate the method; they are not "
         "official statistics." if first_run.get("data_status") != "REAL" else "Inputs declared REAL in the data manifest.",
         "The LLM only interprets the request and rephrases text; every number comes from Python tools and the HiGHS solver.",
         ("Monthly resolution: hourly peaks, ramping and start-ups are approximated." if op else
@@ -269,7 +269,7 @@ def template_narrative(r: dict, state: dict) -> str:
 
 NARRATIVE_SYSTEM = """You explain the results of an electricity optimization study to a non-technical decision-maker.
 Use ONLY the facts provided. Every number you write must appear in the facts. Do not add numbers, do not round
-differently than 1 decimal, do not claim data is real if data_status is MOCK. Keep the recommendation conditional on the
+differently than 1 decimal, do not claim data is real if data_status is DEMO. Keep the recommendation conditional on the
 user's priorities and state that the final decision belongs to the human. Write 6 short paragraphs: understanding, data,
 formulation, results, recommendation, uncertainties. Return JSON: {"narrative": str}."""
 

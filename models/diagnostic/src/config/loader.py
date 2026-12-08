@@ -43,7 +43,7 @@ class TeiConfig:
     output_dir: Path
     data_test_dir: Path
     network_enabled: bool
-    mocking_enabled: bool
+    simulated_responses_enabled: bool
     date_range_start: str
     date_range_end: str
     enabled_sources: list[str]
@@ -110,7 +110,7 @@ def load_config(config_path: str | Path) -> TeiConfig:
 
     network_cfg = raw.get("network", {})
     network_enabled = bool(network_cfg.get("enabled", False))
-    mocking_enabled = bool(network_cfg.get("mocking", not network_enabled))
+    simulated_responses_enabled = bool(network_cfg.get("simulated_responses", not network_enabled))
 
     date_range = raw.get("date_range", {})
 
@@ -120,7 +120,7 @@ def load_config(config_path: str | Path) -> TeiConfig:
         output_dir=output_dir,
         data_test_dir=data_test_dir,
         network_enabled=network_enabled,
-        mocking_enabled=mocking_enabled,
+        simulated_responses_enabled=simulated_responses_enabled,
         date_range_start=date_range.get("start", "2011-01-01"),
         date_range_end=date_range.get("end", "TO_VERIFY"),
         enabled_sources=raw.get("enabled_sources", []),

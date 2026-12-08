@@ -1,6 +1,6 @@
 """Input adapters: the only place that knows the physical format of M1, M3 and reference data.
 
-    actual file  ->  adapter (load, validate, detect MOCK/REAL, normalize)  ->  M4 internal model
+    actual file  ->  adapter (load, validate, detect DEMO/REAL, normalize)  ->  M4 internal model
 
 The simulation, optimization engine, agent and API only consume the normalized objects
 returned here. When the real M1/M3 outputs arrive, only the manifest (`sources.yml`)
@@ -17,7 +17,7 @@ import pandas as pd
 from .load_data import DataLoadError, read_csv, read_yaml
 from .prepare_data import normalize_technology, prepare_reference_system, reference_totals
 from .prepare_demand import prepare_demand
-from .provenance import DataStatus, DatasetProvenance, contains_mock_marker, file_sha256
+from .provenance import DataStatus, DatasetProvenance, contains_demo_marker, file_sha256
 from .validate_data import (
     DataValidationError,
     check_month_continuity,
@@ -64,12 +64,12 @@ class SourceSpec:
 
 def _resolve_status(spec: SourceSpec, marker_found: bool, warnings: list[str]) -> DataStatus:
     if spec.declared_status == DataStatus.REAL and marker_found:
-        warnings.append("Declared REAL in sources.yml but the file contains mock/synthetic markers: "
-                        "treated as MOCK until clarified.")
-        return DataStatus.MOCK
+        warnings.append("Declared REAL in sources.yml but the file contains demo/synthetic markers: "
+                        "treated as DEMO until clarified.")
+        return DataStatus.DEMO
     if spec.declared_status == DataStatus.UNKNOWN:
         if marker_found:
-            return DataStatus.MOCK
+            return DataStatus.DEMO
         warnings.append("Data status not declared in sources.yml: reported as UNKNOWN.")
     return spec.declared_status
 
@@ -206,12 +206,12 @@ class M1InputAdapter:
         if missing:
             warnings.append(f"{len(missing)} missing month(s) in M1 series, e.g. {missing[:3]}")
 
-        markers = contains_mock_marker(
+        markers = contains_demo_marker(
             list(prepared["status"].astype(str)) + list(prepared["model"].astype(str))
             + list(prepared["fold"].astype(str)) + list(prepared["run_id"].astype(str)))
         status = _resolve_status(self.spec, markers, warnings)
-        if "xgboost" in " ".join(prepared["model"].astype(str).str.lower().unique()) and status == DataStatus.MOCK:
-            warnings.append("Model column says XGBoost but data is MOCK: model label is not trusted.")
+        if "xgboost" in " ".join(prepared["model"].astype(str).str.lower().unique()) and status == DataStatus.DEMO:
+            warnings.append("Model column says XGBoost but data is DEMO: model label is not trusted.")
 
         cols = ["month", "year", "month_num", "days_in_month", "hours_in_month", "actual_gwh",
                 "forecast_gwh", "lower_80", "upper_80", "lower_95", "upper_95", "average_demand_mw",
@@ -292,7 +292,7 @@ class M3InputAdapter:
         low_cov = df[pd.to_numeric(df["coverage"], errors="coerce") < 0.8]
         if len(low_cov):
             warnings.append(f"{len(low_cov)} benchmark rows have coverage < 80 %.")
-        markers = contains_mock_marker(list(df["dataset_version"].fillna("").astype(str))
+        markers = contains_demo_marker(list(df["dataset_version"].fillna("").astype(str))
                                        + list(df["model_version"].fillna("").astype(str)))
         status = _resolve_status(self.spec, markers, warnings)
         transformations.append("Trimmed country/indicator labels; no numeric transformation applied")
@@ -329,7 +329,7 @@ class ReferenceSystemAdapter:
         df = read_csv(self.spec.path, "Reference 2024 system")
         validate_reference_system(df)
         prepared = prepare_reference_system(df)
-        markers = contains_mock_marker(list(df.get("data_status", pd.Series(dtype=str)).astype(str)))
+        markers = contains_demo_marker(list(df.get("data_status", pd.Series(dtype=str)).astype(str)))
         status = _resolve_status(self.spec, markers, warnings)
         return ReferenceSystem(
             reference_year=self.REFERENCE_YEAR, technologies=prepared, totals=reference_totals(prepared),
@@ -414,7 +414,7 @@ class TechnologyAssumptionsAdapter:
         if missing:
             raise DataValidationError("System parameters", [f"missing parameter(s): {', '.join(missing)}"])
 
-        markers = contains_mock_marker(list(tech.get("data_status", pd.Series(dtype=str)).astype(str))
+        markers = contains_demo_marker(list(tech.get("data_status", pd.Series(dtype=str)).astype(str))
                                        + [str(sys_yaml.get("data_status", ""))])
         status = _resolve_status(self.spec, markers, warnings)
         return TechnologyAssumptions(

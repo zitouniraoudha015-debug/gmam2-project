@@ -1,6 +1,6 @@
 # TEI testing configuration — offline/integration mode.
 # Rules: must never write outside TEI/data/test and TEI/outputs/test.
-# network.enabled=false => mode A (offline, fixtures + mocks only).
+# network.enabled=false => mode A (offline, fixtures + simulated responses only).
 # Set network.enabled=true with small samples for mode B (integration).
 
 run_mode: offline  # offline | integration | historical_research
@@ -12,7 +12,7 @@ data_test_dir: data/test
 
 network:
   enabled: false
-  mocking: true
+  simulated_responses: true
   request_limit_per_source: 5
 
 date_range:

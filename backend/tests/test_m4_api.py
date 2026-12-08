@@ -1,6 +1,6 @@
 """M4 integration tests: API contract, storage, agent workflow, and real-M1 input handling.
 
-Most tests use the all-MOCK manifest (sources.mock.yml) so the optimization is feasible, fast and independent of
+Most tests use the demo manifest (sources.demo.yml) so the optimization is feasible, fast and independent of
 the real data; the last tests check that the real-M1 manifest reads the real M1 output and reports problems
 honestly. The default manifest (sources.yml) is the real-data one and is tested in test_m4_calibration.py.
 """
@@ -16,7 +16,7 @@ BASE = '/api/v1/m4'
 
 @pytest.fixture()
 def synthetic(tmp_path, monkeypatch):
-    monkeypatch.setenv('DATA_SOURCES_FILE', 'data/models_input/m4/sources.mock.yml')
+    monkeypatch.setenv('DATA_SOURCES_FILE', 'data/models_input/m4/sources.demo.yml')
     monkeypatch.setenv('STORE_DIR', str(tmp_path / 'm4_store'))
     monkeypatch.setenv('LLM_API_KEY', '')
     get_settings.cache_clear()
@@ -44,14 +44,14 @@ def test_predefined_scenarios_and_dashboard(synthetic):
     ids = {s['id'] for s in synthetic.get(f'{BASE}/scenarios').json() if s['is_predefined']}
     assert {'reference', 'stress'} <= ids
     d = synthetic.get(f'{BASE}/dashboard').json()
-    assert d['data_status'] == 'MOCK' and d['kpis']['installed_capacity_mw'] > 0
+    assert d['data_status'] == 'DEMO' and d['kpis']['installed_capacity_mw'] > 0
 
 
 def test_optimization_run_is_stored_and_comparable(synthetic):
     r = synthetic.post(f'{BASE}/optimization/run', json={'scenario_id': 'reference'})
     assert r.status_code == 201
     run = r.json()
-    assert run['status'] == 'optimal' and run['feasible'] and run['data_status'] == 'MOCK'
+    assert run['status'] == 'optimal' and run['feasible'] and run['data_status'] == 'DEMO'
     assert synthetic.get(f'{BASE}/optimization/{run["id"]}').json()['result']['results']['annual']
     assert any(x['id'] == run['id'] for x in synthetic.get(f'{BASE}/optimization').json())
     cmp = synthetic.post(f'{BASE}/comparison', json={'run_ids': [run['id']]}).json()
@@ -118,7 +118,7 @@ def test_real_m1_manifest_reads_real_m1_and_labels_it(real):
     d = real.get(f'{BASE}/data/sources').json()
     m1 = next(p for p in d['provenance'] if p['source'] == 'm1_demand_forecast')
     assert m1['data_status'] == 'REAL'
-    assert d['overall_status'] == 'MIXED'  # reference system, technology assumptions and M3 are still MOCK
+    assert d['overall_status'] == 'MIXED'  # real M1 and assumptions; demo reference system and M3
 
 
 def test_infeasible_result_is_reported_not_fabricated(real):

@@ -1,8 +1,8 @@
-# MOCK system-level assumptions used by the M4 simulation and optimization engines.
+# DEMO system-level assumptions used by the M4 simulation and optimization engines.
 # None of these values are official Tunisian statistics. Replace them with documented
 # values (and set data_status: real) once sources are available.
-data_status: mock
-dataset_version: mock-assumptions-1.0
+data_status: demo
+dataset_version: demo-assumptions-1.0
 currency: "USD (constant 2024)"
 parameters:
   discount_rate:
@@ -41,7 +41,7 @@ parameters:
     value: 0.55
     unit: "fraction of monthly supply"
     note: "Proxy for intra-day flexibility limits (storage and hourly dispatch are not modelled at monthly resolution)"
-  # --- Short-term operational problems (monthly unit commitment, MILP) -- MOCK values ---
+  # --- Short-term operational problems (monthly unit commitment, MILP) -- DEMO values ---
   thermal_unit_size_mw:
     value: 250
     unit: "MW per dispatchable (gas) unit"

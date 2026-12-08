@@ -54,7 +54,7 @@ def test_steg_capacity_components_add_up_to_the_published_total():
 
 
 def test_model_reproduces_observed_2025_where_data_is_real(default_manifest):
-    """Back-test: existing fleet, observed demand. What is still mock (import price, wind/hydro capacity
+    """Back-test: existing fleet, observed demand. What the model does not reproduce exactly (import price, wind/hydro capacity
     factors) is reported by the backcast, not hidden here."""
     b = calibrate.backcast(2025)
     assert abs(b['supply_requirement_gwh']['gap_pct']) < 3, 'requirement must match grid injection'
@@ -127,7 +127,9 @@ def test_interval_scenarios_never_receive_missing_demand(default_manifest, monke
     bundle = load_inputs()
     monthly = bundle.demand.monthly.copy()
     forecast_rows = monthly.index[monthly['is_forecast'] & (monthly['m1_kind'] != 'observed')]
-    monthly.loc[forecast_rows[: len(forecast_rows) // 2], 'upper_80'] = monthly['forecast_gwh'] * 1.05
+    half = len(forecast_rows) // 2
+    monthly.loc[forecast_rows[:half], 'upper_80'] = monthly['forecast_gwh'] * 1.05
+    monthly.loc[forecast_rows[half:], 'upper_80'] = float('nan')  # independent of whether real M1 has intervals
     monkeypatch.setattr(bundle.demand, 'monthly', monthly)
     sc = predefined_scenarios()['stress']
     df, meta = demand_mod.build_demand_pathway(bundle.demand, sc, fallback_growth_pct=1.5)
