@@ -4,9 +4,6 @@ import {
   Database,
   Download,
   FileText,
-  Send,
-  ShieldCheck,
-  Sparkles,
   Zap,
 } from 'lucide-react';
 import { useQuery } from '@tanstack/react-query';
@@ -89,71 +86,6 @@ export function ReportsPage() {
             <p>Illustrative report layout. Verified figures and source citations will appear after the real models and document index are connected.</p>
             <div className="paper-graph"><span /><span /><span /><span /><span /><span /><span /></div>
           </div>
-        </Panel>
-      </div>
-    </>
-  );
-}
-
-type ChatMessage = { role: 'user' | 'assistant'; text: string };
-
-export function AssistantPage() {
-  const [question, setQuestion] = useState('');
-  const [messages, setMessages] = useState<ChatMessage[]>([]);
-  const [waiting, setWaiting] = useState(false);
-  const prompts = [
-    'Explain the latest energy anomaly',
-    'Summarize the demand forecast',
-    'Compare Tunisia and Morocco',
-    'Recommend an energy scenario',
-  ];
-
-  async function send(text: string) {
-    if (!text.trim() || waiting) return;
-    setMessages((before) => [...before, { role: 'user', text }]);
-    setQuestion('');
-    setWaiting(true);
-    try {
-      const result = await post<{ answer: string }>('/assistant/chat', { question: text });
-      setMessages((before) => [...before, { role: 'assistant', text: result.answer }]);
-    } catch (cause) {
-      setMessages((before) => [...before, { role: 'assistant', text: `Backend error: ${String(cause)}` }]);
-    } finally {
-      setWaiting(false);
-    }
-  }
-
-  return (
-    <>
-      <PageHeading title="Energy Assistant" description="Ask questions across forecasts, anomalies, comparisons and scenarios." />
-      <DemoNotice />
-      <div className="assistant-context"><Sparkles size={17} /> Transversal RAG <span>·</span> Tunisia <span>·</span> Synthetic CSV v0.2 <Status tone="orange">SOURCES NOT INDEXED</Status></div>
-      <div className="assistant-layout">
-        <Panel title="TEIP Intelligence Assistant" className="chat-panel">
-          <div className="chat-log">
-            {messages.length === 0 ? (
-              <div className="chat-welcome">
-                <div className="chat-mark"><Zap size={33} /></div>
-                <h2>Explore Tunisia’s energy system</h2>
-                <p>Ask the assistant to explain a model result. Responses require verified source documents, which are not yet connected.</p>
-              </div>
-            ) : messages.map((item, index) => (
-              <div className={`chat-message ${item.role}`} key={`${index}-${item.role}`}>{item.text}</div>
-            ))}
-          </div>
-          <div className="prompt-chips">{prompts.map((prompt) => <button key={prompt} onClick={() => send(prompt)}>{prompt}</button>)}</div>
-          <form className="chat-form" onSubmit={(event) => { event.preventDefault(); send(question); }}>
-            <input placeholder="Ask about demand, anomalies, benchmarks or scenarios…" value={question} onChange={(event) => setQuestion(event.target.value)} />
-            <button aria-label="Send question" className="primary-button" disabled={!question.trim() || waiting}><Send size={18} /></button>
-          </form>
-        </Panel>
-        <Panel title="Sources & citations">
-          <div className="source-empty">
-            <div className="source-empty-icon"><FileText size={24} /></div>
-            <strong>No indexed evidence yet</strong>
-            <p>When the STEG PDFs and verified country references are indexed, cited passages, page numbers and model run IDs will appear here.</p>
-          </div>
-          <div className="source-metadata"><ShieldCheck size={17} /> No fabricated citations</div>
         </Panel>
       </div>
     </>

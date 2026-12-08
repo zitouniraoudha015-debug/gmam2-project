@@ -26,6 +26,8 @@ import {
   ReportsPage,
 } from './pages';
 import './sidebar-layout.css';
+import AssistantWidget from './components/assistant/AssistantWidget';
+import { AssistantProvider } from './components/assistant/chat';
 import MainDashboardPage from './pages/MainDashboardPage';
 
 const navigation = [
@@ -94,6 +96,7 @@ export default function App() {
   const toggleSidebar = () => setSidebarOpen((value) => !value);
 
   return (
+    <AssistantProvider>
     <div className={`app-shell teip-app-shell ${sidebarOpen ? 'teip-sidebar-expanded' : 'teip-sidebar-collapsed'}`}>
       {sidebarOpen && (
         <button
@@ -146,6 +149,8 @@ export default function App() {
           </Routes>
         </main>
       </div>
+      <AssistantWidget />
     </div>
+    </AssistantProvider>
   );
 }
