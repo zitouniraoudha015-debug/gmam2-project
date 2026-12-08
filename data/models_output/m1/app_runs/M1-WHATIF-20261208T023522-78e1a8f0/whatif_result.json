@@ -1,0 +1,36 @@
+{
+  "run_id": "M1-WHATIF-20261208T023522-78e1a8f0",
+  "forecast_run_id": "M1-FC-20261208T023521-e98062df",
+  "status": "SUCCEEDED",
+  "demo": false,
+  "target_month": "2027-08",
+  "model_version": "ensemble_v2_plus_whatif_weather_delta",
+  "forecast_baseline_gwh": 2262.645576458812,
+  "whatif_model_baseline_gwh": 2232.5394260826306,
+  "whatif_model_scenario_gwh": 2179.470128538233,
+  "scenario_forecast_gwh": 2209.576278914414,
+  "delta_gwh": -53.069297544397614,
+  "delta_pct_vs_forecast": -2.3454533974098823,
+  "contributions": [
+    {
+      "factor": "cdd_18",
+      "factor_group": "cooling",
+      "delta_gwh": -53.069297544397614,
+      "method": "exact_scenario_shapley"
+    }
+  ],
+  "warnings": [
+    "Future weather uses historical month means, not a meteorological forecast",
+    "cdd_18: outside historical observations for month 8; extrapolation warning",
+    "Weather response is observational and conditional on held-constant weather features, not a causal estimate",
+    "Scenario forecast = ensemble_v2 forecast + weather-response delta; exploratory, not causal",
+    "ensemble_v2 and the response model use different baselines; the full response delta is anchored to ensemble_v2 for display, not a direct ensemble intervention"
+  ],
+  "applied_changes": {
+    "cdd_18": {
+      "baseline": 347.1902778333333,
+      "scenario": 219.742,
+      "mode": "LEARNED_MODEL_RESPONSE"
+    }
+  }
+}

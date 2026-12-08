@@ -1,4 +1,4 @@
-"""TEIP M1 application adapter: CSV history -> real SARIMAX -> v4 scenario.
+"""TEIP M1 application adapter: CSV history -> ensemble_v2 -> v4 scenario.
 
 All inputs/outputs live under TEIP/data. Importable from FastAPI and standalone.
 No synthetic numbers. No DB. No model fitting inside the frontend.
@@ -89,10 +89,10 @@ def history() -> dict:
 
 
 def run_forecast(year: int, month: int, *, publish: bool = True) -> dict:
-    """Fit the supplied real univariate SARIMAX and publish entire history + horizon.
+    """Call the supplied ensemble_v2 and publish entire history + horizon.
 
-    Model fit is recalculated for every user-selected horizon. Never extrapolate by
-    filling dummy values. SARIMAX prediction intervals remain uncalibrated.
+    Model components are fitted by model.future_forecast. Empirical intervals
+    are not independently calibrated.
     """
     from .model import future_forecast
     with _LOCK:
@@ -108,20 +108,21 @@ def run_forecast(year: int, month: int, *, publish: bool = True) -> dict:
                                 'lower_95': float(r['lower_95']), 'upper_95': float(r['upper_95']),
                                 'is_forecast': True})
         model_rows = [{**r, 'run_id': run_id, 'dataset_version': 'local_csv',
-                       'model_version': 'sarimax_baseline_v1', 'status': 'SUCCEEDED'}
+                       'model_version': 'ensemble_v2', 'status': 'SUCCEEDED'}
                       for r in forecast.to_dict(orient='records')]
         points = _history_rows(series) + future_rows
-        result = {'run_id': run_id, 'status': 'SUCCEEDED', 'model_version': 'sarimax_baseline_v1',
+        result = {'run_id': run_id, 'status': 'SUCCEEDED', 'model_version': 'ensemble_v2',
                   'demo': False, 'target_month': f'{year:04d}-{month:02d}',
                   'last_observed_month': str(series.index[-1]), 'horizon': horizon,
                   'target_forecast_gwh': future_rows[-1]['forecast_gwh'],
-                  'points': points, 'interval_note': 'SARIMAX model-based intervals; not independently calibrated',
-                  'model_spec': {'order': list(spec['order']), 'seasonal_order': list(spec['seasonal_order'])}}
+                  'points': points, 'interval_note': 'Empirical rolling-backtest intervals; not independently calibrated. Horizons beyond 12 months reuse the 12-month neighbourhood. Without sufficient backtest data, placeholder bands are used.',
+                  'model_spec': {**spec, 'order': list(spec['order']), 'seasonal_order': list(spec['seasonal_order'])},
+                  'forecast_assumptions': 'Weather climatology, estimated religious calendar, trend population/GDP projections when exogenous inputs are available.'}
         if publish:
             run_dir = RUNS / run_id
             _atomic_csv(run_dir / 'forecast_monthly_tunisia.csv', model_rows)
             _atomic_csv(run_dir / 'forecast_chart.csv', points)
-            _atomic_csv(OUTPUT / 'forecast_monthly_tunisia.csv', model_rows)
+            _atomic_csv(OUTPUT / 'app_forecast_monthly_tunisia.csv', model_rows)
             _atomic_csv(OUTPUT / 'forecast_chart.csv', points)
             _atomic_json(run_dir / 'run_manifest.json', {k:v for k,v in result.items() if k != 'points'})
             _atomic_json(OUTPUT / 'app_forecast_latest.json', {k:v for k,v in result.items() if k != 'points'})
@@ -134,6 +135,8 @@ def latest_forecast() -> dict:
     if not manifest.is_file() or not chart.is_file():
         return {**history(), 'run_id': None, 'status': 'HISTORY_ONLY', 'target_month': None, 'horizon': 0}
     result = json.loads(manifest.read_text(encoding='utf-8'))
+    if result.get('model_version') != 'ensemble_v2':
+        return {**history(), 'run_id': None, 'status': 'HISTORY_ONLY', 'target_month': None, 'horizon': 0}
     rows = pd.read_csv(chart).replace({np.nan: None}).to_dict(orient='records')
     result['points'] = rows
     result['demo'] = False
@@ -217,9 +220,9 @@ def factor_baseline(year: int, month: int) -> dict:
 
 def run_whatif(year: int, month: int, changes: dict, *,
                 allow_extrapolation: bool = False) -> dict:
-    """Return SARIMAX reference plus scenario-modified forecast, with honest model distinction.
+    """Return ensemble_v2 reference plus scenario-modified forecast, with honest model distinction.
 
-    v4 determines the delta, then the delta is applied to SARIMAX target GWh.
+    v4 determines the delta, then the delta is applied to ensemble_v2 target GWh.
     The raw v4 baseline and forecast baseline are BOTH disclosed.
     """
     from .whatif_engine.data_loader import load_data
@@ -242,15 +245,15 @@ def run_whatif(year: int, month: int, changes: dict, *,
         if scenario_forecast < 0: raise ValueError('Scenario produces negative forecast demand')
         contribution_rows = contributions.to_dict(orient='records')
         result = {'run_id': run_id, 'forecast_run_id': fc['run_id'], 'status': 'SUCCEEDED',
-                  'demo': False, 'target_month': fc['target_month'], 'model_version': 'sarimax_v1_plus_whatif_weather_delta',
+                  'demo': False, 'target_month': fc['target_month'], 'model_version': 'ensemble_v2_plus_whatif_weather_delta',
                   'forecast_baseline_gwh': float(fc['target_forecast_gwh']),
                   'whatif_model_baseline_gwh': float(raw['baseline_gwh']),
                   'whatif_model_scenario_gwh': float(raw['scenario_gwh']),
                   'scenario_forecast_gwh': scenario_forecast, 'delta_gwh': delta,
-                  'delta_pct_vs_forecast': delta / float(fc['target_forecast_gwh']) * 100,
+                  'delta_pct_vs_forecast': delta / float(fc['target_forecast_gwh']) * 100 if fc['target_forecast_gwh'] else None,
                   'contributions': contribution_rows, 'warnings': raw['warnings'] + [
-                      'Scenario forecast = SARIMAX forecast + weather-response delta; exploratory, not causal',
-                      'SARIMAX and the response model use different baselines; the response delta is anchored to SARIMAX for display'],
+                      'Scenario forecast = ensemble_v2 forecast + weather-response delta; exploratory, not causal',
+                      'ensemble_v2 and the response model use different baselines; the full response delta is anchored to ensemble_v2 for display, not a direct ensemble intervention'],
                   'applied_changes': raw['applied_changes'],
                   'points': [{**p, 'scenario_gwh': scenario_forecast if p['month'] == fc['target_month'] else None}
                              for p in fc['points']]}

@@ -6,6 +6,7 @@ from pathlib import Path
 
 from rag.assistant import RAGAssistant
 from rag.config import HybridWeights, ModelConfig, TokenBudget
+from rag.corpus_paths import DOCUMENT_ROOT, runtime_directory
 from rag.embeddings import (
     DEFAULT_EMBEDDING_DIMENSIONS,
     DEFAULT_EMBEDDING_MODEL,
@@ -13,15 +14,14 @@ from rag.embeddings import (
     OpenRouterEmbedder,
 )
 from rag.environment import load_dotenv
+from rag.intent_classification import Intent, IntentAssistant
 from rag.providers import OpenRouterRouter
 from rag.vector_store import ChromaVectorStore, InMemoryVectorStore
-
-PROJECT_DIR = Path(__file__).resolve().parents[1]
 
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="Local line-level RAG with ChromaDB")
-    parser.add_argument("--root", default=".", help="Document directory")
+    parser.add_argument("--root", default=str(DOCUMENT_ROOT), help="Document directory")
     parser.add_argument("--only-file", type=Path,
                         help="Index only this file within --root")
     parser.add_argument(
@@ -46,7 +46,7 @@ def parse_args() -> argparse.Namespace:
                         help="Share (0-1) of the final score given to vector similarity")
     parser.add_argument(
         "--models",
-        default="openai/gpt-4o-mini",
+        default=os.getenv("RAG_CHAT_MODEL") or "openai/gpt-4o-mini",
         help="Comma-separated OpenRouter chat models, tried in order",
     )
     vectors = parser.add_argument_group("embeddings / ChromaDB")
@@ -68,7 +68,7 @@ def parse_args() -> argparse.Namespace:
     return parser.parse_args()
 
 
-def build_vector_backend(args):
+def build_vector_backend(args, directory: Path):
     """Return (embedder, store) or (None, None) when embeddings are off."""
     if args.embedding_weight == 0:
         return None, None
@@ -84,52 +84,83 @@ def build_vector_backend(args):
             model=args.embedding_model,
             dimensions=args.embedding_dimensions,
             batch_size=args.embedding_batch_size,
-            project_dir=PROJECT_DIR,
         )
     store = (
-        ChromaVectorStore(collection_name=args.collection_name)
+        ChromaVectorStore(persist_directory=directory, collection_name=args.collection_name)
         if choice == "chroma" else InMemoryVectorStore()
     )
     return embedder, store
 
 
 def main() -> int:
+    load_dotenv()
     args = parse_args()
     if args.only_file is not None and args.add_file:
         print("--only-file cannot be combined with --add-file", file=sys.stderr)
         return 2
-    load_dotenv(PROJECT_DIR)
+    decision = None
+    if args.query:
+        models = [
+            ModelConfig(name.strip(), "OPENROUTER_API_KEY", args.context_tokens, priority)
+            for priority, name in enumerate(args.models.split(","))
+            if name.strip()
+        ]
+        if not models:
+            print("No OpenRouter models configured.", file=sys.stderr)
+            return 2
+        router = OpenRouterRouter(models)
+        intent_model = os.getenv("RAG_INTENT_MODEL")
+        intent_router = (
+            OpenRouterRouter([ModelConfig(intent_model, "OPENROUTER_API_KEY", args.context_tokens, 0)])
+            if intent_model else router
+        )
+        intent_assistant = IntentAssistant(intent_router)
+        try:
+            decision = intent_assistant.classify(args.query)
+            if decision.intent is not Intent.RAG and not (args.rebuild or args.add_file or args.reset_vectors):
+                result = intent_assistant.answer(decision, args.query)
+                print(json.dumps(result, ensure_ascii=False, indent=2))
+                return 0
+        except RuntimeError as exc:
+            print(f"Intent assistant error: {exc}", file=sys.stderr)
+            return 2
+
     weights = HybridWeights(
         semantic=args.semantic_weight,
         keyword=args.keyword_weight,
         metadata=args.metadata_weight,
         embedding=args.embedding_weight,
     )
-    try:
-        embedder, store = build_vector_backend(args)
-    except (RuntimeError, ValueError) as exc:
-        print(f"Embedding setup error: {exc}", file=sys.stderr)
-        return 2
     root = Path(args.root).resolve()
     source_file = args.only_file
     if source_file is not None and not source_file.is_absolute():
         source_file = root / source_file
-    additional_files = [path.resolve() for path in args.add_file]
-    assistant = RAGAssistant(
-        root,
-        weights=weights,
-        embedder=embedder,
-        vector_store=store,
-        source_file=source_file,
-        additional_files=additional_files,
-    )
+    output_dir = runtime_directory(root, source_file)
+    chroma_dir = output_dir if root == DOCUMENT_ROOT and source_file is None else output_dir / ".chroma"
+    try:
+        embedder, store = build_vector_backend(args, chroma_dir)
+        assistant = RAGAssistant(
+            root,
+            weights=weights,
+            embedder=embedder,
+            vector_store=store,
+            source_file=source_file,
+            additional_files=[path.resolve() for path in args.add_file],
+        )
+    except (OSError, RuntimeError, ValueError) as exc:
+        print(f"RAG setup error: {exc}", file=sys.stderr)
+        return 2
     try:
         if args.rebuild:
             print(f"Indexed {assistant.index.rebuild()} chunks")
         else:
             print(f"Incrementally indexed {assistant.index.incremental_rebuild()} chunks")
 
+        total, report = assistant.index.chunk_counts()
+        print(f"SQLite chunks: {total:,} total ({total - report:,} corpus + {report:,} M2 report)")
         if store is not None:
+            if isinstance(store, ChromaVectorStore):
+                print(f"ChromaDB: {store.persist_directory} [{store.collection_name}]")
             try:
                 store.ensure_ready(embedder.name, embedder.dimensions, reset=args.reset_vectors)
                 if args.skip_embedding_sync:
@@ -143,11 +174,16 @@ def main() -> int:
                         elif done == total or done % (args.embedding_batch_size * 50) == 0:
                             print(f"  embedded {done}/{total} chunks", flush=True)
                     stats = assistant.sync_embeddings(args.embedding_batch_size, show)
-                    print(f"Embeddings: +{stats['added']} added, "
-                          f"-{stats['removed']} removed, {stats['total']} chunks total")
+                    stored = store.count()
+                    if stored != total:
+                        raise RuntimeError(f"Vector store has {stored:,} vectors for {total:,} chunks")
+                    print(f"Embeddings: +{stats['added']:,} added, "
+                          f"-{stats['removed']:,} removed, {stored:,} vectors stored")
             except RuntimeError as exc:
                 warning = f"Embeddings unavailable; using lexical retrieval: {exc}"
                 print(warning, file=sys.stderr)
+                if not args.query:
+                    return 2
                 assistant.retriever.disable_embeddings(warning)
         else:
             print("Embeddings disabled: lexical retrieval only "
@@ -156,23 +192,12 @@ def main() -> int:
         if not args.query:
             print("Index ready. Use --query \"...\" to ask a question.")
             return 0
-        models = [
-            ModelConfig(
-                name=name.strip(),
-                api_key_env="OPENROUTER_API_KEY",
-                context_tokens=args.context_tokens,
-                priority=priority,
-            )
-            for priority, name in enumerate(
-                args.models.split(",") if args.models else []
-            )
-            if name.strip()
-        ]
-        if not models:
-            raise RuntimeError("No OpenRouter models configured")
-        router = OpenRouterRouter(models, project_dir=PROJECT_DIR)
-        budget = TokenBudget(args.context_tokens, args.reserve_answer)
-        result = assistant.ask(args.query, router, top_k=args.top_k, budget=budget)
+        if decision.intent is Intent.RAG:
+            budget = TokenBudget(args.context_tokens, args.reserve_answer)
+            result = assistant.ask(decision.question, router, top_k=args.top_k, budget=budget)
+            result["intent"] = decision.intent.value
+        else:
+            result = intent_assistant.answer(decision, args.query)
         print(json.dumps(result, ensure_ascii=False, indent=2))
         return 0
     finally:

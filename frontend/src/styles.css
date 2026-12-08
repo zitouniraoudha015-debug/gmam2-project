@@ -1512,3 +1512,55 @@ body {
 .teip-factor-check { flex: 2; min-width: 170px; display: flex !important; flex-direction: row !important; align-items: center; gap: 7px; }
 .teip-factor-check input { width: auto; }
 .teip-factor-row small { font-weight: 400; opacity: 0.7; }
+
+/* ===== What-If results layout fix ===== */
+
+.stats-grid.whatif-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+}
+
+.whatif-stats-grid > div {
+    min-width: 0;
+    padding: 12px;
+    border-radius: 8px;
+    background: rgba(128, 128, 128, 0.06);
+}
+
+.whatif-stats-grid strong {
+    display: block;
+    font-size: 12px;
+    line-height: 1.4;
+    white-space: normal;
+    overflow-wrap: anywhere;
+}
+
+.whatif-stats-grid p {
+    margin: 8px 0 0;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 1.4;
+    white-space: normal;
+    overflow-wrap: anywhere;
+}
+
+/* Contribution table layout */
+
+.whatif-stats-grid ~ * table {
+    width: 100%;
+    min-width: 0;
+    table-layout: fixed;
+}
+
+.whatif-stats-grid ~ * table th,
+.whatif-stats-grid ~ * table td {
+    white-space: normal;
+    overflow-wrap: anywhere;
+    font-size: 12px;
+    padding: 10px 8px;
+}
+

@@ -54,7 +54,7 @@ export function DemandChart({ points, anomalies = [], height = 255 }: {
         tooltip: { show: false }, silent: true },
       { name: 'Historical', type: 'line', data: observed, symbol: 'none', smooth: 0.22,
         lineStyle: { width: 2.6, color: '#005b51' }, z: 5 },
-      { name: 'SARIMAX forecast', type: 'line', data: continuation,
+      { name: 'Ensemble v2 forecast', type: 'line', data: continuation,
         symbol: 'none', smooth: 0.25, lineStyle: { color: '#2fb44c', type: 'dashed', width: 2.5 }, z: 6 },
       { name: 'What-if target', type: 'scatter', symbolSize: 13, z: 9,
         data: points.filter((p) => Number.isFinite(numeric((p as MonthlyPoint & { scenario_gwh?: number | null }).scenario_gwh))).map((p) => ({
@@ -123,7 +123,7 @@ export function CountryScatter({ countries }: { countries: Country[] }) {
     tooltip: { trigger: 'item', formatter: (p: { name: string }) => p.name },
     xAxis: { name: 'Demand per capita (MWh)', nameLocation: 'middle', nameGap: 27,
       axisLabel: labels, splitLine: { lineStyle: { color: '#eff2f3' } } },
-    yAxis: { name: 'COâ‚‚ (t/MWh)', nameLocation: 'middle', nameGap: 38,
+    yAxis: { name: 'CO₂ (t/MWh)', nameLocation: 'middle', nameGap: 38,
       axisLabel: labels, splitLine: { lineStyle: { color: '#eff2f3' } } },
     series: [{ type: 'scatter', symbolSize: 13, label: { show: true,
       formatter: '{b}', position: 'right', fontSize: 10 },
@@ -148,7 +148,7 @@ export function ScenarioChart({ scenarios }: { scenarios: Scenario[] }) {
     series: [{ name: 'Renewables', type: 'bar', barWidth: 30,
       data: scenarios.map((r) => numeric(r.renewable_share_pct)),
       itemStyle: { borderRadius: [4, 4, 0, 0] } },
-    { name: 'COâ‚‚ reduction', type: 'bar', barWidth: 30,
+    { name: 'CO₂ reduction', type: 'bar', barWidth: 30,
       data: scenarios.map((r) => numeric(r.co2_reduction_pct)),
       itemStyle: { borderRadius: [4, 4, 0, 0] } }],
   }} style={{ height: 265 }} />;

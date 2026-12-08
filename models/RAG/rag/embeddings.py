@@ -101,7 +101,7 @@ class OpenRouterEmbedder:
         self.timeout = timeout
         self.max_retries = max(1, max_retries)
         self.send_dimensions = send_dimensions
-        load_dotenv(project_dir or Path(__file__).resolve().parents[1])
+        load_dotenv(project_dir)
 
     def _request(self, batch: list[str]) -> list[list[float]]:
         api_key = os.getenv(self.api_key_env)

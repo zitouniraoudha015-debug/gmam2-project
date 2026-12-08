@@ -14,10 +14,10 @@ import { Link } from 'react-router-dom';
 import { PageHeading, Panel, Stat, Status } from '../components/UI';
 
 const modelLinks = [
-  ['/prediction-engine/forecast', 'M1 Â· Demand Forecast', TrendingUp, 'Forecast demand and run what-if illustrations'],
-  ['/prediction-engine/anomalies', 'M2 Â· Anomaly Detection', Activity, 'Investigate unusual monthly demand'],
-  ['/prediction-engine/benchmark', 'M3 Â· Country Benchmark', Globe2, 'Compare economic and energy indicators'],
-  ['/prediction-engine/optimization', 'M4 Â· Optimization', Target, 'Explore transition scenario assumptions'],
+  ['/prediction-engine/forecast', 'M1 · Demand Forecast', TrendingUp, 'Forecast demand and run what-if illustrations'],
+  ['/prediction-engine/anomalies', 'M2 · Anomaly Detection', Activity, 'Investigate unusual monthly demand'],
+  ['/prediction-engine/benchmark', 'M3 · Country Benchmark', Globe2, 'Compare economic and energy indicators'],
+  ['/prediction-engine/optimization', 'M4 · Optimization', Target, 'Explore transition scenario assumptions'],
 ] as const;
 
 export function PredictionPage() {
@@ -27,8 +27,8 @@ export function PredictionPage() {
       <p className="muted">M1 runs real forecasts from historical CSV. M2 reads saved detector and fusion outputs, M3 reads real model outputs, and M4 runs the optimization engine.</p>
       <div className="stats-grid">
         <Stat label="Analytical modules" value="4" subtitle="Independent model pipelines" icon={Zap} />
-        <Stat label="Synthetic previews" value="0" subtitle="None: M1â€“M4 read real outputs" icon={BarChart3} />
-        <Stat label="M1 run support" value="Enabled" subtitle="SARIMAX forecasting and Ridge-based What-If simulation" icon={CheckCircle2} tone="blue" />
+        <Stat label="Synthetic previews" value="0" subtitle="None: M1–M4 read real outputs" icon={BarChart3} />
+        <Stat label="M1 run support" value="Enabled" subtitle="Ensemble v2 forecasting and Ridge-based What-If simulation" icon={CheckCircle2} tone="blue" />
         <Stat label="RAG integration" value="Scaffold" subtitle="Source index not connected" icon={Database} tone="purple" />
       </div>
       <div className="model-launch-grid">

@@ -1,0 +1,12 @@
+severity,check,detail
+OK,continuite,78 mois contigus 2020-01 -> 2026-06
+OK,working_days,= jours - weekends - feries
+CORRIGE,valeur_suspecte,"2026-04: ligne identique a 2026-02 (demande + 3 colonnes ctx_*): copie probable -> exclu entrainement/scoring, impute pour l'historique"
+CORRIGE,valeur_suspecte,"2026-02: ligne identique a 2026-04 (demande + 3 colonnes ctx_*): copie probable -> exclu entrainement/scoring, impute pour l'historique"
+A VERIFIER,valeur_a_verifier,2023-05: demande identique a 2023-04 (1283 GWh)
+A VERIFIER,valeur_a_verifier,2024-11: residu ~-11% vs calendrier+meteo
+A VERIFIER,valeur_a_verifier,2024-02: residu ~-10% vs calendrier+meteo
+ATTENTION,provisoire,6 mois provisoires (dernier: 2026-06)
+INFO,fuite_cible,colonnes ['ctx_generation_gwh'] ignorees (identiques a la cible)
+INFO,eco_projection,population et gdp_pc projetes en tendance (hypothese tendancielle)
+INFO,lags,demand_lag*/roll3 non utilises (inutilisables a h>1 sans recursion)

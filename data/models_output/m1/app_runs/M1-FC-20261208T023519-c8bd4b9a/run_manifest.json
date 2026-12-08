@@ -1,0 +1,23 @@
+{
+  "run_id": "M1-FC-20261208T023519-c8bd4b9a",
+  "status": "SUCCEEDED",
+  "model_version": "ensemble_v2",
+  "demo": false,
+  "target_month": "2027-08",
+  "last_observed_month": "2026-06",
+  "horizon": 14,
+  "target_forecast_gwh": 2262.645576458812,
+  "interval_note": "Empirical rolling-backtest intervals; not independently calibrated. Horizons beyond 12 months reuse the 12-month neighbourhood. Without sufficient backtest data, placeholder bands are used.",
+  "model_spec": {
+    "order": [],
+    "seasonal_order": [],
+    "trend": "n",
+    "model": "ensemble_v2",
+    "components": [
+      "ridge_cal_meteo",
+      "seasonal_index_level",
+      "seasonal_avg2y"
+    ]
+  },
+  "forecast_assumptions": "Weather climatology, estimated religious calendar, trend population/GDP projections when exogenous inputs are available."
+}

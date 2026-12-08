@@ -24,3 +24,4 @@ credentials.json
 *.log
 .DS_Store
 Thumbs.db
+/data/models_output/rag//data/models_input/.rag_index.sqlite

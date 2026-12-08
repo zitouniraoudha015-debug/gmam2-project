@@ -9,6 +9,7 @@ from pathlib import Path
 from typing import Iterable, Optional
 
 from rag.chunk import tokenize
+from rag.corpus_paths import DOCUMENT_ROOT, EPISODE_REPORT, document_paths, runtime_directory
 from rag.query_analysis import (
     extract_entities,
     extract_publication_year,
@@ -34,8 +35,14 @@ class RAGIndex:
         additional_files: Optional[Iterable[Path]] = None,
     ):
         self.root = root.resolve()
-        self.db_path = (db_path or self.root / ".rag_index.sqlite").resolve()
         self.source_file = source_file.resolve() if source_file else None
+        self.output_dir = runtime_directory(self.root, self.source_file)
+        self.db_path = (db_path or self.output_dir / ".rag_index.sqlite").resolve()
+        extra_sources = list(additional_files or ())
+        if self.source_file is None and self.root == DOCUMENT_ROOT:
+            if not EPISODE_REPORT.is_file():
+                raise FileNotFoundError(f"M2 diagnostic report does not exist: {EPISODE_REPORT}")
+            extra_sources.insert(0, EPISODE_REPORT)
         self._additional_sources: dict[str, str] = {}
         if self.source_file:
             if not self.source_file.is_file():
@@ -44,6 +51,7 @@ class RAGIndex:
                 self.source_file.relative_to(self.root)
             except ValueError as exc:
                 raise ValueError("Source file must be inside the index root") from exc
+        self.db_path.parent.mkdir(parents=True, exist_ok=True)
         self.db = sqlite3.connect(self.db_path)
         self.db.execute("""
             CREATE TABLE IF NOT EXISTS chunks (
@@ -95,7 +103,7 @@ class RAGIndex:
                 relative_path TEXT NOT NULL UNIQUE
             )
         """)
-        for path in additional_files or ():
+        for path in extra_sources:
             self._register_additional_file(path)
         self._load_additional_sources()
         self.db.execute(
@@ -195,7 +203,7 @@ class RAGIndex:
             yield self.source_file
             return
         root_paths = []
-        for path in sorted(self.root.rglob("*")):
+        for path in sorted(document_paths(self.root)):
             if not path.is_file() or path.suffix.lower() not in SUPPORTED_TEXT_EXTENSIONS:
                 continue
             if any(part.startswith(".") for part in path.relative_to(self.root).parts):
@@ -265,6 +273,15 @@ class RAGIndex:
                     f"Source file is not registered in this index: {resolved}"
                 )
             return relative
+
+    def chunk_counts(self) -> tuple[int, int]:
+        """Return total chunks and diagnostic report chunks."""
+        total, report = self.db.execute(
+            "SELECT COUNT(*), COUNT(CASE WHEN m.document_name = ? THEN 1 END) "
+            "FROM chunks c LEFT JOIN chunk_metadata m ON m.chunk_id = c.chunk_id",
+            (EPISODE_REPORT.name,),
+        ).fetchone()
+        return total, report
 
     def rebuild(self) -> int:
         self.db.execute("DELETE FROM chunks")

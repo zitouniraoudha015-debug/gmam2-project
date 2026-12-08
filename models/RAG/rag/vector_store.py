@@ -4,7 +4,9 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Any, Iterable, Optional, Protocol, Sequence
 
-DEFAULT_CHROMA_DIRECTORY = Path(__file__).resolve().parents[1] / ".chroma"
+from rag.corpus_paths import RAG_OUTPUT
+
+DEFAULT_CHROMA_DIRECTORY = RAG_OUTPUT
 CHROMA_ID_PAGE_SIZE = 500
 
 

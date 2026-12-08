@@ -35,7 +35,7 @@ class RAGAssistant:
             self.index.db, weights=weights,
             embedder=embedder, vector_store=vector_store,
         )
-        self.state_dir = state_dir or root / ".rag_state"
+        self.state_dir = state_dir or self.index.output_dir / ".rag_state"
         self.generator = ResponseGenerator()
 
     def sync_embeddings(self, batch_size: int = 64, progress=None) -> dict:

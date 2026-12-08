@@ -1,24 +1,23 @@
 {
-  "run_id": "M1-FC-20261205T152132-40ba70b1",
+  "run_id": "M1-FC-20261208T024110-5db57328",
   "status": "SUCCEEDED",
-  "model_version": "sarimax_baseline_v1",
+  "model_version": "ensemble_v2",
   "demo": false,
   "target_month": "2027-08",
   "last_observed_month": "2026-06",
   "horizon": 14,
-  "target_forecast_gwh": 2039.3506215085288,
-  "interval_note": "SARIMAX model-based intervals; not independently calibrated",
+  "target_forecast_gwh": 2262.645576458812,
+  "interval_note": "Empirical rolling-backtest intervals; not independently calibrated. Horizons beyond 12 months reuse the 12-month neighbourhood. Without sufficient backtest data, placeholder bands are used.",
   "model_spec": {
-    "order": [
-      1,
-      1,
-      0
-    ],
-    "seasonal_order": [
-      1,
-      0,
-      0,
-      12
+    "order": [],
+    "seasonal_order": [],
+    "trend": "n",
+    "model": "ensemble_v2",
+    "components": [
+      "ridge_cal_meteo",
+      "seasonal_index_level",
+      "seasonal_avg2y"
     ]
-  }
+  },
+  "forecast_assumptions": "Weather climatology, estimated religious calendar, trend population/GDP projections when exogenous inputs are available."
 }
