@@ -1,0 +1,275 @@
+.report-step {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 11px;
+  font-size: 14px;
+}
+.report-step span {
+  display: grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #007e65;
+  color: #fff;
+  font-size: 11px;
+}
+.report-templates {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 15px;
+  margin-bottom: 15px;
+}
+.report-template {
+  padding: 13px 14px;
+  border: 1px solid #e1e8ed;
+  border-radius: 13px;
+  background: #fff;
+  color: #4b6571;
+  text-align: left;
+  cursor: pointer;
+}
+.report-template:hover {
+  background: #f6fcf9;
+}
+.report-template[aria-pressed='true'] {
+  border-color: #007e65;
+  background: #eef9f4;
+  box-shadow: 0 0 0 1px #007e65;
+}
+.report-template strong {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #12353f;
+  font-size: 12px;
+}
+.report-template strong > svg {
+  flex-shrink: 0;
+  color: #0b8b70;
+}
+.report-template .report-check {
+  margin-left: auto;
+}
+.report-template ul {
+  margin: 9px 0 0;
+  padding-left: 16px;
+  font-size: 11px;
+  line-height: 1.7;
+}
+.report-workspace {
+  display: grid;
+  grid-template-columns: minmax(280px, .8fr) minmax(0, 1.2fr);
+  gap: 15px;
+  align-items: start;
+}
+.report-form {
+  display: grid;
+  gap: 15px;
+}
+.report-form fieldset {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+.report-form legend {
+  margin-bottom: 6px;
+  color: #294552;
+  font-size: 11px;
+  font-weight: 700;
+}
+.report-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  padding: 4px 0;
+  font-weight: 500;
+}
+.report-checkbox input {
+  accent-color: #007e65;
+}
+.report-hint {
+  margin: 7px 0 0;
+  color: #71838f;
+  font-size: 11px;
+  text-align: center;
+}
+.report-download,
+.report-secondary {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  margin-top: 10px;
+  font-size: 12px;
+  font-weight: 800;
+}
+.report-download {
+  color: #0f836b;
+}
+.report-secondary {
+  padding: 10px 17px;
+  border: 1px solid #bfe3d5;
+  border-radius: 8px;
+  background: #fff;
+  color: #0b6f59;
+  cursor: pointer;
+}
+.report-secondary:hover {
+  background: #eef9f4;
+}
+.report-note {
+  max-width: 480px;
+  margin: 11px auto 0;
+  color: #71838f;
+  font-size: 11px;
+  line-height: 1.6;
+  text-align: center;
+}
+
+/* The A4 page. Sizes are in cqw (% of page width) so screen and print match. */
+.a4 {
+  container-type: inline-size;
+  position: relative;
+  width: 100%;
+  max-width: 480px;
+  aspect-ratio: 210 / 297;
+  margin: 0 auto;
+  overflow: hidden;
+  border: 1px solid #e1e8ed;
+  background: #fff;
+  box-shadow: 0 4px 24px #1837471f;
+  color: #193440;
+}
+.a4 > * {
+  margin: 0 8cqw;
+}
+.a4 header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 7cqw 0 2.5cqw;
+  border-bottom: .5cqw solid #0b9f7e;
+}
+.a4-brand {
+  display: flex;
+  align-items: center;
+  gap: 1.2cqw;
+  color: #087e65;
+  font-size: 4.2cqw;
+  font-weight: 800;
+}
+.a4-tag {
+  padding: .8cqw 1.5cqw;
+  background: #fff4dd;
+  color: #8a5d10;
+  font-size: 1.8cqw;
+  font-weight: 800;
+}
+.a4 h1 {
+  margin-top: 5cqw;
+  font-size: 5cqw;
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+}
+.a4 .a4-meta {
+  margin-top: 1.5cqw;
+  color: #71838f;
+  font-size: 2.2cqw;
+}
+.a4 section {
+  margin-top: 4.5cqw;
+}
+.a4 h3 {
+  margin: 0 0 1.2cqw;
+  color: #087e65;
+  font-size: 3cqw;
+}
+.a4 section p {
+  margin: 0;
+  color: #546a76;
+  font-size: 2.4cqw;
+  line-height: 1.6;
+}
+.a4-chart {
+  display: flex;
+  align-items: flex-end;
+  gap: 2cqw;
+  height: 12cqw;
+  margin-top: 2cqw;
+}
+.a4-chart i {
+  width: 4cqw;
+  height: 45%;
+  background: #8edbc4;
+}
+.a4-chart i:nth-child(2n) {
+  height: 76%;
+}
+.a4-chart i:nth-child(3n) {
+  height: 95%;
+  background: #178b73;
+}
+.a4 footer {
+  position: absolute;
+  right: 0;
+  bottom: 5cqw;
+  left: 0;
+  display: flex;
+  justify-content: space-between;
+  padding-top: 2cqw;
+  border-top: 1px solid #e1e8ed;
+  color: #7f929d;
+  font-size: 2cqw;
+}
+
+@media (max-width: 1100px) {
+  .report-templates {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 800px) {
+  .report-workspace {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 480px) {
+  .report-templates {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* "Save preview as PDF": print the A4 page and nothing else. */
+@page {
+  size: A4;
+  margin: 0;
+}
+@media print {
+  /* Everything that is neither the page, inside it, nor one of its containers. */
+  body:has(.a4) :not(:has(.a4)):not(.a4):not(.a4 *) {
+    display: none !important;
+  }
+  html:has(.a4),
+  body:has(.a4),
+  body:has(.a4) :has(.a4) {
+    display: block !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+    background: #fff !important;
+    box-shadow: none !important;
+  }
+  body:has(.a4) .a4 {
+    width: 210mm;
+    max-width: none;
+    height: 296mm;
+    border: 0;
+    box-shadow: none;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+}

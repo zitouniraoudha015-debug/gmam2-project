@@ -5,7 +5,8 @@ export {
   BenchmarkPage,
   OptimizationPage,
 } from './ModelsPages';
-export { ReportsPage, DataPage } from './UtilityPages';
+export { DataPage } from './UtilityPages';
+export { ReportsPage } from './ReportsPage';
 export { AssistantPage } from './AssistantPage';
 
 export { ForecastPage } from './ForecastPage';

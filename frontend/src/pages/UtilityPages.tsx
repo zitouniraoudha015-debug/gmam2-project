@@ -1,8 +1,6 @@
-import { useState } from 'react';
 import {
   CheckCircle2,
   Database,
-  Download,
   FileText,
   Zap,
 } from 'lucide-react';
@@ -10,87 +8,8 @@ import { useQuery } from '@tanstack/react-query';
 
 import { DemoNotice, ErrorState, Loading, PageHeading, Panel, Stat, Status } from '../components/UI';
 import { useRuns } from '../hooks/useEnergyData';
-import { api, post } from '../lib/api';
+import { api } from '../lib/api';
 import type { Run } from '../types';
-
-export function ReportsPage() {
-  const runs = useRuns();
-  const [title, setTitle] = useState('Tunisia Energy Intelligence — Demo Report');
-  const [runId, setRunId] = useState('');
-  const [error, setError] = useState('');
-  const [result, setResult] = useState<{ download_url: string } | null>(null);
-  const [sections, setSections] = useState(['Executive summary', 'Model results', 'Limitations']);
-
-  async function generate() {
-    setError('');
-    setResult(null);
-    try {
-      const response = await post<{ download_url: string }>('/report', {
-        title,
-        run_id: runId,
-        sections,
-      });
-      setResult(response);
-    } catch (cause) {
-      setError(cause instanceof Error ? cause.message : String(cause));
-    }
-  }
-
-  return (
-    <>
-      <PageHeading title="Report Generation" description="Create traceable, source-aware PDF reports from published model runs." />
-      <DemoNotice />
-      <div className="report-types">
-        {['Forecast report', 'Anomaly report', 'Country benchmark', 'Scenario report'].map((name, i) => (
-          <div className={`report-type report-${i}`} key={name}>
-            <FileText size={24} /><strong>{name}</strong><span>PDF template</span>
-          </div>
-        ))}
-      </div>
-      <div className="two-column reports-layout">
-        <Panel title="Report builder">
-          <label>Report title
-            <input value={title} onChange={(e) => setTitle(e.target.value)} />
-          </label>
-          <label>Run ID
-            <select value={runId} onChange={(e) => setRunId(e.target.value)}>
-              <option value="">Select an existing run</option>
-              {runs.data?.items.map((run) => <option value={run.run_id} key={run.run_id}>{run.model} · {run.run_id}</option>)}
-            </select>
-          </label>
-          <div className="section-list">
-            <strong>Included sections</strong>
-            {['Executive summary', 'Model results', 'Methodology', 'Limitations'].map((name) => (
-              <label className="checkbox-row" key={name}>
-                <input type="checkbox" checked={sections.includes(name)} onChange={(e) => {
-                  setSections((value) => e.target.checked ? [...value, name] : value.filter((item) => item !== name));
-                }} />
-                {name}
-              </label>
-            ))}
-          </div>
-          <button className="primary-button" disabled={!runId || !title.trim()} onClick={generate}>
-            <FileText size={17} /> Generate PDF
-          </button>
-          {error && <p className="form-error">{error}</p>}
-          {result && <a className="download-link" href={result.download_url} target="_blank" rel="noreferrer"><Download size={17} /> Open demo PDF</a>}
-        </Panel>
-        <Panel title="Report preview">
-          <div className="paper-preview">
-            <div className="paper-brand"><Zap size={21} /> TEIP</div>
-            <span className="paper-tag">SYNTHETIC DEMONSTRATION</span>
-            <h2>Energy Intelligence<br />Research Report</h2>
-            <p>{title}</p>
-            <div className="paper-line" />
-            <strong>Executive summary</strong>
-            <p>Illustrative report layout. Verified figures and source citations will appear after the real models and document index are connected.</p>
-            <div className="paper-graph"><span /><span /><span /><span /><span /><span /><span /></div>
-          </div>
-        </Panel>
-      </div>
-    </>
-  );
-}
 
 export function DataPage() {
   const datasets = useQuery({ queryKey: ['datasets'], queryFn: () => api<{ items: { name: string; rows: number; version: string; status: string }[] }>('/datasets') });
