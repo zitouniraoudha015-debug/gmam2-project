@@ -23,8 +23,7 @@ const modelLinks = [
 export function PredictionPage() {
   return (
     <>
-      <PageHeading title="Prediction Engine" description="Explore the four analytical models behind the TEIP platform." />
-      <p className="muted">M1 runs real forecasts from historical CSV. M2 reads saved detector and fusion outputs, M3 reads real model outputs, and M4 runs the optimization engine.</p>
+      <PageHeading title="Prediction Engine" description="Explore the four analytical models behind the WATTan platform." />
       <div className="stats-grid">
         <Stat label="Analytical modules" value="4" subtitle="Independent model pipelines" icon={Zap} />
         <Stat label="Synthetic previews" value="0" subtitle="None: M1–M4 read real outputs" icon={BarChart3} />

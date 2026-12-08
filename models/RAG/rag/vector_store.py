@@ -133,6 +133,24 @@ class ChromaVectorStore:
             raise RuntimeError("ChromaDB collection is not ready; call ensure_ready first")
         return self._collection
 
+    def open_existing(self) -> tuple[str, int]:
+        """Open the existing collection without creating or replacing it."""
+        from chromadb.errors import NotFoundError
+
+        try:
+            collection = self.client.get_collection(
+                name=self.collection_name, embedding_function=None,
+            )
+        except NotFoundError as exc:
+            raise RuntimeError(f"Chroma collection '{self.collection_name}' was not found.") from exc
+        metadata = collection.metadata or {}
+        model = metadata.get("embedding_model")
+        dimensions = metadata.get("embedding_dimensions")
+        if not isinstance(model, str) or not model or type(dimensions) is not int or dimensions <= 0:
+            raise RuntimeError("The Chroma collection is missing embedding model metadata.")
+        self._collection = collection
+        return model, dimensions
+
     def ensure_ready(self, model: str, dimensions: int, reset: bool = False) -> None:
         if dimensions <= 0:
             raise ValueError("Embedding dimensions must be positive")

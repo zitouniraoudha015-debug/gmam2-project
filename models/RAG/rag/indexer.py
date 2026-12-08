@@ -33,17 +33,25 @@ class RAGIndex:
         db_path: Optional[Path] = None,
         source_file: Optional[Path] = None,
         additional_files: Optional[Iterable[Path]] = None,
+        *,
+        read_only: bool = False,
     ):
         self.root = root.resolve()
         self.source_file = source_file.resolve() if source_file else None
         self.output_dir = runtime_directory(self.root, self.source_file)
         self.db_path = (db_path or self.output_dir / ".rag_index.sqlite").resolve()
+        self._additional_sources: dict[str, str] = {}
+        if read_only:
+            if self.source_file is not None or additional_files is not None:
+                raise ValueError("A read-only index cannot register or override source files.")
+            self.db = sqlite3.connect(self.db_path.as_uri() + "?mode=ro", uri=True)
+            return
+
         extra_sources = list(additional_files or ())
         if self.source_file is None and self.root == DOCUMENT_ROOT:
             if not EPISODE_REPORT.is_file():
                 raise FileNotFoundError(f"M2 diagnostic report does not exist: {EPISODE_REPORT}")
             extra_sources.insert(0, EPISODE_REPORT)
-        self._additional_sources: dict[str, str] = {}
         if self.source_file:
             if not self.source_file.is_file():
                 raise FileNotFoundError(f"Source file does not exist: {self.source_file}")

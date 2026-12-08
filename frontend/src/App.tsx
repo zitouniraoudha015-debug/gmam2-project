@@ -12,7 +12,6 @@ import {
   PanelLeftOpen,
   MessageSquare,
   SlidersHorizontal,
-  Zap,
 } from 'lucide-react';
 
 import {
@@ -25,6 +24,7 @@ import {
   PredictionPage,
   ReportsPage,
 } from './pages';
+import wattanLogo from './assets/wattan-logo.webp';
 import './sidebar-layout.css';
 import AssistantWidget from './components/assistant/AssistantWidget';
 import { AssistantProvider } from './components/assistant/chat';
@@ -46,10 +46,8 @@ function Sidebar({ close, toggle }: { close: () => void; toggle: () => void }) {
   return (
     <>
       <div className="brand teip-brand-row">
-        <div className="brand-symbol"><Zap size={31} fill="currentColor" /></div>
-        <div className="teip-brand-copy">
-          <div className="brand-name">TEIP</div>
-          <div className="brand-description">Energy Intelligence<br />Platform</div>
+        <div className="wattan-sidebar-brand">
+          <img src={wattanLogo} alt="WATTan" width={1672} height={941} />
         </div>
         <button
           type="button"

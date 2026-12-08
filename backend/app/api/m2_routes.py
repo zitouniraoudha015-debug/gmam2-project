@@ -1,8 +1,7 @@
 """M2 anomaly detection: read-only analytics over saved outputs + one fusion refresh."""
 from fastapi import APIRouter, HTTPException, Query, Response, status
-from models.diagnostic.teip_api import router as diagnostic_router
 from models.m2_anomalies import pipeline, runs
-
+from models.diagnostic.teip_api import router as diagnostic_router
 router = APIRouter(prefix='/api/v1/m2', tags=['M2 Anomaly Detection'])
 router.include_router(diagnostic_router)
 

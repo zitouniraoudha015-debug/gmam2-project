@@ -128,7 +128,7 @@ export function ReportsPage() {
         <Panel className="report-preview">
           <Step number={3}>Preview</Step>
           <article className="a4" aria-label="Report preview">
-            <header><span className="a4-brand"><Zap size="1.2em" /> TEIP</span><span className="a4-tag">SYNTHETIC DEMONSTRATION</span></header>
+            <header><span className="a4-brand"><Zap size="1.2em" /> WATTan</span><span className="a4-tag">SYNTHETIC DEMONSTRATION</span></header>
             <h1 dir="auto">{title || 'Untitled report'}</h1>
             <p className="a4-meta">{template.name}{runId && ` · Run ${runId}`}</p>
             {included.map((name, index) => (

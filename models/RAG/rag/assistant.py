@@ -23,18 +23,25 @@ class RAGAssistant:
         vector_store=None,
         source_file: Optional[Path] = None,
         additional_files: Optional[Iterable[Path]] = None,
+        *,
+        read_only_index: bool = False,
     ):
         self.index = RAGIndex(
             root,
             source_file=source_file,
             additional_files=additional_files,
+            read_only=read_only_index,
         )
         self.embedder = embedder
         self.vector_store = vector_store
-        self.retriever = Retriever(
-            self.index.db, weights=weights,
-            embedder=embedder, vector_store=vector_store,
-        )
+        try:
+            self.retriever = Retriever(
+                self.index.db, weights=weights,
+                embedder=embedder, vector_store=vector_store,
+            )
+        except Exception:
+            self.index.close()
+            raise
         self.state_dir = state_dir or self.index.output_dir / ".rag_state"
         self.generator = ResponseGenerator()
 

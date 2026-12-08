@@ -1,4 +1,4 @@
-/* TEIP app-wide chrome: no global topbar, collapsible navigation. */
+/* WATTan app-wide chrome: no global topbar, collapsible navigation. */
 .teip-app-shell { min-height: 100vh; }
 .teip-app-shell .sidebar { transition: flex-basis .23s ease, width .23s ease, transform .23s ease; }
 .teip-app-shell.teip-sidebar-collapsed > .sidebar {
@@ -12,8 +12,24 @@
 .teip-app-shell .workspace { min-width: 0; flex: 1 1 0; }
 .teip-workspace-no-topbar { position: relative; }
 .teip-app-shell .main-content { padding-top: 18px; }
-.teip-brand-row { display: flex; align-items: center; gap: 10px; padding-right: 12px; }
-.teip-brand-copy { flex: 1; min-width: 0; }
+.teip-brand-row { display: flex; align-items: center; gap: 8px; padding-inline: 16px 12px; }
+.wattan-sidebar-brand {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+  aspect-ratio: 3.7 / 1;
+  overflow: hidden;
+  border-radius: 8px;
+}
+.wattan-sidebar-brand img {
+  position: absolute;
+  top: 50%;
+  left: 51%;
+  width: 134%;
+  height: auto;
+  /* Frame the wordmark and sun above the original tagline. */
+  transform: translate(-50%, -43%);
+}
 .teip-sidebar-toggle {
   display: grid;
   place-items: center;

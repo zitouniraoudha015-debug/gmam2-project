@@ -1,10 +1,12 @@
 from fastapi import APIRouter,HTTPException
-from fastapi.responses import FileResponse
-from pydantic import BaseModel,Field
-from typing import Literal
+from fastapi.responses import FileResponse, StreamingResponse
+from pydantic import BaseModel, Field, StringConstraints
+from typing import Annotated, Literal
 from pathlib import Path
 import csv
 from backend.app.services import catalog as db
+from backend.app.services import data_inventory
+from backend.app.services.assistant_chat import AssistantUnavailable, answer_question, stream_answer
 
 router=APIRouter(prefix='/api/v1')
 
@@ -19,9 +21,17 @@ class ScenarioRequest(BaseModel):
     co2_reduction_pct:float=Field(ge=0,le=100)
     min_renewables_pct:float=Field(ge=0,le=100)
     import_cap_pct:float=Field(ge=0,le=100)
+class ChatHistoryTurn(BaseModel):
+    role: Literal["user", "assistant"]
+    text: Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=4000)]
+
+
 class ChatRequest(BaseModel):
-    question:str=Field(min_length=1,max_length=2000)
-    run_id:str|None=None
+    question: Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=2000)]
+    run_id: str | None = None
+    history: list[ChatHistoryTurn] = Field(default_factory=list, max_length=6)
+
+
 class ReportRequest(BaseModel):
     title:str=Field(min_length=1,max_length=180)
     run_id:str
@@ -61,6 +71,24 @@ def get_scenario(run_id:str):
     run=db.run_by_id(run_id)
     if not run:raise HTTPException(404,'Run not found')
     return run
+@router.get('/data-catalog')
+def data_catalog():
+    try:
+        return data_inventory.inventory()
+    except OSError as exc:
+        raise HTTPException(503, "The project data inventory is unavailable.") from exc
+
+
+@router.get('/data-catalog/preview')
+def data_catalog_preview(path: str):
+    try:
+        return data_inventory.preview_csv(path)
+    except OSError as exc:
+        raise HTTPException(404, "CSV preview is unavailable for this file.") from exc
+    except csv.Error as exc:
+        raise HTTPException(422, "This CSV could not be parsed for preview.") from exc
+
+
 @router.get('/datasets')
 def datasets():return {'items':db.datasets(),'demo':True}
 @router.get('/runs')
@@ -74,17 +102,20 @@ def get_run(run_id:str):
 def start_run(model:Literal['M1','M2','M3','M4']):
     run=db.manifest(model,'NEEDS_INPUT',message='Real model implementation and validated datasets are not connected.')
     return run
-@router.post('/assistant/chat')
-def chat(body:ChatRequest):
-    run=db.run_by_id(body.run_id) if body.run_id else None
-    if body.run_id and run is None:raise HTTPException(404,'Unknown run ID')
+@router.post("/assistant/chat")
+def chat(body: ChatRequest):
+    run = db.run_by_id(body.run_id) if body.run_id else None
+    if body.run_id and run is None:
+        raise HTTPException(404, "Unknown run ID")
+
     from backend.app.services import assistant
+
     try:
         return assistant.answer(body.question)
     except assistant.AssistantUnavailable as exc:
-        raise HTTPException(503,str(exc)) from exc
+        raise HTTPException(503, str(exc)) from exc
     except assistant.AssistantFailed as exc:
-        raise HTTPException(502,str(exc)) from exc
+        raise HTTPException(502, str(exc)) from exc
 @router.post('/report')
 def report(body:ReportRequest):
     run=db.run_by_id(body.run_id)

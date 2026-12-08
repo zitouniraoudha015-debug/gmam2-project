@@ -1,14 +1,16 @@
 import { useEffect, useRef, useState } from 'react';
-import { Bot, Maximize2, Send, X } from 'lucide-react';
+import { Maximize2, X } from 'lucide-react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 
 import { promptsFor } from '../../lib/assistantPrompts';
-import { ChatLog, KnowledgeNotice, useAssistantChat } from './chat';
+import AssistantComposer from './AssistantComposer';
+import AssistantIcon from './AssistantIcon';
+import { ChatLog, useAssistantChat } from './chat';
 
 export default function AssistantWidget() {
   const { pathname } = useLocation();
   const navigate = useNavigate();
-  const { messages, waiting, connected, send } = useAssistantChat();
+  const { messages, waiting, draft, send } = useAssistantChat();
   const [open, setOpen] = useState(false);
   const [question, setQuestion] = useState('');
   const input = useRef<HTMLInputElement>(null);
@@ -59,29 +61,29 @@ export default function AssistantWidget() {
 
   return (
     <div className="assistant-widget">
-      <section className={`widget-panel ${open ? 'open' : ''}`} role="dialog" aria-label="TEIP Assistant">
+      <section className={`widget-panel ${open ? 'open' : ''}`} role="dialog" aria-label="WATTan Assistant">
         <header>
-          <strong><Bot size={16} /> TEIP Assistant</strong>
+          <strong><AssistantIcon /> WATTan Assistant</strong>
           <Link to="/assistant" aria-label="Open full page" title="Open full page"><Maximize2 size={15} /></Link>
           <button type="button" onClick={close} aria-label="Close assistant" title="Close"><X size={16} /></button>
         </header>
-        {!connected && <KnowledgeNotice />}
         <ChatLog
           messages={messages}
           waiting={waiting}
+          draft={draft}
           onCite={(message, source) => navigate('/assistant', { state: { message, source } })}
         >
-          <p className="widget-intro">Ask a question about this page.</p>
+          <p className="widget-intro">Ask a question about energy.</p>
         </ChatLog>
-        <div className="prompt-chips">{promptsFor(pathname).map((prompt) => <button type="button" key={prompt} onClick={() => send(prompt)}>{prompt}</button>)}</div>
-        <form className="chat-form" onSubmit={(event) => { event.preventDefault(); if (!waiting) { send(question); setQuestion(''); } }}>
-          <input ref={input} dir="auto" aria-label="Your question" placeholder="Ask a question…" value={question} onChange={(event) => setQuestion(event.target.value)} />
-          <button aria-label="Send question" className="primary-button" disabled={!question.trim() || waiting}><Send size={16} /></button>
-        </form>
+        <div className="prompt-chips">{promptsFor(pathname).map((prompt) => <button type="button" key={prompt} disabled={waiting} onClick={() => send(prompt)}>{prompt}</button>)}</div>
+        <AssistantComposer
+          inputRef={input} question={question} setQuestion={setQuestion} waiting={waiting} send={send}
+          placeholder="Ask a question…"
+        />
         <Link className="widget-full-link" to="/assistant">Open full assistant</Link>
       </section>
       {hint && !open && (
-        <button type="button" className="widget-hint" onClick={() => setOpen(true)}>Need help? Ask TEIP</button>
+        <button type="button" className="widget-hint" onClick={() => setOpen(true)}>Need help? Ask WATTan</button>
       )}
       <button
         ref={button}
@@ -91,7 +93,7 @@ export default function AssistantWidget() {
         aria-label={open ? 'Close assistant' : 'Open assistant'}
         aria-expanded={open}
       >
-        <Bot size={24} />
+        <AssistantIcon size={52} />
       </button>
     </div>
   );

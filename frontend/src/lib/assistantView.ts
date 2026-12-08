@@ -1,6 +1,5 @@
 import type { RagChunk, RagResponse } from './assistantTypes';
 
-export type AnswerPart = { text: string; bold?: true } | { cite: number };
 export type SourceView = {
   number: number;
   document: string;
@@ -19,7 +18,7 @@ type Common = {
 export type AssistantView =
   | { kind: 'not_connected' }
   // documents: searched the index; general: model knowledge; chat: greeting or off-topic.
-  | (Common & { kind: 'answer'; basis: 'documents' | 'general' | 'chat'; parts: AnswerPart[] })
+  | (Common & { kind: 'answer'; basis: 'documents' | 'general' | 'chat'; markdown: string })
   | (Common & { kind: 'model_unavailable' });
 
 /** Reads an indexed "key=value | key=value" row; null for any other text. */
@@ -67,30 +66,14 @@ function source(chunk: RagChunk, number: number, cited: boolean): SourceView {
   };
 }
 
-function parseAnswer(answer: string, known: Set<number>): AnswerPart[] {
-  const parts: AnswerPart[] = [];
-  // Splitting on a capture group puts the citation markers at the odd positions.
-  answer.split(/(\[C\d+(?:\s*,\s*C\d+)*\])/).forEach((piece, index) => {
-    if (!piece) return;
-    const numbers = index % 2 ? (piece.match(/\d+/g) ?? []).map(Number) : [];
-    if (numbers.length && numbers.every((n) => known.has(n))) numbers.forEach((cite) => parts.push({ cite }));
-    else parts.push({ text: piece });
-  });
-  return parts;
-}
-
-/** The two bits of Markdown that matter here; lists already read well as plain text. */
-function applyMarkdown(parts: AnswerPart[]): AnswerPart[] {
-  const markers = parts.reduce((n, p) => n + ('text' in p ? p.text.split('**').length - 1 : 0), 0);
-  if (markers % 2) return parts;
-  let bold = false;
-  return parts.flatMap((part): AnswerPart[] => {
-    if ('cite' in part) return [part];
-    return part.text.split('**').flatMap((text, index): AnswerPart[] => {
-      if (index > 0) bold = !bold;
-      return text ? [bold ? { text, bold: true } : { text }] : [];
-    });
-  });
+function citedNumbers(markdown: string, known: Set<number>): Set<number> {
+  const citations = new Set<number>();
+  const prose = markdown.replace(/```[\s\S]*?```|~~~[\s\S]*?~~~|`[^`\n]+`/g, '');
+  for (const match of prose.matchAll(/\[C\d+(?:\s*,\s*C\d+)*\](?![\[(])/g)) {
+    const group = (match[0].match(/\d+/g) ?? []).map(Number);
+    if (group.every((number) => known.has(number))) group.forEach((number) => citations.add(number));
+  }
+  return citations;
 }
 
 export function toView(response: unknown): AssistantView {
@@ -111,15 +94,13 @@ export function toView(response: unknown): AssistantView {
   const { references } = response;
   // The generator appends its own reference list; the sources panel replaces it.
   const cut = references.length ? response.answer.lastIndexOf('\n\nReferences:\n[1] ') : -1;
-  const body = (cut >= 0 ? response.answer.slice(0, cut) : response.answer)
-    .replace(/^#{1,6}[ \t]+(.+)$/gm, '**$1**');
-  const parts = applyMarkdown(parseAnswer(body, new Set(references.map((r) => r.number))));
-  const cited = new Set(parts.flatMap((p) => ('cite' in p ? [p.cite] : [])));
+  const markdown = cut >= 0 ? response.answer.slice(0, cut) : response.answer;
+  const cited = citedNumbers(markdown, new Set(references.map((r) => r.number)));
   const chunks = new Map<string, RagChunk>((response.sources as RagChunk[]).map((c) => [c.chunk_id, c]));
   const sources = references.flatMap((r) => {
     const chunk = chunks.get(r.chunk_id);
     return chunk ? [source(chunk, r.number, cited.has(r.number))] : [];
   });
 
-  return { kind: 'answer', basis, parts, sources, missingYears, keywordOnly };
+  return { kind: 'answer', basis, markdown, sources, missingYears, keywordOnly };
 }

@@ -1,17 +1,20 @@
 import { useEffect, useRef, useState } from 'react';
-import { Activity, ChartNoAxesCombined, Globe2, Send, ShieldCheck, SlidersHorizontal, Zap } from 'lucide-react';
+import { Activity, ChartNoAxesCombined, Globe2, ShieldCheck, Sun, X } from 'lucide-react';
 
 import { useLocation } from 'react-router-dom';
 
-import { ChatLog, KnowledgeNotice, useAssistantChat } from '../components/assistant/chat';
+import AssistantComposer from '../components/assistant/AssistantComposer';
+import AssistantIcon from '../components/assistant/AssistantIcon';
+import { ChatLog, useAssistantChat } from '../components/assistant/chat';
 import { PageHeading, Panel } from '../components/UI';
+import { assistantQuestions } from '../lib/assistantPrompts';
 import { rowFields } from '../lib/assistantView';
 
 const examples = [
-  { label: 'M1 · Forecast', icon: ChartNoAxesCombined, question: 'Summarize the electricity demand forecast' },
-  { label: 'M2 · Anomalies', icon: Activity, question: 'Which demand anomalies were detected, and why?' },
-  { label: 'M3 · Benchmark', icon: Globe2, question: 'Compare Tunisia and Morocco' },
-  { label: 'M4 · Scenarios', icon: SlidersHorizontal, question: 'Recommend an energy scenario' },
+  { label: 'Electricity statistics', icon: ChartNoAxesCombined, question: assistantQuestions.production },
+  { label: 'M2 anomaly report', icon: Activity, question: assistantQuestions.anomaly },
+  { label: 'Country comparison', icon: Globe2, question: assistantQuestions.comparison },
+  { label: 'Energy basics', icon: Sun, question: assistantQuestions.solar },
 ];
 
 function Excerpt({ text }: { text: string }) {
@@ -29,8 +32,9 @@ function Excerpt({ text }: { text: string }) {
 
 export function AssistantPage() {
   const chat = useAssistantChat();
-  const { messages, waiting, connected, send } = chat;
+  const { messages, waiting, draft, send } = chat;
   const [question, setQuestion] = useState('');
+  const [dismissedFor, setDismissedFor] = useState<number | null>(null);
   // A citation clicked here or in the floating widget; otherwise the latest reply is shown.
   const from = useLocation().state as { message: number; source: number } | null;
   const [picked, setPicked] = useState<{ message: number; source: number; at: number } | null>(() => (from ? { ...from, at: chat.messages.length } : null));
@@ -40,28 +44,39 @@ export function AssistantPage() {
   const shown = messages[selected.message];
   const view = shown?.role === 'assistant' && shown.view.kind !== 'not_connected' ? shown.view : null;
 
-  const hasSources = view !== null && view.sources.length > 0;
+  const hasSources = view !== null && view.sources.length > 0 && dismissedFor !== latest;
   const input = useRef<HTMLInputElement>(null);
   function fill(example: string) {
     setQuestion(example);
     input.current?.focus();
   }
 
+  function showCitation(message: number, source: number) {
+    setDismissedFor(null);
+    setPicked({ message, source, at: messages.length });
+  }
+
+  function closeSources() {
+    setDismissedFor(latest);
+    input.current?.focus();
+  }
+
   useEffect(() => {
-    if (picked) document.getElementById(`source-${picked.source}`)?.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
-  }, [picked]);
+    if (hasSources && selected.source !== null) {
+      document.getElementById(`source-${selected.source}`)?.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+    }
+  }, [hasSources, selected.message, selected.source]);
 
   return (
     <div className="assistant-page">
-      <PageHeading title="Energy Assistant" description="Ask questions across forecasts, anomalies, comparisons and scenarios." />
-      {!connected && <KnowledgeNotice />}
+      <PageHeading title="Energy Assistant" description="Explore Tunisia’s electricity data, country comparisons, and M2 diagnostic reports." />
       <div className={`assistant-layout ${hasSources ? '' : 'solo'}`}>
-        <Panel title="TEIP Intelligence Assistant" className="chat-panel">
-          <ChatLog messages={messages} waiting={waiting} onCite={(message, source) => setPicked({ message, source, at: messages.length })}>
+        <Panel title="WATTan Intelligence Assistant" className="chat-panel">
+          <ChatLog messages={messages} waiting={waiting} draft={draft} onCite={showCitation}>
             <div className="chat-welcome">
-              <div className="chat-mark"><Zap size={30} /></div>
+              <div className="chat-mark"><AssistantIcon size={64} /></div>
               <h2>Ask about Tunisia’s energy system</h2>
-              <p>Answers will cite the documents and model results they come from.</p>
+              <p>Data answers include citations to the indexed datasets and reports.</p>
               <div className="question-cards">
                 {examples.map(({ label, icon: Icon, question: example }) => (
                   <button type="button" key={label} onClick={() => fill(example)}>
@@ -75,14 +90,18 @@ export function AssistantPage() {
           {messages.length > 0 && (
             <div className="prompt-chips">{examples.map(({ label, question: example }) => <button type="button" key={label} title={example} onClick={() => fill(example)}>{label}</button>)}</div>
           )}
-          <form className="chat-form" onSubmit={(event) => { event.preventDefault(); if (!waiting) { send(question); setQuestion(''); } }}>
-            <input ref={input} dir="auto" placeholder="Ask about demand, anomalies, benchmarks or scenarios…" value={question} onChange={(event) => setQuestion(event.target.value)} />
-            <button aria-label="Send question" className="primary-button" disabled={!question.trim() || waiting}><Send size={18} /></button>
-          </form>
-          {!connected && <p className="chat-footnote">Sources appear beside each answer once the knowledge base is connected.</p>}
+          <AssistantComposer
+            inputRef={input} question={question} setQuestion={setQuestion} waiting={waiting} send={send}
+            placeholder="Ask about electricity, comparisons, or anomalies…"
+          />
         </Panel>
         {view && hasSources && (
-        <Panel title="Sources & citations" className="sources-panel">
+        <Panel title="Sources & citations" className="sources-panel" action={
+          <button type="button" className="sources-close" onClick={closeSources}
+            aria-label="Close sources and citations" title="Close sources and citations">
+            <X size={17} aria-hidden="true" />
+          </button>
+        }>
           <ol className="source-list">
             {view.sources.map((s) => (
               <li id={`source-${s.number}`} key={s.number} className={selected.source === s.number ? 'active' : undefined}>

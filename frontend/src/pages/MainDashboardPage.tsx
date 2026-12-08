@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import ReactECharts from 'echarts-for-react';
-import { Activity, ArrowDownToLine, ArrowUpRight, Database, RefreshCw, ShieldCheck, SlidersHorizontal } from 'lucide-react';
+import { Activity, ArrowDownToLine, ArrowUpRight, Database, RefreshCw, SlidersHorizontal } from 'lucide-react';
 import '../main-dashboard.css';
 
 type Peer = { name: string; year: number; value: number };
@@ -116,7 +116,7 @@ export default function MainDashboardPage(){
 
   return <section className="md-page">
     <div className="md-toolbar">
-      <div><div className="md-eyebrow">TEIP · Tunisia Energy Intelligence</div><h1>Energy Dashboard</h1><p>Electricity system performance · 6 indicators · annual CSV statistics</p></div>
+      <div><div className="md-eyebrow">WATTan · Tunisia Energy Intelligence</div><h1>Energy Dashboard</h1><p>Electricity system performance · 6 indicators · annual CSV statistics</p></div>
       <div className="md-actions">
         <button className="md-btn md-btn-light" onClick={()=>data&&downloadCSV(data,from,to)} disabled={!data}><ArrowDownToLine size={16}/> Export data</button>
         <button className="md-btn md-btn-primary" onClick={()=>void refresh()} disabled={refreshing}><RefreshCw size={16} className={refreshing?'md-spin':''}/>{refreshing?'Refreshing…':'Refresh data'}</button>
@@ -125,8 +125,7 @@ export default function MainDashboardPage(){
     {error&&<div className="md-error" role="alert">{error}<p>Check <code>data/main_dashboard/raw</code> and <code>data/main_dashboard/external</code>, then run <code>py -m models.main_dashboard.pipeline run</code>.</p></div>}
     {loading&&!data&&<div className="md-empty"><Activity size={22}/> Building and loading the real dashboard…</div>}
     {data&&<>
-      <div className="md-provenance"><ShieldCheck size={16}/> Real CSV data · {data.years[0]}–{data.years[data.years.length-1]} · Run {data.provenance.run_id??'unknown'} · Version {data.provenance.dataset_version??'unknown'}
-      {data.provenance.inputs_changed&&<span className="md-changed">Source CSVs changed — click Refresh data</span>}</div>
+      {data.provenance.inputs_changed&&<div className="md-provenance" role="status"><span className="md-changed">Source CSVs changed — click Refresh data</span></div>}
       <div className="md-filters"><SlidersHorizontal size={16}/><label htmlFor="md-from">From</label><select id="md-from" value={fromYear??data.years[0]} onChange={e=>setFromYear(+e.target.value)}>{data.years.filter(y=>y<=(toYear??Infinity)).map(y=><option value={y} key={y}>{y}</option>)}</select>
       <label htmlFor="md-to">To</label><select id="md-to" value={toYear??data.years[data.years.length-1]} onChange={e=>setToYear(+e.target.value)}>{data.years.filter(y=>y>=(fromYear??-Infinity)).map(y=><option value={y} key={y}>{y}</option>)}</select><span>{visibleCount} years shown</span></div>
       <div className="md-kpi-grid">{data.kpis.map((k,i)=>{
@@ -143,7 +142,7 @@ export default function MainDashboardPage(){
         </article>;
       })}</div>
       <details className="md-data-table"><summary>Explore the full annual KPI table</summary><div className="md-table-scroll"><table><thead><tr><th>Year</th>{data.kpis.map(k=><th key={k.id}>{k.name}</th>)}</tr></thead><tbody>{data.years.slice(from,to+1).map((y,i)=><tr key={y}><th>{y}</th>{data.kpis.map(k=><td key={k.id}>{fmt(k.values[i+from],k.decimals)}</td>)}</tr>)}</tbody></table></div></details>
-      <div className="md-footer">Source processing: your team's six-KPI dashboard model. Sources expected in TEIP: Ember, World Bank, STEG annual reports. This page reads only processed CSV results.</div>
+      <div className="md-footer">Source processing: your team's six-KPI dashboard model. Sources expected in WATTan: Ember, World Bank, STEG annual reports. This page reads only processed CSV results.</div>
     </>}
   </section>
 }

@@ -30,18 +30,16 @@ test('the current backend stub is not a RAG response', () => {
   assert.equal(toView({ answer: 'x', citations: [], status: 'NEEDS_SOURCES' }).kind, 'not_connected');
 });
 
-test('citations become numbered parts and the appended References block is removed', () => {
+test('citation markers stay in Markdown and the appended References block is removed', () => {
   const view = toView(full('One [C2]. Two [C1, C2].\n\nReferences:\n[1] a.csv (line 4) - C:/x/a.csv'));
   assert.equal(view.kind, 'answer');
-  assert.deepEqual(view.parts, [
-    { text: 'One ' }, { cite: 2 }, { text: '. Two ' }, { cite: 1 }, { cite: 2 }, { text: '.' },
-  ]);
+  assert.equal(view.markdown, 'One [C2]. Two [C1, C2].');
   assert.deepEqual(view.sources.map((s) => [s.number, s.cited]), [[1, true], [2, true]]);
 });
 
 test('a citation number with no reference stays plain text', () => {
   const view = toView(full('One [C9].'));
-  assert.deepEqual(view.parts, [{ text: 'One ' }, { text: '[C9]' }, { text: '.' }]);
+  assert.equal(view.markdown, 'One [C9].');
   assert.equal(view.sources.some((s) => s.cited), false);
 });
 
@@ -114,9 +112,13 @@ test('a retrieval warning is flagged without exposing its text', () => {
   assert.equal(toView({ ...full('x'), retrieval: { embeddings_used: true, warning: null } }).keywordOnly, false);
 });
 
-test('Markdown bold and headings are rendered, not shown as symbols', () => {
-  assert.deepEqual(toView(full('## Title\nValue **1 GWh [C1]** here.')).parts, [
-    { text: 'Title', bold: true }, { text: '\nValue ' }, { text: '1 GWh ', bold: true }, { cite: 1 }, { text: ' here.' },
-  ]);
-  assert.deepEqual(toView(full('2 ** 3')).parts, [{ text: '2 ** 3' }]);
+test('Markdown preserves headings, bold text, lists and tables', () => {
+  const markdown = '## Title\n\n- **Finding:** 1 GWh [C1]\n\n| Year | Demand |\n| --- | --- |\n| 2024 | 1 GWh |';
+  const view = toView(full(markdown));
+  assert.equal(view.markdown, markdown);
+  assert.equal(view.sources[0].cited, true);
+});
+
+test('citation examples inside code do not mark a source as used', () => {
+  assert.equal(toView(full('Use `[C1]` as a placeholder.')).sources[0].cited, false);
 });
