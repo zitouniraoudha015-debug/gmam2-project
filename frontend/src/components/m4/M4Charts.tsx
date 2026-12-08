@@ -18,10 +18,20 @@ function Chart({ option, height = 280 }: { option: Record<string, unknown>; heig
 const techs = (rows: Record<string, number>[]) => Array.from(new Set(rows.flatMap((r) => Object.keys(r))));
 const colorOf = (t: string, i: number) => TECH_COLOR[t] ?? PALETTE[i % PALETTE.length];
 
+const annualChartLayout = {
+  grid: { left: 12, right: 12, top: 52, bottom: 43, containLabel: true },
+  legend: {
+    type: 'scroll', bottom: 0, left: 6, right: 6,
+    itemWidth: 14, itemHeight: 8, itemGap: 10, textStyle: label,
+    pageIconSize: 10, pageTextStyle: label,
+  },
+};
+
 export function GenerationChart({ annual }: { annual: AnnualResult[] }) {
   const ts = techs(annual.map((a) => a.generation_gwh));
   return <Chart option={{
-    xAxis: { type: 'category', data: annual.map((a) => a.year), axisLabel: label },
+    ...annualChartLayout,
+    xAxis: { type: 'category', data: annual.map((a) => a.year), axisLabel: { ...label, hideOverlap: true } },
     yAxis: { type: 'value', name: 'GWh', nameTextStyle: label, axisLabel: label, splitLine: split },
     series: [
       ...ts.map((t, i) => ({ name: t, type: 'bar', stack: 'gen', itemStyle: { color: colorOf(t, i) }, data: annual.map((a) => Math.round(a.generation_gwh[t] ?? 0)) })),
@@ -34,7 +44,8 @@ export function GenerationChart({ annual }: { annual: AnnualResult[] }) {
 export function CapacityChart({ annual }: { annual: AnnualResult[] }) {
   const ts = techs(annual.map((a) => a.capacity_mw as TechMap));
   return <Chart option={{
-    xAxis: { type: 'category', data: annual.map((a) => a.year), axisLabel: label },
+    ...annualChartLayout,
+    xAxis: { type: 'category', data: annual.map((a) => a.year), axisLabel: { ...label, hideOverlap: true } },
     yAxis: { type: 'value', name: 'MW', nameTextStyle: label, axisLabel: label, splitLine: split },
     series: [
       ...ts.map((t, i) => ({ name: t, type: 'bar', stack: 'cap', itemStyle: { color: colorOf(t, i) }, data: annual.map((a) => Math.round(a.capacity_mw[t] ?? 0)) })),
@@ -47,8 +58,9 @@ export function SharesChart({ annual }: { annual: AnnualResult[] }) {
   const line = (name: string, key: 'renewable_share' | 'gas_share' | 'import_share' | 'dependence_share', color: string) =>
     ({ name, type: 'line', symbol: 'circle', symbolSize: 5, itemStyle: { color }, data: annual.map((a) => +(a[key] * 100).toFixed(2)) });
   return <Chart option={{
+    ...annualChartLayout,
     tooltip: { trigger: 'axis', valueFormatter: (v: unknown) => `${v}%` },
-    xAxis: { type: 'category', data: annual.map((a) => a.year), axisLabel: label },
+    xAxis: { type: 'category', data: annual.map((a) => a.year), axisLabel: { ...label, hideOverlap: true } },
     yAxis: { type: 'value', name: '% of supply', nameTextStyle: label, axisLabel: { ...label, formatter: '{value}%' }, splitLine: split, max: 100, min: 0 },
     series: [line('Renewables', 'renewable_share', '#20ad85'), line('Gas', 'gas_share', '#8a8f98'), line('Imports', 'import_share', '#8f5fe1'),
       line('Energy dependence', 'dependence_share', '#e06174')] }} />;
@@ -56,7 +68,8 @@ export function SharesChart({ annual }: { annual: AnnualResult[] }) {
 
 export function EmissionsCostChart({ annual }: { annual: AnnualResult[] }) {
   return <Chart option={{
-    xAxis: { type: 'category', data: annual.map((a) => a.year), axisLabel: label },
+    ...annualChartLayout,
+    xAxis: { type: 'category', data: annual.map((a) => a.year), axisLabel: { ...label, hideOverlap: true } },
     yAxis: [{ type: 'value', name: 'MtCO₂', nameTextStyle: label, axisLabel: label, splitLine: split },
       { type: 'value', name: 'MUSD', nameTextStyle: label, axisLabel: label, splitLine: { show: false } }],
     series: [

@@ -26,26 +26,30 @@ export function Strategies({ requestId, onClearRequest }: { requestId: string | 
   useEffect(() => { if (!selected && items.length) setSelected(items[0].id); }, [items, selected]);
 
   return (
-    <div className="m4-agent m4-agent-2">
-      <aside className="m4-side">
-        <h4>Strategies</h4>
+    <div className="m4-strategies">
+      <aside className="m4-side m4-strategy-sidebar" aria-labelledby="m4-strategy-list-title">
+        <h4 id="m4-strategy-list-title">Strategies</h4>
         {requestId && <button className="m4-btn m4-btn-small" onClick={onClearRequest}>Showing one request — show all</button>}
         <select aria-label="Filter by status" value={filter} onChange={(e) => setFilter(e.target.value)}>
           <option value="">All statuses</option>
           {['pending_review', 'approved', 'rejected', 'revision_requested', 'superseded', 'duplicate', 'infeasible'].map((s) => <option key={s} value={s}>{fmt.label(s)}</option>)}
         </select>
-        {reference.data && <div className="m4-ref">Planning reference: <strong>{reference.data.name}</strong> v{reference.data.version}</div>}
-        {list.isLoading && <small>Loading…</small>}
-        {items.length === 0 && !list.isLoading && <small>No strategies yet. Run the planning agent to generate some.</small>}
-        {items.map((s) => (
-          <button key={s.id} className={`m4-list-btn ${selected === s.id ? 'on' : ''}`} onClick={() => setSelected(s.id)}>
-            <strong>{s.name} <small>v{s.version}</small></strong>
-            <span className="m4-row"><StatusPill status={s.status} />{s.recommended && <span className="m4-tag">recommended</span>}{s.is_reference && <span className="m4-tag">reference</span>}</span>
-            <Headline h={s.headline} />
-          </button>
-        ))}
+        <div className="m4-strategy-list">
+          {reference.data && <div className="m4-ref">Planning reference: <strong>{reference.data.name}</strong> v{reference.data.version}</div>}
+          {list.isLoading && <small>Loading…</small>}
+          {items.length === 0 && !list.isLoading && <small>No strategies yet. Run the planning agent to generate some.</small>}
+          {items.map((s) => (
+            <button key={s.id} className={`m4-list-btn ${selected === s.id ? 'on' : ''}`} aria-current={selected === s.id} onClick={() => setSelected(s.id)}>
+              <strong>{s.name} <small>v{s.version}</small></strong>
+              <span className="m4-row"><StatusPill status={s.status} />{s.recommended && <span className="m4-tag">recommended</span>}{s.is_reference && <span className="m4-tag">reference</span>}</span>
+              <Headline h={s.headline} />
+            </button>
+          ))}
+        </div>
       </aside>
-      <div>{list.error ? <ErrorBox error={list.error} /> : selected ? <StrategyView id={selected} /> : <Empty title="Select a strategy" />}</div>
+      <div key={selected} className="m4-strategy-report" role="region" aria-label="Strategy report" tabIndex={0}>
+        {list.error ? <ErrorBox error={list.error} /> : selected ? <StrategyView id={selected} /> : <Empty title="Select a strategy" />}
+      </div>
     </div>
   );
 }

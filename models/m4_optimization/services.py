@@ -7,6 +7,7 @@ from __future__ import annotations
 
 import copy
 import time
+from typing import Callable
 
 from . import store
 from .agent.graph import run_workflow
@@ -222,21 +223,21 @@ def _llm_info() -> dict:
             "fallback_models": c.fallback_models if c.available else []}
 
 
-def _run(state: dict, req: dict) -> dict:
+def _run(state: dict, req: dict, emit: Callable[[dict], None] | None = None) -> dict:
     client = LLMClient()
     client.request_id = req["id"]
-    return run_workflow(state, llm=client)
+    return run_workflow(state, llm=client, emit=emit)
 
 
-def start_request(message: str, title: str | None = None) -> dict:
+def start_request(message: str, title: str | None = None, *, emit: Callable[[dict], None] | None = None) -> dict:
     ts = now_iso()
     req = store.put("requests", {"id": new_id(), "title": (title or message[:80]).strip(), "status": "new",
                                  "state": {"messages": [], "trace": [], "warnings": []},
                                  "created_at": ts, "updated_at": ts})
-    return post_message(req, message, None)
+    return post_message(req, message, None, emit=emit)
 
 
-def post_message(req: dict, message: str | None, answers: dict | None) -> dict:
+def post_message(req: dict, message: str | None, answers: dict | None, *, emit: Callable[[dict], None] | None = None) -> dict:
     if req["status"] == "optimizing":
         raise ServiceError("The request is being optimized; wait for the results.", 409)
     if req["status"] == "approved":
@@ -246,13 +247,13 @@ def post_message(req: dict, message: str | None, answers: dict | None) -> dict:
         state.setdefault("messages", []).append({"role": "user", "content": message or "", "kind": "text",
                                                  "data": {"answers": answers} if answers else None, "at": now_iso()})
     state.update({"stage": "message", "user_message": message or "", "answers": answers or {}, "llm": _llm_info()})
-    out = _run(state, req)
+    out = _run(state, req, emit)
     req["state"] = _persistable(out)
     req["status"] = out.get("status", req["status"])
     return _save_request(req)
 
 
-def approve_formulation(req: dict, approve: bool, comment: str = "") -> dict:
+def approve_formulation(req: dict, approve: bool, comment: str = "", *, emit: Callable[[dict], None] | None = None) -> dict:
     if req["status"] != "awaiting_approval":
         raise ServiceError(f"Request is '{req['status']}', not awaiting approval.", 409)
     state = copy.deepcopy(req.get("state") or {})
@@ -270,7 +271,7 @@ def approve_formulation(req: dict, approve: bool, comment: str = "") -> dict:
     _save_request(req)
     state.update({"stage": "approved", "llm": _llm_info()})
     try:
-        out = _run(state, req)
+        out = _run(state, req, emit)
     except Exception:
         req["status"], req["state"] = previous_status, previous_state  # let the user retry
         _save_request(req)

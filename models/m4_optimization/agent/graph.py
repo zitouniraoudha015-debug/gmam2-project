@@ -29,7 +29,9 @@ from ..scenarios.schema import DEFAULT_START_YEAR
 import json
 import time
 from datetime import datetime, timezone
-from typing import Any, TypedDict
+from typing import Any, Callable, TypedDict
+
+from langchain_core.runnables import RunnableConfig
 
 from langgraph.graph import END, START, StateGraph
 from pydantic import ValidationError
@@ -863,6 +865,23 @@ def _after_build(state: PlanningState) -> str:
     return "ask_clarification" if state.get("scenario_error") else "formulate_problem"
 
 
+def _with_progress(name, fn):
+    def observed(state: PlanningState, config: RunnableConfig) -> PlanningState:
+        emit = config.get("configurable", {}).get("emit")
+        if emit:
+            emit({"type": "progress", "node": name})
+        update = fn(state, config) if name in {
+            "understand_request", "investigate_data", "explain_strategies", "build_decision_report",
+        } else fn(state)
+        if emit and "messages" in update:
+            for message in update["messages"][len(state.get("messages", [])):]:
+                if message["role"] == "assistant":
+                    emit({"type": "message", "text": message["content"]})
+        return update
+
+    return observed
+
+
 def build_graph():
     g = StateGraph(PlanningState)
     for name, fn in [("route", route), ("understand_request", understand_request), ("check_completeness", check_completeness),
@@ -872,7 +891,7 @@ def build_graph():
                      ("validate_formulation", validate_formulation),
                      ("validate_results", validate_results), ("analyze_tradeoffs", analyze_tradeoffs),
                      ("explain_strategies", explain_strategies), ("build_decision_report", build_decision_report_node)]:
-        g.add_node(name, fn)
+        g.add_node(name, fn if name == "route" else _with_progress(name, fn))
     g.add_edge(START, "route")
     g.add_conditional_edges("route", _after_route, ["understand_request", "simulate_baseline"])
     g.add_edge("understand_request", "check_completeness")
@@ -906,9 +925,10 @@ GRAPH_NODES = ["understand_request", "check_completeness", "investigate_data", "
                "analyze_tradeoffs", "explain_strategies", "build_decision_report"]
 
 
-def run_workflow(state: PlanningState, llm: LLMClient | None = None) -> PlanningState:
+def run_workflow(state: PlanningState, llm: LLMClient | None = None,
+                 emit: Callable[[dict], None] | None = None) -> PlanningState:
     client = llm or LLMClient()
-    cfg = {"configurable": {"llm": client}}
+    cfg = {"configurable": {"llm": client, "emit": emit}}
     before = len(getattr(client, "calls", []) or [])
     result = get_graph().invoke(state, config=cfg)
     new_calls = list((getattr(client, "calls", None) or [])[before:])

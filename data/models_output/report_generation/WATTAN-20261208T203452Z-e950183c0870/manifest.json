@@ -1,0 +1,30 @@
+{
+  "report_id": "WATTAN-20261208T203452Z-e950183c0870",
+  "kind": "history",
+  "title": "Tunisia energy analysis",
+  "period": "2013–2020",
+  "generated_at": "2026-12-08T20:34:52.100149+00:00",
+  "parameters": {
+    "title": "Tunisia energy analysis",
+    "kind": "history",
+    "start_year": 2013,
+    "end_year": 2020,
+    "indicators": [
+      "demand",
+      "generation",
+      "import_dependence",
+      "gas_fleet_utilisation",
+      "load_factor",
+      "electricity_intensity",
+      "carbon_intensity",
+      "renewables_share"
+    ]
+  },
+  "sources": [
+    "data/main_dashboard/raw/energy_tunisia.csv",
+    "data/main_dashboard/raw/electricity_mix.csv",
+    "data/main_dashboard/raw/macro_tunisia.csv",
+    "data/main_dashboard/external/steg_peak_demand.csv"
+  ],
+  "model_versions_and_runs": {}
+}

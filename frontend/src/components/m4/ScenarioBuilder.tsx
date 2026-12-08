@@ -1,5 +1,5 @@
 import { Play, Plus, Save, ShieldCheck, Trash2, Zap } from 'lucide-react';
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { Panel } from '../UI';
 import { m4Delete, m4Post } from '../../lib/m4';
 import type { Formulation, RunDetail, Scenario, ScenarioConfig, YearValue } from '../../types-m4';
@@ -74,6 +74,7 @@ export function ScenarioBuilder({ onRun }: { onRun: (runId: string) => void }) {
   const [formulation, setFormulation] = useState<Formulation | null>(null);
   const [busy, setBusy] = useState<string | null>(null);
   const [saved, setSaved] = useState<string | null>(null);
+  const editor = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     if (!cfg && scenarios.data) {
@@ -92,6 +93,7 @@ export function ScenarioBuilder({ onRun }: { onRun: (runId: string) => void }) {
     if (id === '__new') setCfg({ ...structuredClone(m.defaults), name: 'Custom scenario' });
     else { const s = all.find((x) => x.id === id); if (s) setCfg(structuredClone(s.config)); }
     setSelected(id); setErrors([]); setServerError(null); setFormulation(null); setSaved(null);
+    editor.current?.scrollTo({ top: 0, behavior: 'instant' });
   };
   const limit = (t: string) => cfg.constraints.technology_limits.find((l) => l.technology === t);
   const setLimit = (t: string, key: 'allow_investment' | 'max_annual_build_mw' | 'max_total_new_mw' | 'min_total_new_mw', v: boolean | number | null) =>
@@ -127,16 +129,18 @@ export function ScenarioBuilder({ onRun }: { onRun: (runId: string) => void }) {
 
   return (
     <div className="m4-builder">
-      <aside className="m4-side">
-        <h4>Scenarios</h4>
-        {all.map((s) => (
-          <button key={s.id} className={`m4-list-btn ${selected === s.id ? 'on' : ''}`} onClick={() => load(s.id)}>
-            <strong>{s.name}</strong><small>{s.is_predefined ? 'Predefined' : 'Custom'}</small></button>
-        ))}
+      <aside className="m4-side m4-builder-sidebar" aria-labelledby="m4-scenario-list-title">
+        <h4 id="m4-scenario-list-title">Scenarios</h4>
+        <div className="m4-builder-list">
+          {all.map((s) => (
+            <button key={s.id} className={`m4-list-btn ${selected === s.id ? 'on' : ''}`} aria-current={selected === s.id} onClick={() => load(s.id)}>
+              <strong>{s.name}</strong><small>{s.is_predefined ? 'Predefined' : 'Custom'}</small></button>
+          ))}
+        </div>
         <button className="m4-btn" onClick={() => load('__new')}><Plus size={14} /> New custom scenario</button>
         {custom && <button className="m4-btn m4-btn-danger" disabled={!!busy} onClick={() => act('delete')}><Trash2 size={14} /> Delete this scenario</button>}
       </aside>
-      <div className="m4-stack">
+      <div className="m4-builder-editor m4-stack" ref={editor} role="region" aria-label="Scenario editor" tabIndex={0}>
         <div className="m4-actions">
           <button className="m4-btn" disabled={!!busy} onClick={() => act('validate')}><ShieldCheck size={15} /> Validate</button>
           <button className="m4-btn" disabled={!!busy} onClick={() => act('save')}><Save size={15} /> Save</button>

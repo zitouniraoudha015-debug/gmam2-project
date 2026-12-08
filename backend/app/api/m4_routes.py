@@ -1,5 +1,6 @@
 """M4 — Energy transition scenario optimization: scenarios, optimization, planning agent, strategies."""
 from fastapi import APIRouter, HTTPException, Query, status
+from backend.app.services.m4_stream import stream_planning
 
 from models.m4_optimization import pipeline, services
 from models.m4_optimization.agent.graph import GRAPH_NODES
@@ -184,6 +185,12 @@ def start_request(body: AgentStartRequest):
     return services.request_dict(_guarded(services.start_request, body.message, body.title))
 
 
+@router.post('/agent/requests/stream')
+def start_request_stream(body: AgentStartRequest):
+    return stream_planning(lambda emit: services.request_dict(
+        _guarded(services.start_request, body.message, body.title, emit=emit)))
+
+
 @router.get('/agent/requests')
 def list_requests(limit: int = Query(50, ge=1, le=200)):
     return [services.request_dict(r, full=False) for r in services.list_requests(limit)]
@@ -209,11 +216,27 @@ def post_message(request_id: str, body: AgentMessageRequest):
     return _guarded(go)
 
 
+@router.post('/agent/requests/{request_id}/message/stream')
+def post_message_stream(request_id: str, body: AgentMessageRequest):
+    if not (body.message and body.message.strip()) and not body.answers:
+        raise HTTPException(422, 'Provide a message or structured answers.')
+    req = _guarded(services.get_request, request_id)
+    return stream_planning(lambda emit: services.request_dict(
+        _guarded(services.post_message, req, body.message, body.answers, emit=emit)))
+
+
 @router.post('/agent/requests/{request_id}/approve')
 def approve_formulation(request_id: str, body: ApprovalRequest):
     def go():
         return services.request_dict(services.approve_formulation(services.get_request(request_id), body.approve, body.comment))
     return _guarded(go)
+
+
+@router.post('/agent/requests/{request_id}/approve/stream')
+def approve_formulation_stream(request_id: str, body: ApprovalRequest):
+    req = _guarded(services.get_request, request_id)
+    return stream_planning(lambda emit: services.request_dict(
+        _guarded(services.approve_formulation, req, body.approve, body.comment, emit=emit)))
 
 
 @router.post('/agent/requests/{request_id}/select')

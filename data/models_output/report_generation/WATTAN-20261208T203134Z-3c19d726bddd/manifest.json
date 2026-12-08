@@ -1,0 +1,25 @@
+{
+  "report_id": "WATTAN-20261208T203134Z-3c19d726bddd",
+  "kind": "comparison",
+  "title": "Tunisia and peer countries",
+  "period": "2015–2022",
+  "generated_at": "2026-12-08T20:31:34.976150+00:00",
+  "parameters": {
+    "title": null,
+    "kind": "comparison",
+    "start_year": 2015,
+    "end_year": 2022,
+    "indicator": "electricity_demand_twh",
+    "countries": [
+      "DZA",
+      "MAR",
+      "JOR",
+      "ITA"
+    ]
+  },
+  "sources": [
+    "data/models_input/m3/countries_energy.csv",
+    "data/models_input/m3/countries_reference.csv"
+  ],
+  "model_versions_and_runs": {}
+}

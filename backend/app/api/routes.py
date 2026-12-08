@@ -116,6 +116,16 @@ def chat(body: ChatRequest):
         raise HTTPException(503, str(exc)) from exc
     except assistant.AssistantFailed as exc:
         raise HTTPException(502, str(exc)) from exc
+@router.post("/assistant/chat/stream")
+def chat_stream(body: ChatRequest):
+    if body.run_id and db.run_by_id(body.run_id) is None:
+        raise HTTPException(404, "Unknown run ID")
+
+    return StreamingResponse(
+        stream_answer(body.question, [turn.model_dump() for turn in body.history]),
+        media_type="application/x-ndjson",
+        headers={"Cache-Control": "no-store", "X-Accel-Buffering": "no"},
+    )
 @router.post('/report')
 def report(body:ReportRequest):
     run=db.run_by_id(body.run_id)

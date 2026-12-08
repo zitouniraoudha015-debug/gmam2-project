@@ -1,0 +1,22 @@
+services:
+  wattan:
+    image: wattan:local
+    build:
+      context: .
+      args:
+        INSTALL_M2_QWEN: ${INSTALL_M2_QWEN:-false}
+    env_file:
+      - .env
+    environment:
+      TEIP_ROOT: /app
+    ports:
+      - "127.0.0.1:8080:8000"
+    volumes:
+      - type: bind
+        source: ./data
+        target: /app/data
+        bind:
+          create_host_path: false
+      - wattan_artifacts:/app/artifacts
+volumes:
+  wattan_artifacts:

@@ -1,166 +1,253 @@
-import { Bot, CheckCircle2, CircleDot, LoaderCircle, Plus, Send, ShieldCheck, User as UserIcon, XCircle } from 'lucide-react';
+import { ArrowUp, CheckCircle2, History, Plus, ShieldCheck, User as UserIcon, X } from 'lucide-react';
 import { useEffect, useRef, useState } from 'react';
 import { Panel } from '../UI';
-import { m4Get, m4Post } from '../../lib/m4';
-import type { ChatMessage, DecisionReport, Formulation, FormulationValidation, PlanningRequest, Question, StrategySummary, TraceStep } from '../../types-m4';
-import { Busy, DataBadge, ErrorBox, Loader, Notice, StatusPill, Table, fmt, useM4, useM4Refresh } from './common';
+import AssistantIcon from '../assistant/AssistantIcon';
+import AssistantMarkdown from '../assistant/AssistantMarkdown';
+import { m4Get, m4Post, m4Stream } from '../../lib/m4';
+import type { PlanningProgress } from '../../lib/m4';
+import type { ChatMessage, DecisionReport, Formulation, FormulationValidation, PlanningRequest, Question, StrategySummary } from '../../types-m4';
+import { DataBadge, ErrorBox, Loader, Notice, StatusPill, Table, fmt, useM4, useM4Refresh } from './common';
 
 const EXAMPLES = [
-  'We expect electricity demand to increase next month. We have limited production capacity and want to minimize operational costs while satisfying demand.',
-  'For the next 3 months, 500 MW of gas capacity is unavailable for maintenance. Minimize operating cost and gas consumption with a 10% reserve margin.',
-  'Reduce CO2 emissions by 2035 with a limited investment budget while keeping electricity supply reliable.',
-  'I want Tunisia to reduce gas dependence and increase renewable electricity by 2035, but I have a limited investment budget.',
-  'Minimize cost while ensuring at least 40% renewable electricity by 2030 and reducing emissions by 25% by 2035.',
+  { label: 'Cut emissions by 2035', prompt: 'Plan a 25% cut in electricity-sector CO2 emissions by 2035 while keeping costs low.' },
+  { label: 'Test a gas outage', prompt: 'Minimize operating costs for the next 3 months with 500 MW of gas capacity unavailable and a 10% reserve margin.' },
 ];
-const WORKFLOW: [string, string][] = [
-  ['understand_request', 'Request understanding'], ['check_completeness', 'Objective & constraint validation'],
-  ['investigate_data', 'Data investigation (M1, M3, reference)'], ['ask_clarification', 'Clarification'],
-  ['build_scenario', 'Scenario construction'], ['formulate_problem', 'Mathematical formulation'],
-  ['validate_formulation', 'Formulation checks & feasibility'], ['human_approval', 'Human approval'],
-  ['simulate_baseline', 'Energy simulation'], ['optimize_strategies', 'Optimization (Pyomo + HiGHS)'],
-  ['validate_results', 'Result validation'], ['analyze_tradeoffs', 'Trade-off analysis'],
-  ['explain_strategies', 'Strategy explanations'], ['build_decision_report', 'Recommendation & decision report'],
-];
-const OPTIMIZING_NODES = ['simulate_baseline', 'optimize_strategies', 'validate_results', 'analyze_tradeoffs', 'explain_strategies', 'build_decision_report'];
 
-interface AgentInfo { llm_configured: boolean; llm_model: string | null; mode: string; llm_usage_today?: { calls: number; daily_call_limit: number | null } }
+const PROGRESS_LABELS: Record<string, string> = {
+  understand_request: 'Interpreting your request',
+  check_completeness: 'Checking objectives and constraints',
+  investigate_data: 'Checking demand, benchmark, and reference data',
+  ask_clarification: 'Preparing clarification questions',
+  build_scenario: 'Building the scenario',
+  formulate_problem: 'Formulating the optimization problem',
+  validate_formulation: 'Checking feasibility',
+  simulate_baseline: 'Simulating the baseline',
+  optimize_strategies: 'Optimizing strategies with HiGHS',
+  validate_results: 'Validating the results',
+  analyze_tradeoffs: 'Comparing trade-offs',
+  explain_strategies: 'Explaining the strategies',
+  build_decision_report: 'Writing the decision report',
+};
 
 export function PlanningAgent({ onOpenStrategies }: { onOpenStrategies: (requestId: string) => void }) {
   const refresh = useM4Refresh();
   const list = useM4<PlanningRequest[]>('/agent/requests');
-  const info = useM4<AgentInfo>('/agent/info');
   const [requestId, setRequestId] = useState<string | null>(null);
   const [req, setReq] = useState<PlanningRequest | null>(null);
   const [strategies, setStrategies] = useState<StrategySummary[]>([]);
+  const [historyOpen, setHistoryOpen] = useState(() => !window.matchMedia('(max-width: 900px)').matches);
   const [loadingReq, setLoadingReq] = useState(false);
-  const [busy, setBusy] = useState<null | 'message' | 'optimize'>(null);
+  const [working, setWorking] = useState<{ label: string; outgoing?: string; replies: string[] } | null>(null);
   const [error, setError] = useState<unknown>(null);
   const [text, setText] = useState('');
-  const bottom = useRef<HTMLDivElement>(null);
+  const transcript = useRef<HTMLDivElement>(null);
+  const historyToggle = useRef<HTMLButtonElement>(null);
+  const composer = useRef<HTMLTextAreaElement>(null);
+  const running = useRef(false);
+  const busy = working !== null;
 
   useEffect(() => {
-    setError(null);
-    if (!requestId) { setReq(null); return; }
-    setLoadingReq(true);
-    m4Get<PlanningRequest>(`/agent/requests/${requestId}`).then(setReq).catch(setError).finally(() => setLoadingReq(false));
-  }, [requestId]);
-  useEffect(() => { bottom.current?.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); }, [req?.messages?.length, busy]);
+    const node = transcript.current;
+    if (node) node.scrollTop = node.scrollHeight;
+  }, [req, working?.outgoing, working?.replies, busy]);
 
   const nStrategies = req?.strategy_ids?.length ?? 0;
   useEffect(() => {
     if (!req?.id || nStrategies === 0) { setStrategies([]); return; }
-    m4Get<StrategySummary[]>(`/strategies?request_id=${req.id}`).then(setStrategies).catch(() => setStrategies([]));
+    let active = true;
+    m4Get<StrategySummary[]>(`/strategies?request_id=${req.id}`)
+      .then((rows) => { if (active) setStrategies(rows); })
+      .catch(() => { if (active) setStrategies([]); });
+    return () => { active = false; };
   }, [req?.id, nStrategies, req?.user_selection?.strategy_id]);
 
-  const run = async (kind: 'message' | 'optimize', job: () => Promise<PlanningRequest>) => {
-    setBusy(kind); setError(null);
-    try { const r = await job(); setReq(r); setRequestId(r.id); setText(''); refresh('/agent'); refresh('/strategies'); }
-    catch (e) { setError(e); } finally { setBusy(null); }
+  const openRequest = async (id: string | null) => {
+    if (running.current) return;
+    if (window.matchMedia('(max-width: 900px)').matches) setHistoryOpen(false);
+    setRequestId(id);
+    setReq(null);
+    setStrategies([]);
+    setError(null);
+    setText('');
+    if (!id) {
+      composer.current?.focus({ preventScroll: true });
+      return;
+    }
+    running.current = true;
+    setLoadingReq(true);
+    try { setReq(await m4Get<PlanningRequest>(`/agent/requests/${id}`)); }
+    catch (e) { setError(e); }
+    finally { running.current = false; setLoadingReq(false); }
   };
-  const send = (message: string | null, answers?: Record<string, unknown>) =>
-    run('message', () => req ? m4Post<PlanningRequest>(`/agent/requests/${req.id}/message`, { message, answers }) : m4Post<PlanningRequest>('/agent/requests', { message }));
-  const approve = (ok: boolean, comment: string) => req && run(ok ? 'optimize' : 'message', () => m4Post<PlanningRequest>(`/agent/requests/${req.id}/approve`, { approve: ok, comment }));
-  const select = (strategyId: string) => req && run('message', () => m4Post<PlanningRequest>(`/agent/requests/${req.id}/select`, { strategy_id: strategyId }));
 
-  const canWrite = !req || !['optimizing', 'approved'].includes(req.status);
-  const i = info.data;
+  const run = async (
+    label: string,
+    job: (onProgress: (event: PlanningProgress) => void) => Promise<PlanningRequest>,
+    outgoing?: string,
+  ) => {
+    if (running.current) return;
+    running.current = true;
+    setWorking({ label, outgoing, replies: [] });
+    setError(null);
+    try {
+      const result = await job((event) => {
+        setWorking((current) => current && (event.type === 'progress'
+          ? { ...current, label: PROGRESS_LABELS[event.node] ?? 'Working on your request' }
+          : { ...current, replies: [...current.replies, event.text] }));
+      });
+      setReq(result);
+      setRequestId(result.id);
+      if (outgoing) setText('');
+      refresh('/agent');
+      refresh('/strategies');
+    } catch (e) {
+      setError(e);
+    } finally {
+      running.current = false;
+      setWorking(null);
+    }
+  };
+
+  const send = (message: string | null, answers?: Record<string, unknown>) => run('Submitting your request', (emit) => (
+    req
+      ? m4Stream(`/agent/requests/${req.id}/message/stream`, { message, answers }, emit)
+      : m4Stream('/agent/requests/stream', { message }, emit)
+  ), message ?? undefined);
+  const approve = (ok: boolean, comment: string) => req && run('Recording your formulation decision',
+    (emit) => m4Stream(`/agent/requests/${req.id}/approve/stream`, { approve: ok, comment }, emit));
+  const select = (strategyId: string) => req && run('Saving your preferred strategy',
+    () => m4Post<PlanningRequest>(`/agent/requests/${req.id}/select`, { strategy_id: strategyId }));
+
+  const canWrite = req ? !['optimizing', 'approved'].includes(req.status) : !requestId;
+  const submit = () => {
+    if (canWrite && !loadingReq && text.trim()) void send(text.trim());
+  };
+  const chooseExample = (prompt: string) => {
+    setText(prompt);
+    composer.current?.focus({ preventScroll: true });
+  };
 
   return (
-    <div className="m4-agent">
-      <aside className="m4-side">
-        <div className="m4-row-between"><h4>Planning requests</h4>
-          <button className="m4-btn m4-btn-small" onClick={() => setRequestId(null)}><Plus size={13} /> New</button></div>
-        {list.isLoading && <small>Loading…</small>}
-        {list.data?.length === 0 && <small>No requests yet.</small>}
-        {list.data?.map((r) => (
-          <button key={r.id} className={`m4-list-btn ${r.id === requestId ? 'on' : ''}`} onClick={() => setRequestId(r.id)}>
-            <strong>{r.title}</strong><span className="m4-row-between"><StatusPill status={r.status} /><small>{fmt.date(r.updated_at).split(',')[0]}</small></span></button>
-        ))}
-      </aside>
-
-      <div className="m4-stack m4-conversation">
-        <Notice tone="info">
-          Describe a long-term planning goal or a short-term operating problem. The agent investigates the data, asks for missing values, proposes a formulation for your approval, then runs the optimizer and recommends an option — you decide.
-          {' '}{i && (i.llm_configured ? `LLM: ${i.llm_model}${i.llm_usage_today?.daily_call_limit ? ` · ${i.llm_usage_today.calls}/${i.llm_usage_today.daily_call_limit} calls today` : ''}.` : 'Running in deterministic mode (no LLM key configured): numbers always come from the optimizer.')}
-        </Notice>
-        {error !== null && <ErrorBox error={error} />}
-        {loadingReq ? <Loader /> : !req ? (
-          <Panel title="New planning request">
-            <p className="m4-note">State objectives (what to optimize) and constraints (limits that must hold). Examples:</p>
-            <div className="m4-examples">{EXAMPLES.map((e) => <button key={e} className="m4-example" onClick={() => setText(e)}>{e}</button>)}</div>
-          </Panel>
-        ) : (
-          <div className="m4-stack">
-            <div className="m4-row">
-              <StatusPill status={req.status} />
-              {req.problem_type && <span className="m4-tag">{req.problem_type === 'operational' ? 'Operational (MILP)' : 'Long-term planning (LP)'}</span>}
-              {req.investigation && <DataBadge status={req.investigation.data_status} />}
-            </div>
-            {req.messages?.map((m, k) => (
-              <Message key={k} m={m} req={req} last={k === (req.messages?.length ?? 0) - 1} busy={!!busy} onAnswer={(a) => send(null, a)} onApprove={approve}
-                strategies={strategies} onSelect={select} onOpenStrategies={onOpenStrategies} />
-            ))}
-            {busy === 'optimize' && <Busy>Simulating the system and solving several optimization problems with HiGHS… this takes a few seconds.</Busy>}
-            {req.status === 'pending_review' && <Notice tone="ok">Strategies are ready for review{req.user_selection ? ` — your preferred option is “${req.user_selection.strategy_name}”` : ' — mark your preferred option in the report above'}. Approve or reject them in the Strategies tab.</Notice>}
-            {req.status === 'revision_requested' && req.admin_feedback && <Notice tone="warn">A revision was requested: “{req.admin_feedback.comment}”. Describe the modification below; a new formulation will be proposed for approval.</Notice>}
-            <div ref={bottom} />
+    <div className={`m4-agent ${historyOpen ? 'with-history' : ''}`}>
+      {historyOpen && (
+        <aside className="m4-side m4-agent-history" id="m4-agent-history" aria-label="Planning requests">
+          <div className="m4-row-between">
+            <h4>Planning requests</h4>
+            <button type="button" className="m4-btn m4-btn-small m4-history-close" aria-label="Close planning request history" onClick={() => { setHistoryOpen(false); historyToggle.current?.focus(); }}><X size={15} /></button>
           </div>
-        )}
+          <div className="m4-agent-history-list">
+            {list.isLoading && <small>Loading…</small>}
+            {list.data?.length === 0 && <small>No requests yet.</small>}
+            {list.data?.map((r) => (
+              <button key={r.id} className={`m4-list-btn ${r.id === requestId ? 'on' : ''}`}
+                aria-current={r.id === requestId} disabled={busy || loadingReq} onClick={() => void openRequest(r.id)}>
+                <strong>{r.title}</strong><span className="m4-row-between"><StatusPill status={r.status} /><small>{fmt.date(r.updated_at).split(',')[0]}</small></span>
+              </button>
+            ))}
+          </div>
+        </aside>
+      )}
+
+      <div className="m4-conversation">
+        <header className="m4-agent-toolbar">
+          <div className="m4-row">
+            <AssistantIcon size={26} />
+            <strong>Planning Agent</strong>
+            {req && <StatusPill status={req.status} />}
+          </div>
+          <div className="m4-actions">
+            <button type="button" className="m4-btn m4-btn-small" ref={historyToggle} aria-expanded={historyOpen} aria-controls={historyOpen ? 'm4-agent-history' : undefined} onClick={() => setHistoryOpen(!historyOpen)}><History size={14} /> History</button>
+            <button type="button" className="m4-btn m4-btn-small" disabled={busy || loadingReq} onClick={() => void openRequest(null)}><Plus size={14} /> New</button>
+          </div>
+        </header>
+
+        <div className="m4-agent-transcript m4-stack" ref={transcript} aria-label="Planning conversation">
+          {loadingReq ? <Loader /> : req ? (
+            <>
+              <div className="m4-row">
+                {req.problem_type && <span className="m4-tag">{req.problem_type === 'operational' ? 'Operational (MILP)' : 'Long-term planning (LP)'}</span>}
+                {req.investigation && <DataBadge status={req.investigation.data_status} />}
+              </div>
+              {!!(req.understanding || req.investigation || req.llm_usage?.calls || req.warnings?.length) && <RequestDetails req={req} />}
+              {req.messages?.map((m, k) => (
+                <Message key={`${req.id}:${k}`} m={m} req={req} last={k === (req.messages?.length ?? 0) - 1} busy={busy} onAnswer={(a) => send(null, a)} onApprove={approve}
+                  strategies={strategies} onSelect={select} onOpenStrategies={onOpenStrategies} />
+              ))}
+              {!busy && req.status === 'pending_review' && <Notice tone="ok">Strategies are ready for review{req.user_selection ? ` · Preferred option: “${req.user_selection.strategy_name}”` : ''}. Review them in the Strategies tab.</Notice>}
+              {!busy && req.status === 'revision_requested' && req.admin_feedback && <Notice tone="warn">Revision requested. “{req.admin_feedback.comment}” Describe your changes to generate a new formulation.</Notice>}
+            </>
+          ) : !busy && !requestId && (
+            <div className="m4-agent-welcome">
+              <h3>What would you like to plan?</h3>
+              <p>Describe a planning goal or an operating constraint. Review the formulation before the agent runs the optimizer.</p>
+              <div className="m4-examples">
+                {EXAMPLES.map(({ label, prompt }) => <button type="button" key={label} className="m4-example" onClick={() => chooseExample(prompt)}>{label}</button>)}
+              </div>
+            </div>
+          )}
+          {working?.outgoing && (
+            <div className="m4-msg mine">
+              <div className="m4-avatar user"><UserIcon size={15} /></div>
+              <div className="m4-msg-body"><div className="m4-bubble">{working.outgoing}</div></div>
+            </div>
+          )}
+          {working && (
+            <div className="m4-msg">
+              <div className="m4-avatar assistant"><AssistantIcon size={30} /></div>
+              <div className="m4-msg-body">
+                {working.replies.map((reply, i) => <div key={i} className="m4-bubble m4-markdown"><AssistantMarkdown content={reply} /></div>)}
+                <div className="m4-bubble m4-thinking" role="status">
+                  <span className="assistant-typing" aria-hidden="true"><span /><span /><span /></span>
+                  <span>{working.label}</span>
+                </div>
+              </div>
+            </div>
+          )}
+          {error !== null && <ErrorBox error={error} />}
+        </div>
+
         {canWrite && (
-          <form className="m4-compose" onSubmit={(e) => { e.preventDefault(); if (text.trim()) send(text.trim()); }}>
-            <textarea aria-label="Message to the planning agent" rows={3} value={text} onChange={(e) => setText(e.target.value)}
-              placeholder={req ? "Answer, modify a constraint (e.g. 'set the budget to 8000 MUSD'), or add a target…" : 'Describe your planning objectives and constraints…'}
-              onKeyDown={(e) => { if (e.key === 'Enter' && (e.ctrlKey || e.metaKey) && text.trim()) send(text.trim()); }} />
-            <button className="m4-btn m4-btn-primary" disabled={!!busy || !text.trim()} aria-label="Send">{busy === 'message' ? <LoaderCircle size={16} className="m4-spin" /> : <Send size={16} />}</button>
+          <form className="m4-compose" onSubmit={(e) => { e.preventDefault(); submit(); }}>
+            <textarea ref={composer} aria-label="Message to the planning agent" rows={2} value={text} readOnly={busy || loadingReq} onChange={(e) => setText(e.target.value)}
+              placeholder={req ? 'Answer a question or change a constraint…' : 'Describe your planning objectives and constraints…'}
+              enterKeyHint="send"
+              onKeyDown={(e) => {
+                if (e.key === 'Enter' && !e.shiftKey && !e.nativeEvent.isComposing) {
+                  e.preventDefault();
+                  submit();
+                }
+              }} />
+            <button type="submit" className="chat-send" disabled={busy || loadingReq || !text.trim()} aria-label="Send planning message">
+              <ArrowUp size={20} strokeWidth={2.5} aria-hidden="true" />
+            </button>
           </form>
         )}
       </div>
-
-      <aside className="m4-stack">
-        <Workflow trace={req?.trace ?? []} status={req?.status} busy={busy} />
-        {req?.understanding && (
-          <Panel title="Understanding">
-            <p className="m4-note"><strong>{req.understanding.problem_type_label}</strong> — {req.understanding.time_horizon}</p>
-            {([['Objectives', req.understanding.objectives], ['Constraints', req.understanding.constraints], ['Resources', req.understanding.resources], ['Missing', req.understanding.missing_information]] as [string, string[]][])
-              .filter(([, v]) => v?.length).map(([k, v]) => <div key={k}><strong className="m4-small-title">{k}</strong><ul className="m4-list">{v.map((x, i) => <li key={i}>{x}</li>)}</ul></div>)}
-          </Panel>
-        )}
-        {req?.investigation && (
-          <Panel title="Investigation" action={<small>{req.investigation.planner}</small>}>
-            <ul className="m4-list">{req.investigation.findings.map((f, i) => <li key={i}>{f}</li>)}</ul>
-            {req.investigation.missing_information.length > 0 && <Notice tone="warn">{req.investigation.missing_information.join(' ')}</Notice>}
-            <div className="m4-chips">{req.investigation.tool_calls.map((c, k) => <span key={k} className={`m4-chip ${c.status === 'ok' ? '' : 'bad'}`}>{c.tool}</span>)}</div>
-          </Panel>
-        )}
-        {req?.llm_usage && req.llm_usage.calls > 0 && <Panel title="LLM usage"><p className="m4-note">{req.llm_usage.successful}/{req.llm_usage.calls} calls · {fmt.num(req.llm_usage.total_tokens)} tokens · {req.llm_usage.models.join(', ') || '—'}</p></Panel>}
-        {req?.warnings && req.warnings.length > 0 && <Notice tone="warn">{req.warnings.join(' ')}</Notice>}
-      </aside>
     </div>
   );
 }
 
-function Workflow({ trace, status, busy }: { trace: TraceStep[]; status?: string; busy: string | null }) {
-  const done = new Map<string, TraceStep>(); trace.forEach((t) => done.set(t.node, t));
-  const approved = trace.some((t) => t.node === 'simulate_baseline');
+function RequestDetails({ req }: { req: PlanningRequest }) {
   return (
-    <Panel title="Workflow status">
-      <ol className="m4-flow">
-        {WORKFLOW.map(([id, label]) => {
-          const step = done.get(id); const gate = id === 'human_approval'; const gateDone = gate && approved;
-          const waiting = (gate && status === 'awaiting_approval') || (id === 'ask_clarification' && status === 'needs_clarification');
-          const running = busy === 'optimize' && !step && OPTIMIZING_NODES.includes(id);
-          return (
-            <li key={id} className={step || gateDone || waiting ? 'on' : ''}>
-              {step?.status === 'error' ? <XCircle size={14} className="m4-bad" /> : step || gateDone ? <CheckCircle2 size={14} className="m4-ok" />
-                : running ? <LoaderCircle size={14} className="m4-spin" /> : <CircleDot size={14} className={waiting ? 'm4-warn' : 'm4-dim'} />}
-              <div><strong>{label}{gate && <ShieldCheck size={11} />}</strong>
-                {step && <small>{step.summary} · {step.seconds}s</small>}
-                {waiting && <small className="m4-warn-text">Waiting for you</small>}</div>
-            </li>
-          );
-        })}
-      </ol>
-    </Panel>
+    <details className="m4-agent-details">
+      <summary>Request details</summary>
+      {req.understanding && (
+        <Panel title="Understanding">
+          <p className="m4-note"><strong>{req.understanding.problem_type_label}</strong> · {req.understanding.time_horizon}</p>
+          {([['Objectives', req.understanding.objectives], ['Constraints', req.understanding.constraints], ['Resources', req.understanding.resources], ['Missing', req.understanding.missing_information]] as [string, string[]][])
+            .filter(([, values]) => values?.length).map(([label, values]) => <div key={label}><strong className="m4-small-title">{label}</strong><ul className="m4-list">{values.map((value, i) => <li key={i}>{value}</li>)}</ul></div>)}
+        </Panel>
+      )}
+      {req.investigation && (
+        <Panel title="Investigation" action={<small>{req.investigation.planner}</small>}>
+          <ul className="m4-list">{req.investigation.findings.map((f, i) => <li key={i}>{f}</li>)}</ul>
+          {req.investigation.missing_information.length > 0 && <Notice tone="warn">{req.investigation.missing_information.join(' ')}</Notice>}
+          <div className="m4-chips">{req.investigation.tool_calls.map((c, i) => <span key={i} className={`m4-chip ${c.status === 'ok' ? '' : 'bad'}`}>{c.tool}</span>)}</div>
+        </Panel>
+      )}
+      {!!req.llm_usage?.calls && <p className="m4-note">{req.llm_usage.successful}/{req.llm_usage.calls} model calls · {fmt.num(req.llm_usage.total_tokens)} tokens · {req.llm_usage.models.join(', ') || '—'}</p>}
+      {!!req.warnings?.length && <Notice tone="warn">{req.warnings.join(' ')}</Notice>}
+    </details>
   );
 }
 
@@ -169,12 +256,14 @@ function Message({ m, req, last, busy, onAnswer, onApprove, strategies, onSelect
   onApprove: (ok: boolean, c: string) => void; strategies: StrategySummary[]; onSelect: (id: string) => void; onOpenStrategies: (id: string) => void;
 }) {
   const mine = m.role === 'user';
-  const Icon = m.role === 'assistant' ? Bot : m.role === 'admin' ? ShieldCheck : UserIcon;
+  const Icon = m.role === 'admin' ? ShieldCheck : UserIcon;
   return (
     <div className={`m4-msg ${mine ? 'mine' : ''}`}>
-      <div className={`m4-avatar ${m.role}`}><Icon size={15} /></div>
+      <div className={`m4-avatar ${m.role}`}>{m.role === 'assistant' ? <AssistantIcon size={30} /> : <Icon size={15} />}</div>
       <div className="m4-msg-body">
-        <div className="m4-bubble">{m.content}</div>
+        {m.role === 'assistant'
+          ? <div className="m4-bubble m4-markdown"><AssistantMarkdown content={m.content} /></div>
+          : <div className="m4-bubble">{m.content}</div>}
         <small>{m.role} · {fmt.date(m.at)}</small>
         {m.kind === 'questions' && last && req.status === 'needs_clarification' && <Questions questions={(m.data?.questions as Question[]) ?? []} busy={busy} onSubmit={onAnswer} />}
         {m.kind === 'formulation' && <FormulationView data={m.data as unknown as FormulationData} canApprove={last && req.status === 'awaiting_approval'} busy={busy} onApprove={onApprove} />}
@@ -338,7 +427,7 @@ export function DecisionReportView({ report, strategies, selection, canSelect, b
         ))}
       </div>
       <strong className="m4-small-title">Explanation ({report.narrative.source})</strong>
-      <p className="m4-note m4-pre">{report.narrative.text}</p>
+      <AssistantMarkdown content={report.narrative.text} />
       <strong className="m4-small-title">Data used</strong>
       <ul className="m4-list">{report.data_used.map((d) => <li key={d.source}>{fmt.label(d.source)} <DataBadge status={d.data_status} /> — {d.used_for}</li>)}</ul>
       <strong className="m4-small-title">Limitations</strong>

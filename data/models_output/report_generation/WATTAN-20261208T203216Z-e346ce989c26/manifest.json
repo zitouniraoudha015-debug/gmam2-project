@@ -1,0 +1,22 @@
+{
+  "report_id": "WATTAN-20261208T203216Z-e346ce989c26",
+  "kind": "forecast",
+  "title": "Tunisia electricity demand forecast",
+  "period": "2026-07 to 2027-04",
+  "generated_at": "2026-12-08T20:32:16.764499+00:00",
+  "parameters": {
+    "title": null,
+    "kind": "forecast",
+    "months": 10,
+    "changes": {
+      "temp_mean": 31.70672
+    }
+  },
+  "sources": [
+    "data/models_input/m1/master_monthly.csv"
+  ],
+  "model_versions_and_runs": {
+    "m1": "M1-FC-20261208T203216-e0ab2f58",
+    "m1_version": "ensemble_v2"
+  }
+}
